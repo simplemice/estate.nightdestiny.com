@@ -72,6 +72,16 @@ content:
           - { name: instagram, label: Instagram URL, type: string, description: "e.g. https://www.instagram.com/yourname", pattern: { regex: "^$|^https://([a-z0-9-]+[.])*instagram[.]com/[^ ]+$", message: "Must be an https://instagram.com/... link, or empty" } }
           - { name: youtube, label: YouTube URL, type: string, description: "e.g. https://www.youtube.com/@yourchannel", pattern: { regex: "^$|^https://((www|m)[.])?(youtube[.]com|youtu[.]be)/[^ ]+$", message: "Must be an https://www.youtube.com/... link, or empty" } }
           - { name: x, label: X (Twitter) URL, type: string, description: "e.g. https://x.com/yourname", pattern: { regex: "^$|^https://((www|mobile)[.])?(x[.]com|twitter[.]com)/[^ ]+$", message: "Must be an https://x.com/... link, or empty" } }
+      - name: wechat
+        label: WeChat (Chinese pages only)
+        type: object
+        description: "WeChat contact is shown ONLY on Chinese (/zh/) project pages and the Chinese Contact page. English and Russian pages always show WhatsApp only."
+        fields:
+          - { name: enabled, label: Show WeChat, type: boolean, default: true, description: "Untick to hide every WeChat button, popup and QR code." }
+          - { name: qrImage, label: WeChat QR code image, type: image, options: { path: assets/images/contact, extensions: [jpg, jpeg, png, webp] }, description: "Upload the QR code exported from WeChat (Me > QR code). Square, at least 400 px, no cropping of the quiet border." }
+          - { name: id, label: WeChat ID (optional), type: string, description: "Shown with a Copy button under the QR code. Leave empty to show the QR code only." }
+          - { name: displayName, label: Display name (optional), type: string, description: "e.g. the adviser's name shown above the QR code." }
+          - { name: descriptionZh, label: Popup instructions (Chinese), type: text, description: "Short text under the QR code in the project-page popup, e.g. 扫描二维码，添加我们的房产顾问。" }
       - { name: heroImage, label: Home hero image, type: image }
       - { name: heroTitle, label: Home hero title, type: string }
       - { name: heroSubtitle, label: Home hero subtitle, type: text }
@@ -464,6 +474,266 @@ content:
         label: "FAQ for this area (5-8 questions; a price question from the project data is added automatically)"
         type: object
         list: { max: 8, collapsible: { collapsed: true, summary: "{question}" } }
+        fields:
+          - { name: question, label: Question, type: string, required: true }
+          - { name: answer, label: Answer, type: text, required: true }
+
+  # ---------------- Simplified Chinese (/zh/) ----------------
+  # Chinese texts only. Prices, units, images, map and other data stay in the English project/area files and are shared by all languages.
+  # Every key that exists in these files is listed below on purpose: Pages CMS removes keys that are not described by fields when it saves.
+  - name: zhProjects
+    label: "中文 · Project texts (/zh/projects/)"
+    type: collection
+    path: locales/zh/projects
+    format: json
+    subfolders: false
+    filename: "{primary}.json"
+    description: "Chinese texts of a project page. The file name must equal the project's file name in New Projects (e.g. the-terrace-by-ayana). Prices, unit tables, photos, facilities lists and nearby places come from the English project and the Chinese dictionaries automatically. Status 'draft' keeps the Chinese page out of Google (noindex, not in the sitemap) until reviewed."
+    view: { primary: shortDescription, fields: [shortDescription, status], search: [shortDescription, description] }
+    fields:
+      - { name: status, label: "Status", type: select, default: ready, options: { values: [ready, draft] } }
+      - { name: seoTitle, label: "SEO title (optional; about 30 Chinese characters)", type: string }
+      - { name: seoDescription, label: "Meta description (optional; about 70-80 Chinese characters)", type: text }
+      - { name: cardDescription, label: "Card text (optional; shown on listing cards)", type: text }
+      - { name: shortDescription, label: "Short description", type: text, required: true }
+      - { name: description, label: "Full description (one paragraph per line)", type: text, required: true }
+      - name: faq
+        label: "FAQ (optional; when empty an automatic FAQ is built from the project data)"
+        type: object
+        list: { collapsible: { collapsed: true, summary: "{question}" } }
+        fields:
+          - { name: question, label: Question, type: string, required: true }
+          - { name: answer, label: Answer, type: text, required: true }
+
+  - name: zhLocations
+    label: "中文 · Area pages (/zh/locations/)"
+    type: collection
+    path: locales/zh/locations
+    format: json
+    subfolders: false
+    filename: "{primary}.json"
+    description: "Chinese texts of the area pages. The file name must match the English area file (e.g. bang-tao). Map coordinates and calculator defaults are taken from the English file; project lists and statistics are calculated on every build."
+    view: { fields: [ name ], primary: name }
+    fields:
+      - { name: name, label: "Area name in Chinese (for your reference)", type: string }
+      - { name: updated, label: "Text last updated", type: date, options: { format: yyyy-MM-dd } }
+      - { name: seoTitle, label: "SEO title", type: string }
+      - { name: seoDescription, label: "Meta description", type: text }
+      - { name: intro, label: "Introduction", type: text }
+      - { name: suitableFor, label: "Suits (short labels)", type: string, list: true }
+      - { name: overview, label: "About the area", type: text }
+      - { name: highlights, label: "Main advantages", type: string, list: true }
+      - name: photos
+        label: "Area photos (same files as the English page; edit the Chinese alt text)"
+        type: object
+        list: { max: 3, collapsible: { collapsed: true, summary: "{alt}" } }
+        fields:
+          - { name: image, label: Photo, type: image, options: { path: assets/images/areas, extensions: [jpg, jpeg, png, webp] } }
+          - { name: alt, label: "Alt text (Chinese)", type: string, required: true }
+          - { name: author, label: "Photographer / author", type: string }
+          - { name: license, label: "Licence", type: string }
+          - { name: licenseUrl, label: Licence link, type: string }
+          - { name: sourceUrl, label: Source page of the photo, type: string }
+      - { name: nearbyAreas, label: "Neighbouring area pages (file names, e.g. kata)", type: string, list: true }
+      - { name: lifestyle, label: "Lifestyle and local amenities", type: text }
+      - { name: beaches, label: "Beaches and surroundings", type: text }
+      - { name: rentalMarket, label: "Rental demand summary", type: text }
+      - name: rentalDetails
+        label: "Rental market details"
+        type: object
+        list: { collapsible: { collapsed: true, summary: "{title}" } }
+        fields:
+          - { name: title, label: Title, type: string }
+          - { name: text, label: Text, type: text }
+      - { name: investment, label: "Investment information", type: text }
+      - name: investmentDetails
+        label: "Investment details"
+        type: object
+        list: { collapsible: { collapsed: true, summary: "{title}" } }
+        fields:
+          - { name: title, label: Title, type: string }
+          - { name: text, label: Text, type: text }
+      - name: faq
+        label: "FAQ (a price question from the project data is added automatically)"
+        type: object
+        list: { max: 8, collapsible: { collapsed: true, summary: "{question}" } }
+        fields:
+          - { name: question, label: Question, type: string, required: true }
+          - { name: answer, label: Answer, type: text, required: true }
+
+  - name: zhGuides
+    label: "中文 · Buyer guides (/zh/guides/)"
+    type: collection
+    path: locales/zh/guides
+    format: json
+    subfolders: false
+    filename: "{primary}.json"
+    description: "Chinese buyer guides. A guide is published in Chinese when its file exists here. {n_freehold} / {n_leasehold} in a text are replaced by live project counts. 'block' (compare / fees) inserts a table generated from the catalogue: do not change it."
+    view: { primary: title, fields: [title, modified] }
+    fields:
+      - { name: title, label: "SEO title", type: string, required: true }
+      - { name: description, label: "Meta description", type: text, required: true }
+      - { name: h1, label: "Page heading (H1)", type: string, required: true }
+      - { name: sub, label: Subtitle, type: string }
+      - { name: intro, label: Introduction, type: text }
+      - name: sections
+        label: Sections
+        type: object
+        list: { collapsible: { collapsed: true, summary: "{h2}" } }
+        fields:
+          - { name: h2, label: Heading, type: string }
+          - { name: p, label: "Paragraphs", type: text, list: true }
+          - { name: ul, label: "Bullet points", type: text, list: true }
+          - name: table
+            label: "Table (optional)"
+            type: object
+            fields:
+              - { name: head, label: "Column headings", type: string, list: true }
+              - name: rows
+                label: Rows
+                type: object
+                list: true
+                fields:
+                  - { name: cells, label: "Cells (first cell = row label)", type: string, list: true }
+          - { name: block, label: "Generated table (compare / fees; do not change)", type: string, readonly: true }
+          - { name: p2, label: "Paragraphs after the table", type: text, list: true }
+      - name: faq
+        label: FAQ
+        type: object
+        list: { collapsible: { collapsed: true, summary: "{q}" } }
+        fields:
+          - { name: q, label: Question, type: string, required: true }
+          - { name: a, label: Answer, type: text, required: true }
+      - name: compare
+        label: "Comparison table settings (labels can be translated; other values select the projects)"
+        type: object
+        fields:
+          - { name: countOnly, label: "Counts only", type: boolean }
+          - name: a
+            label: Column A
+            type: object
+            fields:
+              - { name: label, label: "Label (Chinese)", type: string }
+              - { name: slug, label: "Area file name", type: string, readonly: true }
+              - { name: link, label: Link, type: string, readonly: true }
+              - { name: category, label: Category, type: string, readonly: true }
+              - { name: match, label: "Address match (regex)", type: string, readonly: true }
+              - { name: exclude, label: "Address exclude (regex)", type: string, readonly: true }
+              - { name: text, label: "Text match (regex)", type: string, readonly: true }
+              - { name: textExclude, label: "Text exclude (regex)", type: string, readonly: true }
+          - name: b
+            label: Column B
+            type: object
+            fields:
+              - { name: label, label: "Label (Chinese)", type: string }
+              - { name: slug, label: "Area file name", type: string, readonly: true }
+              - { name: link, label: Link, type: string, readonly: true }
+              - { name: category, label: Category, type: string, readonly: true }
+              - { name: match, label: "Address match (regex)", type: string, readonly: true }
+              - { name: exclude, label: "Address exclude (regex)", type: string, readonly: true }
+              - { name: text, label: "Text match (regex)", type: string, readonly: true }
+              - { name: textExclude, label: "Text exclude (regex)", type: string, readonly: true }
+
+      - name: related
+        label: "Related links"
+        type: object
+        list: true
+        fields:
+          - { name: href, label: "Link (site path, e.g. /sale/)", type: string }
+          - { name: label, label: "Link text (Chinese)", type: string }
+      - { name: relatedGuides, label: "Related guides (file names)", type: string, list: true }
+      - { name: projects, label: "Projects mentioned (file names)", type: string, list: true }
+      - { name: locations, label: "Areas (file names)", type: string, list: true }
+      - { name: waMsg, label: "WhatsApp message (Chinese)", type: text }
+      - name: sources
+        label: Sources
+        type: object
+        list: true
+        fields:
+          - { name: name, label: Name, type: string }
+          - { name: url, label: URL, type: string }
+      - { name: disclaimer, label: Disclaimer, type: text }
+      - { name: category, label: Category, type: select, options: { values: [buying, legal, locations, condos, rental, lifestyle] } }
+      - { name: status, label: "Review status", type: string }
+      - { name: published, label: Published, type: date, options: { format: yyyy-MM-dd } }
+      - { name: modified, label: "Last reviewed", type: date, options: { format: yyyy-MM-dd } }
+
+  - name: zhRentGuide
+    label: "中文 · Rent page guide (/zh/rent/)"
+    type: file
+    path: locales/zh/rent-guide.json
+    format: json
+    description: "Chinese texts of the /zh/rent/ guide. Prices in the table come from the English 'Rent page: long-term guide' file; the order of area cards and row notes follows that file."
+    fields:
+      - { name: seoTitle, label: "SEO title", type: string }
+      - { name: seoDescription, label: "Meta description", type: text }
+      - name: intro
+        label: Introduction
+        type: object
+        fields:
+          - { name: heading, label: Heading, type: string }
+          - { name: text, label: "Text (one paragraph per line; [text](/path/) makes a link)", type: text }
+          - { name: benefits, label: Benefits, type: string, list: true }
+          - { name: cta, label: "Button text", type: string }
+          - name: short
+            label: "Short stays box"
+            type: object
+            fields:
+              - { name: heading, label: Heading, type: string }
+              - { name: text, label: Text, type: text }
+      - name: prices
+        label: "Price table texts"
+        type: object
+        fields:
+          - { name: intro, label: Introduction, type: text }
+          - { name: method, label: "How the prices were calculated", type: text }
+          - { name: disclaimer, label: Disclaimer, type: text }
+          - name: columnNotes
+            label: "Column notes"
+            type: object
+            fields:
+              - { name: c1, label: "Studio / 1-bedroom condo", type: string }
+              - { name: c23, label: "Condo 2-3 bedrooms", type: string }
+              - { name: v23, label: "Villa / house 2-3 bedrooms", type: string }
+              - { name: v4, label: "Villa 4+ bedrooms", type: string }
+          - { name: rowNotes, label: "Row notes (same order as the area rows)", type: string, list: true }
+      - name: areas
+        label: "Where should you rent? (cards, same order as the English file)"
+        type: object
+        fields:
+          - name: cards
+            label: Cards
+            type: object
+            list: { collapsible: { collapsed: true, summary: "{name}" } }
+            fields:
+              - { name: name, label: "Area name", type: string }
+              - { name: description, label: Description, type: text }
+              - { name: rental, label: "Rentals", type: text }
+              - { name: suits, label: "Suits", type: string }
+      - name: guide
+        label: "Renting guide"
+        type: object
+        fields:
+          - { name: note, label: Note, type: text }
+          - name: sections
+            label: Sections
+            type: object
+            list: { collapsible: { collapsed: true, summary: "{title}" } }
+            fields:
+              - { name: title, label: Title, type: string }
+              - name: items
+                label: Items
+                type: object
+                list: { collapsible: { collapsed: true, summary: "{title}" } }
+                fields:
+                  - { name: kind, label: "Label", type: select, options: { values: [law, practice, verify] } }
+                  - { name: title, label: Title, type: string }
+                  - { name: text, label: Text, type: text }
+          - { name: checklist, label: "Move-in checklist", type: string, list: true }
+      - name: faq
+        label: FAQ
+        type: object
+        list: { collapsible: { collapsed: true, summary: "{question}" } }
         fields:
           - { name: question, label: Question, type: string, required: true }
           - { name: answer, label: Answer, type: text, required: true }

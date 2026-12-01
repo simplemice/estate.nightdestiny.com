@@ -654,5 +654,14 @@
   "units.indoor": "Indoor",
   "units.outdoor": "Outdoor",
   "units.total_area": "Total area",
-  "units.wa_unit": "unit {u} (Zone {z})"
+  "units.wa_unit": "unit {u} (Zone {z})",
+  "wechat.btn": "Contact us on WeChat",
+  "wechat.title": "Contact us on WeChat",
+  "wechat.scan": "Scan the QR code to add our property adviser.",
+  "wechat.contact_text": "Scan the QR code to add our property adviser and ask about Phuket property for sale and investment.",
+  "wechat.qr_alt": "{site} WeChat QR code",
+  "wechat.id_label": "WeChat ID:",
+  "wechat.copy": "Copy WeChat ID",
+  "wechat.copied": "Copied",
+  "wechat.close": "Close"
 }

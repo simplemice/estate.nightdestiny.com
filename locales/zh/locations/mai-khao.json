@@ -1,0 +1,105 @@
+{
+  "name": "麦考",
+  "seoTitle": "普吉岛麦考房产：海滩度假住宅｜区域指南",
+  "seoDescription": "普吉岛麦考：岛上最长海滩旁、靠近机场的度假房产。区域指南、公布价格、租赁市场及常见问题。",
+  "intro": "麦考是普吉岛最长、最原生态的海滩，沿西北海岸延伸，位于诗琳娜国家公园内。这里有大型度假村和少数住宅项目，机场就在其南端。",
+  "suitableFor": [
+    "追求私密和自然的买家",
+    "度假村管理的度假屋",
+    "看重机场便利性的旅行者"
+  ],
+  "overview": "麦考是我们目录中最北端的区域，位于塔朗县普吉岛西北海岸、奈扬以北。我们在此收录了两个项目：一个公寓（Maviston Mai Khao）和麦考海滩附近的一个私人泳池别墅项目。\n我们的项目资料暂无该区域的距离数据，如需了解到海滩和机场的交通时间，请咨询我们。",
+  "highlights": [
+    "普吉岛最长的海滩",
+    "受保护的海龟筑巢区",
+    "靠近机场",
+    "度假氛围，环境非常安静"
+  ],
+  "photos": [
+    {
+      "image": "/assets/images/areas/mai-khao/mai-khao-beach.jpg",
+      "alt": "麦考海滩绵长宁静的沙滩",
+      "author": "Xatab86",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mai_Khao.jpg"
+    },
+    {
+      "image": "/assets/images/areas/mai-khao/mai-khao-plane.jpg",
+      "alt": "飞机从麦考海滩上空降落",
+      "author": "Ben Reeves from Phuket, Thailand",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mai_Khao_Banner.jpg"
+    },
+    {
+      "image": "/assets/images/areas/mai-khao/mai-khao-coast.jpg",
+      "alt": "麦考海岸线",
+      "author": "::::=UT=::::",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Unnamed_Road,_Tambon_Mai_Khao,_Amphoe_Thalang,_Chang_Wat_Phuket_83110,_Thailand_-_panoramio.jpg"
+    }
+  ],
+  "nearbyAreas": [
+    "naiyang"
+  ],
+  "lifestyle": "麦考非常安静，有度假村餐厅、一个本地小村和 Turtle Village 购物区。大部分日常所需都需要驾车前往。",
+  "beaches": "麦考海滩绵延许多公里，建筑稀少。其南端以飞机从头顶低空降落而闻名。海滩是海龟的筑巢地，雨季海浪可能较大。",
+  "rentalMarket": "麦考的租赁以度假村管理的度假住宿为主。市场规模小，主要面向希望海滩安静自然的客人。",
+  "rentalDetails": [
+    {
+      "title": "短期度假租赁",
+      "text": "度假村和公寓酒店单位出租给度假客人，主要在旱季。"
+    },
+    {
+      "title": "长期租赁",
+      "text": "日常配套较远，因此有限。"
+    },
+    {
+      "title": "适合的房产类型",
+      "text": "度假村管理的公寓和别墅。"
+    },
+    {
+      "title": "优势与局限",
+      "text": "优势：独特、不拥挤的海滩。局限：服务少、离岛上其他地方远、租客群体小。"
+    }
+  ],
+  "investment": "麦考适合把自然和私密放在首位、通常采用度假村管理的买家。租金收入通常有季节性，取决于运营方。",
+  "investmentDetails": [
+    {
+      "title": "典型投资者类型",
+      "text": "采用度假村管理的度假屋业主。"
+    },
+    {
+      "title": "需要考虑的风险",
+      "text": "市场小、依赖度假村运营方，以及国家公园的限制。"
+    },
+    {
+      "title": "持有成本",
+      "text": "度假村费用、管理佣金和维护费用。"
+    }
+  ],
+  "faq": [
+    {
+      "question": "麦考是普吉岛最长的海滩吗？",
+      "answer": "是的，麦考通常被称为普吉岛最长的海滩，沿西北海岸延伸，位于诗琳娜国家公园内。"
+    },
+    {
+      "question": "可以在麦考海滩看飞机吗？",
+      "answer": "可以，海滩南端靠近跑道，飞机就在头顶低空降落。"
+    },
+    {
+      "question": "麦考适合游泳吗？",
+      "answer": "旱季适合；约 5 月至 10 月海浪和洋流可能较强。"
+    },
+    {
+      "question": "麦考距离机场多远？",
+      "answer": "我们的项目资料显示距普吉国际机场约 10 至 17 公里。"
+    },
+    {
+      "question": "麦考有商店和餐厅吗？",
+      "answer": "有度假村餐厅和 Turtle Village 购物区，但较大的配套需要驾车前往。"
+    }
+  ]
+}

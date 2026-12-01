@@ -1,0 +1,99 @@
+{
+  "name": "苏林",
+  "seoTitle": "普吉岛苏林房产：高端海滩公寓｜区域指南",
+  "seoDescription": "普吉岛苏林：卡马拉与邦涛之间高端海滩旁的公寓。区域指南，含公布价格、租赁市场、常见问题及租金回报计算器。",
+  "intro": "苏林是卡马拉和邦涛之间一处小而高端的海滩，以豪华度假村和被称为“百万富翁一英里”的专属海岸带闻名。这里房源有限，且普遍为高端物业。",
+  "suitableFor": [
+    "豪宅买家",
+    "第二居所业主",
+    "希望海滩小而精致的度假者"
+  ],
+  "overview": "苏林是普吉岛西海岸卡马拉和邦涛之间一个小而高端的海滩区。我们目录在此收录的项目是靠近苏林海滩的公寓，向北几分钟即到邦涛和乐古浪一带。",
+  "highlights": [
+    "小巧迷人的海滩，两侧是礁石岬角",
+    "海岸沿线的豪华度假村和别墅",
+    "靠近邦涛、乐古浪和卡马拉",
+    "新项目供应有限"
+  ],
+  "photos": [
+    {
+      "image": "/assets/images/areas/surin/surin-beach.jpg",
+      "alt": "苏林海滩与礁石岬角",
+      "author": "Jpatokal",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Surin_Beach.JPG"
+    },
+    {
+      "image": "/assets/images/areas/surin/surin-beach-surfing.jpg",
+      "alt": "雨季在苏林海滩冲浪",
+      "author": "Swdreaming",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Surfing-surin-beach.jpg"
+    }
+  ],
+  "nearbyAreas": [
+    "bang-tao",
+    "kamala",
+    "laguna"
+  ],
+  "lifestyle": "苏林有海滩餐厅和高端度假村，前往邦涛和乐古浪的商店和餐厅也很方便。夜晚安静。",
+  "beaches": "苏林海滩短而陡，旱季风景优美，但约 5 月至 10 月海浪和洋流可能较强；雨季有冲浪者前来。",
+  "rentalMarket": "苏林的租赁市场规模小且偏高端，面向看重安静、专属海滩的客人。需求有季节性，取决于品质和管理。",
+  "rentalDetails": [
+    {
+      "title": "短期度假租赁",
+      "text": "高端公寓和别墅出租给希望海滩更小巧的情侣和家庭；旱季是主要时段。"
+    },
+    {
+      "title": "长期租赁",
+      "text": "有限，主要是经济条件优越的长住居民。"
+    },
+    {
+      "title": "适合的房产类型",
+      "text": "高端公寓和豪华别墅。"
+    },
+    {
+      "title": "优势与局限",
+      "text": "优势：供应稀缺，高端声誉。局限：价格高、市场小、有季节性。"
+    }
+  ],
+  "investment": "苏林是以生活方式为主导的豪华地段。买家通常更看重自住和稀缺地段的长期价值，而非高租金收入。",
+  "investmentDetails": [
+    {
+      "title": "典型投资者类型",
+      "text": "豪华第二居所业主和高端公寓买家。"
+    },
+    {
+      "title": "需要考虑的风险",
+      "text": "高端市场的买家和租客群体小；转售可能需要时间。"
+    },
+    {
+      "title": "持有成本",
+      "text": "高端楼宇较高的公共管理费、别墅维护、物业管理和保险。"
+    }
+  ],
+  "faq": [
+    {
+      "question": "苏林海滩适合游泳吗？",
+      "answer": "约 11 月至次年 4 月苏林适合游泳；雨季月份海滩坡陡、海浪可能危险，请留意海滩旗帜。"
+    },
+    {
+      "question": "普吉岛的“百万富翁一英里”是什么？",
+      "answer": "指卡马拉与苏林之间以专属私人别墅闻名的海岸带。"
+    },
+    {
+      "question": "苏林距离机场多远？",
+      "answer": "我们的项目资料显示距普吉国际机场约 23 公里，驾车通常约 30 至 40 分钟。"
+    },
+    {
+      "question": "苏林离邦涛和乐古浪近吗？",
+      "answer": "近，邦涛和乐古浪一带就在苏林以北，驾车几分钟即到。"
+    },
+    {
+      "question": "苏林的新项目多吗？",
+      "answer": "与邦涛或珍他莱相比供应有限；我们的目录在此只收录了少量项目。"
+    }
+  ]
+}

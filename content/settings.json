@@ -17,6 +17,13 @@
     "youtube": "https://www.youtube.com/@simplemice",
     "x": "https://x.com/4921780a5b7649"
   },
+  "wechat": {
+    "enabled": true,
+    "qrImage": "/assets/images/contact/wechat-qr.jpg",
+    "id": "",
+    "displayName": "",
+    "descriptionZh": "扫描二维码，添加我们的房产顾问。"
+  },
   "heroImage": "/img/hero/hero-1.jpg",
   "heroTitle": "Find Your Place in Phuket",
   "heroSubtitle": "Condos and villas to rent, properties for sale and new developments, with direct WhatsApp support.",

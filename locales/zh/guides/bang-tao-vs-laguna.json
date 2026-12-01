@@ -1,0 +1,105 @@
+{
+  "category": "locations",
+  "title": "邦涛与乐古浪对比：普吉岛购房者指南",
+  "description": "普吉岛邦涛与乐古浪对比：度假社区还是开放式海滩区，以及我们目录中的项目类型、公布价格和施工状态。",
+  "h1": "邦涛与乐古浪对比",
+  "sub": "开放式海滩区，还是综合度假社区",
+  "intro": "乐古浪位于邦涛湾畔，两者是邻居，但生活方式不同。邦涛就是海滩区本身；乐古浪则是一个大型托管度假社区，拥有自己的泻湖、高尔夫球场和酒店。本指南对比我们目录在两地收录的项目。",
+  "sections": [
+    {
+      "h2": "两个区域分别是什么",
+      "p": [
+        "邦涛是普吉岛西海岸珍他莱（Choeng Thale）分区的一条长海滩。项目从公寓到别墅社区都有。",
+        "乐古浪是邦涛湾畔的综合度假社区。据运营方介绍，社区占地超过 1,000 英亩，拥有泻湖、高尔夫球场和海滩俱乐部，并包括酒店以及 Laguna Lakelands 和 Laguna Park 等住宅区。"
+      ]
+    },
+    {
+      "h2": "我们目录中的项目对比",
+      "p": [
+        "每个项目只计入一个区域：乐古浪及其住宅区内的项目计入乐古浪，其余计入邦涛。"
+      ],
+      "block": "compare"
+    },
+    {
+      "h2": "生活方式有何不同",
+      "ul": [
+        "邦涛：本地商店、餐厅和海滩俱乐部混合分布，价格和项目风格选择更多。",
+        "乐古浪：托管式环境，共享度假设施，同时也意味着度假区规定和费用。请询问费用包含哪些内容。",
+        "两者都位于西北部，距机场比奈扬和麦考远，但比南部近。"
+      ],
+      "p": []
+    },
+    {
+      "h2": "需要询问的问题",
+      "ul": [
+        "乐古浪：住户可以使用哪些度假设施，费用是多少。",
+        "两者：具体项目到最近海滩的距离，因为乐古浪内的项目并非都在海边。",
+        "每个项目的产权类型和外国人配额。"
+      ],
+      "p": []
+    }
+  ],
+  "faq": [
+    {
+      "q": "乐古浪属于邦涛吗？",
+      "a": "乐古浪位于邦涛湾畔。在我们的目录中，它有自己的页面，每个项目只列在两个页面中的一个。"
+    },
+    {
+      "q": "哪个更适合家庭？",
+      "a": "取决于预算和生活方式。两地附近都有学校和服务；请查看各项目的周边部分。"
+    }
+  ],
+  "relatedGuides": [
+    "best-areas-to-buy-property-phuket",
+    "freehold-leasehold"
+  ],
+  "related": [
+    {
+      "href": "/locations/bang-tao/",
+      "label": "邦涛待售房产"
+    },
+    {
+      "href": "/locations/laguna/",
+      "label": "乐古浪待售房产"
+    }
+  ],
+  "projects": [
+    "the-title-legendary-bang-tao",
+    "the-title-sierra",
+    "laguna-park-2",
+    "skypark-elara-lakelands",
+    "bellaguna-golf-residences-hibiscus"
+  ],
+  "locations": [
+    "bang-tao",
+    "laguna",
+    "cherng-talay"
+  ],
+  "waMsg": "您好！我正在比较邦涛和乐古浪，能根据我的预算推荐一些项目吗？",
+  "sources": [
+    {
+      "name": "Laguna Phuket (resort community)",
+      "url": "https://www.lagunaphuket.com/"
+    },
+    {
+      "name": "Tourism Authority of Thailand",
+      "url": "https://www.tourismthailand.org/"
+    }
+  ],
+  "status": "reviewed-by-nightdestiny",
+  "disclaimer": "以上仅为一般信息。价格、可售情况和项目详情会变动：请在决定前与我们和开发商确认。",
+  "published": "2026-11-23",
+  "modified": "2026-11-23",
+  "compare": {
+    "a": {
+      "label": "邦涛",
+      "slug": "bang-tao",
+      "link": "/locations/bang-tao/"
+    },
+    "b": {
+      "label": "乐古浪",
+      "slug": "laguna",
+      "link": "/locations/laguna/"
+    }
+  }
+}

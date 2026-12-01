@@ -703,5 +703,22 @@
   "units.indoor": "Внутри",
   "units.outdoor": "Снаружи",
   "units.total_area": "Общая площадь",
-  "units.wa_unit": "юнит {u} (зона {z})"
+  "units.wa_unit": "юнит {u} (зона {z})",
+  "area_in_default": "в районе {a}",
+  "where_fmt": "{in}, Пхукет",
+  "with_phuket": "{a}, Пхукет",
+  "beds_unit": [
+    " спальня",
+    " спальни",
+    " спален"
+  ],
+  "wechat.btn": "Написать в WeChat",
+  "wechat.title": "Свяжитесь с нами в WeChat",
+  "wechat.scan": "Отсканируйте QR-код, чтобы добавить нашего консультанта.",
+  "wechat.contact_text": "Отсканируйте QR-код, чтобы добавить нашего консультанта по недвижимости на Пхукете.",
+  "wechat.qr_alt": "QR-код WeChat {site}",
+  "wechat.id_label": "WeChat ID:",
+  "wechat.copy": "Скопировать ID",
+  "wechat.copied": "Скопировано",
+  "wechat.close": "Закрыть"
 }

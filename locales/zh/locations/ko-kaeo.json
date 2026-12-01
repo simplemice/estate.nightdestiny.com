@@ -1,0 +1,97 @@
+{
+  "name": "阁乔",
+  "seoTitle": "普吉岛阁乔房产：家庭别墅与联排别墅｜区域指南",
+  "seoDescription": "普吉岛阁乔：靠近游艇码头、学校和普吉镇的家庭别墅和联排别墅。区域指南，含价格、长租市场及常见问题。",
+  "intro": "阁乔是普吉岛东侧位于普吉镇和塔朗之间的住宅分区。这里有游艇码头、大型住宅小区、国际学校，以泰国本地居民和长住人士为主，远离旅游海滩。",
+  "suitableFor": [
+    "子女在附近国际学校就读的家庭",
+    "船主",
+    "常住居民"
+  ],
+  "overview": "阁乔位于普吉府直辖县东侧，远离西海岸海滩。项目介绍中提到的主要周边地点是 Boat Lagoon 游艇码头一带、英国国际学校和 Finnway 等学校以及医院；其中一个别墅项目注明不在海滩步行范围内。\n我们在此收录的三个项目为别墅和联排别墅，既有期房也有已竣工项目。",
+  "highlights": [
+    "Boat Lagoon 和皇家普吉码头",
+    "大型住宅和别墅社区",
+    "靠近普吉镇和 Central Phuket",
+    "住宅氛围，游客少"
+  ],
+  "photos": [
+    {
+      "image": "/assets/images/areas/ko-kaeo/ko-kaeo-houses.jpg",
+      "alt": "阁乔的住宅",
+      "author": "Roma Neus",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Phuket_2014_December_-_panoramio_(1).jpg"
+    },
+    {
+      "image": "/assets/images/areas/ko-kaeo/ko-kaeo-road.jpg",
+      "alt": "穿过阁乔的一条主干道",
+      "author": "Roma Neus",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Phuket_2014_february_-_panoramio_(2).jpg"
+    }
+  ],
+  "nearbyAreas": [
+    "phuket-town"
+  ],
+  "lifestyle": "阁乔务实宜居，有超市、国际学校、游艇码头，前往普吉镇的医院和购物中心都很方便。",
+  "beaches": "阁乔位于东海岸，这里是红树林和游艇码头，没有游泳海滩。驾车约 20 至 30 分钟可到西海岸海滩。",
+  "rentalMarket": "阁乔是长租市场。租客主要是子女在附近上学的家庭、船主和在普吉镇工作的专业人士。",
+  "rentalDetails": [
+    {
+      "title": "长期租赁",
+      "text": "家庭和专业人士寻找靠近学校、带花园的住宅和别墅。"
+    },
+    {
+      "title": "短期度假租赁",
+      "text": "附近没有海滩，因此有限。"
+    },
+    {
+      "title": "适合的房产类型",
+      "text": "家庭住宅、联排别墅和别墅。"
+    },
+    {
+      "title": "优势与局限",
+      "text": "优势：住宅需求稳定。局限：度假需求少，距西海岸海滩较远。"
+    }
+  ],
+  "investment": "阁乔适合希望在学校、游艇码头和普吉镇附近购买家庭住宅或长租房产、而非度假房产的买家。",
+  "investmentDetails": [
+    {
+      "title": "典型投资者类型",
+      "text": "家庭和长租投资者。"
+    },
+    {
+      "title": "需要考虑的风险",
+      "text": "租金低于旅游区；众多住宅小区相互竞争。"
+    },
+    {
+      "title": "持有成本",
+      "text": "维护、社区费用、保险以及租客空档期。"
+    }
+  ],
+  "faq": [
+    {
+      "question": "阁乔在普吉岛的什么位置？",
+      "answer": "阁乔是岛东侧的一个分区，位于普吉镇以北、塔朗以南。"
+    },
+    {
+      "question": "阁乔有海滩吗？",
+      "answer": "没有游泳海滩；这里的东海岸是红树林和游艇码头。西海岸海滩约 20 至 30 分钟车程。"
+    },
+    {
+      "question": "阁乔适合家庭居住吗？",
+      "answer": "适合，许多家庭因为国际学校、超市和住宅小区而住在这里。"
+    },
+    {
+      "question": "阁乔有哪些游艇码头？",
+      "answer": "Boat Lagoon 和皇家普吉码头都在阁乔。"
+    },
+    {
+      "question": "阁乔距离机场多远？",
+      "answer": "我们的项目资料显示距普吉国际机场约 22 至 25 公里。"
+    }
+  ]
+}
