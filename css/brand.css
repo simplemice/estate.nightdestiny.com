@@ -309,10 +309,10 @@ a.ra-tile:hover, a.ra-tile:focus { border-color: var(--accent); color: var(--tex
 .zone-table td:first-child, .zone-table td:nth-child(7) { white-space: nowrap; }
 
 /* ---- Simplified Chinese: system CJK fonts only (no web-font download); Latin text keeps Cabin / Lora ---- */
-html:lang(zh-Hans) body, html:lang(zh-Hans) p, html:lang(zh-Hans) li, html:lang(zh-Hans) td, html:lang(zh-Hans) th, html:lang(zh-Hans) a, html:lang(zh-Hans) button, html:lang(zh-Hans) input, html:lang(zh-Hans) select, html:lang(zh-Hans) label {
+:where(html:lang(zh-Hans)) :where(body, p, li, td, th, a, button, input, select, label) { /* zero specificity: class-based fonts (e.g. the Lora wordmark) still win */
   font-family: "Cabin", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans CJK SC", "Noto Sans SC", "Source Han Sans SC", "WenQuanYi Micro Hei", sans-serif;
 }
-html:lang(zh-Hans) h1, html:lang(zh-Hans) h2, html:lang(zh-Hans) h3, html:lang(zh-Hans) h4, html:lang(zh-Hans) h5, html:lang(zh-Hans) h6, html:lang(zh-Hans) .page-h1, html:lang(zh-Hans) .section-title h2 {
+:where(html:lang(zh-Hans)) :where(h1, h2, h3, h4, h5, h6, .page-h1, .section-title h2) {
   font-family: "Lora", "Songti SC", "Noto Serif CJK SC", "Noto Serif SC", "Source Han Serif SC", "PingFang SC", "Microsoft YaHei", serif;
   letter-spacing: .02em; word-break: normal; overflow-wrap: anywhere;
 }
