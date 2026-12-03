@@ -1,5 +1,34 @@
 [
  {
+  "id": "millennium-condominium",
+  "name": "Millennium Condominium",
+  "url": "/projects/millennium-condominium/",
+  "category": "Condominium",
+  "propertyType": "Resort-style low-rise condominium",
+  "developer": null,
+  "location": "Bang Tao (Choeng Thale, Thalang)",
+  "startingPrice": 3420200,
+  "currency": "THB",
+  "priceStatus": "advertised",
+  "bedrooms": [
+   1,
+   2
+  ],
+  "bathrooms": [
+   null,
+   null
+  ],
+  "builtUpArea": [
+   24,
+   72
+  ],
+  "status": "Pre-sale",
+  "completionDate": "Q1 2029",
+  "cover": "/assets/images/projects/millennium-condominium/millennium-condo-bang-tao-courtyard-pool.jpg",
+  "imageCount": 21,
+  "lastVerified": "2026-12-03"
+ },
+ {
   "id": "9-nile-residence",
   "name": "9 Nile Residence",
   "url": "/projects/9-nile-residence/",

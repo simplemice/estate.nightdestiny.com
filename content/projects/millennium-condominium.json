@@ -1,0 +1,296 @@
+{
+  "name": "Millennium Condominium",
+  "published": true,
+  "featured": false,
+  "publishedAt": "2026-12-03",
+  "area": "Bang Tao",
+  "nearbyAreas": [
+    "Laguna",
+    "Cherng Talay"
+  ],
+  "locationStatus": "probable",
+  "projectType": "Resort-style low-rise condominium",
+  "category": "Condominium",
+  "location": "Bang Tao (Choeng Thale, Thalang)",
+  "constructionStatus": "Pre-sale",
+  "completionDate": "Q1 2029",
+  "totalUnits": 253,
+  "floors": "7 + basement",
+  "parking": "75 underground spaces",
+  "startingPrice": 3420200,
+  "currency": "THB",
+  "priceStatus": "advertised",
+  "priceType": "Developer price",
+  "priceNote": "Starting prices from the developer's website, checked 3 December 2026. They are not a unit-by-unit price list; confirm current prices and availability with us.",
+  "priceSourceUrl": "https://millenniumphuket.com/",
+  "lastVerified": "2026-12-03",
+  "bedroomsMin": 0,
+  "bedroomsMax": 2,
+  "builtUpMin": 24,
+  "builtUpMax": 72,
+  "ownership": [
+    "Freehold"
+  ],
+  "shortDescription": "Resort-style condominium in Bang Tao with 253 studios, one- and two-bedroom apartments, five pools and a 56 m rooftop infinity pool, about 750 m from Bang Tao Beach. Completion planned for Q1 2029.",
+  "cardDescription": "Bang Tao resort-style condo with five pools and a 56 m rooftop pool, about 750 m from the beach.",
+  "description": "Millennium Condominium (marketed as Millennium Phuket) is a new resort-style condo in Bang Tao, in the Choeng Thale subdistrict of Thalang on the west coast of Phuket. It has 253 apartments on seven residential floors with underground parking, and the sales brochure gives completion in the first quarter of 2029.\nThe idea is a building you live inside a garden: every balcony has its own planted box with automatic watering driven by humidity and rain sensors and supplied by collected rainwater, the corridors are open and naturally ventilated, and air-conditioning units and washing machines sit behind wooden louvres so the facade stays clean.\nThere are five pools, in the inner courtyard, along the outer perimeter and on the roof. The roof is a shared resort level with a 56 m infinity pool behind a glass wall, a hammam, a bar, an open-air cinema, a yoga area, an event space, an outdoor sports area, a children's pool and a play area under a transparent dome. On the ground floor are the reception and lobby, a cafe with a garden, co-working space, a gym, residents' lounges and the management office.\nThree apartment formats are offered: studios of 24-30 sqm, one-bedroom apartments of 34-46 sqm and two-bedroom apartments of 52-72 sqm, each with a balcony garden and a washing machine. Ground-floor apartments have higher ceilings and direct access to the pool. The developer's website advertises starting prices of THB 3,420,200 for a studio, THB 4,893,000 for one bedroom and THB 7,861,800 for two bedrooms.\nBang Tao Beach is about 750 m away in a straight line, Porto de Phuket about 1 km and Boat Avenue about 1.6 km, and the airport is roughly half an hour by car. The showroom, with a full-size apartment, is next to the site by the main road. All images on this page are developer visualisations.",
+  "facilities": [
+    "Five swimming pools (courtyard, perimeter and rooftop)",
+    "56 m rooftop infinity pool with a glass wall",
+    "Children's pool",
+    "Hammam",
+    "Rooftop bar",
+    "Open-air cinema",
+    "Yoga area",
+    "Outdoor sports area",
+    "Kids' area under a transparent dome",
+    "Event space",
+    "Rooftop lounge areas with sunbeds",
+    "Reception and entrance lobby",
+    "Cafe with indoor seating and a garden",
+    "Co-working space",
+    "Gym",
+    "Residents' lounge areas",
+    "Management company office",
+    "Underground parking for 75 cars",
+    "Balcony garden with automatic irrigation in every apartment",
+    "Washing machine in every apartment",
+    "Open, naturally ventilated corridors",
+    "Rainwater harvesting for irrigation",
+    "Facade lighting, starry pool floor and evening light show"
+  ],
+  "unitTypes": [
+    {
+      "name": "Studio (Type A)",
+      "bedrooms": 0,
+      "size": "24-30",
+      "price": 3420200,
+      "priceType": "Developer price",
+      "floorPlan": "/assets/images/floorplans/millennium-condominium/millennium-condo-bang-tao-type-a-studio-floor-plan.jpg"
+    },
+    {
+      "name": "1 Bedroom (Type B)",
+      "bedrooms": 1,
+      "size": "34-46",
+      "price": 4893000,
+      "priceType": "Developer price",
+      "floorPlan": "/assets/images/floorplans/millennium-condominium/millennium-condo-bang-tao-type-b-one-bedroom-floor-plan.jpg"
+    },
+    {
+      "name": "2 Bedrooms (Type C)",
+      "bedrooms": 2,
+      "size": "52-72",
+      "price": 7861800,
+      "priceType": "Developer price",
+      "floorPlan": "/assets/images/floorplans/millennium-condominium/millennium-condo-bang-tao-type-c-two-bedroom-floor-plan.jpg"
+    }
+  ],
+  "paymentPlan": [
+    "Schedule as published by property portals (FazWaz, Aster of Asia), not stated in the sales brochure: please confirm before reserving",
+    "Reservation deposit THB 200,000",
+    "35% on contract signing",
+    "20% at the ground floor construction stage",
+    "20% at the external construction stage",
+    "15% at the glazing stage",
+    "10% on handover"
+  ],
+  "commonAreaFee": "THB 85 per sqm per month (as listed on property portals)",
+  "sinkingFund": "THB 750 per sqm, one-time (as listed on property portals)",
+  "nearby": [
+    {
+      "place": "PTP Padel & Tennis Club",
+      "distance": "300 m",
+      "mode": "straight line"
+    },
+    {
+      "place": "Lotus's supermarket",
+      "distance": "500 m",
+      "mode": "straight line"
+    },
+    {
+      "place": "Adventure Mini Golf",
+      "distance": "700 m",
+      "mode": "straight line"
+    },
+    {
+      "place": "Yedda Blue International School",
+      "distance": "700 m",
+      "mode": "straight line"
+    },
+    {
+      "place": "Bang Tao Beach",
+      "distance": "750 m",
+      "mode": "straight line"
+    },
+    {
+      "place": "Porto de Phuket shopping village",
+      "distance": "1 km",
+      "mode": "straight line"
+    },
+    {
+      "place": "Blue Tree water park and padel",
+      "distance": "1.2 km",
+      "mode": "straight line"
+    },
+    {
+      "place": "Catch Beach Club",
+      "distance": "1.6 km",
+      "mode": "straight line"
+    },
+    {
+      "place": "Boat Avenue restaurants and Villa Market",
+      "distance": "1.6 km",
+      "mode": "straight line"
+    },
+    {
+      "place": "HeadStart International School",
+      "distance": "1.7 km",
+      "mode": "straight line"
+    },
+    {
+      "place": "Laguna Golf Club",
+      "distance": "2.1 km",
+      "mode": "straight line"
+    },
+    {
+      "place": "Phuket International Airport",
+      "distance": "about 30 minutes",
+      "mode": "driving"
+    }
+  ],
+  "faq": [
+    {
+      "question": "What is Millennium Condo in Phuket?",
+      "answer": "Millennium Condominium is a resort-style condo project in Bang Tao, Phuket, with 253 studios, one- and two-bedroom apartments on seven residential floors, five pools and a 56 m rooftop infinity pool."
+    },
+    {
+      "question": "How much does an apartment at Millennium Condo cost?",
+      "answer": "The developer's website advertises starting prices of THB 3,420,200 for a studio, THB 4,893,000 for a one-bedroom and THB 7,861,800 for a two-bedroom apartment (checked 3 December 2026). Prices and availability change, so ask us for the current price list."
+    },
+    {
+      "question": "What apartment sizes are available?",
+      "answer": "Studios are 24-30 sqm, one-bedroom apartments 34-46 sqm and two-bedroom apartments 52-72 sqm. Every apartment has a balcony garden and a washing machine."
+    },
+    {
+      "question": "How far is Millennium Condo from Bang Tao Beach?",
+      "answer": "About 750 m in a straight line according to the sales brochure; the walking or driving route is longer. Porto de Phuket is about 1 km away and the airport roughly half an hour by car."
+    },
+    {
+      "question": "When will Millennium Condo be completed?",
+      "answer": "Completion is announced for the first quarter of 2029. The project is off plan, so dates can change."
+    },
+    {
+      "question": "Can foreigners buy freehold at Millennium Condo?",
+      "answer": "The developer's website offers freehold ownership for foreign buyers, which in Thailand is limited to 49% of a condominium's floor area. Some portal listings show leasehold, so confirm the title of the specific unit in writing and take legal advice."
+    },
+    {
+      "question": "What is the payment plan?",
+      "answer": "Property portals publish a THB 200,000 reservation deposit followed by 35% on contract signing, 20%, 20% and 15% at construction stages and 10% on handover. The sales brochure does not state it, so confirm the current terms with us."
+    },
+    {
+      "question": "Do any apartments have direct pool access?",
+      "answer": "Yes. According to the sales brochure, ground-floor apartments have their own access to the pool and higher ceilings."
+    }
+  ],
+  "relatedProjects": [
+    "origin-residences-phuket-bangtao",
+    "sudara-residences",
+    "the-zero-bang-tao"
+  ],
+  "seoTitle": "Millennium Condo Bang Tao Phuket | Condos for Sale",
+  "seoDescription": "Millennium Condo, Bang Tao: studios to 2-bedroom apartments, five pools, 750 m to the beach, completion Q1 2029. Developer prices from THB 3.42M.",
+  "primaryKeyword": "Millennium Condo Phuket",
+  "secondaryKeywords": [
+    "Millennium Condo for sale",
+    "Millennium Phuket Bang Tao",
+    "condos for sale in Bang Tao",
+    "apartments for sale Bang Tao Beach",
+    "new condo Bang Tao 2029"
+  ],
+  "cover": "/assets/images/projects/millennium-condominium/millennium-condo-bang-tao-courtyard-pool.jpg",
+  "images": [
+    "/assets/images/projects/millennium-condominium/millennium-condo-bang-tao-aerial-sunset.jpg",
+    "/assets/images/projects/millennium-condominium/millennium-condo-bang-tao-exterior-facade.jpg",
+    "/assets/images/projects/millennium-condominium/millennium-condo-bang-tao-inner-courtyard.jpg",
+    "/assets/images/projects/millennium-condominium/millennium-condo-bang-tao-courtyard-from-above.jpg",
+    "/assets/images/projects/millennium-condominium/millennium-condo-bang-tao-green-balconies.jpg",
+    "/assets/images/projects/millennium-condominium/millennium-condo-bang-tao-rooftop-infinity-pool.jpg",
+    "/assets/images/projects/millennium-condominium/millennium-condo-bang-tao-rooftop-pool-water-feature.jpg",
+    "/assets/images/projects/millennium-condominium/millennium-condo-bang-tao-rooftop-bar.jpg",
+    "/assets/images/projects/millennium-condominium/millennium-condo-bang-tao-lobby-reception.jpg",
+    "/assets/images/projects/millennium-condominium/millennium-condo-bang-tao-ground-floor-cafe.jpg",
+    "/assets/images/projects/millennium-condominium/millennium-condo-bang-tao-ground-floor-pool-access.jpg",
+    "/assets/images/projects/millennium-condominium/millennium-condo-bang-tao-facade-night.jpg",
+    "/assets/images/projects/millennium-condominium/millennium-condo-bang-tao-courtyard-pool-night.jpg",
+    "/assets/images/projects/millennium-condominium/millennium-condo-bang-tao-balcony.jpg",
+    "/assets/images/projects/millennium-condominium/millennium-condo-bang-tao-studio-bedroom.jpg",
+    "/assets/images/projects/millennium-condominium/millennium-condo-bang-tao-studio-kitchen.jpg",
+    "/assets/images/projects/millennium-condominium/millennium-condo-bang-tao-one-bedroom-living.jpg",
+    "/assets/images/projects/millennium-condominium/millennium-condo-bang-tao-one-bedroom-bedroom.jpg",
+    "/assets/images/projects/millennium-condominium/millennium-condo-bang-tao-two-bedroom-living.jpg",
+    "/assets/images/projects/millennium-condominium/millennium-condo-bang-tao-two-bedroom-bedroom.jpg"
+  ],
+  "imageCaptions": [
+    "Millennium Condo courtyard pool between the curved buildings, developer render",
+    "Millennium Condo and its rooftop pools seen from above at sunset, developer render",
+    "Millennium Condo facade with balcony gardens, developer render",
+    "Palms and pools in the inner courtyard, developer render",
+    "Courtyard pool and planted balconies from above, developer render",
+    "Seven floors of planted balconies, developer render",
+    "Rooftop infinity pool with a glass wall, developer render",
+    "Rooftop pool with water feature and palms, developer render",
+    "Rooftop bar, developer render",
+    "Reception and entrance lobby, developer render",
+    "Ground-floor cafe with garden seating, developer render",
+    "Ground-floor apartment terrace beside the pool, developer render",
+    "Millennium Condo facade lighting at night, developer render",
+    "Courtyard pool with starry floor lighting at night, developer render",
+    "Curved glass balcony with outdoor seating, developer render",
+    "Studio apartment sleeping area, developer render",
+    "Studio apartment kitchen counter and dining seats, developer render",
+    "One-bedroom apartment living room, developer render",
+    "One-bedroom apartment bedroom, developer render",
+    "Two-bedroom apartment living area, developer render",
+    "Two-bedroom apartment bedroom, developer render"
+  ],
+  "imagesStatus": "available",
+  "imageCredit": "Developer visualisations from the Millennium Condominium sales brochure. Layouts, finishes and specifications may change.",
+  "floorPlans": [
+    "/assets/images/floorplans/millennium-condominium/millennium-condo-bang-tao-type-a-studio-floor-plan.jpg",
+    "/assets/images/floorplans/millennium-condominium/millennium-condo-bang-tao-type-b-one-bedroom-floor-plan.jpg",
+    "/assets/images/floorplans/millennium-condominium/millennium-condo-bang-tao-type-c-two-bedroom-floor-plan.jpg",
+    "/assets/images/floorplans/millennium-condominium/millennium-condo-bang-tao-ground-floor-master-plan.jpg",
+    "/assets/images/floorplans/millennium-condominium/millennium-condo-bang-tao-floors-2-7-plan.jpg",
+    "/assets/images/floorplans/millennium-condominium/millennium-condo-bang-tao-rooftop-plan.jpg",
+    "/assets/images/floorplans/millennium-condominium/millennium-condo-bang-tao-underground-parking-plan.jpg"
+  ],
+  "floorPlanCaptions": [
+    "Millennium Condo Type A studio floor plan, 24-30 sqm",
+    "Millennium Condo Type B one-bedroom floor plan, 34-46 sqm",
+    "Millennium Condo Type C two-bedroom floor plan, 52-72 sqm",
+    "Millennium Condo ground floor master plan",
+    "Millennium Condo plan of floors 2-7",
+    "Millennium Condo rooftop plan with pools",
+    "Millennium Condo underground parking plan, 75 spaces"
+  ],
+  "website": "https://millenniumphuket.com/",
+  "sources": [
+    {
+      "label": "Millennium Phuket (developer website)",
+      "url": "https://millenniumphuket.com/"
+    },
+    {
+      "label": "Born Architects: Millennium Condominium",
+      "url": "https://born-architects.com/millennium-phuket/"
+    },
+    {
+      "label": "FazWaz: Millennium Phuket",
+      "url": "https://www.fazwaz.co.th/en/projects/thailand/phuket/thalang/choeng-thale/millennium-phuket"
+    },
+    {
+      "label": "Aster of Asia: Millennium Condominium",
+      "url": "https://asterofasia.com/property/thailand/phuket/millennium-condominium"
+    }
+  ],
+  "researchNotes": "Added 2026-12-03. Primary: sales kit millennium-sales-kit-en.pdf (name, 253 units, 7 floors + underground parking, 75 spaces, 5 pools, 56 m rooftop pool, sizes, facilities, distances, Q1 2029). The supplied price file millenium_prices.md contained NO price data, so starting prices come from the developer website millenniumphuket.com (checked 2026-12-03). Developer company not named anywhere. Conflicts: ownership freehold (developer site) vs leasehold (FazWaz units); beach 750 m (brochure) vs 1.9 km (FazWaz); status Pre-sale (Aster) vs 'under construction' (developer site, building permit Oct 2026). Payment plan and fees from FazWaz/Aster only. Rental yield claims (7-10%) deliberately not published."
+}

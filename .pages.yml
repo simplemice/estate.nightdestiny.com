@@ -246,6 +246,7 @@ content:
       - { name: cover, label: Cover image (leave empty if you have no rights-cleared photos), type: image, options: { path: assets/images/projects, extensions: [jpg, jpeg, png, webp] } }
       - { name: images, label: Gallery images (drag to reorder), type: image, list: true, options: { path: assets/images/projects, extensions: [jpg, jpeg, png, webp] } }
       - { name: floorPlans, label: Floor plans, type: image, list: true, options: { path: assets/images/floorplans, extensions: [jpg, jpeg, png, webp] } }
+      - { name: floorPlanCaptions, label: "Floor plan descriptions (alt text, same order as floor plans; optional)", type: string, list: true }
       - { name: priceListNote, label: "Price list note (optional; shown above zoned price tables, e.g. source, date, conditions)", type: text }
       - name: unitTypes
         label: Available unit types
