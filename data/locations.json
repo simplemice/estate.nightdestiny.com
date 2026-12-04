@@ -8,6 +8,7 @@
  {
   "name": "Bang Jo (Si Sunthon)",
   "projects": [
+   "serene-raya-bangjo",
    "the-tales-story-one-bangjo"
   ]
  },
@@ -47,6 +48,12 @@
   "name": "Bang Tao (Pa Sak / Choeng Thale, Thalang)",
   "projects": [
    "gardens-of-eden-park-residences"
+  ]
+ },
+ {
+  "name": "Bang Tao (Soi Bang Tao 4/2, Cherng Talay)",
+  "projects": [
+   "serene-raya-bangtao"
   ]
  },
  {
@@ -292,6 +299,7 @@
  {
   "name": "Nai Thon (Sakhu, Thalang)",
   "projects": [
+   "sea-heaven",
    "vista-del-mar-phuket"
   ]
  },

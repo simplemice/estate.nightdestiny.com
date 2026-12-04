@@ -1,0 +1,101 @@
+{
+  "name": "Nai Thon",
+  "updated": "2026-12-04",
+  "seoDescription": "Nai Thon, Phuket: a quiet north-west beach near the airport. Area guide with condo projects including Sea Heaven, nearby places and FAQ.",
+  "intro": "Nai Thon is a quiet beach village in the Sakhu subdistrict of Thalang, on the north-west coast of Phuket. The bay is backed by green hills and Sirinat National Park, and the airport is a short drive away.",
+  "suitableFor": [
+    "Buyers who want a quiet beach",
+    "Frequent travellers who value airport access",
+    "Holiday-home owners"
+  ],
+  "overview": "Nai Thon lies between Nai Yang to the north and Layan to the south, in Thalang district. It is much less built-up than the central west coast.\nOur main project here is Sea Heaven, a condominium development by Bestart Heaven at the beach, sold in separate phases. Vista del Mar and Botanica Verdant, also described as Nai Thon projects, are listed on the Thalang page.",
+  "highlights": [
+    "Nai Thon Beach and Banana Beach",
+    "Sirinat National Park next door",
+    "Short drive to Phuket International Airport",
+    "Low-key village atmosphere"
+  ],
+  "photos": [
+    {
+      "image": "/assets/images/areas/nai-thon/nai-thon-beach-boardwalk.jpg",
+      "alt": "Wooden boardwalk through palms down to Nai Thon Beach",
+      "author": "Veseye7118",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Naithon-beach-wooden-bridge.jpg"
+    },
+    {
+      "image": "/assets/images/areas/nai-thon/nai-thon-beach-sunset.jpg",
+      "alt": "Pink evening sky over Nai Thon Beach",
+      "author": "::::=UT=::::",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Naiton_beach_-_panoramio.jpg"
+    },
+    {
+      "image": "/assets/images/areas/nai-thon/banana-beach-sunrise.jpg",
+      "alt": "Sunrise at Banana Beach near Nai Thon",
+      "author": "Anton Zelenov",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Banana_beach_Phuket_2017_-_01.jpg"
+    }
+  ],
+  "nearbyAreas": [
+    "naiyang",
+    "layan",
+    "thalang"
+  ],
+  "stats": [],
+  "map": {
+    "lat": 8.0629,
+    "lng": 98.2793,
+    "zoom": 14
+  },
+  "lifestyle": "A small beach road with restaurants, minimarts and a few resorts. Large malls and international schools are a drive away, towards Cherng Talay and Thalang.",
+  "beaches": "Nai Thon Beach is a bay framed by hills. Banana Beach, a small cove, is just to the south. As elsewhere on the west coast, the sea can be rough in the monsoon season, so follow beach flags.",
+  "rentalMarket": "Rental demand here is mainly holiday stays by visitors looking for quiet and airport access, strongest in the dry season. Long-term demand is smaller than in busier areas.",
+  "rentalDetails": [
+    {
+      "title": "Short-term holiday rentals",
+      "text": "Check licensing rules: short stays in condominiums are restricted unless the property is licensed as a hotel."
+    },
+    {
+      "title": "Long-term rentals",
+      "text": "A smaller market, mostly people who want a quiet coast."
+    }
+  ],
+  "investment": "Nai Thon is a niche beach location with limited supply. Compare phase, title, management agreement and running costs before buying, and treat any rental projection as unguaranteed unless it is in a signed contract.",
+  "investmentDetails": [
+    {
+      "title": "Risks to consider",
+      "text": "Seasonal demand, off-plan delivery risk and dependence on the management company."
+    },
+    {
+      "title": "Ownership costs",
+      "text": "Common area fee, sinking fund, utilities and management charges."
+    }
+  ],
+  "faq": [
+    {
+      "question": "Where is Nai Thon?",
+      "answer": "On the north-west coast of Phuket in Sakhu subdistrict, Thalang district, between Nai Yang and Layan."
+    },
+    {
+      "question": "Is Nai Thon close to the airport?",
+      "answer": "Yes. The Sea Heaven developer gives about 13 minutes by road."
+    },
+    {
+      "question": "Is Nai Thon a busy area?",
+      "answer": "No. It is one of the quieter west-coast beaches, with limited nightlife and shopping."
+    },
+    {
+      "question": "What can I buy in Nai Thon?",
+      "answer": "Mainly condominiums near the beach and villas in the hills behind it."
+    },
+    {
+      "question": "Can I rent out a condo here?",
+      "answer": "Long-term letting is straightforward; short stays generally require hotel licensing, so check the project arrangement."
+    }
+  ]
+}

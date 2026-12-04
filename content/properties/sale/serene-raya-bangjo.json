@@ -1,0 +1,13 @@
+{
+  "title": "Serene Raya Bangjo",
+  "published": true,
+  "featured": false,
+  "publishedAt": "2026-12-04",
+  "project": "content/projects/serene-raya-bangjo.json",
+  "propertyType": "Villa",
+  "location": "Bang Jo (Si Sunthon)",
+  "currency": "THB",
+  "price": 15900000,
+  "bedrooms": 3,
+  "availability": "Available"
+}

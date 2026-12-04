@@ -1,0 +1,244 @@
+{
+  "name": "Serene Raya Bangtao",
+  "published": true,
+  "featured": false,
+  "publishedAt": "2026-12-04",
+  "developer": "Serene Property & Development",
+  "area": "Bang Tao",
+  "nearbyAreas": [
+    "Cherng Talay",
+    "Surin"
+  ],
+  "locationStatus": "verified",
+  "projectType": "Two-storey pool villas",
+  "category": "Villa",
+  "location": "Bang Tao (Soi Bang Tao 4/2, Cherng Talay)",
+  "constructionStatus": "Sold out",
+  "totalUnits": 14,
+  "floors": "2",
+  "parking": "2 cars per villa",
+  "privatePool": "yes",
+  "priceStatus": "on-request",
+  "lastVerified": "2026-12-04",
+  "bedroomsMin": 3,
+  "bedroomsMax": 4,
+  "bathroomsMin": 4,
+  "bathroomsMax": 5,
+  "builtUpMin": 306,
+  "builtUpMax": 391,
+  "landMin": 306,
+  "landMax": 434,
+  "shortDescription": "Serene Raya Bangtao is a development of 14 two-storey pool villas with 3-4 bedrooms in Bang Tao, Phuket. The developer website marks it as sold out.",
+  "cardDescription": "Sold out on the developer website: 14 two-storey pool villas near Bang Tao Beach. Ask about resales.",
+  "description": "Serene Raya Bangtao is a villa development of 14 two-storey pool villas at Soi Bangtao 4/2 in Cherng Talay subdistrict, Thalang district, Phuket. The developer website marks the project as sold out (checked 4 December 2026), so this page is a reference for buyers looking at resales and comparing the two Serene Raya projects.\nThe brochure gives 3.78 rai (6,048 sqm) of land, built in two phases of 8 and 6 villas, with unit sizes of 306-391 sqm on plots of 306-434 sqm. It is a different development from Serene Raya Bangjo in Si Sunthon, which has its own master plan and villa types.\nLayouts are a Standard Villa with 3 bedrooms and 4 bathrooms, three Villa Extra plans with 4 bedrooms and 5 bathrooms, and two Special Villas. Each plan shows a living room, dining area, kitchen, working space, pool terrace and parking for two cars.\nThe developer places the nearest beach about 900 m away, Catch Beach Club at 0.95 km, Boat Avenue at 2.9 km, Porto de Phuket at 3.3 km and Phuket International Airport at 18.8 km. All images on this page are developer renders.",
+  "facilities": [
+    "Private pool at each villa",
+    "24-hour security",
+    "CCTV",
+    "Management office",
+    "Garbage collection",
+    "Estate pool, garden and pest-control maintenance",
+    "Property and rental management (CBRE, per developer brochure)"
+  ],
+  "unitTypes": [
+    {
+      "name": "Standard Villa",
+      "bedrooms": 3,
+      "bathrooms": 4,
+      "availability": "Sold out (developer website)",
+      "floorPlan": "/assets/images/floorplans/serene-raya-bangtao/serene-raya-bangtao-standard-villa.jpg"
+    },
+    {
+      "name": "Villa Extra 1",
+      "bedrooms": 4,
+      "bathrooms": 5,
+      "availability": "Sold out (developer website)",
+      "floorPlan": "/assets/images/floorplans/serene-raya-bangtao/serene-raya-bangtao-villa-extra-1.jpg"
+    },
+    {
+      "name": "Villa Extra 2",
+      "bedrooms": 4,
+      "bathrooms": 5,
+      "availability": "Sold out (developer website)",
+      "floorPlan": "/assets/images/floorplans/serene-raya-bangtao/serene-raya-bangtao-villa-extra-2.jpg"
+    },
+    {
+      "name": "Villa Extra 3",
+      "bedrooms": 4,
+      "bathrooms": 5,
+      "availability": "Sold out (developer website)",
+      "floorPlan": "/assets/images/floorplans/serene-raya-bangtao/serene-raya-bangtao-villa-extra-3.jpg"
+    },
+    {
+      "name": "Special Villa 1 (fourth bedroom optional)",
+      "bedrooms": 3,
+      "bathrooms": 4,
+      "availability": "Sold out (developer website)",
+      "floorPlan": "/assets/images/floorplans/serene-raya-bangtao/serene-raya-bangtao-special-villa-1.jpg"
+    },
+    {
+      "name": "Special Villa 2",
+      "bedrooms": 3,
+      "bathrooms": 4,
+      "availability": "Sold out (developer website)",
+      "floorPlan": "/assets/images/floorplans/serene-raya-bangtao/serene-raya-bangtao-special-villa-2.jpg"
+    }
+  ],
+  "nearby": [
+    {
+      "place": "Bang Tao Beach",
+      "distance": "950 m",
+      "mode": "driving"
+    },
+    {
+      "place": "Catch Beach Club",
+      "distance": "950 m",
+      "mode": "driving"
+    },
+    {
+      "place": "Boat Avenue",
+      "distance": "2.9 km",
+      "mode": "driving"
+    },
+    {
+      "place": "Porto de Phuket",
+      "distance": "3.3 km",
+      "mode": "driving"
+    },
+    {
+      "place": "Surin Beach",
+      "distance": "3.8 km",
+      "mode": "driving"
+    },
+    {
+      "place": "Laguna Golf Phuket",
+      "distance": "5.5 km",
+      "mode": "driving"
+    },
+    {
+      "place": "HeadStart International School (Cherng Talay campus)",
+      "distance": "6.9 km",
+      "mode": "driving"
+    },
+    {
+      "place": "Boat Lagoon Marina",
+      "distance": "14.8 km",
+      "mode": "driving"
+    },
+    {
+      "place": "British International School",
+      "distance": "15.7 km",
+      "mode": "driving"
+    },
+    {
+      "place": "Phuket International Airport",
+      "distance": "18.8 km",
+      "mode": "driving"
+    },
+    {
+      "place": "Bangkok Hospital Phuket",
+      "distance": "22.9 km",
+      "mode": "driving"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Is Serene Raya Bangtao still for sale?",
+      "answer": "The developer website shows a Sold Out banner on the Bangtao project (checked 4 December 2026). Resale villas may appear from time to time; ask us, or look at Serene Raya Bangjo by the same developer."
+    },
+    {
+      "question": "Where is Serene Raya Bangtao?",
+      "answer": "Moo 5, Soi Bangtao 4/2, Cherng Talay subdistrict, Thalang district, Phuket. The developer puts the nearest beach at about 900 m."
+    },
+    {
+      "question": "Who developed it?",
+      "answer": "The brochure presents Serene Property & Development; its legal notice names Plus Real Estate & Development Co., Ltd. as project owner. CBRE is named for property and rental management."
+    },
+    {
+      "question": "What villas were built?",
+      "answer": "Two-storey pool villas in two phases (8 and 6 plots), with 3 or 4 bedrooms: a Standard Villa, three Villa Extra layouts and two Special Villas. Unit sizes are 306-391 sqm on plots of 306-434 sqm."
+    },
+    {
+      "question": "What facilities are listed?",
+      "answer": "24-hour security, CCTV, a management office, garbage collection, an estate pool, garden and pest-control maintenance, with a private pool at each villa plan."
+    },
+    {
+      "question": "Is it completed?",
+      "answer": "The brochure planned construction from September 2023 with delivery around October 2024. Confirm the actual completion and title status for any resale villa."
+    }
+  ],
+  "relatedProjects": [
+    "serene-raya-bangjo"
+  ],
+  "seoTitle": "Serene Raya Bangtao Villas, Phuket (Sold Out)",
+  "seoDescription": "Serene Raya Bangtao: 14 two-storey pool villas near Bang Tao Beach, marked sold out by the developer. Floor plans, master plan, renders and FAQ.",
+  "primaryKeyword": "Serene Raya Bangtao",
+  "secondaryKeywords": [
+    "Serene Raya Phuket",
+    "villas Bang Tao Phuket",
+    "Serene Raya resale"
+  ],
+  "cover": "/assets/images/projects/serene-raya-bangtao/serene-raya-bangtao-villa-pool.jpg",
+  "images": [
+    "/assets/images/projects/serene-raya-bangtao/serene-raya-bangtao-villa-exterior.jpg",
+    "/assets/images/projects/serene-raya-bangtao/serene-raya-bangtao-entrance.jpg",
+    "/assets/images/projects/serene-raya-bangtao/serene-raya-bangtao-aerial-evening.jpg",
+    "/assets/images/projects/serene-raya-bangtao/serene-raya-bangtao-living-stairs.jpg",
+    "/assets/images/projects/serene-raya-bangtao/serene-raya-bangtao-living-dining.jpg",
+    "/assets/images/projects/serene-raya-bangtao/serene-raya-bangtao-bedroom-pool.jpg",
+    "/assets/images/projects/serene-raya-bangtao/serene-raya-bangtao-master-bedroom.jpg",
+    "/assets/images/projects/serene-raya-bangtao/serene-raya-bangtao-bathroom.jpg"
+  ],
+  "imageCaptions": [
+    "Serene Raya Bangtao: two-storey villa and pool, developer render",
+    "Serene Raya Bangtao: villa exterior with carport, developer render",
+    "Serene Raya Bangtao: project entrance, developer render",
+    "Serene Raya Bangtao: aerial view in the evening, developer render",
+    "Serene Raya Bangtao: living room with mezzanine and stairs, developer render",
+    "Serene Raya Bangtao: living and dining area, developer render",
+    "Serene Raya Bangtao: bedroom facing the pool, developer render",
+    "Serene Raya Bangtao: master bedroom, developer render",
+    "Serene Raya Bangtao: bathroom, developer render"
+  ],
+  "imagesStatus": "available",
+  "floorPlans": [
+    "/assets/images/floorplans/serene-raya-bangtao/serene-raya-bangtao-master-plan.jpg",
+    "/assets/images/floorplans/serene-raya-bangtao/serene-raya-bangtao-standard-villa.jpg",
+    "/assets/images/floorplans/serene-raya-bangtao/serene-raya-bangtao-villa-extra-1.jpg",
+    "/assets/images/floorplans/serene-raya-bangtao/serene-raya-bangtao-villa-extra-2.jpg",
+    "/assets/images/floorplans/serene-raya-bangtao/serene-raya-bangtao-villa-extra-3.jpg",
+    "/assets/images/floorplans/serene-raya-bangtao/serene-raya-bangtao-special-villa-1.jpg",
+    "/assets/images/floorplans/serene-raya-bangtao/serene-raya-bangtao-special-villa-2.jpg"
+  ],
+  "floorPlanCaptions": [
+    "Serene Raya Bangtao master plan, phases I and II",
+    "Standard Villa: 3 bedrooms, 4 bathrooms",
+    "Villa Extra 1: 4 bedrooms, 5 bathrooms",
+    "Villa Extra 2 floor plan",
+    "Villa Extra 3 floor plan",
+    "Special Villa 1 floor plan",
+    "Special Villa 2: 3 bedrooms, 4 bathrooms"
+  ],
+  "imageCredit": "Developer renders published by Serene Property & Development. Layouts and finishes may differ.",
+  "video": {
+    "enabled": true,
+    "youtubeUrl": "https://www.youtube.com/watch?v=JEgwHcKDw7U",
+    "orientation": "horizontal"
+  },
+  "website": "https://www.sereneraya.com/bangtao/",
+  "sources": [
+    {
+      "label": "Serene Raya Bangtao (developer website, Sold Out banner)",
+      "url": "https://www.sereneraya.com/bangtao/"
+    },
+    {
+      "label": "Developer brochure (PDF)",
+      "url": "https://www.sereneraya.com/bangtao/assets/brochure/desktop/raya_phuket.pdf"
+    },
+    {
+      "label": "Developer virtual tour",
+      "url": "https://my.matterport.com/show/?m=f5S42ahTtgp"
+    }
+  ],
+  "researchNotes": "Added 2026-12-04. Developer page shows Sold Out ribbons. Brochure: 3.78 rai, phase I 8 + phase II 6, unit 306-391, plot 306-434, permit 224/2566, project owner Plus Real Estate & Development Co., Ltd., construction Sep 2023 to about Oct 2024. No prices published."
+}

@@ -565,7 +565,7 @@
   "area.photo": "Photo:",
   "area.photo_src": "source",
   "area.suits": "Suits:",
-  "area.jump_projects": "See the {n} projects",
+  "area.jump_projects": ["See the {n} project", "See the {n} projects"],
   "area.jump_calc": "Rental yield calculator",
   "area.stats_h": "{nm} at a glance",
   "area.highlights": "Why buyers choose {nm}",

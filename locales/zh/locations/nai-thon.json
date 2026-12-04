@@ -1,0 +1,96 @@
+{
+  "name": "奈通",
+  "seoTitle": "普吉岛奈通房产：机场附近宁静海滩公寓｜区域指南",
+  "seoDescription": "普吉岛奈通：西北海岸靠近机场的宁静海滩。区域指南、Sea Heaven 等公寓项目、周边设施与常见问题。",
+  "updated": "2026-12-04",
+  "intro": "奈通是普吉岛西北海岸塔朗县萨库分区的一个宁静海滩村落。海湾背靠青山和诗琳娜国家公园，距机场车程很短。",
+  "suitableFor": [
+    "喜欢安静海滩的买家",
+    "看重机场便利的常旅客",
+    "度假住宅业主"
+  ],
+  "overview": "奈通位于塔朗县，北接奈扬，南邻莱扬，开发密度远低于西海岸中部。\n我们在这里的主要项目是 Sea Heaven——Bestart Heaven 开发的海滩公寓，分期销售。同样标注为奈通项目的 Vista del Mar 和 Botanica Verdant 列在塔朗区域页面。",
+  "highlights": [
+    "奈通海滩与香蕉海滩",
+    "紧邻诗琳娜国家公园",
+    "距普吉国际机场车程短",
+    "低调的村落氛围"
+  ],
+  "photos": [
+    {
+      "image": "/assets/images/areas/nai-thon/nai-thon-beach-boardwalk.jpg",
+      "alt": "穿过棕榈林通往奈通海滩的木栈道",
+      "author": "Veseye7118",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Naithon-beach-wooden-bridge.jpg"
+    },
+    {
+      "image": "/assets/images/areas/nai-thon/nai-thon-beach-sunset.jpg",
+      "alt": "奈通海滩上空的粉色晚霞",
+      "author": "::::=UT=::::",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Naiton_beach_-_panoramio.jpg"
+    },
+    {
+      "image": "/assets/images/areas/nai-thon/banana-beach-sunrise.jpg",
+      "alt": "奈通附近香蕉海滩的日出",
+      "author": "Anton Zelenov",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Banana_beach_Phuket_2017_-_01.jpg"
+    }
+  ],
+  "nearbyAreas": [
+    "naiyang",
+    "layan",
+    "thalang"
+  ],
+  "lifestyle": "沿海小路上有餐厅、便利店和几家度假村。大型商场和国际学校需驾车前往珍他莱与塔朗方向。",
+  "beaches": "奈通海滩是群山环抱的海湾，南侧是小巧的香蕉海滩。与西海岸其他海滩一样，季风季节海况可能较大，请留意警示旗。",
+  "rentalMarket": "租赁需求以度假客为主，看重安静与机场便利，旱季最旺。长租需求小于热门区域。",
+  "rentalDetails": [
+    {
+      "title": "短期度假租赁",
+      "text": "请核实牌照规定：未取得酒店牌照的公寓限制短租。"
+    },
+    {
+      "title": "长期租赁",
+      "text": "市场较小，多为偏好安静海岸的住户。"
+    }
+  ],
+  "investment": "奈通是供应有限的小众海滩区域。购买前请比较期数、产权、管理协议和持有成本；未写入签署合同的收益预测均不应视为保证。",
+  "investmentDetails": [
+    {
+      "title": "需考虑的风险",
+      "text": "需求季节性、期房交付风险以及对管理公司的依赖。"
+    },
+    {
+      "title": "持有成本",
+      "text": "公共区域管理费、维修基金、水电与管理费用。"
+    }
+  ],
+  "faq": [
+    {
+      "question": "奈通在哪里？",
+      "answer": "位于普吉岛西北海岸塔朗县萨库分区，介于奈扬与莱扬之间。"
+    },
+    {
+      "question": "奈通离机场近吗？",
+      "answer": "近。Sea Heaven 开发商标注车程约 13 分钟。"
+    },
+    {
+      "question": "奈通热闹吗？",
+      "answer": "不热闹，是西海岸较安静的海滩之一，夜生活和购物选择有限。"
+    },
+    {
+      "question": "在奈通可以买什么房产？",
+      "answer": "主要是海滩附近的公寓和后山的别墅。"
+    },
+    {
+      "question": "公寓可以出租吗？",
+      "answer": "长租较简单；短租一般需要酒店牌照，请核实项目安排。"
+    }
+  ]
+}

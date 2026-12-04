@@ -178,9 +178,9 @@ content:
       - { name: published, label: Published (visible on website), type: boolean, default: true }
       - { name: featured, label: Featured on homepage, type: boolean, default: false }
       - { name: publishedAt, label: Publication date, type: date, options: { format: yyyy-MM-dd } }
-      - { name: area, label: Primary area (controls which location page lists this project), type: select, description: "The area where the project actually is (use the official/developer address, not a nearby landmark). If empty, the area is guessed from the free-text Location above.", options: { values: [Bang Tao, Laguna, Cherng Talay, Layan, Surin, Si Sunthon, Thalang, Nai Yang, Mai Khao, Kamala, Patong, Kathu, Karon, Kata, Nai Harn, Rawai, Chalong, Cape Yamu, Ko Kaeo, Phuket Town, Pru Jampa] } }
+      - { name: area, label: Primary area (controls which location page lists this project), type: select, description: "The area where the project actually is (use the official/developer address, not a nearby landmark). If empty, the area is guessed from the free-text Location above.", options: { values: [Bang Tao, Laguna, Cherng Talay, Layan, Surin, Si Sunthon, Thalang, Nai Yang, Nai Thon, Mai Khao, Kamala, Patong, Kathu, Karon, Kata, Nai Harn, Rawai, Chalong, Cape Yamu, Ko Kaeo, Phuket Town, Pru Jampa] } }
       - { name: neighbourhood, label: Neighbourhood / estate (optional), type: string, description: "A more specific place inside the area, e.g. Botanica Grand Avenue, Laguna Lakelands, Bang Jo." }
-      - { name: nearbyAreas, label: Nearby areas (optional), type: select, list: true, description: "Other areas this project is close to. It is listed under 'also close to' on those area pages but is NOT counted there.", options: { values: [Bang Tao, Laguna, Cherng Talay, Layan, Surin, Si Sunthon, Thalang, Nai Yang, Mai Khao, Kamala, Patong, Kathu, Karon, Kata, Nai Harn, Rawai, Chalong, Cape Yamu, Ko Kaeo, Phuket Town, Pru Jampa] } }
+      - { name: nearbyAreas, label: Nearby areas (optional), type: select, list: true, description: "Other areas this project is close to. It is listed under 'also close to' on those area pages but is NOT counted there.", options: { values: [Bang Tao, Laguna, Cherng Talay, Layan, Surin, Si Sunthon, Thalang, Nai Yang, Nai Thon, Mai Khao, Kamala, Patong, Kathu, Karon, Kata, Nai Harn, Rawai, Chalong, Cape Yamu, Ko Kaeo, Phuket Town, Pru Jampa] } }
       - { name: locationStatus, label: Location check, type: select, description: "verified = confirmed from a developer/official source; probable = sources agree but no official address; unresolved = sources conflict (needs a human check).", options: { values: [verified, probable, unresolved] } }
       - { name: developer, label: Developer, type: string }
       - { name: projectType, label: Project type (free text, e.g. Condominium, pool villa, townhouse), type: string, required: true }
@@ -235,7 +235,7 @@ content:
           - { name: label, label: Label, type: string }
           - { name: url, label: URL, type: string }
       - { name: location, label: Location / area, type: string, required: true }
-      - { name: constructionStatus, label: Construction status, type: select, required: true, options: { values: [Pre-sale, Under construction, Completed, Status on request] } }
+      - { name: constructionStatus, label: Construction status, type: select, required: true, options: { values: [Pre-sale, Under construction, Completed, Sold out, Status on request] } }
       - { name: completionDate, label: Completion date, type: string, description: "e.g. 2027-12 or Q4 2027" }
       - { name: totalUnits, label: Total units, type: number }
       - { name: startingPrice, label: Starting price, type: number }
@@ -475,6 +475,31 @@ content:
         label: "FAQ for this area (5-8 questions; a price question from the project data is added automatically)"
         type: object
         list: { max: 8, collapsible: { collapsed: true, summary: "{question}" } }
+        fields:
+          - { name: question, label: Question, type: string, required: true }
+          - { name: answer, label: Answer, type: text, required: true }
+
+  # ---------------- Russian (/ru/) project texts ----------------
+  - name: ruProjects
+    label: "Русский · Project texts (/ru/projects/)"
+    type: collection
+    path: locales/ru/projects
+    format: json
+    subfolders: false
+    filename: "{primary}.json"
+    description: "Russian texts of a project page. The file name must equal the project's file name in New Projects. Prices, unit tables and images come from the English project."
+    view: { primary: shortDescription, fields: [shortDescription], search: [shortDescription, description] }
+    fields:
+      - { name: status, label: "Status (draft keeps the page out of search engines)", type: select, options: { values: [ready, draft] } }
+      - { name: seoTitle, label: "SEO title (optional)", type: string }
+      - { name: seoDescription, label: "Meta description (optional)", type: text }
+      - { name: cardDescription, label: "Card text (optional; shown on listing cards)", type: text }
+      - { name: shortDescription, label: "Short description", type: text, required: true }
+      - { name: description, label: "Full description (one paragraph per line)", type: text, required: true }
+      - name: faq
+        label: "FAQ (optional)"
+        type: object
+        list: { collapsible: { collapsed: true, summary: "{question}" } }
         fields:
           - { name: question, label: Question, type: string, required: true }
           - { name: answer, label: Answer, type: text, required: true }

@@ -96,6 +96,45 @@
  "sale": [],
  "projects": [
   {
+   "slug": "sea-heaven",
+   "url": "/projects/sea-heaven/",
+   "kind": "project",
+   "title": "Sea Heaven",
+   "location": "Nai Thon (Sakhu, Thalang)",
+   "type": "Low-rise condominium in a mixed-use beach development",
+   "price": 4800000,
+   "currency": "THB",
+   "cover": "/assets/images/projects/sea-heaven/sea-heaven-naithon-pool-courtyard.jpg",
+   "publishedAt": "2026-12-04",
+   "featured": false
+  },
+  {
+   "slug": "serene-raya-bangjo",
+   "url": "/projects/serene-raya-bangjo/",
+   "kind": "project",
+   "title": "Serene Raya Bangjo",
+   "location": "Bang Jo (Si Sunthon)",
+   "type": "Single and two-storey pool villas",
+   "price": 15900000,
+   "currency": "THB",
+   "cover": "/assets/images/projects/serene-raya-bangjo/serene-raya-bangjo-two-storey-villa-pool.jpg",
+   "publishedAt": "2026-12-04",
+   "featured": false
+  },
+  {
+   "slug": "serene-raya-bangtao",
+   "url": "/projects/serene-raya-bangtao/",
+   "kind": "project",
+   "title": "Serene Raya Bangtao",
+   "location": "Bang Tao (Soi Bang Tao 4/2, Cherng Talay)",
+   "type": "Two-storey pool villas",
+   "price": null,
+   "currency": "THB",
+   "cover": "/assets/images/projects/serene-raya-bangtao/serene-raya-bangtao-villa-pool.jpg",
+   "publishedAt": "2026-12-04",
+   "featured": false
+  },
+  {
    "slug": "millennium-condominium",
    "url": "/projects/millennium-condominium/",
    "kind": "project",
@@ -1635,10 +1674,10 @@
    "kind": "project",
    "title": "Zenithy La Ville",
    "location": "Ko Kaeo",
-   "type": "pool villa",
+   "type": "Two-storey pool villas",
    "price": 19900000,
    "currency": "THB",
-   "cover": "/assets/images/projects/zenithy-la-ville/photo-4.jpg",
+   "cover": "/assets/images/projects/zenithy-la-ville/zenithy-la-ville-tropical-villa-pool.jpg",
    "publishedAt": "2026-11-12",
    "featured": false
   }

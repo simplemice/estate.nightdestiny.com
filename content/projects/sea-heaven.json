@@ -1,0 +1,341 @@
+{
+  "name": "Sea Heaven",
+  "published": true,
+  "featured": false,
+  "publishedAt": "2026-12-04",
+  "developer": "Bestart Heaven",
+  "area": "Nai Thon",
+  "nearbyAreas": [
+    "Nai Yang"
+  ],
+  "locationStatus": "verified",
+  "projectType": "Low-rise condominium in a mixed-use beach development",
+  "category": "Condominium",
+  "location": "Nai Thon (Sakhu, Thalang)",
+  "constructionStatus": "Under construction",
+  "completionDate": "Phase 3.1: Q4 2027 (agency listings)",
+  "totalUnits": "Phase 3.1: 223 (agencies); Phase 2.1: 124; Phase 2.2: 127",
+  "floors": "7 (Phase 3.1); 5 (Phases 2.1 and 2.2)",
+  "startingPrice": 4800000,
+  "currency": "THB",
+  "priceStatus": "advertised",
+  "priceType": "Agent advertised price",
+  "priceNote": "Phase 3.1 studio, from agency listings checked 4 December 2026; not confirmed by the developer, and another agency shows a lower figure.",
+  "priceSourceUrl": "https://asterofasia.com/property/thailand/phuket/sea-heaven-phuket-naithon-phase-3-1",
+  "lastVerified": "2026-12-04",
+  "bedroomsMin": 0,
+  "bedroomsMax": 2,
+  "builtUpMin": 30.33,
+  "builtUpMax": 79.42,
+  "commonAreaFee": "Phase 3.1: THB 60 per sqm per month (agency listings)",
+  "sinkingFund": "Phase 3.1: THB 600 per sqm, one-time (agency listings)",
+  "shortDescription": "Sea Heaven is a low-rise condominium development by Bestart Heaven at Nai Thon Beach, Phuket, part of a mixed-use masterplan. Agencies currently market Phase 3.1.",
+  "cardDescription": "Nai Thon Beach condominium by Bestart Heaven: studios to 2 bedrooms, Phase 3.1 marketed for Q4 2027.",
+  "description": "Sea Heaven is a condominium development by Bestart Heaven Co., Ltd. at Nai Thon Beach, Sakhu, Thalang district, on the north-west coast of Phuket. The developer presents it as part of a mixed-use masterplan with condominiums, villas, hotels, shops, a community mall, a sports club, a MICE centre and medical wellness.\nKeep the phases apart. Phase 2.1: one 5-floor building, 124 units, 2.26 rai, 30 parking spaces, studio to 2 bedrooms of 37-70 sqm, finish 2023 (developer progress report of 7 August 2024: 100%). Phase 2.2: one 5-floor building, 127 units, 2.05 rai, 32 parking spaces, 30-79 sqm, finish 2025 in the developer material; the last published progress, dated 7 August 2024, showed structure 60%.\nPhase 3.1 is what agencies are selling now: two 7-floor buildings with 223 units of about 31-60 sqm and completion given as Q4 2027. Starting figures in the listings are about THB 4.8 million for a studio, THB 5.06 million for one bedroom and THB 6.3 million for two bedrooms. We have not found developer plans or renders labelled Phase 3.1, so the layouts and images on this page belong to Phase 2 and the overall masterplan.\nThe developer lists Nai Thon Beach as a one-minute walk, Banana Beach 5 minutes, Nai Yang Beach 7 minutes, the airport 13 minutes, Blue Canyon Country Club 15 minutes and UWC Thailand school 17 minutes.\nThe developer brochure describes hotel management through Sea Heaven Hospitality with Wyndham Garden branding. Terms, costs and which units are included must be taken from the signed agreement; this page makes no promise of rental income. Images are developer renders except the dated construction photographs.",
+  "facilities": [
+    "Phase 2 buildings: swimming pools with children’s pool and slide",
+    "Phase 2 buildings: pool bar and restaurant",
+    "Phase 2 buildings: rooftop infinity pool deck",
+    "Phase 2 buildings: wooden deck, garden and sunbed areas",
+    "Developer renders: lobby, fitness room and meeting room",
+    "Phase 3.1 (agency listings): pool, sky garden, fitness centre, lobby, lifts and parking",
+    "Wider masterplan, status not confirmed: community mall, hotel, sports club, villas and wellness centre"
+  ],
+  "unitTypes": [
+    {
+      "name": "Phase 3.1: Studio",
+      "bedrooms": 0,
+      "size": "31",
+      "price": 4800000,
+      "priceType": "Agent advertised price",
+      "availability": "Listed by agencies"
+    },
+    {
+      "name": "Phase 3.1: 1 Bedroom",
+      "bedrooms": 1,
+      "size": "37",
+      "price": 5060840,
+      "priceType": "Agent advertised price",
+      "availability": "Listed by agencies"
+    },
+    {
+      "name": "Phase 3.1: 2 Bedrooms",
+      "bedrooms": 2,
+      "size": "58",
+      "price": 6300000,
+      "priceType": "Agent advertised price",
+      "availability": "Listed by agencies"
+    },
+    {
+      "name": "Phase 2.1: types A to A3+ (open-plan)",
+      "bedrooms": 0,
+      "size": "37-42.4",
+      "availability": "Developer layouts; phase finished 2023, ask about resales",
+      "floorPlan": "/assets/images/floorplans/sea-heaven/sea-heaven-naithon-phase-2-1-type-a.jpg"
+    },
+    {
+      "name": "Phase 2.1: type C",
+      "bedrooms": 1,
+      "size": "45.7",
+      "availability": "Developer layouts; phase finished 2023, ask about resales",
+      "floorPlan": "/assets/images/floorplans/sea-heaven/sea-heaven-naithon-phase-2-1-type-c.jpg"
+    },
+    {
+      "name": "Phase 2.1: types C1, D, G, H",
+      "bedrooms": 2,
+      "size": "51-69.9",
+      "availability": "Developer layouts; phase finished 2023, ask about resales",
+      "floorPlan": "/assets/images/floorplans/sea-heaven/sea-heaven-naithon-phase-2-1-type-g.jpg"
+    },
+    {
+      "name": "Phase 2.1: combined units",
+      "size": "74",
+      "availability": "Developer layouts; phase finished 2023, ask about resales",
+      "floorPlan": "/assets/images/floorplans/sea-heaven/sea-heaven-naithon-phase-2-1-combined-a.jpg"
+    },
+    {
+      "name": "Phase 2.2: types A to A5+, B1, B2 (open-plan)",
+      "bedrooms": 0,
+      "size": "30.33-43.59",
+      "availability": "Developer layouts; ask about availability",
+      "floorPlan": "/assets/images/floorplans/sea-heaven/sea-heaven-naithon-phase-2-2-type-a.jpg"
+    },
+    {
+      "name": "Phase 2.2: types B, E, E1, F, I",
+      "bedrooms": 2,
+      "size": "55.23-79.42",
+      "availability": "Developer layouts; ask about availability",
+      "floorPlan": "/assets/images/floorplans/sea-heaven/sea-heaven-naithon-phase-2-2-type-f.jpg"
+    }
+  ],
+  "paymentPlan": [
+    "No developer payment plan found. Agencies quote different Phase 3.1 schedules; request the current one in writing."
+  ],
+  "nearby": [
+    {
+      "place": "Nai Thon Beach",
+      "distance": "1 minute",
+      "mode": "walking"
+    },
+    {
+      "place": "Banana Beach",
+      "distance": "5 minutes",
+      "mode": "driving"
+    },
+    {
+      "place": "Nai Yang Beach",
+      "distance": "7 minutes",
+      "mode": "driving"
+    },
+    {
+      "place": "Phuket International Airport",
+      "distance": "13 minutes",
+      "mode": "driving"
+    },
+    {
+      "place": "Blue Canyon Country Club",
+      "distance": "15 minutes",
+      "mode": "driving"
+    },
+    {
+      "place": "UWC Thailand International School",
+      "distance": "17 minutes",
+      "mode": "driving"
+    },
+    {
+      "place": "Porto de Phuket",
+      "distance": "17 minutes",
+      "mode": "driving"
+    },
+    {
+      "place": "Mai Khao Beach",
+      "distance": "20 minutes",
+      "mode": "driving"
+    },
+    {
+      "place": "Surin Beach",
+      "distance": "25 minutes",
+      "mode": "driving"
+    },
+    {
+      "place": "Robinson Lifestyle Thalang",
+      "distance": "25 minutes",
+      "mode": "driving"
+    },
+    {
+      "place": "Phuket International Hospital",
+      "distance": "29 minutes",
+      "mode": "driving"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Where is Sea Heaven?",
+      "answer": "Sea Heaven is at Nai Thon Beach in Sakhu subdistrict, Thalang district, on the north-west coast of Phuket near the airport and Sirinat National Park."
+    },
+    {
+      "question": "Which phases are there?",
+      "answer": "The developer website and brochure describe Phase 2.1 (124 units, finish 2023) and Phase 2.2 (127 units, finish 2025). Agencies currently market Phase 3.1 (two 7-floor buildings, 223 units, Q4 2027), which we have not found on developer pages. Prices, layouts and dates differ by phase."
+    },
+    {
+      "question": "Who is the developer?",
+      "answer": "Bestart Heaven Co., Ltd."
+    },
+    {
+      "question": "How much does an apartment cost?",
+      "answer": "For Phase 3.1, agency listings checked on 4 December 2026 show studios from about THB 4.8 million, one-bedroom units from about THB 5.06 million and two-bedroom units from about THB 6.3 million; another agency shows a lower starting figure. These are not developer-confirmed prices."
+    },
+    {
+      "question": "What sizes and layouts are available?",
+      "answer": "Phase 3.1 listings show 31-60 sqm. The developer layouts for Phase 2.1 run from 37 to 74 sqm (including combined units) and for Phase 2.2 from 30.33 to 79.42 sqm, including pool-access types."
+    },
+    {
+      "question": "Which facilities belong to which part?",
+      "answer": "The Phase 2 plans show pools, a pool bar, children’s pool, restaurant, slide and rooftop pool deck in those buildings. The community mall, hotel, sports club, private villas and wellness centre appear in the wider masterplan; their status is not confirmed."
+    },
+    {
+      "question": "Is there a rental programme or guaranteed return?",
+      "answer": "The developer brochure describes a hotel-management arrangement with Sea Heaven Hospitality and Wyndham Garden branding for the phases it covers. We do not advertise a return figure: ask for the written agreement, its term, costs, conditions and whether it applies to the unit and phase you are buying."
+    },
+    {
+      "question": "Can foreigners buy freehold?",
+      "answer": "One agency page describes the tenure as freehold; the developer material we read does not state it. Foreign freehold in a Thai condominium is limited to 49% of the floor area, so confirm the quota for the exact unit."
+    },
+    {
+      "question": "How do I get the latest price list?",
+      "answer": "Send us a WhatsApp message with the phase, unit type or unit number you want and we will request current prices and availability."
+    }
+  ],
+  "relatedProjects": [
+    "vista-del-mar-phuket",
+    "botanica-verdant",
+    "the-title-serenity-naiyang"
+  ],
+  "seoTitle": "Sea Heaven Phuket: Condos for Sale at Nai Thon Beach",
+  "seoDescription": "Sea Heaven, Nai Thon: condo phases 2.1, 2.2 and 3.1 compared, developer floor plans, masterplan, facilities and agency prices from THB 4.8M.",
+  "primaryKeyword": "Sea Heaven Phuket",
+  "secondaryKeywords": [
+    "Sea Heaven Naithon",
+    "Sea Heaven condominium",
+    "condos for sale in Nai Thon Phuket",
+    "Sea Heaven Phase 3.1"
+  ],
+  "cover": "/assets/images/projects/sea-heaven/sea-heaven-naithon-pool-courtyard.jpg",
+  "images": [
+    "/assets/images/projects/sea-heaven/sea-heaven-naithon-lagoon-pool.jpg",
+    "/assets/images/projects/sea-heaven/sea-heaven-naithon-pool-buildings.jpg",
+    "/assets/images/projects/sea-heaven/sea-heaven-naithon-building-exterior.jpg",
+    "/assets/images/projects/sea-heaven/sea-heaven-naithon-masterplan-aerial.jpg",
+    "/assets/images/projects/sea-heaven/sea-heaven-naithon-community-mall.jpg",
+    "/assets/images/projects/sea-heaven/sea-heaven-naithon-lobby.jpg",
+    "/assets/images/projects/sea-heaven/sea-heaven-naithon-room-living.jpg",
+    "/assets/images/projects/sea-heaven/sea-heaven-naithon-room-bed-sofa.jpg",
+    "/assets/images/projects/sea-heaven/sea-heaven-naithon-room-open-plan.jpg",
+    "/assets/images/projects/sea-heaven/sea-heaven-naithon-room-bedroom.jpg",
+    "/assets/images/projects/sea-heaven/sea-heaven-naithon-bathroom.jpg",
+    "/assets/images/projects/sea-heaven/sea-heaven-naithon-construction-2023-site.jpg",
+    "/assets/images/projects/sea-heaven/sea-heaven-naithon-construction-2023-aerial.jpg"
+  ],
+  "imageCaptions": [
+    "Sea Heaven Naithon: pool courtyard of the Phase 2 buildings, developer render",
+    "Sea Heaven Naithon: lagoon-style pool with slide, developer render",
+    "Sea Heaven Naithon: pool between the buildings, developer render",
+    "Sea Heaven Naithon: building exterior, developer render",
+    "Sea Heaven Naithon: the wider mixed-use masterplan beside Nai Thon Beach, developer visualisation",
+    "Sea Heaven Naithon: planned community mall of the masterplan, developer render",
+    "Sea Heaven Naithon: lobby, developer render",
+    "Sea Heaven Naithon: Living corner, developer render of a hotel-style room",
+    "Sea Heaven Naithon: Bed and sofa, developer render of a hotel-style room",
+    "Sea Heaven Naithon: Open-plan room, developer render of a hotel-style room",
+    "Sea Heaven Naithon: Bedroom with TV wall, developer render of a hotel-style room",
+    "Sea Heaven Naithon: Bathroom, developer render of a hotel-style room",
+    "Sea Heaven Naithon: construction photo dated 22 September 2023 (historical)",
+    "Sea Heaven Naithon: aerial photo dated 22 September 2023 (historical)"
+  ],
+  "imagesStatus": "available",
+  "floorPlans": [
+    "/assets/images/floorplans/sea-heaven/sea-heaven-naithon-masterplan.jpg",
+    "/assets/images/floorplans/sea-heaven/sea-heaven-naithon-phase-2-floor-1-plan.jpg",
+    "/assets/images/floorplans/sea-heaven/sea-heaven-naithon-phase-2-floor-2-plan.jpg",
+    "/assets/images/floorplans/sea-heaven/sea-heaven-naithon-phase-2-floor-3-plan.jpg",
+    "/assets/images/floorplans/sea-heaven/sea-heaven-naithon-phase-2-floor-4-plan.jpg",
+    "/assets/images/floorplans/sea-heaven/sea-heaven-naithon-phase-2-floor-5-plan.jpg",
+    "/assets/images/floorplans/sea-heaven/sea-heaven-naithon-phase-2-1-combined-a.jpg",
+    "/assets/images/floorplans/sea-heaven/sea-heaven-naithon-phase-2-1-combined-b.jpg",
+    "/assets/images/floorplans/sea-heaven/sea-heaven-naithon-phase-2-1-type-a-connecting.jpg",
+    "/assets/images/floorplans/sea-heaven/sea-heaven-naithon-phase-2-1-type-a.jpg",
+    "/assets/images/floorplans/sea-heaven/sea-heaven-naithon-phase-2-1-type-a1-a2.jpg",
+    "/assets/images/floorplans/sea-heaven/sea-heaven-naithon-phase-2-1-type-a3.jpg",
+    "/assets/images/floorplans/sea-heaven/sea-heaven-naithon-phase-2-1-type-c.jpg",
+    "/assets/images/floorplans/sea-heaven/sea-heaven-naithon-phase-2-1-type-c1.jpg",
+    "/assets/images/floorplans/sea-heaven/sea-heaven-naithon-phase-2-1-type-d.jpg",
+    "/assets/images/floorplans/sea-heaven/sea-heaven-naithon-phase-2-1-type-g.jpg",
+    "/assets/images/floorplans/sea-heaven/sea-heaven-naithon-phase-2-1-type-h.jpg",
+    "/assets/images/floorplans/sea-heaven/sea-heaven-naithon-phase-2-2-type-a.jpg",
+    "/assets/images/floorplans/sea-heaven/sea-heaven-naithon-phase-2-2-type-a1.jpg",
+    "/assets/images/floorplans/sea-heaven/sea-heaven-naithon-phase-2-2-type-a2-a3.jpg",
+    "/assets/images/floorplans/sea-heaven/sea-heaven-naithon-phase-2-2-type-a3-plus-a4.jpg",
+    "/assets/images/floorplans/sea-heaven/sea-heaven-naithon-phase-2-2-type-a5.jpg",
+    "/assets/images/floorplans/sea-heaven/sea-heaven-naithon-phase-2-2-type-b-b1.jpg",
+    "/assets/images/floorplans/sea-heaven/sea-heaven-naithon-phase-2-2-type-b2.jpg",
+    "/assets/images/floorplans/sea-heaven/sea-heaven-naithon-phase-2-2-type-e.jpg",
+    "/assets/images/floorplans/sea-heaven/sea-heaven-naithon-phase-2-2-type-e1.jpg",
+    "/assets/images/floorplans/sea-heaven/sea-heaven-naithon-phase-2-2-type-f.jpg",
+    "/assets/images/floorplans/sea-heaven/sea-heaven-naithon-phase-2-2-type-i.jpg"
+  ],
+  "floorPlanCaptions": [
+    "Sea Heaven Naithon: whole-development master plan (entrance, beachfront buildings, community mall, hotel, club, villas, wellness centre)",
+    "Sea Heaven Naithon: Phase 2 buildings, ground floor plan",
+    "Sea Heaven Naithon: Phase 2 buildings, 2nd floor plan",
+    "Sea Heaven Naithon: Phase 2 buildings, 3rd floor plan",
+    "Sea Heaven Naithon: Phase 2 buildings, 4th floor plan",
+    "Sea Heaven Naithon: Phase 2 buildings, 5th floor plan",
+    "Phase 2.1: Combined room A, 74 sqm",
+    "Phase 2.1: Combined room B, 74 sqm",
+    "Phase 2.1: Type A with connecting door, 74 sqm",
+    "Phase 2.1: Types A and A+, 37.0 and 37.1 sqm",
+    "Phase 2.1: Types A1 and A2, 41.6 and 42.3 sqm",
+    "Phase 2.1: Types A3 and A3+, 42.4 and 42.3 sqm",
+    "Phase 2.1: Type C, 45.7 sqm",
+    "Phase 2.1: Type C1, 67.0 sqm",
+    "Phase 2.1: Type D, 51.0 sqm",
+    "Phase 2.1: Type G, 61.0 sqm",
+    "Phase 2.1: Type H, 69.9 sqm",
+    "Phase 2.2: Types A and A (HD), 37.25 and 37.17 sqm",
+    "Phase 2.2: Types A1 and A1 (HD) pool access, 43.10 and 43.59 sqm",
+    "Phase 2.2: Types A2 and A3, 42.54 and 38.68 sqm",
+    "Phase 2.2: Types A3+ and A4, 42.51 and 39.62 sqm",
+    "Phase 2.2: Types A5 and A5+, 34.97 and 38.15 sqm",
+    "Phase 2.2: Type B 55.23 sqm and type B1 pool access 31.63 sqm",
+    "Phase 2.2: Type B2, 30.33 sqm",
+    "Phase 2.2: Type E, 66.96 sqm",
+    "Phase 2.2: Type E1 pool access, 67.58 sqm",
+    "Phase 2.2: Type F pool access, 79.42 sqm",
+    "Phase 2.2: Type I, 62.69 sqm"
+  ],
+  "imageCredit": "Images published by Bestart Heaven: renders of Phase 2 and the wider masterplan, and construction photos dated 22 September 2023. They are not images of Phase 3.1.",
+  "website": "https://seaheavenphuket.com/",
+  "sources": [
+    {
+      "label": "Sea Heaven Phuket (developer website)",
+      "url": "https://seaheavenphuket.com/"
+    },
+    {
+      "label": "Developer brochure (PDF)",
+      "url": "https://seaheavenphuket.com/download/E-BROCHURE-SEA-HEAVEN.pdf"
+    },
+    {
+      "label": "Aster of Asia: Phase 3.1 (agency)",
+      "url": "https://asterofasia.com/property/thailand/phuket/sea-heaven-phuket-naithon-phase-3-1"
+    },
+    {
+      "label": "Kalinka Thailand: Phase 3.1 (agency)",
+      "url": "https://kalinka-thailand.ru/en/property/thailand/phuket/sea-heaven-phuket-naithon-phase-3-1"
+    },
+    {
+      "label": "Keller Henson: Phase 3.1 (agency)",
+      "url": "https://kellerhenson.com/project/sea-heaven-beachfront-naithon-phase-3-1/"
+    }
+  ],
+  "researchNotes": "Added 2026-12-04. Developer site/brochure cover phases 2.1 and 2.2 only (developer Bestart Heaven Co., Ltd.). Phase 3.1 from agencies only: 223 units, 2 x 7 floors, Q4 2027, studio 4.8M / 1BR 5.06084M / 2BR 6.3M (Aster = Kalinka, same text); Keller Henson 3.92M and 108 units. Brochure 7% x 5 years (Wyndham Garden / Sea Heaven Hospitality, 60:40 years 6-10, expenses deducted, 90 days owner stay) deliberately not advertised: applicability to current stock unconfirmed. Airport: brochure 13 min, website 2.2 km / 6 min."
+}

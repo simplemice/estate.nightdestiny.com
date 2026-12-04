@@ -1,5 +1,92 @@
 [
  {
+  "id": "sea-heaven",
+  "name": "Sea Heaven",
+  "url": "/projects/sea-heaven/",
+  "category": "Condominium",
+  "propertyType": "Low-rise condominium in a mixed-use beach development",
+  "developer": "Bestart Heaven",
+  "location": "Nai Thon (Sakhu, Thalang)",
+  "startingPrice": 4800000,
+  "currency": "THB",
+  "priceStatus": "advertised",
+  "bedrooms": [
+   1,
+   2
+  ],
+  "bathrooms": [
+   null,
+   null
+  ],
+  "builtUpArea": [
+   30.33,
+   79.42
+  ],
+  "status": "Under construction",
+  "completionDate": "Phase 3.1: Q4 2027 (agency listings)",
+  "cover": "/assets/images/projects/sea-heaven/sea-heaven-naithon-pool-courtyard.jpg",
+  "imageCount": 14,
+  "lastVerified": "2026-12-04"
+ },
+ {
+  "id": "serene-raya-bangjo",
+  "name": "Serene Raya Bangjo",
+  "url": "/projects/serene-raya-bangjo/",
+  "category": "Villa",
+  "propertyType": "Single and two-storey pool villas",
+  "developer": "Serene Property & Development",
+  "location": "Bang Jo (Si Sunthon)",
+  "startingPrice": 15900000,
+  "currency": "THB",
+  "priceStatus": "advertised",
+  "bedrooms": [
+   3,
+   4
+  ],
+  "bathrooms": [
+   null,
+   null
+  ],
+  "builtUpArea": [
+   272,
+   381
+  ],
+  "status": "Under construction",
+  "completionDate": "Single-storey 3-bedroom villas: around Q4 2027; some villas ready to move in",
+  "cover": "/assets/images/projects/serene-raya-bangjo/serene-raya-bangjo-two-storey-villa-pool.jpg",
+  "imageCount": 17,
+  "lastVerified": "2026-12-04"
+ },
+ {
+  "id": "serene-raya-bangtao",
+  "name": "Serene Raya Bangtao",
+  "url": "/projects/serene-raya-bangtao/",
+  "category": "Villa",
+  "propertyType": "Two-storey pool villas",
+  "developer": "Serene Property & Development",
+  "location": "Bang Tao (Soi Bang Tao 4/2, Cherng Talay)",
+  "startingPrice": null,
+  "currency": "THB",
+  "priceStatus": "on-request",
+  "bedrooms": [
+   3,
+   4
+  ],
+  "bathrooms": [
+   4,
+   5
+  ],
+  "builtUpArea": [
+   306,
+   391
+  ],
+  "status": "Sold out",
+  "completionDate": null,
+  "cover": "/assets/images/projects/serene-raya-bangtao/serene-raya-bangtao-villa-pool.jpg",
+  "imageCount": 9,
+  "lastVerified": "2026-12-04"
+ },
+ {
   "id": "millennium-condominium",
   "name": "Millennium Condominium",
   "url": "/projects/millennium-condominium/",
@@ -3426,7 +3513,7 @@
   "name": "Zenithy La Ville",
   "url": "/projects/zenithy-la-ville/",
   "category": "Villa",
-  "propertyType": "pool villa",
+  "propertyType": "Two-storey pool villas",
   "developer": "Zenithy Development",
   "location": "Ko Kaeo",
   "startingPrice": 19900000,
@@ -3441,13 +3528,13 @@
    4
   ],
   "builtUpArea": [
-   342,
+   351.61,
    357.4
   ],
   "status": "Under construction",
-  "completionDate": "Jan 2029",
-  "cover": "/assets/images/projects/zenithy-la-ville/photo-4.jpg",
-  "imageCount": 8,
-  "lastVerified": "2026-11-21"
+  "completionDate": null,
+  "cover": "/assets/images/projects/zenithy-la-ville/zenithy-la-ville-tropical-villa-pool.jpg",
+  "imageCount": 25,
+  "lastVerified": "2026-12-04"
  }
 ]

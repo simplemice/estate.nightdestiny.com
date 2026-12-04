@@ -12,7 +12,7 @@ const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const WRITE = process.argv.includes('--write');
 const rj = (p) => JSON.parse(fs.readFileSync(p, 'utf8'));
 const ui = rj(path.join(ROOT, 'locales/ru/ui.json'));
-const AREA_RULES = [[/layan/i, 'Layan'], [/laguna|lakelands/i, 'Laguna'], [/bang\s*tao/i, 'Bang Tao'], [/surin/i, 'Surin'], [/cherng\s*talay|cherngtalay|choeng\s*thale/i, 'Cherng Talay'], [/si\s*sunthon|bang\s*jo/i, 'Si Sunthon'], [/nai\s*yang|naiyang/i, 'Nai Yang'], [/mai\s*khao/i, 'Mai Khao'], [/nai\s*harn/i, 'Nai Harn'], [/kamala/i, 'Kamala'], [/karon/i, 'Karon'], [/kata/i, 'Kata'], [/patong/i, 'Patong'], [/rawai/i, 'Rawai'], [/ko\s*kaeo|koh\s*kaew/i, 'Ko Kaeo'], [/phuket\s*town/i, 'Phuket Town'], [/thalang/i, 'Thalang']];
+const AREA_RULES = [[/layan/i, 'Layan'], [/laguna|lakelands/i, 'Laguna'], [/bang\s*tao/i, 'Bang Tao'], [/surin/i, 'Surin'], [/cherng\s*talay|cherngtalay|choeng\s*thale/i, 'Cherng Talay'], [/si\s*sunthon|bang\s*jo/i, 'Si Sunthon'], [/nai\s*yang|naiyang/i, 'Nai Yang'], [/nai\s*thon|naithon/i, 'Nai Thon'], [/mai\s*khao/i, 'Mai Khao'], [/nai\s*harn/i, 'Nai Harn'], [/kamala/i, 'Kamala'], [/karon/i, 'Karon'], [/kata/i, 'Kata'], [/patong/i, 'Patong'], [/rawai/i, 'Rawai'], [/ko\s*kaeo|koh\s*kaew/i, 'Ko Kaeo'], [/phuket\s*town/i, 'Phuket Town'], [/thalang/i, 'Thalang']];
 const canon = (l) => (/kathu/i.test(l) ? 'Kathu-Patong' : (AREA_RULES.find(([re]) => re.test(l)) || [, String(l).split(',')[0].trim()])[1]);
 const NN = { Villa: 'виллы', Townhouse: 'таунхаусы', Condominium: 'кондоминиум' };
 const KW = { Villa: ['купить виллу', 'виллы с бассейном'], Townhouse: ['купить таунхаус', 'таунхаусы'], Condominium: ['купить квартиру', 'апартаменты', 'кондоминиум'] };

@@ -1,0 +1,303 @@
+{
+  "name": "Serene Raya Bangjo",
+  "published": true,
+  "featured": false,
+  "publishedAt": "2026-12-04",
+  "developer": "Serene Property & Development",
+  "area": "Si Sunthon",
+  "neighbourhood": "Bang Jo",
+  "nearbyAreas": [
+    "Bang Tao",
+    "Laguna",
+    "Thalang"
+  ],
+  "locationStatus": "verified",
+  "projectType": "Single and two-storey pool villas",
+  "category": "Villa",
+  "location": "Bang Jo (Si Sunthon)",
+  "constructionStatus": "Under construction",
+  "totalUnits": 23,
+  "floors": "1 or 2",
+  "parking": "Carport for 2 cars",
+  "privatePool": "yes",
+  "priceStatus": "advertised",
+  "lastVerified": "2026-12-04",
+  "bedroomsMin": 3,
+  "bedroomsMax": 4,
+  "builtUpMin": 272,
+  "builtUpMax": 381,
+  "landMin": 326,
+  "landMax": 446,
+  "shortDescription": "Serene Raya Bangjo is a gated estate of 23 single and two-storey pool villas with 3-4 bedrooms by Serene Property & Development in Bang Jo, Thalang, Phuket, from THB 15.9 million.",
+  "cardDescription": "23 pool villas with 3-4 bedrooms in Bang Jo, from THB 15.9M: completed villas and villas under construction.",
+  "description": "Serene Raya Bangjo is a gated estate of 23 private-pool villas by Serene Property & Development in Bang Jo, Thalang district, Phuket, between Laguna and Thalang. The land covers 12,095 sqm, with plots of about 326-446 sqm.\nThis is a separate development from Serene Raya Bangtao: it has its own land, master plan, villa types and brochures. The Bangtao project is marked sold out on the developer website.\nFive villa types are drawn plot by plot. Type A is a single-storey three-bedroom house wrapped around a courtyard pool; types B and C are two-storey three-bedroom villas, C with two master bedrooms; types D and E have four bedrooms, E with two master suites. Plans show a private pool, a two-car carport, an open living, dining and kitchen area, laundry and storage, and on the two-storey houses a terrace, sala and working area.\nThe brochure describes Thai-modern architecture, double-height living space and floor-to-ceiling glazing. It lists a park, project access control, 24-hour security and resident services, maintenance and repair, and property and rental management by CBRE. Extra bedroom, sala roof, furniture, smart-home, solar and EV charger packages are offered as paid options.\nPrices start at THB 15.9 million for a single-storey three-bedroom villa (272-283 sqm built-up), THB 22.5 million for a two-storey three-bedroom villa (341-359 sqm) and THB 29.7 million for a two-storey four-bedroom villa (381 sqm). Some villas are completed and ready to move in; single-storey three-bedroom villas are due around Q4 2027.\nBang Tao Beach is about 4.2 km away; the developer brochure gives 8 km by road, as well as Layan Beach at 7.1 km, HeadStart International School at 3 km, Porto de Phuket at 4.4 km and Phuket International Airport at 16.1 km. The photographs show a completed two-storey villa; the other images are developer renders.",
+  "facilities": [
+    "Private swimming pool for each villa",
+    "Two-car carport",
+    "Project park and landscaped roads",
+    "Project access control system",
+    "24-hour security system",
+    "24-hour resident services",
+    "Maintenance and repair service",
+    "Property and rental management (CBRE, per developer brochure)",
+    "Optional smart-home, solar and EV charger packages (extra cost)"
+  ],
+  "unitTypes": [
+    {
+      "name": "3 Bedrooms, 1 storey (type A)",
+      "bedrooms": 3,
+      "floor": "1",
+      "size": "272-283",
+      "landSqm": "326-405",
+      "price": 15900000,
+      "floorPlan": "/assets/images/floorplans/serene-raya-bangjo/serene-raya-bangjo-type-a-plot-5.jpg"
+    },
+    {
+      "name": "3 Bedrooms, 2 storeys (types B and C)",
+      "bedrooms": 3,
+      "floor": "2",
+      "size": "341-359",
+      "price": 22500000,
+      "floorPlan": "/assets/images/floorplans/serene-raya-bangjo/serene-raya-bangjo-type-b-plot-1.jpg"
+    },
+    {
+      "name": "4 Bedrooms, 2 storeys (types D and E)",
+      "bedrooms": 4,
+      "floor": "2",
+      "size": "381",
+      "price": 29700000,
+      "floorPlan": "/assets/images/floorplans/serene-raya-bangjo/serene-raya-bangjo-type-d-plot-18.jpg"
+    }
+  ],
+  "paymentPlan": [
+    "Standard schedule for villas under construction",
+    "Reservation deposit THB 500,000",
+    "30% within 30 days of signing the agreement (less the reservation fee)",
+    "20% when the foundation piles are complete",
+    "15% when the concrete structure is complete",
+    "15% when walls and roof tiles are complete",
+    "15% when floor tiles and interior are complete",
+    "5% on completion and handover"
+  ],
+  "nearby": [
+    {
+      "place": "Eon Wellness Club",
+      "distance": "500 m",
+      "mode": "driving"
+    },
+    {
+      "place": "HeadStart International School (Cherng Talay campus)",
+      "distance": "3 km",
+      "mode": "driving"
+    },
+    {
+      "place": "Makro Thalang",
+      "distance": "4 km",
+      "mode": "driving"
+    },
+    {
+      "place": "Porto de Phuket",
+      "distance": "4.4 km",
+      "mode": "driving"
+    },
+    {
+      "place": "Boat Avenue",
+      "distance": "6.2 km",
+      "mode": "driving"
+    },
+    {
+      "place": "Layan Beach",
+      "distance": "7.1 km",
+      "mode": "driving"
+    },
+    {
+      "place": "Bang Tao Beach",
+      "distance": "8 km",
+      "mode": "driving"
+    },
+    {
+      "place": "Surin Beach",
+      "distance": "8.2 km",
+      "mode": "driving"
+    },
+    {
+      "place": "Laguna Golf Phuket",
+      "distance": "9.1 km",
+      "mode": "driving"
+    },
+    {
+      "place": "Royal Phuket Marina",
+      "distance": "11.2 km",
+      "mode": "driving"
+    },
+    {
+      "place": "Phuket International Airport",
+      "distance": "16.1 km",
+      "mode": "driving"
+    },
+    {
+      "place": "Siriroj International Hospital",
+      "distance": "17.5 km",
+      "mode": "driving"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Where is Serene Raya Bangjo?",
+      "answer": "Serene Raya Bangjo is in the Bang Jo area of Si Sunthon subdistrict, Thalang district, Phuket (Moo 6, Baan Ya - Baan Don Road, according to the developer brochure). It is inland, north-east of the Bang Tao and Layan beaches."
+    },
+    {
+      "question": "Who is the developer?",
+      "answer": "The developer is Serene Property & Development Co., Ltd. The brochure names CBRE for property management and rental management."
+    },
+    {
+      "question": "Which villa types are available?",
+      "answer": "The plot plans show five types: A (single-storey, 3 bedrooms), B (two-storey, 3 bedrooms), C (two-storey, 3 bedrooms with 2 master bedrooms), D (two-storey, 4 bedrooms) and E (two-storey, 4 bedrooms with 2 master bedrooms). Ask us which plots are still free."
+    },
+    {
+      "question": "How large are the villas and plots?",
+      "answer": "Built-up area is 272-283 sqm for single-storey three-bedroom villas, 341-359 sqm for two-storey three-bedroom villas and 381 sqm for four-bedroom villas. The estate covers 12,095 sqm with plots of about 326-446 sqm."
+    },
+    {
+      "question": "How much does a villa at Serene Raya Bangjo cost?",
+      "answer": "Prices start at THB 15.9 million for a single-storey three-bedroom villa, THB 22.5 million for a two-storey three-bedroom villa and THB 29.7 million for a two-storey four-bedroom villa (price list verified December 2026). The final price depends on plot and layout."
+    },
+    {
+      "question": "When will it be completed?",
+      "answer": "The estate is a mix of completed, ready-to-move-in villas and villas under construction. Single-storey three-bedroom villas are due around Q4 2027. Ask us which villas are ready now."
+    },
+    {
+      "question": "What is the payment plan?",
+      "answer": "For villas under construction: THB 500,000 reservation deposit, 30% within 30 days of signing (less the deposit), 20% at foundation piles, 15% at concrete structure, 15% at walls and roof tiles, 15% at floor tiles and interior, and 5% on handover."
+    },
+    {
+      "question": "Can foreigners buy a villa here?",
+      "answer": "The developer brochure does not state the ownership form. Agency listings describe Thai freehold or leasehold; foreigners cannot own land in Thailand outright, so take independent legal advice on the structure offered."
+    },
+    {
+      "question": "What are the running fees?",
+      "answer": "The common area fee is THB 22.50 per sqm per month, and the sinking fund is a one-off THB 80,000."
+    },
+    {
+      "question": "How do I get the latest price list?",
+      "answer": "Send us a WhatsApp message with the plot number or villa type you are interested in and we will request the current prices and availability."
+    }
+  ],
+  "relatedProjects": [
+    "serene-raya-bangtao",
+    "the-tales-story-one-bangjo"
+  ],
+  "seoTitle": "Serene Raya Bangjo: Pool Villas from THB 15.9M",
+  "seoDescription": "Serene Raya Bangjo, Bang Jo: 23 pool villas with 3-4 bedrooms from THB 15.9M. Price list, plot floor plans, fees, payment schedule and photos.",
+  "primaryKeyword": "Serene Raya Bangjo",
+  "secondaryKeywords": [
+    "Serene Raya Phuket",
+    "Serene Raya villas",
+    "pool villas for sale Bang Jo",
+    "villas Si Sunthon Phuket"
+  ],
+  "cover": "/assets/images/projects/serene-raya-bangjo/serene-raya-bangjo-two-storey-villa-pool.jpg",
+  "images": [
+    "/assets/images/projects/serene-raya-bangjo/serene-raya-bangjo-pool-terrace.jpg",
+    "/assets/images/projects/serene-raya-bangjo/serene-raya-bangjo-pool-from-above.jpg",
+    "/assets/images/projects/serene-raya-bangjo/serene-raya-bangjo-street-facade.jpg",
+    "/assets/images/projects/serene-raya-bangjo/serene-raya-bangjo-pool-garden.jpg",
+    "/assets/images/projects/serene-raya-bangjo/serene-raya-bangjo-living-room.jpg",
+    "/assets/images/projects/serene-raya-bangjo/serene-raya-bangjo-living-stairs.jpg",
+    "/assets/images/projects/serene-raya-bangjo/serene-raya-bangjo-kitchen-dining.jpg",
+    "/assets/images/projects/serene-raya-bangjo/serene-raya-bangjo-master-bedroom.jpg",
+    "/assets/images/projects/serene-raya-bangjo/serene-raya-bangjo-garden-bedroom.jpg",
+    "/assets/images/projects/serene-raya-bangjo/serene-raya-bangjo-working-area.jpg",
+    "/assets/images/projects/serene-raya-bangjo/serene-raya-bangjo-bathroom.jpg",
+    "/assets/images/projects/serene-raya-bangjo/serene-raya-bangjo-entrance-gate-render.jpg",
+    "/assets/images/projects/serene-raya-bangjo/serene-raya-bangjo-single-storey-front-render.jpg",
+    "/assets/images/projects/serene-raya-bangjo/serene-raya-bangjo-single-storey-pool-render.jpg",
+    "/assets/images/projects/serene-raya-bangjo/serene-raya-bangjo-single-storey-living-render.jpg",
+    "/assets/images/projects/serene-raya-bangjo/serene-raya-bangjo-single-storey-bedroom-render.jpg"
+  ],
+  "imageCaptions": [
+    "Serene Raya Bangjo: two-storey villa and private pool, developer photograph",
+    "Serene Raya Bangjo: villa pool terrace and sala, developer photograph",
+    "Serene Raya Bangjo: private pool seen from above, developer photograph",
+    "Serene Raya Bangjo: street facade and entrance gate, developer photograph",
+    "Serene Raya Bangjo: pool and garden beside the house, developer photograph",
+    "Serene Raya Bangjo: double-height living room, developer photograph",
+    "Serene Raya Bangjo: living room, kitchen and staircase, developer photograph",
+    "Serene Raya Bangjo: kitchen and dining area, developer photograph",
+    "Serene Raya Bangjo: master bedroom, developer photograph",
+    "Serene Raya Bangjo: bedroom opening to the garden, developer photograph",
+    "Serene Raya Bangjo: upstairs working area, developer photograph",
+    "Serene Raya Bangjo: bathroom with bathtub, developer photograph",
+    "Serene Raya Bangjo: project entrance gate, developer render",
+    "Serene Raya Bangjo: single-storey villa from the front, developer render",
+    "Serene Raya Bangjo: single-storey villa pool courtyard, developer render",
+    "Serene Raya Bangjo: single-storey villa living room, developer render",
+    "Serene Raya Bangjo: single-storey villa bedroom, developer render"
+  ],
+  "imagesStatus": "available",
+  "floorPlans": [
+    "/assets/images/floorplans/serene-raya-bangjo/serene-raya-bangjo-master-plan.jpg",
+    "/assets/images/floorplans/serene-raya-bangjo/serene-raya-bangjo-type-a-plot-5.jpg",
+    "/assets/images/floorplans/serene-raya-bangjo/serene-raya-bangjo-type-a-plot-6.jpg",
+    "/assets/images/floorplans/serene-raya-bangjo/serene-raya-bangjo-type-a-plot-7.jpg",
+    "/assets/images/floorplans/serene-raya-bangjo/serene-raya-bangjo-type-a-plot-14.jpg",
+    "/assets/images/floorplans/serene-raya-bangjo/serene-raya-bangjo-type-a-plot-16.jpg",
+    "/assets/images/floorplans/serene-raya-bangjo/serene-raya-bangjo-type-b-plot-1.jpg",
+    "/assets/images/floorplans/serene-raya-bangjo/serene-raya-bangjo-type-b-plot-2.jpg",
+    "/assets/images/floorplans/serene-raya-bangjo/serene-raya-bangjo-type-b-plot-3.jpg",
+    "/assets/images/floorplans/serene-raya-bangjo/serene-raya-bangjo-type-c-plot-4.jpg",
+    "/assets/images/floorplans/serene-raya-bangjo/serene-raya-bangjo-type-c-plot-22.jpg",
+    "/assets/images/floorplans/serene-raya-bangjo/serene-raya-bangjo-type-d-plot-18.jpg",
+    "/assets/images/floorplans/serene-raya-bangjo/serene-raya-bangjo-type-e-plot-20.jpg"
+  ],
+  "floorPlanCaptions": [
+    "Serene Raya Bangjo master plan with plot numbers and villa types",
+    "Type A (1 storey), plot 5: 3 bedrooms, 342 sqm",
+    "Type A (1 storey), plot 6: 3 bedrooms, 345 sqm",
+    "Type A (1 storey), plot 7: 3 bedrooms, 365 sqm",
+    "Type A (1 storey), plot 14: 3 bedrooms, 326 sqm",
+    "Type A (1 storey), plot 16: 3 bedrooms, 357 sqm",
+    "Type B (2 storeys), plot 1: 3 bedrooms, 351 sqm",
+    "Type B (2 storeys), plot 2: 3 bedrooms, 342 sqm",
+    "Type B (2 storeys), plot 3: 3 bedrooms, 342 sqm",
+    "Type C (2 storeys), plot 4: 3 bedrooms (2 master), 354 sqm",
+    "Type C (2 storeys), plot 22: 3 bedrooms (2 master), 399 sqm",
+    "Type D (2 storeys), plot 18: 4 bedrooms, 394 sqm",
+    "Type E (2 storeys), plot 20: 4 bedrooms (2 master), 405 sqm"
+  ],
+  "imageCredit": "Photographs and renders published by Serene Property & Development. Layouts, finishes and furnishings may differ.",
+  "website": "https://sereneraya.com/bangjo/",
+  "sources": [
+    {
+      "label": "Serene Raya Bangjo (developer website)",
+      "url": "https://sereneraya.com/bangjo/"
+    },
+    {
+      "label": "Developer brochure, two-storey villas (PDF)",
+      "url": "https://sereneraya.com/bangjo/assets/brochures/E-Brochure_Two_Storey_Serene_Raya_Bangjo_Desktop.pdf"
+    },
+    {
+      "label": "Developer brochure, single-storey villas (PDF)",
+      "url": "https://sereneraya.com/bangjo/assets/brochures/E-Brochure_Single_Story_Serene_Raya_Bangjo_Desktop.pdf"
+    },
+    {
+      "label": "Developer virtual tour",
+      "url": "https://my.matterport.com/show/?m=JesMYNgfttU"
+    },
+    {
+      "label": "Phuket.Net listing (cross-check)",
+      "url": "https://www.phuket.net/property/profile/6115-en-25738/"
+    },
+    {
+      "label": "Aster of Asia listing (cross-check)",
+      "url": "https://asterofasia.com/property/thailand/phuket/serene-raya-villas-bangjo"
+    }
+  ],
+  "researchNotes": "Added 2026-12-04. Developer brochures: 23 units, 12,095 sqm, unit 341-408 sqm, plot 326-446 sqm, 12 plot plans, payment schedule, CBRE. Plot figures in the developer table are used as plot (land) areas because they match agency land areas. No developer prices. Agencies conflict: Aster from 17.585M, Keller Henson 19.9M-29.1M, Phuket.Net 26M-29.6M; so no starting price. Completion: brochure Dec 2025 (passed), agencies Q4 2027. Bathrooms not stated by developer (agencies say 3, 4 or 5). UPDATE 2026-12-04: price list supplied by the site owner as verified: 3BR 1-storey 272-283 sqm, plots 326-405, from 15.9M; 3BR 2-storey 341-359, from 22.5M; 4BR 2-storey 381, from 29.7M; CAM 22.50/sqm/month; sinking 80,000; Bang Tao Beach ~4.2 km; mix of ready and under construction. To check: the same note says remaining units span up to about 29.66M, below the 4BR starting price (not published); brochure single-storey plot plans are 326-365.",
+  "startingPrice": 15900000,
+  "currency": "THB",
+  "priceNote": "Starting price of a single-storey 3-bedroom villa, from the price list verified in December 2026. The price depends on plot and layout; confirm availability with us.",
+  "completionDate": "Single-storey 3-bedroom villas: around Q4 2027; some villas ready to move in",
+  "commonAreaFee": "THB 22.50 per sqm per month",
+  "sinkingFund": "THB 80,000, one-off payment"
+}

@@ -1,25 +1,32 @@
 {
   "name": "Zenithy La Ville",
   "category": "Villa",
-  "projectType": "pool villa",
+  "projectType": "Two-storey pool villas",
   "location": "Ko Kaeo",
   "area": "Ko Kaeo",
+  "nearbyAreas": [
+    "Phuket Town"
+  ],
   "locationStatus": "verified",
   "currency": "THB",
   "published": true,
   "featured": false,
   "publishedAt": "2026-11-12",
   "developer": "Zenithy Development",
-  "shortDescription": "A gated boutique community of 22 two-storey pool villas in Koh Kaew, aimed at families and long-term investors who want schools and marinas close by.",
-  "description": "A gated boutique community of 22 two-storey pool villas in Koh Kaew, aimed at families and long-term investors who want schools and marinas close by. Each villa has three en-suite bedrooms, a mezzanine and a private pool with Jacuzzi, and the site is not within walking distance of a beach.",
+  "shortDescription": "Zenithy La Ville is a community of 22 two-storey, 3-bedroom pool villas by Zenithy Development in Koh Kaew, Phuket, offered in Tropical and Oasis design collections.",
+  "cardDescription": "22 two-storey pool villas in Koh Kaew, Tropical and Oasis collections, 1.8 km from the British International School.",
+  "description": "Zenithy La Ville is a villa community by Zenithy Development in Koh Kaew (Ko Kaeo) on the east side of Phuket. The developer gives about 7 rai, 22 villas and a community zone, with construction under way.\nEvery villa has two floors, three en-suite bedrooms, four bathrooms, a private pool with an attached jacuzzi, an automatic gate and a double carport. Total living space is 351.61-357.40 sqm. Type A (357.40 sqm: 244.10 on the first floor, 113.30 on the second) sits on plots of 300.52-439.91 sqm and has a 3 x 10 x 1.45 m pool; Type B (351.61 sqm: 238.31 and 113.30) sits on plots of 259-472.35 sqm with a 3 x 9.5 x 1.45 m pool. Both upper floors hold two bedrooms, a family room, a working area and outdoor living space.\nTropical and Oasis are design collections within the same project, not separate projects. Tropical Collection: bright and contemporary, a light neutral palette with warm natural accents and large areas of glass. Oasis Collection: a warmer and deeper scheme with rich tones, layered textures and natural materials. Agency listings start at about THB 19.9 million for Oasis and THB 26.9 million for Tropical.\nThe master plan places the villas beside two commercial zones, and developer renders show shops, courtyards and a padel court. Treat these as part of the wider plan whose timing is not published, not as finished villa facilities.\nThe developer measures the British International School at 1.8 km, Finnway International School and Villa Market Boat Lagoon at 3 km, Royal Phuket Marina at 3.8 km, Bangkok Hospital Siriroj at 9 km and Phuket International Airport at 30.6 km. Koh Kaew is not a beach area: Bang Tao Beach is about 15 km away. All images are developer renders.",
   "startingPrice": 19900000,
   "priceStatus": "advertised",
-  "lastVerified": "2026-11-21",
+  "priceType": "Agent advertised price",
+  "priceNote": "Lowest figure in agency listings (Oasis Collection), checked 4 December 2026. Not published by the developer; confirm price and availability with us.",
+  "priceSourceUrl": "https://homeinphuket.com/development/zenithy-la-ville",
+  "lastVerified": "2026-12-04",
   "bedroomsMin": 3,
   "bedroomsMax": 3,
   "bathroomsMin": 4,
   "bathroomsMax": 4,
-  "builtUpMin": 342,
+  "builtUpMin": 351.61,
   "builtUpMax": 357.4,
   "landMin": 259,
   "landMax": 472.35,
@@ -31,22 +38,57 @@
     "Leasehold"
   ],
   "constructionStatus": "Under construction",
+  "unitTypes": [
+    {
+      "name": "Type A layout",
+      "bedrooms": 3,
+      "bathrooms": 4,
+      "size": "357.4",
+      "landSqm": "300.52-439.91",
+      "floor": "2",
+      "floorPlan": "/assets/images/floorplans/zenithy-la-ville/zenithy-la-ville-type-a-first-floor.jpg"
+    },
+    {
+      "name": "Type B layout",
+      "bedrooms": 3,
+      "bathrooms": 4,
+      "size": "351.61",
+      "landSqm": "259-472.35",
+      "floor": "2",
+      "floorPlan": "/assets/images/floorplans/zenithy-la-ville/zenithy-la-ville-type-b-first-floor.jpg"
+    },
+    {
+      "name": "Oasis Collection",
+      "bedrooms": 3,
+      "bathrooms": 4,
+      "size": "351.61-357.4",
+      "price": 19900000,
+      "priceType": "Agent advertised price"
+    },
+    {
+      "name": "Tropical Collection",
+      "bedrooms": 3,
+      "bathrooms": 4,
+      "size": "351.61-357.4",
+      "price": 26905500,
+      "priceType": "Agent advertised price"
+    }
+  ],
   "paymentPlan": [
-    "Reservation 2% (THB 388,000)",
-    "SPA signing 28% within 30 days",
-    "Main structure 20%",
-    "Roof and walls 20%",
-    "Windows and doors 20%",
-    "Completion and transfer 10%"
+    "Schedule published by agencies, not on the developer page: please confirm",
+    "Reservation 2%",
+    "28% on signing the agreement, within 30 days of booking",
+    "20% at the main structure stage",
+    "20% at the roof and walls stage",
+    "20% at the windows and doors stage",
+    "10% on completion and transfer"
   ],
   "facilities": [
-    "24/7 security",
-    "CCTV",
-    "Covered parking",
-    "Swimming pool with poolside",
-    "Private pool with Jacuzzi per villa",
-    "Automatic gate with video intercom",
-    "Landscaping and pool maintenance services"
+    "Private pool with attached jacuzzi at each villa",
+    "Automatic gate and double carport",
+    "24-hour security",
+    "CCTV surveillance",
+    "Community zone in the wider master plan (shops, courtyards, padel court shown in renders; timing not published)"
   ],
   "nearby": [
     {
@@ -55,114 +97,203 @@
       "mode": "unspecified"
     },
     {
-      "place": "Finnway International School",
-      "distance": "3.0 km",
+      "place": "Villa Market Boat Lagoon",
+      "distance": "3 km",
       "mode": "unspecified"
     },
     {
-      "place": "Boat Lagoon Marina",
-      "distance": "4.0 km",
+      "place": "Finnway International School",
+      "distance": "3 km",
+      "mode": "unspecified"
+    },
+    {
+      "place": "Robinson Lifestyle Thalang",
+      "distance": "3.8 km",
       "mode": "unspecified"
     },
     {
       "place": "Royal Phuket Marina",
-      "distance": "4.4 km",
+      "distance": "3.8 km",
       "mode": "unspecified"
     },
     {
-      "place": "Songklanagarind Hospital",
-      "distance": "5.8 km",
-      "mode": "unspecified"
-    },
-    {
-      "place": "Mission Hospital Phuket",
-      "distance": "6.2 km",
+      "place": "IKEA Phuket",
+      "distance": "6 km",
       "mode": "unspecified"
     },
     {
       "place": "Bangkok Hospital Siriroj",
-      "distance": "7.0 km",
+      "distance": "9 km",
       "mode": "unspecified"
     },
     {
-      "place": "Bangkok Hospital Phuket",
-      "distance": "10.7 km",
+      "place": "Red Mountain Golf Club",
+      "distance": "9.2 km",
       "mode": "unspecified"
     },
     {
-      "place": "Central Phuket Floresta",
-      "distance": "11.8 km",
+      "place": "Central Phuket",
+      "distance": "10 km",
       "mode": "unspecified"
     },
     {
       "place": "Bang Tao Beach",
-      "distance": "13.3 km",
+      "distance": "15 km",
       "mode": "unspecified"
     },
     {
       "place": "Phuket International Airport",
-      "distance": "22.4 km",
+      "distance": "30.6 km",
       "mode": "unspecified"
-    },
-    {
-      "place": "Koh Kaew Market",
-      "distance": "200 m",
-      "mode": "straight line"
-    },
-    {
-      "place": "Villa Market",
-      "distance": "1.2 km",
-      "mode": "straight line"
     }
   ],
-  "unitTypes": [
+  "faq": [
     {
-      "name": "3 Bedroom Villa",
-      "bedrooms": 3,
-      "bathrooms": 4,
-      "size": "351.61-357.4",
-      "price": 19900000,
-      "priceType": "Lowest advertised price",
-      "availability": "19 units advertised"
+      "question": "Where is Zenithy La Ville?",
+      "answer": "Zenithy La Ville is in Koh Kaew (Ko Kaeo), on the east side of Phuket, close to the British International School and the Boat Lagoon marina area."
+    },
+    {
+      "question": "What is the difference between the Tropical and Oasis Collections?",
+      "answer": "They are two design styles within the same 22-villa project. The developer describes Tropical as bright and contemporary, with clean lines, a light neutral palette and large areas of glass; Oasis uses warmer, deeper tones and natural textures. Agency listings price Oasis from about THB 19.9 million and Tropical from about THB 26.9 million."
+    },
+    {
+      "question": "What villa layouts are there?",
+      "answer": "Two plans, both two-storey with 3 en-suite bedrooms, 4 bathrooms and 2 parking spaces: Type A, 357.40 sqm on plots of 300.52-439.91 sqm with a 3 x 10 x 1.45 m pool; Type B, 351.61 sqm on plots of 259-472.35 sqm with a 3 x 9.5 x 1.45 m pool."
+    },
+    {
+      "question": "How much do the villas cost?",
+      "answer": "The developer does not publish prices online. Agency listings checked on 4 December 2026 start at about THB 19.9 million (Oasis) and THB 26.9 million (Tropical); some listings show other figures. Confirm the price of a specific villa before deciding."
+    },
+    {
+      "question": "Who is the developer?",
+      "answer": "Zenithy Development. Its website describes Zenithy La Ville as a villa and community zone of about 7 rai with 22 villas, under construction."
+    },
+    {
+      "question": "When will it be completed?",
+      "answer": "The developer shows the status as under construction without a completion date. Third-party sites disagree (Q4 2026 on one, January 2029 on another), so ask for the written schedule."
+    },
+    {
+      "question": "What are the ownership and payment terms?",
+      "answer": "The developer page does not state them. Agencies describe a leased land plot with the villa owned by the buyer, and a schedule of 2% reservation, 28% on contract, 20%, 20%, 20% at construction stages and 10% on transfer. Verify both with a lawyer and the contract."
+    },
+    {
+      "question": "How do I get the latest price list?",
+      "answer": "Message us on WhatsApp with the collection and villa type you prefer and we will request current prices and availability."
     }
   ],
+  "relatedProjects": [
+    "serene-raya-bangjo"
+  ],
+  "seoTitle": "Zenithy La Ville: Pool Villas for Sale in Koh Kaew",
+  "seoDescription": "Zenithy La Ville, Koh Kaew: 22 three-bedroom pool villas, Tropical and Oasis collections, Type A and B floor plans, master plan and agency prices.",
+  "primaryKeyword": "Zenithy La Ville",
+  "secondaryKeywords": [
+    "Zenithy La Ville Phuket",
+    "Zenithy villas Koh Kaew",
+    "pool villas for sale Koh Kaew",
+    "villas near British International School Phuket"
+  ],
+  "cover": "/assets/images/projects/zenithy-la-ville/zenithy-la-ville-tropical-villa-pool.jpg",
   "images": [
-    "/assets/images/projects/zenithy-la-ville/photo-1.jpg",
-    "/assets/images/projects/zenithy-la-ville/photo-2.jpg",
-    "/assets/images/projects/zenithy-la-ville/photo-3.jpg",
-    "/assets/images/projects/zenithy-la-ville/photo-5.jpg",
-    "/assets/images/projects/zenithy-la-ville/photo-6.jpg",
-    "/assets/images/projects/zenithy-la-ville/photo-7.jpg",
-    "/assets/images/projects/zenithy-la-ville/photo-8.jpg"
+    "/assets/images/projects/zenithy-la-ville/zenithy-la-ville-tropical-garden-front.jpg",
+    "/assets/images/projects/zenithy-la-ville/zenithy-la-ville-tropical-pool-deck.jpg",
+    "/assets/images/projects/zenithy-la-ville/zenithy-la-ville-tropical-street-facade.jpg",
+    "/assets/images/projects/zenithy-la-ville/zenithy-la-ville-tropical-living-double-height.jpg",
+    "/assets/images/projects/zenithy-la-ville/zenithy-la-ville-tropical-living.jpg",
+    "/assets/images/projects/zenithy-la-ville/zenithy-la-ville-tropical-dining.jpg",
+    "/assets/images/projects/zenithy-la-ville/zenithy-la-ville-tropical-master-bedroom.jpg",
+    "/assets/images/projects/zenithy-la-ville/zenithy-la-ville-tropical-bathroom.jpg",
+    "/assets/images/projects/zenithy-la-ville/zenithy-la-ville-tropical-bedroom.jpg",
+    "/assets/images/projects/zenithy-la-ville/zenithy-la-ville-tropical-family-room.jpg",
+    "/assets/images/projects/zenithy-la-ville/zenithy-la-ville-tropical-row.jpg",
+    "/assets/images/projects/zenithy-la-ville/zenithy-la-ville-oasis-villa-aerial.jpg",
+    "/assets/images/projects/zenithy-la-ville/zenithy-la-ville-oasis-pool.jpg",
+    "/assets/images/projects/zenithy-la-ville/zenithy-la-ville-oasis-street.jpg",
+    "/assets/images/projects/zenithy-la-ville/zenithy-la-ville-oasis-living.jpg",
+    "/assets/images/projects/zenithy-la-ville/zenithy-la-ville-oasis-dining.jpg",
+    "/assets/images/projects/zenithy-la-ville/zenithy-la-ville-oasis-stairs.jpg",
+    "/assets/images/projects/zenithy-la-ville/zenithy-la-ville-oasis-bedroom.jpg",
+    "/assets/images/projects/zenithy-la-ville/zenithy-la-ville-oasis-bedroom-bathroom.jpg",
+    "/assets/images/projects/zenithy-la-ville/zenithy-la-ville-oasis-balcony.jpg",
+    "/assets/images/projects/zenithy-la-ville/zenithy-la-ville-site-overview.jpg",
+    "/assets/images/projects/zenithy-la-ville/zenithy-la-ville-community-entrance.jpg",
+    "/assets/images/projects/zenithy-la-ville/zenithy-la-ville-community-courtyard.jpg",
+    "/assets/images/projects/zenithy-la-ville/zenithy-la-ville-community-padel.jpg"
   ],
-  "floorPlans": [],
+  "imageCaptions": [
+    "Zenithy La Ville, Tropical Collection: villa and private pool, developer render",
+    "Zenithy La Ville, Tropical Collection: villa seen from the garden, developer render",
+    "Zenithy La Ville, Tropical Collection: pool deck, developer render",
+    "Zenithy La Ville, Tropical Collection: street facade with carport, developer render",
+    "Zenithy La Ville, Tropical Collection: double-height living room, developer render",
+    "Zenithy La Ville, Tropical Collection: living and dining area, developer render",
+    "Zenithy La Ville, Tropical Collection: dining area and kitchen, developer render",
+    "Zenithy La Ville, Tropical Collection: master bedroom with wardrobe, developer render",
+    "Zenithy La Ville, Tropical Collection: bathroom, developer render",
+    "Zenithy La Ville, Tropical Collection: second bedroom, developer render",
+    "Zenithy La Ville, Tropical Collection: upstairs family room, developer render",
+    "Zenithy La Ville, Tropical Collection: row of villas from above, developer render",
+    "Zenithy La Ville, Oasis Collection: villa and pool from above, developer render",
+    "Zenithy La Ville, Oasis Collection: private pool, developer render",
+    "Zenithy La Ville, Oasis Collection: street view, developer render",
+    "Zenithy La Ville, Oasis Collection: open living room, developer render",
+    "Zenithy La Ville, Oasis Collection: dining area and kitchen, developer render",
+    "Zenithy La Ville, Oasis Collection: ground floor and staircase, developer render",
+    "Zenithy La Ville, Oasis Collection: bedroom, developer render",
+    "Zenithy La Ville, Oasis Collection: bedroom with garden bathroom, developer render",
+    "Zenithy La Ville, Oasis Collection: upper terrace, developer render",
+    "Zenithy La Ville, site overview: villas and neighbouring zones from above, developer render",
+    "Zenithy La Ville, planned community zone: entrance road, developer render",
+    "Zenithy La Ville, planned community zone: courtyard with cafe seating, developer render",
+    "Zenithy La Ville, planned community zone: padel court, developer render"
+  ],
+  "imagesStatus": "available",
+  "floorPlans": [
+    "/assets/images/floorplans/zenithy-la-ville/zenithy-la-ville-master-plan.jpg",
+    "/assets/images/floorplans/zenithy-la-ville/zenithy-la-ville-type-a-first-floor.jpg",
+    "/assets/images/floorplans/zenithy-la-ville/zenithy-la-ville-type-a-second-floor.jpg",
+    "/assets/images/floorplans/zenithy-la-ville/zenithy-la-ville-type-b-first-floor.jpg",
+    "/assets/images/floorplans/zenithy-la-ville/zenithy-la-ville-type-b-second-floor.jpg"
+  ],
+  "floorPlanCaptions": [
+    "Zenithy La Ville master plan with commercial zones A and B",
+    "Type A, first floor: 244.10 sqm (total 357.40 sqm)",
+    "Type A, second floor: 113.30 sqm",
+    "Type B, first floor: 238.31 sqm (total 351.61 sqm)",
+    "Type B, second floor: 113.30 sqm"
+  ],
+  "imageCredit": "Developer renders published by Zenithy Development. Layouts and finishes may differ.",
+  "video": {
+    "enabled": true,
+    "youtubeUrl": "https://www.youtube.com/watch?v=lgq3cBZihvw",
+    "orientation": "horizontal"
+  },
+  "website": "https://www.zenithydevelopment.com/zenithy-la-ville",
   "sources": [
     {
-      "label": "Keller Henson project page",
-      "url": "https://kellerhenson.com/project/zenithy-la-ville"
+      "label": "Zenithy La Ville (developer page)",
+      "url": "https://www.zenithydevelopment.com/zenithy-la-ville"
     },
     {
-      "label": "property portal project page (units, floors, buildings, completion, parking ratio, unit tags)",
-      "url": "https://www.fazwaz.com/projects/thailand/phuket/phuket-town/ko-kaeo/zenithy-la-ville"
+      "label": "Home In Phuket: prices (agency)",
+      "url": "https://homeinphuket.com/development/zenithy-la-ville"
+    },
+    {
+      "label": "Get Your Phuket: Oasis Collection (agency)",
+      "url": "https://getyourphuket.com/en/real-estate/sale/object/zenithy-la-ville-villas-oasis-collection-3-bedrooms/"
+    },
+    {
+      "label": "Get Your Phuket: Tropical Collection (agency)",
+      "url": "https://getyourphuket.com/en/real-estate/sale/object/zenithy-la-ville-villas-tropical-collection-3-bedrooms/"
+    },
+    {
+      "label": "Digital Villas (agency)",
+      "url": "https://digitalvillas.com/developer/zenithy/"
+    },
+    {
+      "label": "Keller Henson (agency)",
+      "url": "https://kellerhenson.com/project/zenithy-la-ville/"
     }
   ],
-  "researchNotes": "Official site not found. Images likely renders (not stated). Page has inconsistencies (completion vs 12-month build, price/sqm). | Keller Henson header range THB 20.9M-40.3M (Type B 20.9M), while its pricing section/FAQ says 19.4M-41.3M. Claim of 19.9M not matched on any page. | claimed price 19900000 | Phase 4 (2026-11-19) a property portal fields filled where empty: completionDate. a property portal is a portal; values not confirmed by the developer. | Phase 5 (2026-11-20) location corrected: \"Koh Kaew\" -> \"Ko Kaeo\". Evidence: Spelling only: same area as the other Ko Kaeo records. Property portal audit 2026-11-21: starting price, units advertised, completion, floors/buildings and unit table taken from the portal project and listing pages (unit table replaced). Nearby places refreshed 2026-11-23: beaches, hospitals, big stores (Tesco Lotus, Big C, Makro), markets, schools and kindergartens added from OpenStreetMap as straight-line distances from the FazWaz project coordinates (not road distance). Where a category already had a distance from the developer or a portal, it was kept and not replaced.",
-  "imagesStatus": "available",
-  "cover": "/assets/images/projects/zenithy-la-ville/photo-4.jpg",
-  "imageCaptions": [
-    "Pool exterior",
-    "Pool exterior",
-    "Pool exterior",
-    "Living area",
-    "Living area",
-    "Living area",
-    "Living area"
-  ],
-  "imageCredit": "Marketing images, mostly artist renders. Layouts and finishes may differ from the final product.",
-  "completionDate": "Jan 2029",
-  "priceNote": "Lowest advertised price.",
-  "priceSourceUrl": "https://www.fazwaz.com/projects/thailand/phuket/phuket-town/ko-kaeo/zenithy-la-ville",
-  "nearbyAreas": [
-    "Phuket Town"
-  ]
+  "researchNotes": "Rebuilt 2026-12-04 from the developer page (status, 7 rai, 22 villas, Type A/B areas, pools, plans, master plan, gallery, distances, collections). Prices: agencies only (Oasis 19.9M, Tropical 26.9055M; Keller Henson also shows 19.4M and 20.9M). Completion conflicts (Q4 2026 vs Jan 2029): left empty. Ownership and payment plan: agencies only. Old portal images and the \"19 units advertised\" availability were removed from the page."
 }
