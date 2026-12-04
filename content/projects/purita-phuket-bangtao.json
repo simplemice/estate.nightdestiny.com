@@ -191,5 +191,8 @@
   "developer": "CG Capital",
   "bathroomsMin": 1,
   "bathroomsMax": 2,
-  "priceNote": "Lowest advertised price."
+  "priceNote": "Lowest advertised price.",
+  "nearbyAreas": [
+    "Cherng Talay"
+  ]
 }

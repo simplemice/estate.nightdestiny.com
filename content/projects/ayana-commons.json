@@ -85,5 +85,8 @@
     "Living area and kitchenette, render",
     "Bedroom, render"
   ],
-  "imageCredit": "Developer marketing renders (artist impressions). Layouts and finishes may differ from the completed project."
+  "imageCredit": "Developer marketing renders (artist impressions). Layouts and finishes may differ from the completed project.",
+  "nearbyAreas": [
+    "Cherng Talay"
+  ]
 }

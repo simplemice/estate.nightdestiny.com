@@ -186,5 +186,8 @@
   "imagesStatus": "available",
   "priceSourceUrl": "https://www.fazwaz.com/projects/thailand/phuket/thalang/choeng-thale/gardens-of-eden-park-residence",
   "furniture": "Unfurnished",
-  "priceNote": "Lowest advertised price."
+  "priceNote": "Lowest advertised price.",
+  "nearbyAreas": [
+    "Cherng Talay"
+  ]
 }
