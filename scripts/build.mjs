@@ -1170,7 +1170,7 @@ function locationPage(g) {
 		<div class="row"><div class="col-lg-8">
 			${ed.intro ? `<p class="area-intro">${esc(ed.intro)}</p>` : `<p class="area-intro">${esc(dataIntro)}</p>`}
 			${(ed.suitableFor || []).length ? `<p class="area-suits"><strong>${T('area.suits', { nm: esc(nm) })}</strong> ${(ed.suitableFor || []).map((x) => `<span class="area-chip">${esc(x)}</span>`).join('')}</p>` : ''}
-		</div><div class="col-lg-4 mt-3 mt-lg-0">${waBtn(T('wa.area', { nm }), 'wa-btn wa-block', T('loc.ask', { nm: esc(nm) }))}<p class="ds-note"><a href="#projects">${T('area.jump_projects', { n: N })}</a> &middot; <a href="#yield-calculator">${T('area.jump_calc')}</a></p></div></div>
+		</div><div class="col-lg-4 mt-3 mt-lg-0">${waBtn(T('wa.area', { nm }), 'wa-btn wa-block', T('loc.ask', { nm: esc(nm) }))}<p class="ds-note"><a href="#projects">${T('area.jump_projects', { n: N })}</a> &middot; ${I.over.guides['property-management-phuket'] ? `<a href="${lp('/guides/property-management-phuket/')}#yield-calculator">${T('area.jump_calc')}</a>` : ''}</p></div></div>
 		${areaPhotos(ed.photos, nm)}
 		${(() => { const st = locStats(N >= 3 || !alsoNear.length ? g : { ...g, projects: [...ps, ...alsoNear], nearby: N ? 'inNear' : 'near', nm }, ed); return st.length ? `<h2 class="sec-h">${T('area.stats_h', { nm: esc(nm) })}</h2>${statGrid(st)}` : ''; })()}
 		${ed.intro ? `<p class="ds-note">${esc(dataIntro)}</p>` : ''}
@@ -1187,10 +1187,10 @@ function locationPage(g) {
 		${N >= 3 ? nearHtml : ''}
 		${N ? `<p class="ds-note">${T('loc.cat_links', { links: catLinks })} <a href="${lp('/sale/')}?location=${encodeURIComponent(g.name)}" rel="nofollow">${T('loc.filter', { nm: esc(nm) })}</a></p>` : ''}
 		${ed.rentalMarket ? `<h2 class="sec-h">${T('area.rental_h', { nm: esc(nm) })}</h2><div class="desc">${paras(ed.rentalMarket)}</div>${accordion(ed.rentalDetails)}<p class="ds-note">${T('area.rental_note')}</p>` : ''}
-		<h2 class="sec-h" id="yield-calculator">${T('area.invest_h', { nm: esc(nm) })}</h2>
+		<h2 class="sec-h">${T('area.invest_h', { nm: esc(nm) })}</h2>
 		<div class="row"><div class="col-lg-5">${ed.investment ? `<div class="desc">${paras(ed.investment)}</div>${accordion(ed.investmentDetails)}` : `<p>${T('area.invest_generic')}</p>`}
 			${I.over.guides['property-management-phuket'] ? `<p class="ds-note"><a href="${lp('/guides/property-management-phuket/')}">${esc(I.over.guides['property-management-phuket'].h1)}</a>${I.over.guides['condo-sinking-fund-common-area-fees-phuket'] ? ` &middot; <a href="${lp('/guides/condo-sinking-fund-common-area-fees-phuket/')}">${esc(I.over.guides['condo-sinking-fund-common-area-fees-phuket'].h1)}</a>` : ''}</p>` : ''}
-		</div><div class="col-lg-7"><h3 class="sec-h h5">${T('calc.h')}</h3>${yieldCalc(ed.calculator)}</div></div>
+		</div><div class="col-lg-7">${I.over.guides['property-management-phuket'] ? `<h3 class="sec-h h5">${T('calc.h')}</h3><p><a class="primary-btn" href="${lp('/guides/property-management-phuket/')}#yield-calculator">${T('calc.h')}</a></p>` : ''}</div></div>
 		${faqHtml}
 		<p class="price-disclaimer" data-usd-note>${T('loc.disclaimer')}</p>
 		${guides.length ? `<p class="mt-3">${T('loc.guides')} ${guides.map(([k, x]) => `<a href="${lp(`/guides/${k}/`)}">${esc(x.h1)}</a>`).join(' &middot; ')}</p>` : ''}
@@ -1199,7 +1199,7 @@ function locationPage(g) {
 	</div></section>
 	${jsonLd({ '@context': 'https://schema.org', '@type': 'CollectionPage', name: h1, numberOfItems: N, url: SITE + lp(g.url), inLanguage: LANG_META[LANG].htmlLang, description: desc, ...(ed.photos || []).filter((x) => x && x.image).length ? { image: (ed.photos || []).filter((x) => x && x.image).map((x) => SITE + x.image) } : {}, about: { '@type': 'Place', '@id': SITE + lp(g.url) + '#place', name: `${nm}, ${T('phuket')}`, ...(ed.map && num(ed.map.lat) !== null ? { geo: { '@type': 'GeoCoordinates', latitude: num(ed.map.lat), longitude: num(ed.map.lng) } } : {}), containedInPlace: { '@type': 'AdministrativeArea', name: T('ld.area_served') } }, mainEntity: { '@type': 'ItemList', itemListElement: ps.map((p, i) => ({ '@type': 'ListItem', position: i + 1, url: SITE + url(p), name: p.name })) } })}
 	${faq.length ? jsonLd({ '@context': 'https://schema.org', '@type': 'FAQPage', inLanguage: LANG_META[LANG].htmlLang, mainEntity: faq.map(([q, a]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: a } })) }) : ''}`;
-  return layout({ title: ed.seoTitle ? `${ed.seoTitle}` : !N ? T('loc.title_guide', { nm, in: inn }) : fitTitle(T('loc.title_t', { types: types2, nm, in: inn }), T('loc.title_t1', { types: typeNames[0], nm, in: inn }), T('loc.title_b', { nm, in: inn, site: settings.siteName })), description: desc, pathname: g.url, active: 'locations', body, ogImage: (ed.photos || []).find((x) => x && x.image)?.image || ps.find((p) => p.cover)?.cover, ogImageAlt: (ed.photos || []).find((x) => x && x.image)?.alt || '', scripts: `<script src="/js/yield-calc.js?v=${JS_V.yieldCalc}" defer></script>` });
+  return layout({ title: ed.seoTitle ? `${ed.seoTitle}` : !N ? T('loc.title_guide', { nm, in: inn }) : fitTitle(T('loc.title_t', { types: types2, nm, in: inn }), T('loc.title_t1', { types: typeNames[0], nm, in: inn }), T('loc.title_b', { nm, in: inn, site: settings.siteName })), description: desc, pathname: g.url, active: 'locations', body, ogImage: (ed.photos || []).find((x) => x && x.image)?.image || ps.find((p) => p.cover)?.cover, ogImageAlt: (ed.photos || []).find((x) => x && x.image)?.alt || '' });
 }
 // Areas that have projects but fewer than LOC_MIN, so no area page: shown on the hub with direct links to their projects (no new URL).
 const OTHER_LOCS = [...locGroups.values()].filter((g) => !LOCS.includes(g)).sort((x, y) => x.name.localeCompare(y.name));
@@ -1611,7 +1611,7 @@ function guidePage(slug, g) {
     .replace('{n_freehold}', `<a href="${lp('/sale/')}?ownership=Freehold" rel="nofollow">${esc(T('guide.n_freehold', { n: nF }))}</a>`)
     .replace('{n_leasehold}', `<a href="${lp('/sale/')}?ownership=Leasehold" rel="nofollow">${esc(T('guide.n_freehold', { n: nL }))}</a>`)
     .replace('{n_projects}', String(projL.length)).replace('{n_offplan}', String(guideStatusCount(/pre-?sale|under construction/i))).replace('{n_completed}', String(guideStatusCount(/^completed/i)));
-  const block = (b) => (b === 'compare' && g.compare ? guideCompare(g.compare) : b === 'list' ? guideList(g.list || {}) : b === 'fees' ? guideFees() : '');
+  const block = (b) => (b === 'compare' && g.compare ? guideCompare(g.compare) : b === 'list' ? guideList(g.list || {}) : b === 'fees' ? guideFees() : b === 'calculator' ? `<div id="yield-calculator">${yieldCalc()}</div>` : '');
   const related = (g.related || []).filter((r) => !r.href.startsWith('/guides/') || I.over.guides[r.href.split('/')[2]]);
   const relG = (g.relatedGuides || []).filter((k) => I.over.guides[k] && k !== slug);
   const mentioned = (g.projects || []).map((k) => projL.find((p) => p.slug === k)).filter(Boolean);
@@ -1632,7 +1632,7 @@ function guidePage(slug, g) {
 	</div></div></div></section>
 	${jsonLd({ '@context': 'https://schema.org', '@type': 'Article', headline: g.title, url: SITE + lp(`/guides/${slug}/`), mainEntityOfPage: SITE + lp(`/guides/${slug}/`), description: g.description, inLanguage: LANG_META[LANG].htmlLang, ...(g.published ? { datePublished: g.published } : {}), ...(g.modified ? { dateModified: g.modified } : {}), author: { '@id': SITE + '/#agent' }, publisher: { '@id': SITE + '/#agent' }, isPartOf: { '@id': WEBSITE_ID() }, ...(g.category ? { articleSection: T('guide.cat.' + g.category) } : {}), ...(g.image ? { image: SITE + g.image } : {}) })}
 	${faq.length ? jsonLd({ '@context': 'https://schema.org', '@type': 'FAQPage', inLanguage: LANG_META[LANG].htmlLang, mainEntity: faq.map((x) => ({ '@type': 'Question', name: x.q, acceptedAnswer: { '@type': 'Answer', text: x.a.replace(/\{[a-z_]+\}/g, '') } })) }) : ''}`;
-  return layout({ title: `${g.title} | ${settings.siteName}`, description: g.description, pathname: `/guides/${slug}/`, active: 'guides', body, langs: guideLangs(slug) });
+  return layout({ title: `${g.title} | ${settings.siteName}`, description: g.description, pathname: `/guides/${slug}/`, active: 'guides', body, langs: guideLangs(slug), ...(g.sections.some((x) => x.block === 'calculator') ? { scripts: `<script src="/js/yield-calc.js?v=${JS_V.yieldCalc}" defer></script>` } : {}) });
 }
 function guidesHub() {
   const items = Object.entries(I.over.guides);

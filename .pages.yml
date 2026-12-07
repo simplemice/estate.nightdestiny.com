@@ -621,7 +621,7 @@ content:
                 list: true
                 fields:
                   - { name: cells, label: "Cells (first cell = row label)", type: string, list: true }
-          - { name: block, label: "Generated table (compare / fees; do not change)", type: string, readonly: true }
+          - { name: block, label: "Generated block (compare / fees / calculator; do not change)", type: string, readonly: true }
           - { name: p2, label: "Paragraphs after the table", type: text, list: true }
       - name: faq
         label: FAQ

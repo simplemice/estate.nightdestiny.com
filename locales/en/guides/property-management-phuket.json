@@ -1,9 +1,9 @@
 {
   "category": "legal",
   "published": "2026-11-26",
-  "modified": "2026-11-26",
+  "modified": "2026-12-07",
   "title": "Property Management in Phuket: Fees & Rental Income",
-  "description": "Learn how property management works in Phuket: typical rental management fees, what a 30% commission covers and extra costs owners should expect.",
+  "description": "Phuket property management: typical fees, a line-by-line table of running costs, and who pays what in short-term vs long-term rentals.",
   "h1": "Property Management in Phuket: Rental Fees and Owner Responsibilities",
   "sub": "What a manager does and what it costs",
   "intro": "If you do not live in Phuket all year, a management company can look after your condo or villa: find guests or tenants, handle cleaning and repairs and send you the income. Fees vary by company, property and service scope, and the figures below are indicative, not fixed rates or Nightdestiny prices.",
@@ -77,6 +77,124 @@
       ]
     },
     {
+      "h2": "What does it really cost to run a rental property in Phuket?",
+      "p": [
+        "Short answer: beyond the management commission, a rented villa typically costs roughly ฿8,000–25,000 per month to run (utilities, internet, pool and garden), while a condo adds a monthly common area fee, usually about ฿40–80 per sqm. Figures below are indicative market ranges for Phuket, not Nightdestiny prices or a quote; your property, season and provider will change them."
+      ],
+      "table": {
+        "head": [
+          "Cost",
+          "Typical range in Phuket",
+          "What to know"
+        ],
+        "rows": [
+          [
+            "Fibre internet",
+            "≈ ฿700 per month",
+            "Cheap, and guests and tenants expect it to work."
+          ],
+          [
+            "Electricity",
+            "฿3,000–10,000+ per month while occupied",
+            "Air-conditioning and pool pumps dominate; the standard rate is about ฿4–5 per kWh."
+          ],
+          [
+            "Water",
+            "A few hundred baht per month",
+            "Mains water is inexpensive."
+          ],
+          [
+            "Pool maintenance (villas)",
+            "≈ ฿2,500–5,000 per month",
+            "Usually 2–3 visits a week; cutting it costs more later in repairs."
+          ],
+          [
+            "Garden maintenance (villas)",
+            "≈ ฿1,000–4,000 per month",
+            "Scales with plot size; tropical plants grow year-round."
+          ],
+          [
+            "Cleaning between stays",
+            "Charged per check-out, by property size",
+            "Often covered by the cleaning fee paid by short-term guests."
+          ],
+          [
+            "Linen and laundry",
+            "Charged per stay",
+            "Washed at each changeover; worn or damaged items are replaced."
+          ],
+          [
+            "Condo common area fee (CAM)",
+            "≈ ฿40–80 per sqm per month",
+            "Set by the building; condos only. Check the project page for its actual fee."
+          ],
+          [
+            "Insurance and annual tax",
+            "Once a year",
+            "Landlord insurance plus the annual Land and Building Tax."
+          ]
+        ]
+      },
+      "p2": [
+        "Cleaning and linen scale with the number of stays, so they matter most for short-term rentals. Always ask how repairs are billed: at cost with receipts, or with a mark-up. A low commission can be offset by inflated repair invoices, so require itemised monthly statements."
+      ]
+    },
+    {
+      "h2": "Who pays what in a short-term vs a long-term rental?",
+      "p": [
+        "Short answer: in a short-term programme the owner pays almost every running cost; in a long-term lease the tenant normally pays utilities and internet and the owner keeps property-level costs. This is why a long-term rent can net closer to a short-term income than the headline rate suggests."
+      ],
+      "table": {
+        "head": [
+          "Cost",
+          "Short-term (holiday) rental",
+          "Long-term lease"
+        ],
+        "rows": [
+          [
+            "Electricity and water",
+            "Owner, as guests use them freely",
+            "Tenant"
+          ],
+          [
+            "Internet",
+            "Owner, ≈ ฿700 per month",
+            "Usually the tenant"
+          ],
+          [
+            "Pool and garden",
+            "Owner",
+            "Often the owner, to protect the property"
+          ],
+          [
+            "Cleaning",
+            "Owner after every check-out, often offset by guest cleaning fees",
+            "Tenant during the stay; move-out cleaning taken from the deposit"
+          ],
+          [
+            "Linen and consumables",
+            "Owner; damage can be claimed from the guest deposit or platform",
+            "Tenant brings their own"
+          ],
+          [
+            "Common area fee, insurance, tax",
+            "Owner",
+            "Owner"
+          ]
+        ]
+      },
+      "p2": [
+        "Long-term leases also bring less vacancy and no turnover cleaning. Short-term lets usually earn a higher gross income but carry these costs and a higher management fee. Use the yield calculator below with your own numbers to compare net results."
+      ]
+    },
+    {
+      "h2": "Rental yield calculator",
+      "p": [
+        "Test your own numbers: purchase price, expected monthly rent, management commission and yearly costs. The values are an editable example, not a forecast or an offer."
+      ],
+      "block": "calculator"
+    },
+    {
       "h2": "Before you sign",
       "ul": [
         "What is the percentage, and what is it calculated on?",
@@ -101,6 +219,14 @@
     {
       "q": "Is rental income guaranteed?",
       "a": "No. Income depends on the property, season, pricing, management and the rules that apply."
+    },
+    {
+      "q": "What running costs does a Phuket landlord pay besides the management fee?",
+      "a": "Typically utilities and internet in short-term lets, pool and garden service for villas, cleaning and linen after each stay, condo common area fees (about ฿40–80 per sqm per month), insurance and the annual Land and Building Tax. Amounts are indicative and depend on the property."
+    },
+    {
+      "q": "Who pays electricity and water in a Phuket rental?",
+      "a": "In a short-term rental the owner normally pays, because guests use utilities freely. In a long-term lease the tenant usually pays electricity, water and often internet."
     }
   ],
   "relatedGuides": [
