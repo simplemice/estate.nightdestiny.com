@@ -1096,27 +1096,80 @@ const photoCredits = (photos, max = 3) => {
   return ok.length ? `<details class="photo-credits"><summary>${T('area.credits')}</summary><p>${ok.map((x) => `${esc(x.alt || '')}: ${esc(x.author)}, ${x.licenseUrl ? `<a href="${esc(x.licenseUrl)}" target="_blank" rel="noopener nofollow">${esc(x.license)}</a>` : esc(x.license || '')}${x.sourceUrl ? `, <a href="${esc(x.sourceUrl)}" target="_blank" rel="noopener nofollow">${T('area.photo_src')}</a>` : ''}`).join('<br>')}</p></details>` : '';
 };
 const accordion = (items) => `<div class="faq-list area-acc">${(items || []).filter((x) => x && x.title && x.text).map((x) => `<details><summary>${esc(x.title)}</summary><p>${esc(x.text)}</p></details>`).join('')}</div>`;
-// Rental yield calculator: plain HTML inputs (THB), results filled by js/yield-calc.js; USD equivalents via js/fx.js.
-function yieldCalc(def = {}) {
-  const v = (k, d) => { const n = num(def[k]); return n !== null && n >= 0 ? n : d; };
-  const field = (id, label, val, unit, step, max) => `<div class="yc-field"><label for="yc-${id}">${label}</label><div class="yc-input"><input id="yc-${id}" name="${id}" type="number" inputmode="decimal" min="0"${max ? ` max="${max}"` : ''} step="${step}" value="${val}" required><span>${unit}</span></div></div>`;
-  const out = (id, label, strong = false) => `<div class="yc-out${strong ? ' yc-key' : ''}"><span>${label}</span><strong data-yc="${id}">-</strong>${/income|commission/.test(id) ? `<small class="usd" data-thb="" data-yc-usd="${id}"></small>` : ''}</div>`;
-  return `<div class="yield-calc" data-yield-calc data-lang="${LANG}" data-err-price="${esc(T('calc.err_price'))}" data-err-neg="${esc(T('calc.err_neg'))}" data-err-pct="${esc(T('calc.err_pct'))}">
+// Rental yield & investment calculator (guide page). Plain HTML inputs in THB; js/yield-calc.js does the maths and fills the results.
+// Only two property types exist here: Condo and Villa (townhouses are Villa). No market figures are pre-filled: only the price and rent
+// carry example values, flagged as such; every cost is optional and blank means "not included".
+const calcType = (p) => (p.category === 'Condominium' ? 'condo' : 'villa');
+function calcProjects() {
+  return projL.map((p) => {
+    const cam = p.commonAreaFee ? String(fld(p, 'commonAreaFee')) : '';
+    const fixed = /^THB\s*([\d,]+)\s*(?:per month|\/\s*month)\s*\(?fixed/i.exec(String(p.commonAreaFee || ''));
+    return {
+      s: p.slug, n: title(p), t: calcType(p), a: areaKey(p), cam, camYear: fixed ? Number(fixed[1].replace(/,/g, '')) * 12 : null,
+      fur: p.furniture ? String(tx(p.furniture, 'furniture')) : '',
+      u: p.unitTypes.map((u) => ({ n: unitName(u.name), b: num(u.bedrooms), p: num(u.price) })).filter((u) => u.p),
+    };
+  });
+}
+function yieldCalc() {
+  const E = (k) => esc(T('yc.' + k));
+  const num_ = (id, label, unit, o = {}) => `<div class="yc-field${o.cls ? ' ' + o.cls : ''}"><label for="${id}">${label}</label><div class="yc-input"><input id="${id}" name="${id}" type="number" inputmode="decimal" min="0"${o.max ? ` max="${o.max}"` : ''} step="${o.step || 'any'}"${o.val != null ? ` value="${o.val}" data-example=""` : ''}>${unit ? `<span>${unit}</span>` : ''}</div>${o.hint ? `<small class="yc-hint">${o.hint}</small>` : ''}</div>`;
+  const sel = (id, label, opts, o = {}) => `<div class="yc-field${o.cls ? ' ' + o.cls : ''}${o.sr ? ' yc-comp' : ''}"><label for="${id}"${o.sr ? ' class="yc-sr"' : ''}>${label}</label><div class="yc-input yc-select"><select id="${id}" name="${id}">${opts.map(([v, l]) => `<option value="${esc(v)}">${l}</option>`).join('')}</select></div>${o.hint ? `<small class="yc-hint">${o.hint}</small>` : ''}</div>`;
+  const locOpts = [['', E('loc_none')], ...ALL_LOCS.map((g) => [g.name, esc(areaName(g.name))]), ['other', E('loc_other')]];
+  const strat = (pre) => {
+    const isLt = pre === 'lt';
+    const income = isLt
+      ? `${num_('lt_rent', E('lt_rent'), esc(T('yc.per_month')), { step: 500, val: 25000 })}${num_('lt_vac', E('occ_vac'), '', { max: 12, step: 1, hint: E('vac_hint') })}`
+      : `<div class="yc-row">${num_('st_rate', E('st_rate'), 'THB', { step: 100 })}${num_('st_nights', E('st_nights'), '', { max: 365, step: 1, hint: E('st_nights_h') })}</div>`;
+    const mgmt = `<h4 class="yc-sub">${E('h_mgmt')}</h4>${num_(pre + '_mgmt', E('mgmt'), '%', { max: 100, step: 0.5, hint: E('mgmt_hint') })}`;
+    const ex = (k, key, o = {}) => num_(`${pre}_${k}`, E(key), esc(T('yc.per_year')), { step: 1000, hint: E(key + '_h'), ...o });
+    const opex = `<details class="yc-more"><summary>${E('h_opex')}</summary><p class="ds-note">${E('opex_hint')}</p>
+		<div class="yc-row">${ex('rep', 'e_rep')}${ex('mnt', 'e_mnt')}</div>
+		<div class="yc-row">${ex('ins', 'e_ins')}${ex('cam', 'e_cam')}</div>
+		<div class="yc-row">${ex('cln', 'e_cln')}${ex('utl', 'e_utl')}</div>
+		<div class="yc-row">${num_(pre + '_plat', E('e_plat'), '', { step: 1, hint: E('e_plat_h') })}${sel(pre + '_platu', E('e_plat'), [['pct', E('u_pct_rev')], ['y', E('fixed_y')]], { sr: true })}</div>
+		${ex('oth', 'e_oth')}
+		<div class="yc-row">${num_(pre + '_tax', E('e_tax'), '', { step: 1, hint: E('e_tax_h') })}${sel(pre + '_taxu', E('e_tax'), [['y', E('fixed_y')], ['pct', E('u_pct_noi')]], { sr: true })}</div>
+		</details>`;
+    return `<fieldset class="yc-fs yc-strat" data-strat="${pre}"><legend>${E(pre)}</legend>${income}${mgmt}${opex}${isLt ? '' : `<p class="ds-note yc-legal">${E('legal_st')}</p>`}</fieldset>`;
+  };
+  const i18n = Object.fromEntries(Object.keys(I.ui || {}).filter((k) => k.startsWith('yc.') && !k.startsWith('yc.faq')).map((k) => [k, T(k)]));
+  const row = (k, key, strong = false) => `<div class="yc-out${strong ? ' yc-key' : ''}"><span>${E(key)}</span><strong data-yc="${k}">-</strong></div>`;
+  const cells = (k, strong = false) => `<td data-col="lt"><strong data-yc="lt-${k}">-</strong>${/gross-income|noi$|^noi/.test(k) ? `<small class="usd" data-thb="" data-yc-usd="lt-${k}"></small>` : ''}</td><td data-col="st"><strong data-yc="st-${k}">-</strong>${/gross-income|noi$|^noi/.test(k) ? `<small class="usd" data-thb="" data-yc-usd="st-${k}"></small>` : ''}</td>`;
+  const trow = (k, key, strong = false) => `<tr${strong ? ' class="yc-key"' : ''}><th scope="row">${E(key)}</th>${cells(k, strong)}</tr>`;
+  return `<div class="yield-calc yc2" data-yield-calc data-lang="${LANG}" data-wa="${WA}" data-locale="${LANG_META[LANG].htmlLang}">
+	<script type="application/json" data-yc-i18n>${JSON.stringify(i18n).replace(/</g, '\\u003c')}</script>
 	<form class="yc-inputs" onsubmit="return false" novalidate>
-		<p class="ds-note">${T('calc.assumptions')}</p>
-		${field('price', T('calc.price'), v('price', 5000000), 'THB', 10000)}
-		${field('rent', T('calc.rent'), v('rent', 25000), T('calc.per_month'), 500)}
-		${field('mgmt', T('calc.mgmt'), v('mgmt', 25), '%', 0.5, 100)}
-		${field('other', T('calc.other'), v('other', 40000), T('calc.per_year'), 1000)}
+		<p class="ds-note">${E('intro')}</p>
+		<p class="ds-note yc-example" data-yc="example-note">${E('example')}</p>
+		<div class="yc-project" data-yc="project" hidden><div class="yc-pname"><span>${E('project')}:</span> <strong data-yc="project-name"></strong> <button type="button" class="yc-link" data-yc="project-clear">${E('project_clear')}</button></div>
+			<div data-yc="unit-wrap" hidden>${sel('unit', E('unit'), [['', E('unit_own')]])}</div>
+			<p class="ds-note" data-yc="project-note">${E('project_note')}</p><p class="ds-note" data-yc="project-extra" hidden></p></div>
+		<fieldset class="yc-fs"><legend>${E('h_property')}</legend>
+			<div class="yc-row">${sel('type', E('type'), [['condo', E('type_condo')], ['villa', E('type_villa')]], { hint: E('type_hint') })}${sel('loc', E('location'), locOpts)}</div>
+			<div class="yc-row">${sel('beds', E('beds'), [['', E('loc_none')], ['0', E('bed_0')], ['1', E('bed_1')], ['2', E('bed_2')], ['3', E('bed_3')], ['4', E('bed_4')]])}${num_('price', E('price'), 'THB', { step: 10000, val: 5000000 })}</div>
+			<div class="yc-row">${num_('legal', E('legal'), '', { step: 1000, hint: E('acq_hint') })}${sel('legalu', E('legal'), [['thb', E('u_thb')], ['pct', E('u_pct_price')]], { sr: true })}</div>
+			${num_('furn', E('furn'), 'THB', { step: 1000 })}<small class="yc-hint" data-yc="furn-hint">${E('furn_condo')}</small></fieldset>
+		<fieldset class="yc-fs"><legend>${E('h_strategy')}</legend>
+			<div class="yc-radios"><label><input type="radio" name="strategy" value="lt" checked> ${E('lt')}</label><label><input type="radio" name="strategy" value="st"> ${E('st')}</label></div>
+			<label class="yc-check"><input type="checkbox" name="cmp" value="1"> ${E('compare')}</label><small class="yc-hint">${E('compare_hint')}</small></fieldset>
+		${strat('lt')}${strat('st')}
+		<details class="yc-more yc-target"><summary>${E('h_target')}</summary><p class="ds-note">${E('t_hint')}</p>${num_('tgt', E('t_yield'), '%', { step: 0.5, max: 100 })}<div data-yc="target-out"></div></details>
 		<p class="yc-error" data-yc="error" role="alert" hidden></p>
 	</form>
-	<div class="yc-results" aria-live="polite">
-		<h3 class="sec-h h5">${T('calc.gross_h')}</h3>
-		${out('gross-income', T('calc.gross_income'))}${out('gross-yield', T('calc.gross_yield'), true)}
-		<h3 class="sec-h h5">${T('calc.net_h')}</h3>
-		${out('commission', T('calc.commission'))}${out('net-income', T('calc.net_income'))}${out('net-yield', T('calc.net_yield'), true)}
+	<div class="yc-results" aria-live="polite"><h3 class="sec-h h5">${E('h_results')}</h3>
+		<p class="yc-name" data-yc="result-project" hidden></p>
+		${row('r-price', 'r_price')}${row('r-acq', 'r_acq')}${row('r-furn', 'r_furn')}${row('r-total', 'r_total', true)}
+		<div class="table-responsive"><table class="comp-table yc-table"><thead><tr><th></th><th scope="col" data-col="lt">${E('col_lt')}</th><th scope="col" data-col="st">${E('col_st')}</th></tr></thead><tbody>
+			${trow('gross-income', 'r_gross')}${trow('mgmt', 'r_mgmt')}${trow('opex', 'r_opex')}${trow('noi', 'r_noi')}${trow('month', 'r_month')}${trow('tax', 'r_tax')}${trow('after', 'r_after')}${trow('gross-yield', 'r_gy', true)}${trow('net-yield', 'r_ny', true)}${trow('payback', 'r_pay', true)}
+		</tbody></table></div>
+		<div class="yc-lists" data-yc="lists"></div>
+		<details class="yc-more"><summary>${E('formulas_h')}</summary><ul class="check-list"><li>${E('f_total')}</li><li>${E('f_noi')}</li><li>${E('f_gy')}</li><li>${E('f_ny')}</li><li>${E('f_pay')}</li></ul></details>
+		<p class="ds-note yc-legal" data-yc="legal" hidden>${E('legal_st')}</p>
+		<div class="yc-actions"><button type="button" class="primary-btn yc-btn" data-yc="print">${E('a_print')}</button><button type="button" class="primary-btn yc-btn" data-yc="link">${E('a_link')}</button><a class="wa-btn" data-yc="wa" href="#" target="_blank" rel="noopener noreferrer"><i class="fa fa-whatsapp"></i> ${E('a_wa')}</a></div>
+		<p class="ds-note" data-yc="status" role="status"></p>
 	</div>
-	<p class="price-disclaimer yc-disclaimer" data-usd-note>${T('calc.disclaimer')}</p>
+	<p class="price-disclaimer yc-disclaimer" data-usd-note>${E('disclaimer')}</p>
 </div>`;
 }
 function locationPage(g) {
@@ -1393,6 +1446,14 @@ function propertyPage(p) {
 const withPhuketRu = (a) => (a.includes(T('phuket')) ? a : T('with_phuket', { a })); // non-English "<area>, Phuket"
 const placeOfLoc = (location) => (LANG === DEFAULT_LANG ? withPhuket(areaOf(location)) : withPhuketRu(areaName(areaOf(location))));
 
+const calcLink = (p) => {
+  const f = facts(p), q = new URLSearchParams({ project: p.slug, type: calcType(p) });
+  if (areaKey(p) && ALL_LOCS.some((g) => g.name === areaKey(p))) q.set('loc', areaKey(p));
+  if (f.price) q.set('price', String(f.price));
+  const cheap = p.unitTypes.filter((u) => num(u.price)).sort((a, b) => num(a.price) - num(b.price))[0];
+  if (cheap && num(cheap.bedrooms) !== null && num(cheap.price) === f.price) q.set('beds', String(Math.min(num(cheap.bedrooms), 4)));
+  return `${lp('/guides/property-management-phuket/')}?${q}#yield-calculator`;
+};
 function projectPage(p) {
   const t = p.name, f = facts(p), cur = p.currency || 'THB';
   const onSale = saleProjects.some((x) => x.slug === p.slug); // listed on SALE, else under New Projects
@@ -1466,6 +1527,7 @@ function projectPage(p) {
 							${spec('spec.parking', tx(p.parking, 'parking'))}${spec('spec.furniture', tx(p.furniture, 'furniture'))}${spec('spec.ownership', p.ownership.map((o) => ownName(o)).join(' / '))}
 							${spec('spec.construction_start', p.constructionStart)}${spec('spec.completion', tx(p.completionDate, 'completionDate'))}
 						</tbody></table>
+						${I.over.guides['property-management-phuket'] ? `<p class="ds-note yc-proj-link"><a href="${esc(calcLink(p))}" rel="nofollow"><i class="fa fa-calculator" aria-hidden="true"></i> ${T('yc.proj_link')}</a></p>` : ''}
 						${waBtn(waMsg.project(t, p.location), 'wa-btn wa-block', T('inquire_wa'))}
 ${wcBtn() ? `						${wcBtn()}
 ` : ''}						${p.ownership.length && I.over.guides['freehold-leasehold'] ? `<p class="ds-note"><a href="${lp('/guides/freehold-leasehold/')}">${T('own.guide_note')}</a></p>` : ''}
@@ -1693,6 +1755,7 @@ function buildLanguage(lang) {
   setLang(lang);
   const out = (rel, html) => write(`${LANG_META[lang].prefix.replace(/^\//, '')}${LANG_META[lang].prefix ? '/' : ''}${rel}`, html);
   out('index.html', homePage());
+  out('data/calc-projects.json', JSON.stringify(calcProjects()));
   out('rent/index.html', listingPage('rent', rentL));
   out('sale/index.html', listingPage('sale', saleL, saleProjects));
   out('projects/index.html', projectsPage(projL.filter((p) => !facts(p).price))); // /projects/ lists only projects without a published price (owner decision 2026-11-19)

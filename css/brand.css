@@ -342,3 +342,53 @@ html.wc-open { overflow: hidden; }
 .wc-section { margin: 34px auto 0; padding: 26px 18px 22px; max-width: 420px; background: var(--ink-2); border: 1px solid var(--line); border-top: 3px solid var(--accent); border-radius: 4px; }
 .wc-section .sec-h { margin-bottom: 14px; }
 @media (max-width: 575px) { .wc-float { right: calc(18px + env(safe-area-inset-right, 0px)); bottom: calc(82px + env(safe-area-inset-bottom, 0px) + var(--wa-lift, 0px)); width: 44px; height: 44px; font-size: 22px; line-height: 42px; } }
+
+/* Rental yield & investment calculator (guide page): same palette, single column inside the article width */
+.yield-calc.yc2 { display: block; padding: 16px; }
+.yc2 .yc-fs { border: 1px solid var(--line); border-radius: 3px; padding: 12px 14px 6px; margin: 0 0 14px; min-width: 0; }
+.yc2 .yc-fs legend { float: none; width: auto; padding: 0 6px; margin: 0; font-size: 0.95rem; color: var(--accent); }
+.yc2 .yc-row { display: grid; grid-template-columns: 1fr; gap: 0 12px; }
+@media (min-width: 576px) { .yc2 .yc-row { grid-template-columns: 1fr 1fr; } }
+.yc2 .yc-field[hidden], .yc2 [hidden] { display: none !important; }
+.yc2 .yc-sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+.yc2 .yc-select select { flex: 1; min-width: 0; width: 100%; border: 0; background: var(--ink); color: var(--text); padding: 8px 10px; font-size: 1rem; }
+.yc2 .yc-select select:focus { outline: 2px solid var(--accent); outline-offset: -2px; }
+.yc2 .yc-select select[aria-invalid="true"] { outline: 2px solid #d05a4a; outline-offset: -2px; }
+.yc2 .yc-hint { display: block; color: var(--muted); font-size: 0.78rem; line-height: 1.4; margin: 3px 0 8px; }
+.yc2 .yc-sub { font-size: 0.95rem; color: var(--text); margin: 10px 0 6px; }
+.yc2 .yc-radios { display: flex; flex-wrap: wrap; gap: 8px 22px; margin-bottom: 8px; }
+.yc2 .yc-radios label, .yc2 .yc-check { display: inline-flex; align-items: center; gap: 8px; color: var(--text); cursor: pointer; margin: 0; }
+.yc2 .yc-radios input, .yc2 .yc-check input { accent-color: var(--accent); width: 18px; height: 18px; }
+.yc2 .yc-more { border: 1px solid var(--line); border-radius: 3px; padding: 8px 12px; margin: 8px 0 14px; }
+.yc2 .yc-more > summary { cursor: pointer; color: var(--accent); font-size: 0.95rem; }
+.yc2 .yc-more[open] > summary { margin-bottom: 8px; }
+.yc2 .yc-project { border: 1px solid var(--accent); border-radius: 3px; padding: 10px 14px; margin: 0 0 14px; }
+.yc2 .yc-pname strong { color: var(--accent); }
+.yc2 .yc-link { background: none; border: 0; color: var(--muted); text-decoration: underline; cursor: pointer; font-size: 0.8rem; padding: 0 0 0 8px; }
+.yc2 .yc-example { color: var(--accent); }
+.yc2 .yc-results { margin-top: 6px; }
+.yc2 .yc-name { color: var(--accent); margin: 0 0 6px; }
+.yc2 .yc-table { width: 100%; margin: 10px 0; }
+.yc2 .yc-table th, .yc2 .yc-table td { vertical-align: top; }
+.yc2 .yc-table td strong { color: var(--text); font-size: 0.95rem; word-break: break-word; }
+.yc2 .yc-table tr.yc-key strong { color: var(--accent); font-family: "Lora", serif; font-size: 1.1rem; }
+.yc2 .yc-table td small.usd { display: block; color: var(--muted); font-size: 0.72rem; }
+.yc2 .yc-table strong.yc-neg, .yc2 .yc-neg { color: #e08a7c; }
+.yc2 .yc-list { margin: 8px 0; font-size: 0.85rem; }
+.yc2 .yc-list p { margin: 2px 0; color: var(--muted); }
+.yc2 .yc-list p span { color: var(--text); }
+.yc2 .yc-legal { font-size: 0.8rem; }
+.yc2 .yc-actions { display: flex; flex-wrap: wrap; gap: 10px; margin: 14px 0 6px; align-items: center; }
+.yc2 .yc-btn { border: 0; cursor: pointer; font-size: 0.85rem; padding: 10px 16px; }
+.yc2 .yc-btn:disabled, .yc2 .wa-btn[aria-disabled="true"] { opacity: 0.5; cursor: not-allowed; }
+.yc2 .yc-disclaimer { margin-top: 12px; }
+.yc-proj-link a { color: var(--accent); }
+.yield-calc.yc2, .yield-calc.yc2 .yc-field, .yield-calc.yc2 .yc-hint, .yield-calc.yc2 .ds-note { text-align: left; }
+.yc2 .yc-pname { text-align: left; margin-bottom: 8px; }
+.yc2 .yc-field.yc-comp { padding-top: 24px; }
+@media (max-width: 575px) { .yc2 .yc-field.yc-comp { padding-top: 0; margin-top: -4px; } }
+.yc2 .yc-table { table-layout: fixed; }
+.yc2 .yc-table th:first-child { width: 36%; }
+.yc2 .yc-table th, .yc2 .yc-table td { overflow-wrap: anywhere; padding: 8px 6px; }
+.yc2 .yc-table th, .yc2 .yc-table td { white-space: normal; word-break: normal; }
+.yc2 .yc-table th:first-child { font-size: 0.82rem; }

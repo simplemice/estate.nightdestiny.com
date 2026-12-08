@@ -1,11 +1,11 @@
 {
   "category": "legal",
   "published": "2026-11-26",
-  "modified": "2026-12-07",
-  "title": "Property Management in Phuket: Fees & Rental Income",
-  "description": "Phuket property management: typical fees, a line-by-line table of running costs, and who pays what in short-term vs long-term rentals.",
-  "h1": "Property Management in Phuket: Rental Fees and Owner Responsibilities",
-  "sub": "What a manager does and what it costs",
+  "modified": "2026-12-08",
+  "title": "Phuket Rental Yield Calculator | Property ROI & Rental Income",
+  "description": "Calculate Phuket rental income, gross and net yield, management fees, expenses and payback. Compare condo and villa, long-term and short-term returns.",
+  "h1": "Phuket Rental Yield & Property Investment Calculator",
+  "sub": "Calculate rental income, net yield and payback, plus what management costs",
   "intro": "If you do not live in Phuket all year, a management company can look after your condo or villa: find guests or tenants, handle cleaning and repairs and send you the income. Fees vary by company, property and service scope, and the figures below are indicative, not fixed rates or Nightdestiny prices.",
   "sections": [
     {
@@ -188,9 +188,9 @@
       ]
     },
     {
-      "h2": "Rental yield calculator",
+      "h2": "Rental yield calculator: income, net yield and payback",
       "p": [
-        "Test your own numbers: purchase price, expected monthly rent, management commission and yearly costs. The values are an editable example, not a forecast or an offer."
+        "Choose Condo or Villa, long-term or short-term rental, then enter your own price, rent or nightly rates and costs. Optional costs left blank are not included, and nothing here is a guaranteed return."
       ],
       "block": "calculator"
     },
@@ -227,6 +227,22 @@
     {
       "q": "Who pays electricity and water in a Phuket rental?",
       "a": "In a short-term rental the owner normally pays, because guests use utilities freely. In a long-term lease the tenant usually pays electricity, water and often internet."
+    },
+    {
+      "q": "How is rental yield calculated in Phuket?",
+      "a": "Gross yield is annual rental income divided by the purchase price. Net yield is annual income after management fees and operating costs, divided by the total investment (price plus acquisition and setup costs). Capital appreciation is not part of rental yield."
+    },
+    {
+      "q": "What is the difference between gross and net rental yield?",
+      "a": "Gross yield ignores costs and uses only rental income and the purchase price. Net yield deducts management fees and operating expenses you enter, and uses the total investment, so it is the more realistic figure."
+    },
+    {
+      "q": "Does the Phuket rental yield calculator include all costs?",
+      "a": "Only the figures you enter. Optional costs such as repairs, insurance, maintenance, common area fees and tax are left out when blank, and the results list what is included and what is not. Results are estimates, not guaranteed returns."
+    },
+    {
+      "q": "Can I calculate the yield of a specific Nightdestiny project?",
+      "a": "Yes. Use the Calculate Rental Yield link on a project page: it opens this calculator with the project, property type, location, bedrooms and unit price filled in, and every value stays editable."
     }
   ],
   "relatedGuides": [
