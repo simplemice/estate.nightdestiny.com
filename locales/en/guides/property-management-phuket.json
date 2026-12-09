@@ -1,11 +1,11 @@
 {
   "category": "legal",
   "published": "2026-11-26",
-  "modified": "2026-12-09",
-  "title": "Phuket Rental Yield Calculator | Property ROI & Rental Income",
-  "description": "Calculate Phuket rental income, net yield and payback. Compare long-term, short-term and hybrid rental returns for condos and villas.",
-  "h1": "Phuket Rental Yield & Property Investment Calculator",
-  "sub": "Calculate rental income, net yield and payback for long-term, short-term or hybrid rental, plus what management costs",
+  "modified": "2026-12-10",
+  "title": "Property Management in Phuket: Fees and Rental Management",
+  "description": "Property management in Phuket for condos and villas: what a manager does, typical fees, what a 30% commission covers, running costs and who pays what.",
+  "h1": "Property Management in Phuket: Rental Fees and Owner Responsibilities",
+  "sub": "What a manager does, what it costs and who pays what",
   "intro": "If you do not live in Phuket all year, a management company can look after your condo or villa: find guests or tenants, handle cleaning and repairs and send you the income. Fees vary by company, property and service scope, and the figures below are indicative, not fixed rates or Nightdestiny prices.",
   "sections": [
     {
@@ -188,11 +188,11 @@
       ]
     },
     {
-      "h2": "Rental yield calculator: income, net yield and payback",
+      "h2": "Calculate Your Potential Rental Income in Phuket",
       "p": [
-        "Choose Condo or Villa and long-term, short-term or hybrid rental (short-term in your high-season months, long-term for the rest of the year), then enter your own price, rent or nightly rates and costs. Optional costs left blank are not included, and nothing here is a guaranteed return."
+        "Planning to invest in a Phuket property? Estimate potential rental income, operating expenses, annual cash flow and rental yield with our interactive investment calculator."
       ],
-      "block": "calculator"
+      "block": "calc-link"
     },
     {
       "h2": "Before you sign",
@@ -229,27 +229,12 @@
       "a": "In a short-term rental the owner normally pays, because guests use utilities freely. In a long-term lease the tenant usually pays electricity, water and often internet."
     },
     {
-      "q": "How is rental yield calculated in Phuket?",
-      "a": "Gross yield is annual rental income divided by the purchase price. Net yield is annual income after management fees and operating costs, divided by the total investment (price plus acquisition and setup costs). Capital appreciation is not part of rental yield."
-    },
-    {
-      "q": "What is the difference between gross and net rental yield?",
-      "a": "Gross yield ignores costs and uses only rental income and the purchase price. Net yield deducts management fees and operating expenses you enter, and uses the total investment, so it is the more realistic figure."
-    },
-    {
-      "q": "Does the Phuket rental yield calculator include all costs?",
-      "a": "Only the figures you enter. Optional costs such as repairs, insurance, maintenance, common area fees and tax are left out when blank, and the results list what is included and what is not. Results are estimates, not guaranteed returns."
-    },
-    {
-      "q": "Can I calculate a hybrid rental: short-term in high season and long-term the rest of the year?",
-      "a": "Yes. Choose Hybrid, then enter how many months you rent short-term, your average nightly rate and booked nights in those months, and the monthly rent for the remaining months. You can add empty months between the two and a management commission for each part. Shared costs count once a year; cleaning and platform fees count only on the short-term income. Check the short-term legal rules first: not every condominium allows nightly rentals."
-    },
-    {
-      "q": "Can I calculate the yield of a specific Nightdestiny project?",
-      "a": "Yes. Use the Calculate Rental Yield link on a project page: it opens this calculator with the project, property type, location, bedrooms and unit price filled in, and every value stays editable."
+      "q": "Where can I estimate my rental income and yield?",
+      "a": "Use our Phuket rental yield calculator. It estimates income, costs, net yield, monthly cash flow and payback for long-term, short-term or hybrid rental from your own numbers, and it does not promise a return."
     }
   ],
   "relatedGuides": [
+    "phuket-rental-yield-calculator",
     "condo-sinking-fund-common-area-fees-phuket",
     "freehold-leasehold",
     "buying-villa-vs-condominium"

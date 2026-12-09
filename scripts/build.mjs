@@ -1240,7 +1240,7 @@ function locationPage(g) {
 		<div class="row"><div class="col-lg-8">
 			${ed.intro ? `<p class="area-intro">${esc(ed.intro)}</p>` : `<p class="area-intro">${esc(dataIntro)}</p>`}
 			${(ed.suitableFor || []).length ? `<p class="area-suits"><strong>${T('area.suits', { nm: esc(nm) })}</strong> ${(ed.suitableFor || []).map((x) => `<span class="area-chip">${esc(x)}</span>`).join('')}</p>` : ''}
-		</div><div class="col-lg-4 mt-3 mt-lg-0">${waBtn(T('wa.area', { nm }), 'wa-btn wa-block', T('loc.ask', { nm: esc(nm) }))}<p class="ds-note"><a href="#projects">${T('area.jump_projects', { n: N })}</a> &middot; ${I.over.guides['property-management-phuket'] ? `<a href="${lp('/guides/property-management-phuket/')}#yield-calculator">${T('area.jump_calc')}</a>` : ''}</p></div></div>
+		</div><div class="col-lg-4 mt-3 mt-lg-0">${waBtn(T('wa.area', { nm }), 'wa-btn wa-block', T('loc.ask', { nm: esc(nm) }))}<p class="ds-note"><a href="#projects">${T('area.jump_projects', { n: N })}</a> &middot; ${I.over.guides['phuket-rental-yield-calculator'] ? `<a href="${lp('/guides/phuket-rental-yield-calculator/')}#yield-calculator">${T('area.jump_calc')}</a>` : ''}</p></div></div>
 		${areaPhotos(ed.photos, nm)}
 		${(() => { const st = locStats(N >= 3 || !alsoNear.length ? g : { ...g, projects: [...ps, ...alsoNear], nearby: N ? 'inNear' : 'near', nm }, ed); return st.length ? `<h2 class="sec-h">${T('area.stats_h', { nm: esc(nm) })}</h2>${statGrid(st)}` : ''; })()}
 		${ed.intro ? `<p class="ds-note">${esc(dataIntro)}</p>` : ''}
@@ -1260,7 +1260,7 @@ function locationPage(g) {
 		<h2 class="sec-h">${T('area.invest_h', { nm: esc(nm) })}</h2>
 		<div class="row"><div class="col-lg-5">${ed.investment ? `<div class="desc">${paras(ed.investment)}</div>${accordion(ed.investmentDetails)}` : `<p>${T('area.invest_generic')}</p>`}
 			${I.over.guides['property-management-phuket'] ? `<p class="ds-note"><a href="${lp('/guides/property-management-phuket/')}">${esc(I.over.guides['property-management-phuket'].h1)}</a>${I.over.guides['condo-sinking-fund-common-area-fees-phuket'] ? ` &middot; <a href="${lp('/guides/condo-sinking-fund-common-area-fees-phuket/')}">${esc(I.over.guides['condo-sinking-fund-common-area-fees-phuket'].h1)}</a>` : ''}</p>` : ''}
-		</div><div class="col-lg-7">${I.over.guides['property-management-phuket'] ? `<h3 class="sec-h h5">${T('calc.h')}</h3><p><a class="primary-btn" href="${lp('/guides/property-management-phuket/')}#yield-calculator">${T('calc.h')}</a></p>` : ''}</div></div>
+		</div><div class="col-lg-7">${I.over.guides['phuket-rental-yield-calculator'] ? `<h3 class="sec-h h5">${T('calc.h')}</h3><p><a class="primary-btn" href="${lp('/guides/phuket-rental-yield-calculator/')}#yield-calculator">${T('calc.h')}</a></p>` : ''}</div></div>
 		${faqHtml}
 		<p class="price-disclaimer" data-usd-note>${T('loc.disclaimer')}</p>
 		${guides.length ? `<p class="mt-3">${T('loc.guides')} ${guides.map(([k, x]) => `<a href="${lp(`/guides/${k}/`)}">${esc(x.h1)}</a>`).join(' &middot; ')}</p>` : ''}
@@ -1469,7 +1469,7 @@ const calcLink = (p) => {
   if (f.price) q.set('price', String(f.price));
   const cheap = p.unitTypes.filter((u) => num(u.price)).sort((a, b) => num(a.price) - num(b.price))[0];
   if (cheap && num(cheap.bedrooms) !== null && num(cheap.price) === f.price) q.set('beds', String(Math.min(num(cheap.bedrooms), 4)));
-  return `${lp('/guides/property-management-phuket/')}?${q}#yield-calculator`;
+  return `${lp('/guides/phuket-rental-yield-calculator/')}?${q}#yield-calculator`;
 };
 function projectPage(p) {
   const t = p.name, f = facts(p), cur = p.currency || 'THB';
@@ -1544,7 +1544,7 @@ function projectPage(p) {
 							${spec('spec.parking', tx(p.parking, 'parking'))}${spec('spec.furniture', tx(p.furniture, 'furniture'))}${spec('spec.ownership', p.ownership.map((o) => ownName(o)).join(' / '))}
 							${spec('spec.construction_start', p.constructionStart)}${spec('spec.completion', tx(p.completionDate, 'completionDate'))}
 						</tbody></table>
-						${I.over.guides['property-management-phuket'] ? `<p class="ds-note yc-proj-link"><a href="${esc(calcLink(p))}" rel="nofollow"><i class="fa fa-calculator" aria-hidden="true"></i> ${T('yc.proj_link')}</a></p>` : ''}
+						${I.over.guides['phuket-rental-yield-calculator'] ? `<p class="ds-note yc-proj-link"><a href="${esc(calcLink(p))}" rel="nofollow"><i class="fa fa-calculator" aria-hidden="true"></i> ${T('yc.proj_link')}</a></p>` : ''}
 						${waBtn(waMsg.project(t, p.location), 'wa-btn wa-block', T('inquire_wa'))}
 ${wcBtn() ? `						${wcBtn()}
 ` : ''}						${p.ownership.length && I.over.guides['freehold-leasehold'] ? `<p class="ds-note"><a href="${lp('/guides/freehold-leasehold/')}">${T('own.guide_note')}</a></p>` : ''}
@@ -1684,13 +1684,15 @@ function guideFees() {
 // Static comparison table from the guide JSON (head + rows).
 // rows: [[...cells]] or [{cells: [...]}] (the object form is editable in Pages CMS)
 const guideTable = (t) => `<div class="table-responsive"><table class="comp-table"><thead><tr>${t.head.map((h) => `<th scope="col">${esc(h)}</th>`).join('')}</tr></thead><tbody>${t.rows.map((r) => `<tr>${(Array.isArray(r) ? r : r.cells || []).map((c, i) => (i === 0 ? `<th scope="row">${esc(c)}</th>` : `<td>${esc(c)}</td>`)).join('')}</tr>`).join('')}</tbody></table></div>`;
+// Guides that hold the rental yield calculator and the property management information (the management page links to the calculator)
+const CALC_GUIDE = 'phuket-rental-yield-calculator', MGMT_GUIDE = 'property-management-phuket';
 function guidePage(slug, g) {
   const nF = projL.filter((p) => p.ownership.includes('Freehold')).length, nL = projL.filter((p) => p.ownership.includes('Leasehold')).length;
   const fill = (txt) => esc(txt)
     .replace('{n_freehold}', `<a href="${lp('/sale/')}?ownership=Freehold" rel="nofollow">${esc(T('guide.n_freehold', { n: nF }))}</a>`)
     .replace('{n_leasehold}', `<a href="${lp('/sale/')}?ownership=Leasehold" rel="nofollow">${esc(T('guide.n_freehold', { n: nL }))}</a>`)
     .replace('{n_projects}', String(projL.length)).replace('{n_offplan}', String(guideStatusCount(/pre-?sale|under construction/i))).replace('{n_completed}', String(guideStatusCount(/^completed/i)));
-  const block = (b) => (b === 'compare' && g.compare ? guideCompare(g.compare) : b === 'list' ? guideList(g.list || {}) : b === 'fees' ? guideFees() : b === 'calculator' ? `<div id="yield-calculator">${yieldCalc()}</div>` : '');
+  const block = (b) => (b === 'compare' && g.compare ? guideCompare(g.compare) : b === 'list' ? guideList(g.list || {}) : b === 'fees' ? guideFees() : b === 'calculator' ? `<div id="yield-calculator">${yieldCalc()}</div>` : b === 'calc-link' && I.over.guides[CALC_GUIDE] ? `<p><a class="primary-btn" href="${lp(`/guides/${CALC_GUIDE}/`)}">${T('guide.calc_open')}</a></p>` : b === 'mgmt-link' && I.over.guides[MGMT_GUIDE] ? `<p><a class="primary-btn" href="${lp(`/guides/${MGMT_GUIDE}/`)}">${T('guide.mgmt_open')}</a></p>` : '');
   const related = (g.related || []).filter((r) => !r.href.startsWith('/guides/') || I.over.guides[r.href.split('/')[2]]);
   const relG = (g.relatedGuides || []).filter((k) => I.over.guides[k] && k !== slug);
   const mentioned = (g.projects || []).map((k) => projL.find((p) => p.slug === k)).filter(Boolean);
@@ -1700,7 +1702,7 @@ function guidePage(slug, g) {
 	<section class="spad-2 guide-page"><div class="container"><div class="row"><div class="col-lg-8 offset-lg-2 about-text">
 		${g.category ? `<p class="ds-note"><a href="${lp('/guides/')}#${esc(g.category)}">${T('guide.cat.' + g.category)}</a>${g.modified ? ` &middot; ${T('guide.updated')}: <time datetime="${esc(g.modified)}">${esc(g.modified)}</time>` : ''}</p>` : ''}
 		<p>${esc(g.intro)}</p>
-		${g.sections.map((s) => `<h2 class="sec-h">${esc(s.h2)}</h2>${(s.p || []).map((x) => `<p>${fill(x)}</p>`).join('')}${s.ul ? `<ul class="check-list">${s.ul.map((x) => `<li><i class="fa fa-check"></i> ${fill(x)}</li>`).join('')}</ul>` : ''}${s.ol ? `<ol class="step-list">${s.ol.map((x) => `<li>${fill(x)}</li>`).join('')}</ol>` : ''}${s.table ? guideTable(s.table) : ''}${s.block ? block(s.block) : ''}${(s.p2 || []).map((x) => `<p>${fill(x)}</p>`).join('')}`).join('\n\t\t')}
+		${g.sections.map((s) => `<h2 class="sec-h">${esc(s.h2)}</h2>${(s.p || []).map((x) => `<p>${fill(x)}</p>`).join('')}${s.ul ? `<ul class="check-list">${s.ul.map((x) => `<li><i class="fa fa-check"></i> ${fill(x)}</li>`).join('')}</ul>` : ''}${s.ol ? `<ol class="step-list">${s.ol.map((x) => `<li>${fill(x)}</li>`).join('')}</ol>` : ''}${s.table ? guideTable(s.table) : ''}${s.acc ? `<div class="faq-list">${s.acc.map((x) => `<details><summary>${esc(x.q)}</summary><p>${fill(x.a)}</p></details>`).join('')}</div>` : ''}${s.block ? block(s.block) : ''}${(s.p2 || []).map((x) => `<p>${fill(x)}</p>`).join('')}`).join('\n\t\t')}
 		${faq.length ? `<h2 class="sec-h">${T('faq.h')}</h2><div class="faq-list">${faq.map((x) => `<details><summary>${esc(x.q)}</summary><p>${fill(x.a)}</p></details>`).join('')}</div>` : ''}
 		${mentioned.length ? `<h2 class="sec-h">${T('guide.projects')}</h2><ul class="check-list">${mentioned.map((p) => { const f = facts(p); return `<li><i class="fa fa-angle-right"></i> <a href="${url(p)}">${esc(title(p))}</a>, ${esc(areaName(canonArea(p.location)))}${p.constructionStatus && !/on request/i.test(p.constructionStatus) ? `, ${esc(tx(p.constructionStatus, 'status').toLowerCase())}` : ''}${f.price ? `, ${esc(T('from_price', { p: money(f.price, p.currency || 'THB') }))}` : ''}</li>`; }).join('')}</ul>` : ''}
 		${locs.length ? `<p>${T('guide.areas')} ${locs.map((x) => `<a href="${lp(x.url)}">${esc(areaName(x.name))}</a>`).join(' &middot; ')}</p>` : ''}

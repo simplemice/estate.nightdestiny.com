@@ -1,0 +1,146 @@
+{
+  "category": "rental",
+  "published": "2026-12-10",
+  "modified": "2026-12-10",
+  "title": "Phuket Rental Yield Calculator: Property Investment Returns",
+  "description": "Free Phuket rental yield calculator for condos and villas: estimate rental income, costs, net yield, monthly cash flow and payback from your own numbers.",
+  "h1": "Phuket Rental Yield Calculator: Calculate Your Property Investment Returns",
+  "sub": "Estimate income, net yield, cash flow and payback from your own numbers",
+  "intro": "Before you buy a condo or villa in Phuket, it helps to estimate what it could earn after costs. This calculator uses the price, rent or nightly rate, vacancy, management commission and running costs that you enter, and shows gross yield, net yield, monthly net cash flow and payback. It contains no market averages, and the results are estimates, not a guaranteed return.",
+  "sections": [
+    {
+      "h2": "Why calculate rental profitability before buying in Phuket?",
+      "p": [
+        "A listing price and an advertised rent say little about what an owner keeps. Management fees, repairs, insurance, common area fees and months without tenants or guests all reduce the income.",
+        "Gross yield is the annual rental income divided by the purchase price. Net yield is what is left after management fees and operating costs, divided by the total initial investment. Net yield is the better figure for comparing properties.",
+        "Real results depend on the location, the building, how the property is managed, the rental strategy (long-term, short-term or a mix) and market conditions that change over time. No calculator can promise a return."
+      ]
+    },
+    {
+      "h2": "Rental yield calculator: income, net yield and payback",
+      "p": [
+        "Choose Condo or Villa and long-term, short-term or hybrid rental (short-term in your high-season months, long-term for the rest of the year), then enter your own price, rent or nightly rates and costs. Optional costs left blank are not included, and nothing here is a guaranteed return."
+      ],
+      "block": "calculator"
+    },
+    {
+      "h2": "How the calculation works",
+      "p": [
+        "Open a topic below. Every figure comes from the numbers you enter; the calculator adds no market data."
+      ],
+      "acc": [
+        {
+          "q": "How is rental yield calculated?",
+          "a": "Total initial investment = purchase price + legal and transfer costs + furniture or setup costs. Gross income = long-term rent × rented months, or average nightly rate × booked nights. Net income = gross income − management commission − operating costs. Gross yield = gross income ÷ purchase price. Net yield = net income ÷ total initial investment. Payback = total initial investment ÷ annual net income, shown only when the net income is positive."
+        },
+        {
+          "q": "Gross yield vs net yield",
+          "a": "Gross yield ignores every cost and the extra purchase costs, so it always looks higher. Net yield deducts management and operating costs and divides by everything paid up front. Compare properties on net yield, and always check which costs were left out."
+        },
+        {
+          "q": "Short-term vs long-term rental income",
+          "a": "Long-term rent is usually a fixed monthly amount on a contract of 12 months or more. Short-term income depends on the nightly rate and the nights booked, and brings cleaning, platform commissions and often a higher management commission. Short-term rentals also face legal and building rules, so check them first. The hybrid option mixes both: short-term in your high-season months and long-term for the rest of the year."
+        },
+        {
+          "q": "Why occupancy matters",
+          "a": "An empty month earns nothing while most costs continue. For long-term rental enter the vacant months per year; for short-term rental enter the nights you expect to be booked. Vacancy is counted once: enter the rent you charge while the property is let, and do not reduce it again for empty months."
+        },
+        {
+          "q": "Property management expenses",
+          "a": "Managers usually charge a commission set by contract. In the calculator it is a percentage of gross rental income, and the field says so. Cleaning, laundry, platform fees and other charges can be extra: enter them as operating costs if your contract has them."
+        },
+        {
+          "q": "Maintenance and ownership costs",
+          "a": "Repairs, maintenance, insurance, common area and sinking fund fees, utilities and other costs are optional fields with no pre-filled values: they depend on the building and the property, and a blank field means \"not included\". Villas and townhouses use the same inputs, because townhouses are treated as villas."
+        },
+        {
+          "q": "Initial investment and extra purchase costs",
+          "a": "Besides the price, enter legal and transfer costs (a THB amount or a percentage of the price) and any furniture or setup you will pay for. A condo may be sold with furniture included, so nothing is added automatically."
+        },
+        {
+          "q": "How to interpret the results",
+          "a": "Compare net yield and payback between properties using the same assumptions. A high yield that depends on very few vacant months or one strong season is less reliable. Change the rent, vacancy and costs to see how sensitive the result is, and use the target yield to see what rent would be needed."
+        },
+        {
+          "q": "Limitations of the estimates",
+          "a": "The results come only from your inputs. They do not include market data, price changes, financing costs or exchange-rate changes, and tax or other deductions appear only if you enter them. This is general information, not financial, tax or legal advice."
+        }
+      ]
+    },
+    {
+      "h2": "Do you need a property manager?",
+      "p": [
+        "Owners who do not live in Phuket often use a management company for bookings, guests, cleaning, maintenance and reporting. Management is a real cost in the calculation, so enter the commission from your own contract. Our property management guide explains what a manager does, how fees are charged and who pays what."
+      ],
+      "block": "mgmt-link"
+    },
+    {
+      "h2": "Start from a Nightdestiny project",
+      "p": [
+        "Every project page has a Calculate Rental Yield link. It opens this calculator with the project, property type, location, bedrooms and unit price already filled in where our project data has them. Rent, vacancy and costs are never guessed, and every value stays editable."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "Is the Phuket rental yield calculator free to use?",
+      "a": "Yes. It runs in your browser and needs no registration. Nothing you enter is sent to us unless you choose to send a summary on WhatsApp."
+    },
+    {
+      "q": "How is rental yield calculated in Phuket?",
+      "a": "Gross yield is annual rental income divided by the purchase price. Net yield is annual income after management fees and operating costs, divided by the total investment (price plus acquisition and setup costs). Capital appreciation is not part of rental yield."
+    },
+    {
+      "q": "What is the difference between gross and net rental yield?",
+      "a": "Gross yield ignores costs and uses only rental income and the purchase price. Net yield deducts management fees and operating expenses you enter, and uses the total investment, so it is the more realistic figure."
+    },
+    {
+      "q": "Does the Phuket rental yield calculator include all costs?",
+      "a": "Only the figures you enter. Optional costs such as repairs, insurance, maintenance, common area fees and tax are left out when blank, and the results list what is included and what is not. Results are estimates, not guaranteed returns."
+    },
+    {
+      "q": "Does the calculator use average Phuket rents or occupancy rates?",
+      "a": "No. It contains no market averages. Only the price and the monthly rent show an example value so the page is not empty, and the results say so until you replace them with your own numbers."
+    },
+    {
+      "q": "Should I add furniture costs for a condo?",
+      "a": "Only if you will pay for furniture or setup yourself. Many condos are sold furnished, so the furniture field stays blank until you enter an amount."
+    },
+    {
+      "q": "Can I calculate a hybrid rental: short-term in high season and long-term the rest of the year?",
+      "a": "Yes. Choose Hybrid, then enter how many months you rent short-term, your average nightly rate and booked nights in those months, and the monthly rent for the remaining months. You can add empty months between the two and a management commission for each part. Shared costs count once a year; cleaning and platform fees count only on the short-term income. Check the short-term legal rules first: not every condominium allows nightly rentals."
+    },
+    {
+      "q": "Can I calculate the yield of a specific Nightdestiny project?",
+      "a": "Yes. Use the Calculate Rental Yield link on a project page: it opens this calculator with the project, property type, location, bedrooms and unit price filled in, and every value stays editable."
+    },
+    {
+      "q": "Are townhouses a separate property type?",
+      "a": "No. The calculator has two types, Condo and Villa. Townhouses are treated as villas and use the same inputs."
+    }
+  ],
+  "relatedGuides": [
+    "property-management-phuket",
+    "condo-sinking-fund-common-area-fees-phuket",
+    "buying-villa-vs-condominium"
+  ],
+  "related": [
+    {
+      "href": "/sale/",
+      "label": "Properties for sale in Phuket"
+    },
+    {
+      "href": "/contact/",
+      "label": "Contact Nightdestiny"
+    }
+  ],
+  "projects": [],
+  "locations": [
+    "bang-tao",
+    "kamala",
+    "rawai"
+  ],
+  "waMsg": "Hello! I used the Phuket rental yield calculator and would like to discuss a property for rental income.",
+  "status": "needs-legal-review",
+  "disclaimer": "General information only, not legal, tax or financial advice. The calculator shows estimates from the numbers you enter, not market averages or guaranteed returns. Confirm each point with a licensed Thai lawyer, a tax adviser and your management company."
+}

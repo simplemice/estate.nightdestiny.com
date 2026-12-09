@@ -830,5 +830,7 @@
   "yc.err_hy_nights": "Booked nights cannot exceed about 30 per short-term month.",
   "yc.err_hy_vac": "Empty months cannot exceed the months left after the short-term season.",
   "yc.t_rent_hy": "Required monthly rent in the long-term months",
-  "yc.t_met_hy": "Short-term income as entered already reaches this yield; no long-term rent is needed."
+  "yc.t_met_hy": "Short-term income as entered already reaches this yield; no long-term rent is needed.",
+  "guide.calc_open": "Open Rental Yield Calculator →",
+  "guide.mgmt_open": "Property management in Phuket: services and fees →"
 }

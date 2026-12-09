@@ -621,8 +621,15 @@ content:
                 list: true
                 fields:
                   - { name: cells, label: "Cells (first cell = row label)", type: string, list: true }
-          - { name: block, label: "Generated block (compare / fees / calculator; do not change)", type: string, readonly: true }
+          - { name: block, label: "Generated block (compare / fees / calculator / calc-link / mgmt-link; do not change)", type: string, readonly: true }
           - { name: p2, label: "Paragraphs after the table", type: text, list: true }
+          - name: acc
+            label: "Expandable topics (optional)"
+            type: object
+            list: { collapsible: { collapsed: true, summary: "{q}" } }
+            fields:
+              - { name: q, label: Title, type: string }
+              - { name: a, label: Text, type: text }
       - name: faq
         label: FAQ
         type: object
