@@ -1133,9 +1133,26 @@ function yieldCalc() {
 		</details>`;
     return `<fieldset class="yc-fs yc-strat" data-strat="${pre}"><legend>${E(pre)}</legend>${income}${mgmt}${opex}${isLt ? '' : `<p class="ds-note yc-legal">${E('legal_st')}</p>`}</fieldset>`;
   };
+  const hybrid = () => {
+    const pre = 'hy';
+    const ex = (k, key, o = {}) => num_(`${pre}_${k}`, E(key), esc(T('yc.per_year')), { step: 1000, hint: E(key + '_h'), ...o });
+    const income = `<div class="yc-row">${num_('hy_stm', E('hy_stm'), '', { max: 12, step: 1, hint: E('hy_stm_h') })}${num_('hy_rate', E('st_rate'), 'THB', { step: 100 })}</div>
+		<div class="yc-row">${num_('hy_nights', E('hy_nights'), '', { step: 1, hint: E('hy_nights_h') })}${num_('hy_rent', E('hy_rent'), esc(T('yc.per_month')), { step: 500, hint: E('hy_rent_h') })}</div>
+		${num_('hy_vac', E('hy_vac'), '', { max: 12, step: 1, hint: E('hy_vac_h') })}`;
+    const mgmt = `<h4 class="yc-sub">${E('h_mgmt')}</h4><div class="yc-row">${num_('hy_mgmts', E('hy_mgmt_st'), '%', { max: 100, step: 0.5, hint: E('mgmt_hint') })}${num_('hy_mgmtl', E('hy_mgmt_lt'), '%', { max: 100, step: 0.5 })}</div>`;
+    const opex = `<details class="yc-more"><summary>${E('h_opex')}</summary><p class="ds-note">${E('hy_opex_hint')}</p>
+		<div class="yc-row">${ex('rep', 'e_rep')}${ex('mnt', 'e_mnt')}</div>
+		<div class="yc-row">${ex('ins', 'e_ins')}${ex('cam', 'e_cam')}</div>
+		<div class="yc-row">${ex('utl', 'e_utl')}${ex('oth', 'e_oth')}</div>
+		<div class="yc-row">${ex('cln', 'e_cln', { hint: E('hy_st_only') })}<div class="yc-field"></div></div>
+		<div class="yc-row">${num_('hy_plat', E('e_plat'), '', { step: 1, hint: E('hy_plat_h') })}${sel('hy_platu', E('e_plat'), [['pct', E('u_pct_rev_st')], ['y', E('fixed_y')]], { sr: true })}</div>
+		<div class="yc-row">${num_('hy_tax', E('e_tax'), '', { step: 1, hint: E('e_tax_h') })}${sel('hy_taxu', E('e_tax'), [['y', E('fixed_y')], ['pct', E('u_pct_noi')]], { sr: true })}</div>
+		</details>`;
+    return `<fieldset class="yc-fs yc-strat" data-strat="hy"><legend>${E('hy')}</legend><p class="ds-note">${E('hy_intro')}</p>${income}${mgmt}${opex}<p class="ds-note yc-legal">${E('legal_st')}</p></fieldset>`;
+  };
   const i18n = Object.fromEntries(Object.keys(I.ui || {}).filter((k) => k.startsWith('yc.') && !k.startsWith('yc.faq')).map((k) => [k, T(k)]));
   const row = (k, key, strong = false) => `<div class="yc-out${strong ? ' yc-key' : ''}"><span>${E(key)}</span><strong data-yc="${k}">-</strong></div>`;
-  const cells = (k, strong = false) => `<td data-col="lt"><strong data-yc="lt-${k}">-</strong>${/gross-income|noi$|^noi/.test(k) ? `<small class="usd" data-thb="" data-yc-usd="lt-${k}"></small>` : ''}</td><td data-col="st"><strong data-yc="st-${k}">-</strong>${/gross-income|noi$|^noi/.test(k) ? `<small class="usd" data-thb="" data-yc-usd="st-${k}"></small>` : ''}</td>`;
+  const cells = (k, strong = false) => ['lt', 'st', 'hy'].map((c) => `<td data-col="${c}"><strong data-yc="${c}-${k}">-</strong>${/gross-income|noi$|^noi/.test(k) ? `<small class="usd" data-thb="" data-yc-usd="${c}-${k}"></small>` : ''}</td>`).join('');
   const trow = (k, key, strong = false) => `<tr${strong ? ' class="yc-key"' : ''}><th scope="row">${E(key)}</th>${cells(k, strong)}</tr>`;
   return `<div class="yield-calc yc2" data-yield-calc data-lang="${LANG}" data-wa="${WA}" data-locale="${LANG_META[LANG].htmlLang}">
 	<script type="application/json" data-yc-i18n>${JSON.stringify(i18n).replace(/</g, '\\u003c')}</script>
@@ -1151,16 +1168,16 @@ function yieldCalc() {
 			<div class="yc-row">${num_('legal', E('legal'), '', { step: 1000, hint: E('acq_hint') })}${sel('legalu', E('legal'), [['thb', E('u_thb')], ['pct', E('u_pct_price')]], { sr: true })}</div>
 			${num_('furn', E('furn'), 'THB', { step: 1000 })}<small class="yc-hint" data-yc="furn-hint">${E('furn_condo')}</small></fieldset>
 		<fieldset class="yc-fs"><legend>${E('h_strategy')}</legend>
-			<div class="yc-radios"><label><input type="radio" name="strategy" value="lt" checked> ${E('lt')}</label><label><input type="radio" name="strategy" value="st"> ${E('st')}</label></div>
+			<div class="yc-radios"><label><input type="radio" name="strategy" value="lt" checked> ${E('lt')}</label><label><input type="radio" name="strategy" value="st"> ${E('st')}</label><label><input type="radio" name="strategy" value="hy"> ${E('hy')}</label></div>
 			<label class="yc-check"><input type="checkbox" name="cmp" value="1"> ${E('compare')}</label><small class="yc-hint">${E('compare_hint')}</small></fieldset>
-		${strat('lt')}${strat('st')}
+		${strat('lt')}${strat('st')}${hybrid()}
 		<details class="yc-more yc-target"><summary>${E('h_target')}</summary><p class="ds-note">${E('t_hint')}</p>${num_('tgt', E('t_yield'), '%', { step: 0.5, max: 100 })}<div data-yc="target-out"></div></details>
 		<p class="yc-error" data-yc="error" role="alert" hidden></p>
 	</form>
 	<div class="yc-results" aria-live="polite"><h3 class="sec-h h5">${E('h_results')}</h3>
 		<p class="yc-name" data-yc="result-project" hidden></p>
 		${row('r-price', 'r_price')}${row('r-acq', 'r_acq')}${row('r-furn', 'r_furn')}${row('r-total', 'r_total', true)}
-		<div class="table-responsive"><table class="comp-table yc-table"><thead><tr><th></th><th scope="col" data-col="lt">${E('col_lt')}</th><th scope="col" data-col="st">${E('col_st')}</th></tr></thead><tbody>
+		<div class="table-responsive"><table class="comp-table yc-table"><thead><tr><th></th><th scope="col" data-col="lt">${E('col_lt')}</th><th scope="col" data-col="st">${E('col_st')}</th><th scope="col" data-col="hy">${E('col_hy')}</th></tr></thead><tbody>
 			${trow('gross-income', 'r_gross')}${trow('mgmt', 'r_mgmt')}${trow('opex', 'r_opex')}${trow('noi', 'r_noi')}${trow('month', 'r_month')}${trow('tax', 'r_tax')}${trow('after', 'r_after')}${trow('gross-yield', 'r_gy', true)}${trow('net-yield', 'r_ny', true)}${trow('payback', 'r_pay', true)}
 		</tbody></table></div>
 		<div class="yc-lists" data-yc="lists"></div>

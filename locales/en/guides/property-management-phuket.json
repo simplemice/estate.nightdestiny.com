@@ -1,11 +1,11 @@
 {
   "category": "legal",
   "published": "2026-11-26",
-  "modified": "2026-12-08",
+  "modified": "2026-12-09",
   "title": "Phuket Rental Yield Calculator | Property ROI & Rental Income",
-  "description": "Calculate Phuket rental income, gross and net yield, management fees, expenses and payback. Compare condo and villa, long-term and short-term returns.",
+  "description": "Calculate Phuket rental income, net yield and payback. Compare long-term, short-term and hybrid rental returns for condos and villas.",
   "h1": "Phuket Rental Yield & Property Investment Calculator",
-  "sub": "Calculate rental income, net yield and payback, plus what management costs",
+  "sub": "Calculate rental income, net yield and payback for long-term, short-term or hybrid rental, plus what management costs",
   "intro": "If you do not live in Phuket all year, a management company can look after your condo or villa: find guests or tenants, handle cleaning and repairs and send you the income. Fees vary by company, property and service scope, and the figures below are indicative, not fixed rates or Nightdestiny prices.",
   "sections": [
     {
@@ -190,7 +190,7 @@
     {
       "h2": "Rental yield calculator: income, net yield and payback",
       "p": [
-        "Choose Condo or Villa, long-term or short-term rental, then enter your own price, rent or nightly rates and costs. Optional costs left blank are not included, and nothing here is a guaranteed return."
+        "Choose Condo or Villa and long-term, short-term or hybrid rental (short-term in your high-season months, long-term for the rest of the year), then enter your own price, rent or nightly rates and costs. Optional costs left blank are not included, and nothing here is a guaranteed return."
       ],
       "block": "calculator"
     },
@@ -239,6 +239,10 @@
     {
       "q": "Does the Phuket rental yield calculator include all costs?",
       "a": "Only the figures you enter. Optional costs such as repairs, insurance, maintenance, common area fees and tax are left out when blank, and the results list what is included and what is not. Results are estimates, not guaranteed returns."
+    },
+    {
+      "q": "Can I calculate a hybrid rental: short-term in high season and long-term the rest of the year?",
+      "a": "Yes. Choose Hybrid, then enter how many months you rent short-term, your average nightly rate and booked nights in those months, and the monthly rent for the remaining months. You can add empty months between the two and a management commission for each part. Shared costs count once a year; cleaning and platform fees count only on the short-term income. Check the short-term legal rules first: not every condominium allows nightly rentals."
     },
     {
       "q": "Can I calculate the yield of a specific Nightdestiny project?",
