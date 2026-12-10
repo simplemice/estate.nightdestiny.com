@@ -1107,20 +1107,25 @@ function calcProjects() {
     return {
       s: p.slug, n: title(p), t: calcType(p), a: areaKey(p), cam, camYear: fixed ? Number(fixed[1].replace(/,/g, '')) * 12 : null,
       fur: p.furniture ? String(tx(p.furniture, 'furniture')) : '',
-      u: p.unitTypes.map((u) => ({ n: unitName(u.name), b: num(u.bedrooms), p: num(u.price) })).filter((u) => u.p),
+      // per-sqm monthly fee, only when it is charged on the unit size (not the plot or per sq. wah)
+      camRate: Number((/(?:THB\s*([\d.]+)|([\d.]+)\s*THB)\s*(?:per\s+|\/\s*)sqm(?!\s+of plot)/i.exec(String(p.commonAreaFee || '')) || []).slice(1).find(Boolean)) || null,
+      u: p.unitTypes.map((u) => ({ n: unitName(u.name), b: num(u.bedrooms), p: num(u.price), s: /^\d+(\.\d+)?$/.test(String(u.size || '').trim()) ? Number(u.size) : null })).filter((u) => u.p),
     };
   });
 }
 function yieldCalc() {
   const E = (k) => esc(T('yc.' + k));
-  const num_ = (id, label, unit, o = {}) => `<div class="yc-field${o.cls ? ' ' + o.cls : ''}"><label for="${id}">${label}</label><div class="yc-input"><input id="${id}" name="${id}" type="number" inputmode="decimal" min="0"${o.max ? ` max="${o.max}"` : ''} step="${o.step || 'any'}"${o.val != null ? ` value="${o.val}" data-example=""` : ''}>${unit ? `<span>${unit}</span>` : ''}</div>${o.hint ? `<small class="yc-hint">${o.hint}</small>` : ''}</div>`;
+  const num_ = (id, label, unit, o = {}) => `<div class="yc-field${o.cls ? ' ' + o.cls : ''}"><label for="${id}">${label}</label><div class="yc-input"><input id="${id}" name="${id}" type="number" inputmode="decimal" min="${o.min != null ? o.min : 0}"${o.max ? ` max="${o.max}"` : ''} step="${o.step || 'any'}"${o.val != null ? ` value="${o.val}" data-example=""` : ''}>${unit ? `<span>${unit}</span>` : ''}</div>${o.hint ? `<small class="yc-hint">${o.hint}</small>` : ''}</div>`;
   const sel = (id, label, opts, o = {}) => `<div class="yc-field${o.cls ? ' ' + o.cls : ''}${o.sr ? ' yc-comp' : ''}"><label for="${id}"${o.sr ? ' class="yc-sr"' : ''}>${label}</label><div class="yc-input yc-select"><select id="${id}" name="${id}">${opts.map(([v, l]) => `<option value="${esc(v)}">${l}</option>`).join('')}</select></div>${o.hint ? `<small class="yc-hint">${o.hint}</small>` : ''}</div>`;
   const locOpts = [['', E('loc_none')], ...ALL_LOCS.map((g) => [g.name, esc(areaName(g.name))]), ['other', E('loc_other')]];
   const strat = (pre) => {
     const isLt = pre === 'lt';
     const income = isLt
       ? `${num_('lt_rent', E('lt_rent'), esc(T('yc.per_month')), { step: 500, val: 25000 })}${num_('lt_vac', E('occ_vac'), '', { max: 12, step: 1, hint: E('vac_hint') })}`
-      : `<div class="yc-row">${num_('st_rate', E('st_rate'), 'THB', { step: 100 })}${num_('st_nights', E('st_nights'), '', { max: 365, step: 1, hint: E('st_nights_h') })}</div>`;
+      : `<div class="yc-row" data-yc="st-simple">${num_('st_rate', E('st_rate'), 'THB', { step: 100 })}${num_('st_nights', E('st_nights'), '', { max: 365, step: 1, hint: E('st_nights_h') })}</div>
+		<label class="yc-check"><input type="checkbox" name="st_season" value="1"> ${E('season')}</label><small class="yc-hint">${E('season_hint')}</small>
+		<div data-yc="st-seasons" hidden><div class="yc-row">${num_('st_hrate', E('st_hrate'), 'THB', { step: 100 })}${num_('st_hnights', E('st_hnights'), '', { max: 365, step: 1 })}</div>
+		<div class="yc-row">${num_('st_lrate', E('st_lrate'), 'THB', { step: 100 })}${num_('st_lnights', E('st_lnights'), '', { max: 365, step: 1 })}</div></div>`;
     const mgmt = `<h4 class="yc-sub">${E('h_mgmt')}</h4>${num_(pre + '_mgmt', E('mgmt'), '%', { max: 100, step: 0.5, hint: E('mgmt_hint') })}`;
     const ex = (k, key, o = {}) => num_(`${pre}_${k}`, E(key), esc(T('yc.per_year')), { step: 1000, hint: E(key + '_h'), ...o });
     const opex = `<details class="yc-more"><summary>${E('h_opex')}</summary><p class="ds-note">${E('opex_hint')}</p>
@@ -1166,20 +1171,26 @@ function yieldCalc() {
 			<div class="yc-row">${sel('type', E('type'), [['condo', E('type_condo')], ['villa', E('type_villa')]], { hint: E('type_hint') })}${sel('loc', E('location'), locOpts)}</div>
 			<div class="yc-row">${sel('beds', E('beds'), [['', E('loc_none')], ['0', E('bed_0')], ['1', E('bed_1')], ['2', E('bed_2')], ['3', E('bed_3')], ['4', E('bed_4')]])}${num_('price', E('price'), 'THB', { step: 10000, val: 5000000 })}</div>
 			<div class="yc-row">${num_('legal', E('legal'), '', { step: 1000, hint: E('acq_hint') })}${sel('legalu', E('legal'), [['thb', E('u_thb')], ['pct', E('u_pct_price')]], { sr: true })}</div>
-			${num_('furn', E('furn'), 'THB', { step: 1000 })}<small class="yc-hint" data-yc="furn-hint">${E('furn_condo')}</small></fieldset>
+			${num_('furn', E('furn'), 'THB', { step: 1000 })}<small class="yc-hint" data-yc="furn-hint">${E('furn_condo')}</small>
+			<div class="yc-row">${num_('size', E('size'), esc(T('yc.sqm')), { step: 1 })}${num_('camrate', E('camrate'), 'THB', { step: 1, hint: E('camrate_h') })}</div></fieldset>
 		<fieldset class="yc-fs"><legend>${E('h_strategy')}</legend>
 			<div class="yc-radios"><label><input type="radio" name="strategy" value="lt" checked> ${E('lt')}</label><label><input type="radio" name="strategy" value="st"> ${E('st')}</label><label><input type="radio" name="strategy" value="hy"> ${E('hy')}</label></div>
-			<label class="yc-check"><input type="checkbox" name="cmp" value="1"> ${E('compare')}</label><small class="yc-hint">${E('compare_hint')}</small></fieldset>
+			<label class="yc-check"><input type="checkbox" name="cmp" value="1"> ${E('compare')}</label><small class="yc-hint">${E('compare_hint')}</small>
+			<div data-yc="same-wrap" hidden><label class="yc-check"><input type="checkbox" name="same" value="1" checked> ${E('same')}</label></div></fieldset>
 		${strat('lt')}${strat('st')}${hybrid()}
 		<details class="yc-more yc-target"><summary>${E('h_target')}</summary><p class="ds-note">${E('t_hint')}</p>${num_('tgt', E('t_yield'), '%', { step: 0.5, max: 100 })}<div data-yc="target-out"></div></details>
+		<details class="yc-more yc-multi"><summary>${E('pj_title')}</summary><p class="ds-note">${E('pj_hint')}</p>
+		<div class="yc-row">${sel('py', E('pj_period'), [['', E('pj_off')], ['5', E('pj_5')], ['10', E('pj_10')]])}${num_('resale', E('pj_resale'), 'THB', { step: 100000 })}</div>
+		<div class="yc-row">${num_('rg', E('pj_rg'), '%', { min: -50, max: 50, step: 0.5 })}${num_('cg', E('pj_cg'), '%', { min: -50, max: 50, step: 0.5 })}</div></details>
 		<p class="yc-error" data-yc="error" role="alert" hidden></p>
 	</form>
 	<div class="yc-results" aria-live="polite"><h3 class="sec-h h5">${E('h_results')}</h3>
 		<p class="yc-name" data-yc="result-project" hidden></p>
 		${row('r-price', 'r_price')}${row('r-acq', 'r_acq')}${row('r-furn', 'r_furn')}${row('r-total', 'r_total', true)}
 		<div class="table-responsive"><table class="comp-table yc-table"><thead><tr><th></th><th scope="col" data-col="lt">${E('col_lt')}</th><th scope="col" data-col="st">${E('col_st')}</th><th scope="col" data-col="hy">${E('col_hy')}</th></tr></thead><tbody>
-			${trow('gross-income', 'r_gross')}${trow('mgmt', 'r_mgmt')}${trow('opex', 'r_opex')}${trow('noi', 'r_noi')}${trow('month', 'r_month')}${trow('tax', 'r_tax')}${trow('after', 'r_after')}${trow('gross-yield', 'r_gy', true)}${trow('net-yield', 'r_ny', true)}${trow('payback', 'r_pay', true)}
+			${trow('gross-income', 'r_gross')}${trow('mgmt', 'r_mgmt')}${trow('opex', 'r_opex')}${trow('noi', 'r_noi')}${trow('month', 'r_month')}${trow('tax', 'r_tax')}${trow('after', 'r_after')}${trow('gross-yield', 'r_gy', true)}${trow('net-yield', 'r_ny', true)}${trow('net-after', 'r_nyat')}${trow('payback', 'r_pay', true)}${trow('occ', 'r_occ')}${trow('be', 'r_be')}
 		</tbody></table></div>
+		<div data-yc="proj-out"></div>
 		<div class="yc-lists" data-yc="lists"></div>
 		<details class="yc-more"><summary>${E('formulas_h')}</summary><ul class="check-list"><li>${E('f_total')}</li><li>${E('f_noi')}</li><li>${E('f_gy')}</li><li>${E('f_ny')}</li><li>${E('f_pay')}</li></ul></details>
 		<p class="ds-note yc-legal" data-yc="legal" hidden>${E('legal_st')}</p>

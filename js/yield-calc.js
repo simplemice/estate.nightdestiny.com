@@ -69,8 +69,39 @@
       kind: kind, complete: g.complete, occEntered: g.occEntered, gross: g.gross, mgmt: f.mgmt, opex: f.opex, noi: f.noi,
       month: f.noi / 12, tax: tax, after: f.noi - tax, total: total,
       grossYield: sh.price > 0 ? g.gross / sh.price * 100 : null, netYield: total > 0 ? f.noi / total * 100 : null,
-      payback: f.noi > 0 && total > 0 ? total / f.noi : null, incl: incl, excl: excl, parts: g.parts || null, gs: g.gs, gl: g.gl
+      payback: f.noi > 0 && total > 0 ? total / f.noi : null, netAfter: tax > 0 && total > 0 ? (f.noi - tax) / total * 100 : null,
+      occupancy: occupancyOf(kind, s), incl: incl, excl: excl, parts: g.parts || null, gs: g.gs, gl: g.gl
     };
+  }
+  // share of the year with a guest or tenant, in percent
+  function occupancyOf(kind, s) {
+    if (kind === 'lt') return grossOf('lt', s).factor * 100;
+    if (kind === 'st') return pos(s.nights) / 365 * 100;
+    return Math.min(100, (pos(s.nights) + hybridParts(s).ltm * 365 / 12) / 365 * 100);
+  }
+  // income needed to cover the entered costs (before tax): a zero-yield target
+  function breakEvenOf(sh, kind, s) {
+    var t = targetOf(sh, kind, s, 0);
+    if (t.status === 'margin' || (kind !== 'hy' && t.need === undefined)) return null;
+    if (kind === 'hy') return { rent: t.rent };
+    return { need: t.need, over: t.need > (kind === 'lt' ? 12 : 365) + 0.0001 };
+  }
+  // multi-year view: income and fixed costs grow by the user's own yearly percentages; percentage costs follow income
+  function projectOf(sh, kind, s, years, rg, cg) {
+    var rows = [], cum = 0, back = null, total = totalOf(sh);
+    for (var n = 1; n <= years; n++) {
+      var c = {}, fr = Math.pow(1 + rg / 100, n - 1), fc = Math.pow(1 + cg / 100, n - 1);
+      Object.keys(s).forEach(function (k) { c[k] = s[k]; });
+      ['rent', 'rate'].forEach(function (k) { if (pos(c[k]) > 0) c[k] *= fr; });
+      EXP.forEach(function (k) { if (pos(c[k]) > 0) c[k] *= fc; });
+      if (c.platu !== 'pct' && pos(c.plat) > 0) c.plat *= fc;
+      if (c.taxu !== 'pct' && pos(c.tax) > 0) c.tax *= fc;
+      var net = computeStrategy(sh, kind, c).after;
+      cum += net;
+      if (back === null && total > 0 && cum >= total) back = n;
+      rows.push({ y: n, net: net, cum: cum });
+    }
+    return { rows: rows, back: back, cum: cum };
   }
   // required income for a desired net yield (linear in gross income: noi = a*G + b)
   function targetOf(sh, kind, s, y) {
@@ -93,16 +124,17 @@
     var need = null, cap;
     if (kind === 'lt') {
       var g = grossOf('lt', s);
+      if (!(g.factor > 0)) { out.status = 'vac'; return out; }
       out.rent = G / (12 * g.factor);
       if (pos(s.rent) > 0) { need = G / s.rent; cap = 12; }
     } else {
       if (pos(s.nights) > 0) out.nightly = G / s.nights;
       if (pos(s.rate) > 0) { need = G / s.rate; cap = 365; }
     }
-    if (need !== null) { out.need = need; out.status = need > cap + 0.0001 ? 'over' : 'ok'; }
+    if (need !== null) { out.need = need; out.status = need > cap + 0.0001 ? 'over' : need > (kind === 'lt' ? 11 : 270) + 0.0001 ? 'tight' : 'ok'; }
     return out;
   }
-  window.NDYield = { strategy: computeStrategy, target: targetOf };
+  window.NDYield = { strategy: computeStrategy, target: targetOf, breakEven: breakEvenOf, project: projectOf };
 
   function setup(root) {
     var form = root.querySelector('.yc-inputs');
@@ -138,6 +170,12 @@
       EXP.forEach(function (k) { s[k] = g(k); });
       if (pre === 'lt') { s.rent = g('rent'); s.vac = g('vac'); }
       else if (pre === 'hy') { s.stm = g('stm'); s.rate = g('rate'); s.nights = g('nights'); s.rent = g('rent'); s.vac = g('vac'); s.mgmts = g('mgmts'); s.mgmtl = g('mgmtl'); }
+      else if (el('st_season').checked) {
+        // two seasons are folded into total nights and a weighted average rate, so the engine stays the same
+        var hn = pos(g('hnights')), ln = pos(g('lnights')), nights = hn + ln;
+        var missing = (hn > 0 && !(pos(g('hrate')) > 0)) || (ln > 0 && !(pos(g('lrate')) > 0));
+        s.nights = nights; s.rate = nights > 0 && !missing ? (pos(g('hrate')) * hn + pos(g('lrate')) * ln) / nights : 0;
+      }
       else { s.rate = g('rate'); s.nights = g('nights'); }
       return s;
     }
@@ -160,8 +198,17 @@
           chk('hy_nights', ok ? Math.floor(m * 365 / 12) : 365, t('err_hy_nights'));
           chk('hy_vac', ok ? 12 - m : 12, t('err_hy_vac'));
         }
+        else if (el('st_season').checked) {
+          chk('st_hrate'); chk('st_lrate'); chk('st_hnights', 365, t('err_days')); chk('st_lnights', 365, t('err_days'));
+          if (pos(val('st_hnights')) + pos(val('st_lnights')) > 365) { flag('st_hnights', t('err_days')); flag('st_lnights', t('err_days')); }
+        }
         else { chk('st_rate'); chk('st_nights', 365, t('err_days')); }
       });
+      chk('size'); chk('camrate');
+      if (el('py').value) {
+        ['rg', 'cg'].forEach(function (n) { var v = val(n); if (v !== null && (isNaN(v) || v < -50 || v > 50)) flag(n, t('err_growth')); });
+        chk('resale');
+      }
       chk('tgt', 100, t('err_pct'));
       Array.prototype.forEach.call(form.elements, function (e) { if (e.name) e.setAttribute('aria-invalid', bad[e.name] ? 'true' : 'false'); });
       return msgs;
@@ -182,14 +229,17 @@
       $('furn-hint').textContent = isCondo ? t('furn_condo') : t('furn_villa');
       $('example-note').hidden = !hasExample();
       $('legal').hidden = pres.indexOf('st') < 0;
+      var seasons = el('st_season').checked;
+      $('st-simple').hidden = seasons; $('st-seasons').hidden = !seasons;
+      $('same-wrap').hidden = !cmp;
 
       var msgs = validate(pres), err = $('error');
       err.hidden = !msgs.length; err.textContent = msgs.join(' ');
-      var allKeys = ['gross-income', 'mgmt', 'opex', 'noi', 'month', 'tax', 'after', 'gross-yield', 'net-yield', 'payback'];
+      var allKeys = ['gross-income', 'mgmt', 'opex', 'noi', 'month', 'tax', 'after', 'gross-yield', 'net-yield', 'net-after', 'payback', 'occ', 'be'];
       var clear = function () {
         ['r-price', 'r-acq', 'r-furn', 'r-total'].forEach(function (k) { $(k).textContent = NA; });
         ['lt', 'st', 'hy'].forEach(function (p) { allKeys.forEach(function (k) { $(p + '-' + k).textContent = NA; var u = root.querySelector('[data-yc-usd="' + p + '-' + k + '"]'); if (u) { u.setAttribute('data-thb', ''); u.textContent = ''; } }); });
-        $('lists').innerHTML = ''; $('target-out').innerHTML = ''; last = null; refreshActions();
+        $('lists').innerHTML = ''; $('target-out').innerHTML = ''; $('proj-out').innerHTML = ''; last = null; refreshActions();
       };
       if (msgs.length) { clear(); return; }
 
@@ -216,6 +266,8 @@
         set('noi', thb(r.noi)); set('month', thb(r.month)); set('tax', r.tax > 0 ? thb(r.tax) : t('na')); set('after', r.tax > 0 ? thb(r.after) : t('na'));
         set('gross-yield', pct(r.grossYield)); set('net-yield', pct(r.netYield));
         set('payback', r.payback === null ? t('pay_none') : t('years', { n: yf.format(r.payback) }));
+        set('net-after', r.netAfter === null ? t('na') : pct(r.netAfter)); set('occ', nf.format(r.occupancy) + '%');
+        set('be', breakEvenText(sh, pre, raw[pre]));
         $(pre + '-net-yield').classList.toggle('yc-neg', r.noi < 0);
         usdSets.push([pre + '-gross-income', r.gross], [pre + '-noi', r.noi]);
       });
@@ -239,21 +291,45 @@
           else {
             rows.push([t('t_noi'), thb(tg.reqNoi)], [t('t_gross'), thb(tg.gross)], [t('t_month'), thb(tg.month)]);
             if (main === 'hy') { rows.push([t('t_rent_hy'), thb(tg.rent)]); if (tg.status === 'met') rows.push(['', t('t_met_hy')]); }
-            else if (main === 'lt') { rows.push([t('t_rent'), thb(tg.rent)]); if (tg.need !== undefined) rows.push([t('t_months'), yf.format(tg.need)]); }
+            else if (main === 'lt') { if (tg.rent !== undefined) rows.push([t('t_rent'), thb(tg.rent)]); if (tg.need !== undefined) rows.push([t('t_months'), yf.format(tg.need) + ' (' + nf.format(tg.need / 12 * 100) + '%)']); }
             else {
               if (tg.nightly !== undefined) rows.push([t('t_nightly'), thb(tg.nightly)]);
-              if (tg.need !== undefined) rows.push([t('t_nights'), nf.format(Math.ceil(tg.need))]); else rows.push(['', t('t_need_st')]);
+              if (tg.need !== undefined) rows.push([t('t_nights'), nf.format(Math.ceil(tg.need)) + ' (' + nf.format(Math.ceil(tg.need) / 365 * 100) + '%)']); else rows.push(['', t('t_need_st')]);
             }
-            if (tg.status === 'over') rows.push(['', main === 'lt' ? t('t_over') : t('t_over_st')]); else if (tg.status === 'ok') rows.push(['', t('t_ok')]);
+            if (tg.status === 'over') rows.push(['', main === 'lt' ? t('t_over') : t('t_over_st')]); else if (tg.status === 'ok') rows.push(['', t('t_ok')]); else if (tg.status === 'tight') rows.push(['', main === 'lt' ? t('t_tight') : t('t_tight_st')]); else if (tg.status === 'vac') rows.push(['', t('t_vac')]);
           }
-          html += '<h4 class="yc-sub">' + esc(t(main)) + '</h4>' + rows.map(function (x) { return x[0] ? '<div class="yc-out"><span>' + esc(x[0]) + '</span><strong>' + esc(x[1]) + '</strong></div>' : '<p class="ds-note yc-t-msg' + (/over|margin/.test(tg.status) ? ' yc-neg' : '') + '">' + esc(x[1]) + '</p>'; }).join('');
+          html += '<h4 class="yc-sub">' + esc(t(main)) + '</h4>' + rows.map(function (x) { return x[0] ? '<div class="yc-out"><span>' + esc(x[0]) + '</span><strong>' + esc(x[1]) + '</strong></div>' : '<p class="ds-note yc-t-msg' + (/over|margin|tight|vac/.test(tg.status) ? ' yc-neg' : '') + '">' + esc(x[1]) + '</p>'; }).join('');
         });
         tout.innerHTML = html;
       }
+      $('proj-out').innerHTML = projectionHtml(sh, pres.filter(function (p) { return res[p].complete; }), raw);
       var pn = project ? project.n : '';
       var rp = $('result-project'); rp.hidden = !pn; rp.textContent = pn ? t('project') + ': ' + pn : '';
       last = { sh: sh, res: res, raw: raw, pres: pres, cmp: cmp };
       refreshActions();
+    }
+
+    function breakEvenText(sh, kind, s) {
+      var b = breakEvenOf(sh, kind, s);
+      if (!b) return NA;
+      if (kind === 'hy') return t('be_rent', { x: thb(b.rent) });
+      if (!(b.need > 0)) return t('be_zero');
+      if (b.over) return t('be_none');
+      return kind === 'lt' ? t('be_months', { n: yf.format(b.need) }) : t('be_nights', { n: nf.format(Math.ceil(b.need)) });
+    }
+    function projectionHtml(sh, pres, raw) {
+      var years = Number(el('py').value);
+      if (!years || !pres.length) return '';
+      var data = pres.map(function (p) { return projectOf(sh, p, raw[p], years, val('rg') || 0, val('cg') || 0); });
+      var resale = val('resale');
+      var head = '<tr><th scope="col">' + esc(t('pj_year')) + '</th>' + pres.map(function (p) { return '<th scope="col">' + esc(t('col_' + p)) + '</th>'; }).join('') + '</tr>';
+      var line = function (label, cells) { return '<tr><th scope="row">' + esc(label) + '</th>' + cells.map(function (c) { return '<td>' + c + '</td>'; }).join('') + '</tr>'; };
+      var body = data[0].rows.map(function (row, i) {
+        return line(String(row.y), data.map(function (d) { return '<strong>' + esc(thb(d.rows[i].net)) + '</strong><br><small>' + esc(t('pj_cum', { x: thb(d.rows[i].cum) })) + '</small>'; }));
+      }).join('');
+      body += line(t('pj_payback'), data.map(function (d) { return esc(d.back ? t('pj_in_year', { n: d.back }) : t('pj_not_within', { n: years })); }));
+      if (resale > 0) body += line(t('pj_gain'), data.map(function (d) { return esc(thb(d.cum + resale - totalOf(sh))); }));
+      return '<h4 class="yc-sub">' + esc(t('pj_h', { n: years })) + '</h4><div class="table-responsive"><table class="comp-table yc-table"><thead>' + head + '</thead><tbody>' + body + '</tbody></table></div><p class="ds-note">' + esc(t('pj_note')) + '</p>';
     }
 
     function esc(s) { return String(s).replace(/[&<>"']/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]; }); }
@@ -264,7 +340,7 @@
       var out = [], pres = visibleStrats();
       var push = function (e, group) {
         var lbl = form.querySelector('label[for="' + e.id + '"]'); if (!lbl) return;
-        var v = e.value; if (v === '') return;
+        var v = e.value; if (v === '' || e.type === 'checkbox' || e.closest('[hidden]')) return;
         var txt;
         if (e.tagName === 'SELECT') txt = e.options[e.selectedIndex].text; else { txt = nf.format(Number(v)); var sp = e.parentNode.querySelector('span'); if (sp) txt += ' ' + sp.textContent; }
         var m = /^(lt|st|hy)_(plat|tax)$/.exec(e.name); if (m) { var u = el(m[1] + '_' + UNIT_OF[m[2]]); txt = nf.format(Number(v)) + ' ' + u.options[u.selectedIndex].text; }
@@ -278,12 +354,14 @@
           push(e, pres.length > 1 ? g : '');
         });
       });
+      ['size', 'camrate'].forEach(function (n) { push(el(n)); });
       if (val('tgt') > 0) push(el('tgt'));
+      if (el('py').value) ['py', 'rg', 'cg', 'resale'].forEach(function (n) { push(el(n)); });
       return out;
     }
     function summaryRows() {
       if (!last) return [];
-      var rows = [], ks = [['r_gross', function (r) { return thb(r.gross); }], ['r_mgmt', function (r) { return r.excl.indexOf('mgmt') >= 0 ? t('na') : thb(r.mgmt); }], ['r_opex', function (r) { return r.opex > 0 ? thb(r.opex) : t('na'); }], ['r_noi', function (r) { return thb(r.noi); }], ['r_month', function (r) { return thb(r.month); }], ['r_gy', function (r) { return pct(r.grossYield); }], ['r_ny', function (r) { return pct(r.netYield); }], ['r_pay', function (r) { return r.payback === null ? t('pay_none') : t('years', { n: yf.format(r.payback) }); }]];
+      var rows = [], ks = [['r_gross', function (r) { return thb(r.gross); }], ['r_mgmt', function (r) { return r.excl.indexOf('mgmt') >= 0 ? t('na') : thb(r.mgmt); }], ['r_opex', function (r) { return r.opex > 0 ? thb(r.opex) : t('na'); }], ['r_noi', function (r) { return thb(r.noi); }], ['r_month', function (r) { return thb(r.month); }], ['r_gy', function (r) { return pct(r.grossYield); }], ['r_ny', function (r) { return pct(r.netYield); }], ['r_pay', function (r) { return r.payback === null ? t('pay_none') : t('years', { n: yf.format(r.payback) }); }], ['r_tax', function (r) { return r.tax > 0 ? thb(r.tax) : t('na'); }], ['r_after', function (r) { return r.tax > 0 ? thb(r.after) : t('na'); }], ['r_nyat', function (r) { return r.netAfter === null ? t('na') : pct(r.netAfter); }], ['r_occ', function (r) { return nf.format(r.occupancy) + '%'; }], ['r_be', function (r) { return breakEvenText(last.sh, r.kind, last.raw[r.kind]); }]];
       ks.forEach(function (k) { rows.push([t(k[0])].concat(last.pres.map(function (p) { var r = last.res[p]; return r && r.complete ? k[1](r) : NA; }))); });
       return rows;
     }
@@ -295,8 +373,9 @@
       Array.prototype.forEach.call(form.elements, function (e) {
         if (!e.name || e.name === 'unit') { if (e.name === 'unit' && e.value !== '') q.set('unit', e.value); return; }
         if (e.type === 'radio') { if (e.checked && e.value !== 'lt') q.set(e.name, e.value); return; }
-        if (e.type === 'checkbox') { if (e.checked) q.set(e.name, e.value); return; }
-        if (e.value !== '') q.set(e.name, e.value);
+        if (e.type === 'checkbox') { if (e.checked) q.set(e.name, e.value); else if (e.name === 'same') q.set(e.name, '0'); return; }
+        // example values stay out of the link, so the recipient still sees them flagged as examples
+        if (e.value !== '' && !e.hasAttribute('data-example')) q.set(e.name, e.value);
       });
       return location.origin + location.pathname + '?' + q.toString() + '#yield-calculator';
     }
@@ -308,6 +387,7 @@
       last.pres.forEach(function (p) {
         var r = last.res[p]; if (!r || !r.complete) return;
         L.push('', t(p) + ':', t('r_gross') + ': ' + thb(r.gross), t('r_noi') + ': ' + thb(r.noi), t('r_gy') + ': ' + pct(r.grossYield), t('r_ny') + ': ' + pct(r.netYield));
+        if (r.tax > 0) L.push(t('r_tax') + ': ' + thb(r.tax), t('r_after') + ': ' + thb(r.after));
       });
       var a = assumptions(); if (a.length) { L.push('', t('wa_assump')); a.forEach(function (x) { L.push('- ' + x[0] + ': ' + x[1]); }); }
       L.push('', shareUrl(), '', t('wa_close'));
@@ -330,7 +410,7 @@
       var html = '<!doctype html><html lang="' + esc(loc) + '"><head><meta charset="utf-8"><title>' + esc(t('p_title')) + '</title><style>body{font:14px/1.5 Arial,"Noto Sans SC","PingFang SC",sans-serif;color:#111;margin:24px}h1{font-size:20px;margin:0 0 4px}h2{font-size:15px;margin:18px 0 6px}table{border-collapse:collapse;width:100%}td,th{border:1px solid #bbb;padding:5px 8px;text-align:left;vertical-align:top}th{background:#f2f2f2}small{color:#555}</style></head><body><h1>' + esc(t('p_title')) + '</h1>' + (project ? '<p><b>' + esc(t('project')) + ':</b> ' + esc(project.n) + '</p>' : '') + '<small>' + esc(t('p_date', { d: d })) + ' · ' + esc(location.origin + location.pathname) + '</small>'
         + '<h2>' + esc(t('p_inputs')) + '</h2><table>' + a.map(function (x) { return '<tr><th>' + esc(x[0]) + '</th><td>' + esc(x[1]) + '</td></tr>'; }).join('') + '</table>'
         + '<h2>' + esc(t('p_results')) + '</h2><table>' + inv.map(function (x) { return '<tr><th>' + esc(x[0]) + '</th><td colspan="' + last.pres.length + '">' + esc(x[1]) + '</td></tr>'; }).join('') + '</table><br><table>' + head + rows.map(function (r) { return '<tr><th>' + esc(r[0]) + '</th>' + r.slice(1).map(function (c) { return '<td>' + esc(c) + '</td>'; }).join('') + '</tr>'; }).join('') + '</table>'
-        + lists + (last.pres.indexOf('st') >= 0 || last.pres.indexOf('hy') >= 0 ? '<p><small>' + esc(t('legal_st')) + '</small></p>' : '') + '<p><small>' + esc(t('disclaimer')) + '</small></p></body></html>';
+        + $('proj-out').innerHTML + lists + (last.pres.indexOf('st') >= 0 || last.pres.indexOf('hy') >= 0 ? '<p><small>' + esc(t('legal_st')) + '</small></p>' : '') + '<p><small>' + esc(t('disclaimer')) + '</small></p></body></html>';
       var fr = document.createElement('iframe'); fr.setAttribute('aria-hidden', 'true'); fr.style.cssText = 'position:fixed;right:0;bottom:0;width:0;height:0;border:0';
       document.body.appendChild(fr);
       var doc = fr.contentWindow.document; doc.open(); doc.write(html); doc.close();
@@ -353,7 +433,7 @@
         if (e.type === 'radio') { e.checked = e.value === v; }
         else if (e.type === 'checkbox') { e.checked = v === '1'; }
         else if (e.tagName === 'SELECT') setVal(e.name, v);
-        else if (v !== '' && isFinite(Number(v)) && Number(v) >= 0) { e.value = v; e.removeAttribute('data-example'); }
+        else if (v !== '' && isFinite(Number(v)) && (Number(v) >= 0 || e.name === 'rg' || e.name === 'cg')) { e.value = v; e.removeAttribute('data-example'); }
       });
     }
     function showProject() {
@@ -367,8 +447,31 @@
       var ex = [project.cam ? t('project_cam', { x: project.cam }) : '', project.fur ? t('project_furn', { x: project.fur }) : ''].filter(Boolean).join(' · ');
       var pe = $('project-extra'); pe.textContent = ex; pe.hidden = !ex;
     }
+    var SHARED = ['rep', 'mnt', 'ins', 'cam'], STRATS = ['lt', 'st', 'hy'];
+    var sharing = function () { return el('cmp').checked && el('same').checked; };
+    // when comparing: copy a typed property cost to the other strategies, or fill their blanks when sharing is switched on
+    function shareCost(name) {
+      var m = /^(lt|st|hy)_(rep|mnt|ins|cam)$/.exec(name); if (!m || !sharing()) return;
+      STRATS.forEach(function (p) { el(p + '_' + m[2]).value = el(name).value; });
+    }
+    function fillShared() {
+      if (!sharing()) return;
+      var first = form.querySelector('[name="strategy"]:checked').value;
+      SHARED.forEach(function (k) {
+        var src = [first].concat(STRATS).filter(function (p) { return el(p + '_' + k).value !== ''; })[0];
+        if (src) STRATS.forEach(function (p) { var e = el(p + '_' + k); if (e.value === '') e.value = el(src + '_' + k).value; });
+      });
+    }
+    // yearly common area fee = size x monthly rate per sqm x 12
+    function applyCamRate() {
+      var size = val('size'), rate = val('camrate');
+      if (!(size > 0) || !(rate > 0)) return;
+      STRATS.forEach(function (p) { el(p + '_cam').value = String(Math.round(size * rate * 12)); });
+    }
     function applyUnit(u) {
       if (!u) return;
+      el('size').value = u.s ? String(u.s) : '';
+      if (u.s && project.camRate) applyCamRate(); else if (project.camRate) STRATS.forEach(function (p) { el(p + '_cam').value = ''; });
       setVal('price', u.p);
       if (u.b !== null && u.b !== undefined) setVal('beds', Math.min(u.b, 4)); else el('beds').value = '';
     }
@@ -378,9 +481,12 @@
         project = p; showProject();
         if (params.get('type') === null) setVal('type', p.t);
         if (params.get('loc') === null && p.a) setVal('loc', p.a);
-        var ui = params.get('unit'), us = el('unit');
+        var ui = params.get('unit'), us = el('unit'), idx = -1;
         if (ui !== null && p.u[Number(ui)]) { us.value = ui; if (params.get('price') === null) applyUnit(p.u[Number(ui)]); }
-        else { var pr = Number(el('price').value); var idx = p.u.findIndex(function (u) { return u.p === pr; }); if (idx >= 0) us.value = String(idx); }
+        else { var pr = Number(el('price').value); idx = p.u.findIndex(function (u) { return u.p === pr; }); if (idx >= 0) us.value = String(idx); }
+        if (p.camRate && el('camrate').value === '') el('camrate').value = String(p.camRate);
+        if (idx >= 0 || ui !== null) { var cu = p.u[Number(us.value)]; if (cu && cu.s && el('size').value === '') el('size').value = String(cu.s); }
+        if (['lt_cam', 'st_cam', 'hy_cam'].every(function (n) { return params.get(n) === null; })) applyCamRate();
         if (p.camYear) ['lt_cam', 'st_cam', 'hy_cam'].forEach(function (n) { if (params.get(n) === null && el(n).value === '') el(n).value = String(p.camYear); });
         update();
       }).catch(function () {});
@@ -392,8 +498,13 @@
       update();
     });
 
-    form.addEventListener('input', function (ev) { if (ev.target && ev.target.removeAttribute) ev.target.removeAttribute('data-example'); update(); });
-    form.addEventListener('change', function () { update(); });
+    form.addEventListener('input', function (ev) {
+      var e = ev.target;
+      if (e && e.removeAttribute) e.removeAttribute('data-example');
+      if (e && e.name) { if (e.name === 'size' || e.name === 'camrate') applyCamRate(); else shareCost(e.name); }
+      update();
+    });
+    form.addEventListener('change', function (ev) { if (ev.target.name === 'cmp' || ev.target.name === 'same') fillShared(); update(); });
     $('print').addEventListener('click', printDoc);
     $('link').addEventListener('click', copyLink);
     $('wa').addEventListener('click', function (ev) { if (!last) ev.preventDefault(); });
