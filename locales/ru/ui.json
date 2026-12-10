@@ -143,8 +143,6 @@
   "facilities": "Инфраструктура и удобства",
   "nearby": "Рядом",
   "location": "Расположение",
-  "map_title": "Карта: {label}",
-  "open_larger_map": "Открыть карту крупнее",
   "open_gmaps": "Открыть в Google Картах",
   "video": "Видео",
   "video.play": "Смотреть видео",

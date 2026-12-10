@@ -490,7 +490,7 @@ content:
     description: "Russian texts of a project page. The file name must equal the project's file name in New Projects. Prices, unit tables and images come from the English project."
     view: { primary: shortDescription, fields: [shortDescription], search: [shortDescription, description] }
     fields:
-      - { name: status, label: "Status (draft keeps the page out of search engines)", type: select, options: { values: [ready, draft] } }
+      - { name: status, label: "Status (draft = this text is not used; the page stays in search engines)", type: select, options: { values: [ready, draft] } }
       - { name: seoTitle, label: "SEO title (optional)", type: string }
       - { name: seoDescription, label: "Meta description (optional)", type: text }
       - { name: cardDescription, label: "Card text (optional; shown on listing cards)", type: text }
@@ -514,7 +514,7 @@ content:
     format: json
     subfolders: false
     filename: "{primary}.json"
-    description: "Chinese texts of a project page. The file name must equal the project's file name in New Projects (e.g. the-terrace-by-ayana). Prices, unit tables, photos, facilities lists and nearby places come from the English project and the Chinese dictionaries automatically. Status 'draft' keeps the Chinese page out of Google (noindex, not in the sitemap) until reviewed."
+    description: "Chinese texts of a project page. The file name must equal the project's file name in New Projects (e.g. the-terrace-by-ayana). Prices, unit tables, photos, facilities lists and nearby places come from the English project and the Chinese dictionaries automatically. Status 'draft' means this text is not used until reviewed; the page stays in Google with English body text."
     view: { primary: shortDescription, fields: [shortDescription, status], search: [shortDescription, description] }
     fields:
       - { name: status, label: "Status", type: select, default: ready, options: { values: [ready, draft] } }

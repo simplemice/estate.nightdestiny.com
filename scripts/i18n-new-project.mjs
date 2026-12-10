@@ -2,7 +2,7 @@
 // Prepares Russian drafts for projects/properties that have no (or a draft) translation overlay.
 //   node scripts/i18n-new-project.mjs            -> lists what needs work
 //   node scripts/i18n-new-project.mjs --write    -> creates locales/ru/<...>/<slug>.json drafts (never overwrites an existing file)
-// A draft has "status": "draft": its Russian page is generated but noindex, has no hreflang pair and is left out of sitemap.xml.
+// A draft has "status": "draft": its text is not used. The Russian page is still indexed, with English body text until published.
 // To publish: translate the fields, review the SEO suggestions, delete the "status" line, run `npm run build && npm run check:i18n`.
 import fs from 'node:fs';
 import path from 'node:path';

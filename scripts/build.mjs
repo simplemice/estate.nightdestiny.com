@@ -33,11 +33,11 @@ const LOCALES = Object.fromEntries(LANGS.map((l) => [l, loadLanguage(ROOT, l)]))
 let LANG = DEFAULT_LANG;
 let I = LOCALES[LANG];
 const setLang = (l) => { LANG = l; I = LOCALES[l]; };
-// A translation is publishable when its overlay exists and is not marked "status": "draft". Unready pages are still generated (so the
-// switcher never 404s) but are noindex, carry no hreflang pair and stay out of the sitemap until a human reviews and approves them.
+// Every language version of a page is indexable, including a new project that has no translation yet: it shows the English body text
+// with a title and description built from that language's templates. Only the CMS "noindex" switch and error pages keep a page out.
 const overlayOf = (l, p) => (p._kind === 'project' ? LOCALES[l].over.projects : p.category === 'rent' ? LOCALES[l].over.rent : LOCALES[l].over.sale)[p.slug];
-const langReady = (l, p) => l === DEFAULT_LANG || (!!overlayOf(l, p) && overlayOf(l, p).status !== 'draft') || (p._kind !== 'project' && p.category === 'sale' && !!LOCALES[l].over.projects[p.projectSlug]);
-const readyLangs = (p) => (p ? LANGS.filter((l) => langReady(l, p)) : LANGS);
+const hasText = (l, p) => { const o = overlayOf(l, p); return l === DEFAULT_LANG || (!!o && o.status !== 'draft') || (p._kind !== 'project' && p.category === 'sale' && !!LOCALES[l].over.projects[p.projectSlug]); };
+const readyLangs = () => LANGS;
 const T = (k, v) => I.t(k, v);
 const tx = (s, w) => I.tx(s, w);
 const lp = (p) => LANG_META[LANG].prefix + p;           // internal link in the current language: '/rent/' -> '/ru/rent/'
@@ -261,7 +261,7 @@ const url = (p) => lp(urlN(p));
 const title = (p) => p.title || p.name;
 
 /* ---------- localized content fields (English source, Russian overlay in /locales/<lang>) ---------- */
-const OV = (p) => (p._kind === 'project' ? I.over.projects : p.category === 'rent' ? I.over.rent : I.over.sale)[p.slug] || {};
+const OV = (p) => { const o = (p._kind === 'project' ? I.over.projects : p.category === 'rent' ? I.over.rent : I.over.sale)[p.slug]; return o && o.status !== 'draft' ? o : {}; };
 // Text field: overlay -> dictionary -> English fallback (recorded as missing).
 function fld(p, k, fallback) {
   const v = p[k] ?? fallback;
@@ -323,7 +323,7 @@ const devShort = (d) => String(d || '').replace(/\s*\([^)]*\)/g, '').replace(/\s
 // CMS field seoTitle wins; otherwise a unique, facts-only title (no brand suffix; Google adds the site name where it wants to).
 function projTitle(p) {
   if (LANG !== DEFAULT_LANG && OV(p).seoTitle) return OV(p).seoTitle; // reviewed Russian-specific title wins
-  if (p.seoTitle) return fld(p, 'seoTitle');
+  if (p.seoTitle && hasText(LANG, p)) return fld(p, 'seoTitle');
   if (LANG !== DEFAULT_LANG) {
     const t = p.name, nn = T(`noun.nn.${p.category}`), inn = areaIn(canonLoc(areaKey(p)));
     return fitTitle(T('seo.proj_title_a', { t, nn, in: inn }), T('seo.proj_title_b', { t, nn }), T('seo.proj_title_c', { t, nn }), t);
@@ -338,7 +338,7 @@ function projTitle(p) {
 // CMS field seoDescription wins; otherwise built from verified fields only.
 function projDesc(p) {
   if (LANG !== DEFAULT_LANG && OV(p).seoDescription) return OV(p).seoDescription;
-  if (p.seoDescription) return fld(p, 'seoDescription');
+  if (p.seoDescription && hasText(LANG, p)) return fld(p, 'seoDescription');
   if (LANG !== DEFAULT_LANG) {
     const f = facts(p), t = p.name, lead0 = T(`noun.lead.${p.category}`), inn = areaIn(canonLoc(areaKey(p)));
     const dev = devShort(p.developer);
@@ -1321,13 +1321,6 @@ const nearby = (p) => {
   const body = order.filter((k) => by.get(k).length).map((k) => `<li class="nl-group">${esc(T(`nearg.${k}`))}</li>${by.get(k).map(li).join('')}`).join('');
   return `<h2 class="sec-h sec-sub">${T('nearby')}:</h2><ul class="nearby-list nearby-grouped">${body}</ul><p class="ds-note">${T('nearby_note')}</p>`;
 };
-function mapBlock(c, label) {
-  const lat = num(c?.lat), lng = num(c?.lng);
-  if (lat === null || lng === null || isNaN(lat) || isNaN(lng)) return '';
-  const d = 0.008;
-  const bbox = [lng - d, lat - d, lng + d, lat + d].join('%2C');
-  return `<h2 class="sec-h sec-sub">${T('location')}</h2><div class="map-wrap"><iframe title="${esc(T('map_title', { label }))}" loading="lazy" referrerpolicy="no-referrer" src="https://www.openstreetmap.org/export/embed.html?bbox=${bbox}&amp;layer=mapnik&amp;marker=${lat}%2C${lng}"></iframe></div><p class="map-link"><a href="https://www.openstreetmap.org/?mlat=${lat}&amp;mlon=${lng}#map=15/${lat}/${lng}" target="_blank" rel="noopener">${T('open_larger_map')}</a></p>`;
-}
 function gallery(p, alt) {
   const all = [p.cover, ...p.images].filter((v, i, a) => v && a.indexOf(v) === i);
   const main = all[0];
@@ -1448,7 +1441,6 @@ function propertyPage(p) {
 					${projectVideo(p)}
 					${p.facilities?.length ? `<h2 class="sec-h sec-sub">${T('facilities')}</h2>${list_(fldArr(p, 'facilities'))}` : ''}
 					${nearby(p)}
-					${mapBlock(p.coordinates, t)}
 				</div>
 				<div class="col-lg-4">
 					<aside class="detail-side">
@@ -1539,7 +1531,7 @@ function projectPage(p) {
 					${projGlance(p)}
 					${projectVideo(p)}
 					${p.facilities?.length ? `<h2 class="sec-h sec-sub">${T('facilities')}</h2>${list_(fldArr(p, 'facilities'))}` : ''}
-					${units}${plans}${payBlock}${near}${mapBlock(p.coordinates, t)}${faqBlock}
+					${units}${plans}${payBlock}${near}${faqBlock}
 					${p.googleMapsUrl ? `<p class="map-link"><a href="${esc(p.googleMapsUrl)}" target="_blank" rel="noopener">${T('open_gmaps')}</a></p>` : ''}
 				</div>
 				<div class="col-lg-4">
@@ -1889,7 +1881,7 @@ if (gaps.length) {
   if (process.argv.includes('--strict')) process.exit(1);
 }
 LANGS.filter((l) => l !== DEFAULT_LANG).forEach((l) => {
-  const drafts = [...projL, ...rentL].filter((p) => !langReady(l, p));
-  if (drafts.length) console.warn(`i18n [${l}]: ${drafts.length} page(s) await translation review (noindex, no hreflang, not in sitemap): ${drafts.map((p) => p.slug).join(', ')}`);
+  const drafts = [...projL, ...rentL].filter((p) => !hasText(l, p));
+  if (drafts.length) console.warn(`i18n [${l}]: ${drafts.length} page(s) have no translation yet (indexed, body text shown in English): ${drafts.map((p) => p.slug).join(', ')}`);
 });
 console.log(`${CHECK ? 'Checked' : 'Built'} ${written.size} files (${urls.length} URLs x ${LANGS.length} languages in the sitemap).`);

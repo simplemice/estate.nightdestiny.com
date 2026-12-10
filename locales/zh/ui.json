@@ -139,8 +139,6 @@
   "facilities": "配套设施",
   "nearby": "周边",
   "location": "位置",
-  "map_title": "地图：{label}",
-  "open_larger_map": "打开大地图",
   "open_gmaps": "在 Google 地图中打开",
   "video": "视频",
   "video.play": "播放视频",

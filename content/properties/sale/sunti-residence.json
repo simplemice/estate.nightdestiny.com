@@ -1,0 +1,14 @@
+{
+  "title": "SUNTI Residence",
+  "published": true,
+  "featured": false,
+  "publishedAt": "2026-12-10",
+  "project": "content/projects/sunti-residence.json",
+  "propertyType": "Villa",
+  "location": "Si Sunthon",
+  "currency": "THB",
+  "shortDescription": "Ten private pool villas with 3 to 5 bedrooms in Si Sunthon, near Bang Tao, in a gated community of 16 homes.",
+  "availability": "Available",
+  "price": 39500000,
+  "cover": "/assets/images/projects/sunti-residence/sunti-residence-villa-exterior-pool-garden.jpg"
+}

@@ -96,6 +96,19 @@
  "sale": [],
  "projects": [
   {
+   "slug": "sunti-residence",
+   "url": "/projects/sunti-residence/",
+   "kind": "project",
+   "title": "SUNTI Residence",
+   "location": "Si Sunthon",
+   "type": "pool villa",
+   "price": 39500000,
+   "currency": "THB",
+   "cover": "/assets/images/projects/sunti-residence/sunti-residence-villa-exterior-pool-garden.jpg",
+   "publishedAt": "2026-12-10",
+   "featured": false
+  },
+  {
    "slug": "sea-heaven",
    "url": "/projects/sea-heaven/",
    "kind": "project",

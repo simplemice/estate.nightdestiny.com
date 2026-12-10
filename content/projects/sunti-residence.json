@@ -1,0 +1,326 @@
+{
+  "name": "SUNTI Residence",
+  "category": "Villa",
+  "projectType": "pool villa",
+  "location": "Si Sunthon",
+  "area": "Si Sunthon",
+  "nearbyAreas": [
+    "Bang Tao",
+    "Cherng Talay"
+  ],
+  "neighbourhood": "Bang Tao area",
+  "locationStatus": "verified",
+  "currency": "THB",
+  "published": true,
+  "featured": false,
+  "publishedAt": "2026-12-10",
+  "shortDescription": "Ten private pool villas with 3 to 5 bedrooms in Si Sunthon, near Bang Tao, in a gated community of 16 homes.",
+  "description": "SUNTI Residence is a gated community of 16 private pool villas in Si Sunthon, Thalang district, on the Bang Tao side of Phuket, Thailand. The developer presents it as a blend of Asian heritage and European design, with Italian-inspired interiors, walled gardens and a private pool for every home.\n\nThe current Phase 2 release covers ten villas: numbers 6, 7 and 9 to 16. The developer's site plan shows villas 1 to 5 and 8 as sold. Prices, sizes and layouts on this page apply to the ten listed villas only.\n\nConfigurations run from three to five bedrooms. Villa 9 adds a staff room, villa 10 an office, and villas 11, 12 and 13 a cinema room. Built-up area ranges from 454 to 814 sqm, internal area from 304 to 564 sqm and land plots from 600 to 1,285 sqm. Villas 11 to 13 are two-storey; the other seven are single-storey.\n\nInternal living area by villa: 6, 314 sqm; 7, 350 sqm; 9, 486 sqm; 10, 512 sqm; 11, 564 sqm; 12, 552 sqm; 13, 484 sqm; 14, 304 sqm; 15, 345 sqm; 16, 348 sqm.\n\nThe developer's specification includes 3.6 m ceilings, 25 cm double-brick walls, acoustic double glazing in bedrooms, roof heat insulation, a Bosch-equipped kitchen, an outdoor kitchen with gas grill, smart home control of climate, lighting and curtains, and automated pool filtration. Confirm the furniture package and the exact finishes for your villa in the sales contract.\n\nBlue Tree, Porto de Phuket and Boat Avenue are roughly 3 to 5 km away by road, Bang Tao Beach about 5 km, Layan Beach about 8 km and Phuket International Airport about 17 km. HeadStart International School is about 5 minutes by car according to the developer.\n\nCompletion is scheduled for 2027. All images are the developer's renders and plans, not photographs of completed villas. No rental income or yield figures are published for this project.",
+  "cardDescription": "Private pool villas near Bang Tao with 3 to 5 bedrooms. Phase 2: ten villas, completion 2027.",
+  "cardImageAlt": "Single-storey villa with private pool and tropical garden at SUNTI Residence (render)",
+  "seoTitle": "SUNTI Residence Phase 2 Phuket: 3–5 Bed Pool Villas",
+  "seoDescription": "SUNTI Residence Phase 2: private pool villas in Si Sunthon near Bang Tao, Phuket. 3–5 bedrooms from ฿39.5M, ten villas listed, completion 2027.",
+  "primaryKeyword": "Sunti Residence Phuket",
+  "secondaryKeywords": [
+    "Sunti Residence Phase 2",
+    "Sunti villas for sale",
+    "Bang Tao pool villas for sale",
+    "Si Sunthon villas for sale",
+    "3 bedroom villas Phuket",
+    "4 bedroom villas Phuket",
+    "5 bedroom villas Phuket"
+  ],
+  "constructionStatus": "Pre-sale",
+  "completionDate": "2027",
+  "totalUnits": 16,
+  "floors": "Single-storey; villas 11-13 have two storeys",
+  "startingPrice": 39500000,
+  "priceStatus": "advertised",
+  "priceType": "Developer price",
+  "priceNote": "Villa 14, 3 bedrooms.",
+  "priceSourceUrl": "https://suntiresidence.com/en/villas/",
+  "lastVerified": "2026-12-10",
+  "bedroomsMin": 3,
+  "bedroomsMax": 5,
+  "builtUpMin": 454,
+  "builtUpMax": 814,
+  "landMin": 600,
+  "landMax": 1285,
+  "privatePool": "yes",
+  "parking": "Covered private parking",
+  "ownership": [
+    "Leasehold",
+    "Freehold"
+  ],
+  "website": "https://suntiresidence.com/en/",
+  "coordinates": {
+    "lat": 7.9992139,
+    "lng": 98.3324578
+  },
+  "unitTypes": [
+    {
+      "name": "Villa 6: 3 Bedrooms",
+      "bedrooms": 3,
+      "size": "454",
+      "landSqm": "676",
+      "price": 42203700,
+      "priceType": "Developer price",
+      "availability": "Available",
+      "floorPlan": "/assets/images/floorplans/sunti-residence/sunti-residence-villa-6-floor-plan.jpg"
+    },
+    {
+      "name": "Villa 7: 4 Bedrooms",
+      "bedrooms": 4,
+      "size": "560",
+      "landSqm": "822",
+      "price": 59378400,
+      "priceType": "Developer price",
+      "availability": "Available",
+      "floorPlan": "/assets/images/floorplans/sunti-residence/sunti-residence-villa-7-floor-plan.jpg"
+    },
+    {
+      "name": "Villa 9: 5 Bedrooms + staff room",
+      "bedrooms": 5,
+      "size": "727",
+      "landSqm": "1285",
+      "price": 86700000,
+      "priceType": "Developer price",
+      "availability": "Available",
+      "floorPlan": "/assets/images/floorplans/sunti-residence/sunti-residence-villa-9-floor-plan.jpg"
+    },
+    {
+      "name": "Villa 10: 5 Bedrooms + office",
+      "bedrooms": 5,
+      "size": "702",
+      "landSqm": "1112",
+      "price": 82000000,
+      "priceType": "Developer price",
+      "availability": "Available",
+      "floorPlan": "/assets/images/floorplans/sunti-residence/sunti-residence-villa-10-floor-plan.jpg"
+    },
+    {
+      "name": "Villa 11: 5 Bedrooms + cinema",
+      "bedrooms": 5,
+      "size": "814",
+      "landSqm": "1053",
+      "price": 85000000,
+      "priceType": "Developer price",
+      "availability": "Available",
+      "floorPlan": "/assets/images/floorplans/sunti-residence/sunti-residence-villa-11-floor-plan.jpg"
+    },
+    {
+      "name": "Villa 12: 4 Bedrooms + cinema",
+      "bedrooms": 4,
+      "size": "800",
+      "landSqm": "831",
+      "price": 72000000,
+      "priceType": "Developer price",
+      "availability": "Available",
+      "floorPlan": "/assets/images/floorplans/sunti-residence/sunti-residence-villa-12-floor-plan.jpg"
+    },
+    {
+      "name": "Villa 13: 4 Bedrooms + cinema",
+      "bedrooms": 4,
+      "size": "700",
+      "landSqm": "641",
+      "price": 59000000,
+      "priceType": "Developer price",
+      "availability": "Available",
+      "floorPlan": "/assets/images/floorplans/sunti-residence/sunti-residence-villa-13-floor-plan.jpg"
+    },
+    {
+      "name": "Villa 14: 3 Bedrooms",
+      "bedrooms": 3,
+      "size": "465",
+      "landSqm": "600",
+      "price": 39500000,
+      "priceType": "Developer price",
+      "availability": "Available",
+      "floorPlan": "/assets/images/floorplans/sunti-residence/sunti-residence-villa-14-floor-plan.jpg"
+    },
+    {
+      "name": "Villa 15: 4 Bedrooms",
+      "bedrooms": 4,
+      "size": "558",
+      "landSqm": "763",
+      "price": 51000000,
+      "priceType": "Developer price",
+      "availability": "Available",
+      "floorPlan": "/assets/images/floorplans/sunti-residence/sunti-residence-villa-15-floor-plan.jpg"
+    },
+    {
+      "name": "Villa 16: 4 Bedrooms",
+      "bedrooms": 4,
+      "size": "552",
+      "landSqm": "750",
+      "price": 51000000,
+      "priceType": "Developer price",
+      "availability": "Available",
+      "floorPlan": "/assets/images/floorplans/sunti-residence/sunti-residence-villa-16-floor-plan.jpg"
+    }
+  ],
+  "facilities": [
+    "Private swimming pool for every villa",
+    "Landscaped tropical gardens",
+    "24/7 estate security",
+    "Covered private parking",
+    "Residents' fitness gym",
+    "Smart home system with Face ID lock",
+    "Outdoor kitchen with gas grill",
+    "Automated pool filtration"
+  ],
+  "paymentPlan": [
+    "A reservation deposit secures the chosen villa and fixes its price",
+    "The balance is paid in interest-free instalments tied to construction milestones",
+    "The final payment is made on transfer at the Land Department when the villa is complete"
+  ],
+  "nearby": [
+    {
+      "place": "Bang Tao Beach",
+      "distance": "5.3 km",
+      "mode": "driving"
+    },
+    {
+      "place": "Layan Beach",
+      "distance": "8.1 km",
+      "mode": "driving"
+    },
+    {
+      "place": "Blue Tree Phuket",
+      "distance": "3.3 km",
+      "mode": "driving"
+    },
+    {
+      "place": "Boat Avenue",
+      "distance": "5.3 km",
+      "mode": "driving"
+    },
+    {
+      "place": "Porto de Phuket",
+      "distance": "4.6 km",
+      "mode": "driving"
+    },
+    {
+      "place": "HeadStart International School",
+      "distance": "5 min",
+      "mode": "driving"
+    },
+    {
+      "place": "Phuket International Airport",
+      "distance": "17.4 km",
+      "mode": "driving"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Where is SUNTI Residence?",
+      "answer": "In Si Sunthon, Thalang district, Phuket, Thailand, on the Bang Tao side of the island."
+    },
+    {
+      "question": "What is the Phase 2 release?",
+      "answer": "Ten villas are listed as available: 6, 7 and 9 to 16. Villas 1 to 5 and 8 are marked sold on the developer's site plan. Availability changes, so confirm your villa before reserving."
+    },
+    {
+      "question": "How much do the villas cost?",
+      "answer": "Developer list prices run from THB 39,500,000 for villa 14 (3 bedrooms) to THB 86,700,000 for villa 9 (5 bedrooms and staff room)."
+    },
+    {
+      "question": "Can foreign buyers purchase a villa?",
+      "answer": "The developer describes two routes: the villa owned outright with the land on a registered lease of up to 90 years, or holding through a Thai company. Take independent legal advice, because foreigners generally cannot own Thai land in their own name."
+    },
+    {
+      "question": "How does payment work?",
+      "answer": "A reservation deposit fixes the price, the balance follows construction milestones without interest, and the last payment is made on transfer. Agents publish differing percentage schedules, so rely on the contract."
+    },
+    {
+      "question": "When will it be completed?",
+      "answer": "The developer schedules completion for 2027."
+    },
+    {
+      "question": "Is there a warranty?",
+      "answer": "The developer states each villa comes with a structural warranty and a defects-liability period. It does not publish their length; ask for it in writing."
+    }
+  ],
+  "imagesStatus": "available",
+  "cover": "/assets/images/projects/sunti-residence/sunti-residence-villa-exterior-pool-garden.jpg",
+  "images": [
+    "/assets/images/projects/sunti-residence/sunti-residence-villa-exterior-lawn-pool.jpg",
+    "/assets/images/projects/sunti-residence/sunti-residence-pool-terrace.jpg",
+    "/assets/images/projects/sunti-residence/sunti-residence-pool-deck-outdoor-living.jpg",
+    "/assets/images/projects/sunti-residence/sunti-residence-private-pool-outdoor-kitchen.jpg",
+    "/assets/images/projects/sunti-residence/sunti-residence-pool-lounge-mountain-view.jpg",
+    "/assets/images/projects/sunti-residence/sunti-residence-estate-aerial-render.jpg",
+    "/assets/images/projects/sunti-residence/sunti-residence-living-dining-kitchen.jpg",
+    "/assets/images/projects/sunti-residence/sunti-residence-living-room.jpg",
+    "/assets/images/projects/sunti-residence/sunti-residence-kitchen-island.jpg",
+    "/assets/images/projects/sunti-residence/sunti-residence-dining-area.jpg",
+    "/assets/images/projects/sunti-residence/sunti-residence-master-bedroom.jpg",
+    "/assets/images/projects/sunti-residence/sunti-residence-master-bedroom-wardrobe.jpg",
+    "/assets/images/projects/sunti-residence/sunti-residence-guest-bedroom.jpg",
+    "/assets/images/projects/sunti-residence/sunti-residence-walk-in-wardrobe.jpg",
+    "/assets/images/projects/sunti-residence/sunti-residence-bathroom.jpg",
+    "/assets/images/projects/sunti-residence/sunti-residence-freestanding-bathtub.jpg"
+  ],
+  "imageCaptions": [
+    "Single-storey villa with private pool and tropical garden at SUNTI Residence (render)",
+    "Villa exterior with lawn and private pool (render)",
+    "Pool terrace beside the living pavilion (render)",
+    "Pool deck and covered outdoor seating (render)",
+    "Private pool with outdoor kitchen area (render)",
+    "Poolside lounge with a hill view (render)",
+    "Aerial render of the villa estate and its internal road",
+    "Open living, dining and kitchen space (render)",
+    "Living room with full-height windows (render)",
+    "Kitchen island with bar seating (render)",
+    "Dining area with garden-side curtains (render)",
+    "Master bedroom with seating area (render)",
+    "Master bedroom with glass-fronted wardrobe (render)",
+    "Guest bedroom (render)",
+    "Walk-in wardrobe with island (render)",
+    "Bathroom with vanity and walk-in shower (render)",
+    "Freestanding bathtub by a full-height window (render)"
+  ],
+  "imageCredit": "Renders and plans from the developer (suntiresidence.com). They are not photographs of completed villas, and final finishes may differ.",
+  "floorPlans": [
+    "/assets/images/floorplans/sunti-residence/sunti-residence-site-plan.jpg",
+    "/assets/images/floorplans/sunti-residence/sunti-residence-villa-6-floor-plan.jpg",
+    "/assets/images/floorplans/sunti-residence/sunti-residence-villa-7-floor-plan.jpg",
+    "/assets/images/floorplans/sunti-residence/sunti-residence-villa-9-floor-plan.jpg",
+    "/assets/images/floorplans/sunti-residence/sunti-residence-villa-10-floor-plan.jpg",
+    "/assets/images/floorplans/sunti-residence/sunti-residence-villa-11-floor-plan.jpg",
+    "/assets/images/floorplans/sunti-residence/sunti-residence-villa-12-floor-plan.jpg",
+    "/assets/images/floorplans/sunti-residence/sunti-residence-villa-13-floor-plan.jpg",
+    "/assets/images/floorplans/sunti-residence/sunti-residence-villa-14-floor-plan.jpg",
+    "/assets/images/floorplans/sunti-residence/sunti-residence-villa-15-floor-plan.jpg",
+    "/assets/images/floorplans/sunti-residence/sunti-residence-villa-16-floor-plan.jpg"
+  ],
+  "floorPlanCaptions": [
+    "Site plan: villas marked SOLD are numbers 1-5 and 8",
+    "Villa 6 floor plan: 3 bedrooms",
+    "Villa 7 floor plan: 4 bedrooms",
+    "Villa 9 floor plan: 5 bedrooms + staff room",
+    "Villa 10 floor plan: 5 bedrooms + office",
+    "Villa 11 floor plan: 5 bedrooms + cinema",
+    "Villa 12 floor plan: 4 bedrooms + cinema",
+    "Villa 13 floor plan: 4 bedrooms + cinema",
+    "Villa 14 floor plan: 3 bedrooms",
+    "Villa 15 floor plan: 4 bedrooms",
+    "Villa 16 floor plan: 4 bedrooms"
+  ],
+  "sources": [
+    {
+      "label": "Developer website: villas, prices and sizes",
+      "url": "https://suntiresidence.com/en/villas/"
+    },
+    {
+      "label": "Developer website: project overview and FAQ",
+      "url": "https://suntiresidence.com/en/"
+    }
+  ],
+  "relatedProjects": [
+    "azalea-bangtao-villas",
+    "ayana-soluna-villas",
+    "the-harmony-by-wallaya-villas"
+  ],
+  "researchNotes": "Checked 2026-12-10. Developer company is NOT named on the official site: phuket.pro and StormPhuket say Boon Pakorn Co., Ltd; The Property Lounge says built by TSY, designed by Plus Render; field left empty. \"Phase 2\" label comes from The Property Lounge; official site only marks villas 1-5 and 8 SOLD. Property Lounge lists villa 6 and 14 as 3+office; official says 3 bedrooms. Payment: Property Lounge 2/28/5x14 over 14 months; phuket.pro 2/28/15/15/15/15/10. phuket.pro price list dated 2026-06-20 shows much lower prices (from 29,540,000) and different bedroom counts: treated as outdated. Bathrooms, furniture package, maintenance fees not published. Ownership: developer describes registered lease up to 90 years or Thai company. Coordinates are the developer sales-office directions link. Distances: OpenStreetMap/OSRM driving."
+}

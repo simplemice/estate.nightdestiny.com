@@ -76,7 +76,7 @@ h2.sec-h{font-size:28px}
 .check-list i{color:#dfa974;margin-right:6px}
 .nearby-list{list-style:none;padding:0}
 .nearby-list li{display:flex;justify-content:space-between;border-bottom:1px solid #ebebeb;padding:8px 0}
-.map-wrap iframe,.video-wrap iframe{width:100%;height:340px;border:0}
+.video-wrap iframe{width:100%;height:340px;border:0}
 .video-wrap{position:relative}
 .video-wrap iframe{aspect-ratio:16/9;height:auto}
 .map-link{font-size:13px;margin-top:6px}

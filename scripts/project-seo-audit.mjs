@@ -22,7 +22,6 @@ for (const f of fs.readdirSync(dir).filter((x) => x.endsWith('.json')).sort()) {
   if (!p.cover) gaps.push('no photos');
   if (!p.completionDate) gaps.push('no completion date');
   if (!(p.ownership || []).length) gaps.push('no ownership');
-  if (!p.coordinates?.lat) gaps.push('no map');
   if (/…$|[a-z]$/.test(String(p.shortDescription || '')) && !/[.!?]$/.test(String(p.shortDescription || ''))) gaps.push('shortDescription cut off');
   String(p.description || '').split(/(?<=[.!?])\s+/).forEach((s) => { const k = s.trim().toLowerCase(); if (k.length > 30) (sentences.get(k) || sentences.set(k, []).get(k)).push(slug); });
   rows.push({ slug, name: p.name, words, gaps, gsc: GSC[slug] || 0, ni: NOT_INDEXED.has(slug) });

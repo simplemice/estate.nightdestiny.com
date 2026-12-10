@@ -19,7 +19,7 @@ Contact: WhatsApp / phone +66942654121, email sales@nightdestiny.com. Office: Ph
 - [Laguna](https://estate.nightdestiny.com/locations/laguna/): 13 projects, from THB 8,132,000
 - [Rawai](https://estate.nightdestiny.com/locations/rawai/): 12 projects, from THB 2,900,000
 - [Cherng Talay](https://estate.nightdestiny.com/locations/cherng-talay/): 11 projects, from THB 3,200,000
-- [Si Sunthon](https://estate.nightdestiny.com/locations/si-sunthon/): 10 projects, from THB 2,870,000
+- [Si Sunthon](https://estate.nightdestiny.com/locations/si-sunthon/): 11 projects, from THB 2,870,000
 - [Thalang](https://estate.nightdestiny.com/locations/thalang/): 10 projects, from THB 11,970,000
 - [Karon](https://estate.nightdestiny.com/locations/karon/): 8 projects, from THB 3,700,000
 - [Kamala](https://estate.nightdestiny.com/locations/kamala/): 7 projects, from THB 3,990,000
@@ -44,7 +44,7 @@ Contact: WhatsApp / phone +66942654121, email sales@nightdestiny.com. Office: Ph
 - [Condo Sinking Fund and Common Area Fees](https://estate.nightdestiny.com/guides/condo-sinking-fund-common-area-fees-phuket/): What the common area fee and sinking fund pay for, how they are billed in Phuket condos, with published amounts from projects in our catalogue.
 - [Freehold vs Leasehold in Phuket](https://estate.nightdestiny.com/guides/freehold-leasehold/): Freehold vs leasehold in Phuket explained: what you own, how long, the 49% foreign quota for condos and what to ask a lawyer before buying.
 - [Kata vs Karon](https://estate.nightdestiny.com/guides/kata-vs-karon/): Kata vs Karon compared for buyers: setting, project types, advertised prices and status from our catalogue, and how to check the exact address.
-- [Phuket Rental Yield Calculator: Calculate Your Property Investment Returns](https://estate.nightdestiny.com/guides/phuket-rental-yield-calculator/): Free Phuket rental yield calculator for condos and villas: estimate rental income, costs, net yield, monthly cash flow and payback from your own numbers.
+- [Phuket Rental Yield Calculator: Calculate Your Property Investment Returns](https://estate.nightdestiny.com/guides/phuket-rental-yield-calculator/): Free Phuket rental yield calculator for condos and villas: net yield, break-even, high and low season rates and a 5 or 10 year view from your own numbers.
 - [Property Management in Phuket: Rental Fees and Owner Responsibilities](https://estate.nightdestiny.com/guides/property-management-phuket/): Property management in Phuket for condos and villas: what a manager does, typical fees, what a 30% commission covers, running costs and who pays what.
 - [Rawai vs Nai Harn](https://estate.nightdestiny.com/guides/rawai-vs-nai-harn/): Rawai vs Nai Harn compared for buyers: setting, beaches, type of projects, advertised prices and status from our catalogue, and who each area suits.
 - [Sea View vs Garden View Condos in Phuket](https://estate.nightdestiny.com/guides/sea-view-vs-garden-view/): Sea view or garden view condo in Phuket? Compare price, rental appeal and view obstruction risk, with projects from our catalogue.
@@ -213,6 +213,7 @@ Contact: WhatsApp / phone +66942654121, email sales@nightdestiny.com. Office: Ph
 - [Mount Mono](https://estate.nightdestiny.com/projects/mount-mono/): pool villa, by The Attitude Club Co., Ltd., under construction, 4 bedrooms, from THB 36,900,000
 - [Serene Raya Bangjo](https://estate.nightdestiny.com/projects/serene-raya-bangjo/): Single and two-storey pool villas, by Serene Property & Development, under construction, completion Single-storey 3-bedroom villas: around Q4 2027; some villas ready to move in, 3–4 bedrooms, from THB 15,900,000
 - [Silva Villas Phuket](https://estate.nightdestiny.com/projects/silva-villas-phuket/): Pool villa, by Annara Group (per Papaya Property; unconfirmed), pre-sale, completion Sep 2027, 3 bedrooms, from THB 22,500,000
+- [SUNTI Residence](https://estate.nightdestiny.com/projects/sunti-residence/): pool villa, pre-sale, completion 2027, 3–5 bedrooms, from THB 39,500,000
 - [The Tales Story One - Bangjo](https://estate.nightdestiny.com/projects/the-tales-story-one-bangjo/): Single-storey pool villa, by Sansiri, completed, completion Jan 2026, 3 bedrooms, from THB 39,900,000
 
 ### Surin
