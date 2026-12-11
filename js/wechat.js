@@ -1,4 +1,4 @@
-/* WeChat contact dialog. Loaded only on Chinese project pages and the Chinese contact page (scripts/build.mjs decides).
+/* WeChat contact dialog. Loaded only on the Chinese home page, project pages and contact page (scripts/build.mjs decides).
  * Opens #wechat-modal from any [data-wechat-open], closes on the close button, the backdrop or Esc, and returns focus.
  * [data-wechat-copy] copies the WeChat ID when one is configured in PageCMS. */
 (function () {

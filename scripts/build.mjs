@@ -71,7 +71,8 @@ const waMsg = {
 const addrLink = () => (settings.mapUrl && /^https:\/\//.test(settings.mapUrl) ? `<a href="${esc(settings.mapUrl)}" target="_blank" rel="noopener">${esc(tx(settings.address, 'settings'))}</a>` : esc(tx(settings.address, 'settings')));
 const telLink = () => `<a href="tel:+${WA_TEL}">${esc(settings.phoneDisplay)}</a>`;
 const mailLink = () => `<a href="mailto:${esc(settings.email)}">${esc(settings.email)}</a>`;
-// WeChat is an extra contact channel shown ONLY on Chinese project pages and the Chinese contact page (owner rule 2026-12-01).
+// WeChat is an extra contact channel shown ONLY on Chinese project pages and the Chinese contact page (owner rule 2026-12-01),
+// plus the header button of the Chinese home page, which replaces WhatsApp there (owner request 2026-12-11).
 // Settings: content/settings.json "wechat" (PageCMS: Site settings > WeChat). Disabled or no QR image -> nothing is rendered.
 const WECHAT = settings.wechat && typeof settings.wechat === 'object' ? settings.wechat : {};
 const WECHAT_LANGS = ['zh'];
@@ -470,7 +471,7 @@ ${alternates}	<meta property="og:title" content="${esc(ogTitle || t)}">
 						<div class="tn-right">
 							${socialBlock('top-social')}
 							${langSwitch(switchPath, '', langs)}
-							<a href="${esc(waLink(waMsg.general()))}" class="bk-btn" target="_blank" rel="noopener noreferrer">${T('whatsapp_us')}</a>
+							${home && wechatOn() ? wcBtn('bk-btn') : `<a href="${esc(waLink(waMsg.general()))}" class="bk-btn" target="_blank" rel="noopener noreferrer">${T('whatsapp_us')}</a>`}
 						</div>
 					</div>
 				</div>
@@ -524,14 +525,14 @@ ${alternates}	<meta property="og:title" content="${esc(ogTitle || t)}">
 	</footer>
 
 	<a class="wa-float" href="${esc(waLink(waMsg.general()))}" target="_blank" rel="noopener noreferrer" aria-label="${esc(T('wa.chat_aria'))}"><i class="fa fa-whatsapp"></i></a>${wechat && wechatOn() ? `
-	<button type="button" class="wc-float" data-wechat-open aria-haspopup="dialog" aria-controls="wechat-modal" aria-label="${esc(T('wechat.btn'))}"><i class="fa fa-weixin" aria-hidden="true"></i></button>
+	<button type="button" class="wc-float" data-wechat-open aria-haspopup="dialog" aria-controls="wechat-modal" aria-label="${esc(T('wechat.btn'))}"><i class="fa fa-weixin" aria-hidden="true"></i></button>` : ''}${(wechat || home) && wechatOn() ? `
 	${wcModal()}` : ''}
 
 	${i18nJs ? `<script type="application/json" id="i18n-data">${JSON.stringify(Object.fromEntries(Object.entries(I.ui).filter(([k]) => k.startsWith('js.')))).replace(/</g, '\\u003c')}</script>\n\t` : ''}<script src="/js/jquery-3.3.1.min.js" defer></script>
 	${lightbox ? '<script src="/js/jquery.magnific-popup.min.js" defer></script>' : ''}
 	<script src="/js/jquery.slicknav.js" defer></script>
 	<script src="/js/main.js?v=${JS_V.main}" defer></script>
-	<script src="/js/estate.js?v=${JS_V.estate}" defer></script>${wechat && wechatOn() ? `
+	<script src="/js/estate.js?v=${JS_V.estate}" defer></script>${(wechat || home) && wechatOn() ? `
 	<script src="/js/wechat.js?v=${fileHash('js/wechat.js')}" defer></script>` : ''}
 	${scripts}
 	<script src="/js/fx.js?v=${JS_V.fx}" defer></script>
