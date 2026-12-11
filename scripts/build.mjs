@@ -72,7 +72,7 @@ const addrLink = () => (settings.mapUrl && /^https:\/\//.test(settings.mapUrl) ?
 const telLink = () => `<a href="tel:+${WA_TEL}">${esc(settings.phoneDisplay)}</a>`;
 const mailLink = () => `<a href="mailto:${esc(settings.email)}">${esc(settings.email)}</a>`;
 // WeChat is an extra contact channel shown ONLY on Chinese project pages and the Chinese contact page (owner rule 2026-12-01),
-// plus the header button of the Chinese home page, which replaces WhatsApp there (owner request 2026-12-11).
+// plus the Chinese home page, where it replaces WhatsApp in the header, contact block, floating button and about text (owner request 2026-12-11).
 // Settings: content/settings.json "wechat" (PageCMS: Site settings > WeChat). Disabled or no QR image -> nothing is rendered.
 const WECHAT = settings.wechat && typeof settings.wechat === 'object' ? settings.wechat : {};
 const WECHAT_LANGS = ['zh'];
@@ -524,8 +524,8 @@ ${alternates}	<meta property="og:title" content="${esc(ogTitle || t)}">
 		</div>
 	</footer>
 
-	<a class="wa-float" href="${esc(waLink(waMsg.general()))}" target="_blank" rel="noopener noreferrer" aria-label="${esc(T('wa.chat_aria'))}"><i class="fa fa-whatsapp"></i></a>${wechat && wechatOn() ? `
-	<button type="button" class="wc-float" data-wechat-open aria-haspopup="dialog" aria-controls="wechat-modal" aria-label="${esc(T('wechat.btn'))}"><i class="fa fa-weixin" aria-hidden="true"></i></button>` : ''}${(wechat || home) && wechatOn() ? `
+	${home && wechatOn() ? '' : `<a class="wa-float" href="${esc(waLink(waMsg.general()))}" target="_blank" rel="noopener noreferrer" aria-label="${esc(T('wa.chat_aria'))}"><i class="fa fa-whatsapp"></i></a>`}${(wechat || home) && wechatOn() ? `
+	<button type="button" class="wc-float${home ? ' wc-solo' : ''}" data-wechat-open aria-haspopup="dialog" aria-controls="wechat-modal" aria-label="${esc(T('wechat.btn'))}"><i class="fa fa-weixin" aria-hidden="true"></i></button>
 	${wcModal()}` : ''}
 
 	${i18nJs ? `<script type="application/json" id="i18n-data">${JSON.stringify(Object.fromEntries(Object.entries(I.ui).filter(([k]) => k.startsWith('js.')))).replace(/</g, '\\u003c')}</script>\n\t` : ''}<script src="/js/jquery-3.3.1.min.js" defer></script>
@@ -1625,7 +1625,7 @@ function homePage() {
 	${section(T('home.featured_rent'), T('for_rent_cap'), feat(rentL).map((p) => propCard(p)), lp('/rent/'), T('home.view_rent'))}
 	${section(T('home.new_dev'), T('home.new_projects_eyebrow'), feat(projL.filter((p) => !facts(p).price)).map(projCard), lp('/projects/'), T('home.view_projects'))}
 	<section class="spad-2 home-section loc-section"><div class="container"><div class="section-title"><span>${T('home.browse_area')}</span><h2>${T('home.popular')}</h2></div><div class="loc-grid">${locCards}</div></div></section>
-	<section class="spad-2 home-section about-teaser"><div class="container"><div class="row align-items-center"><div class="col-lg-7"><div class="section-title text-left"><span>${T('home.about_eyebrow')}</span><h2>${T('home.about_h')}</h2></div><p>${esc(S('aboutText'))}</p><a class="primary-btn" href="${lp('/about/')}">${T('home.about_btn')}</a></div><div class="col-lg-5 text-lg-right mt-4 mt-lg-0"><p class="mb-2"><i class="fa fa-phone"></i> ${telLink()}</p><p class="mb-3"><i class="fa fa-envelope"></i> ${mailLink()}</p>${waBtn(waMsg.general(), 'wa-btn', T('chat_wa'))}</div></div></div></section>`;
+	<section class="spad-2 home-section about-teaser"><div class="container"><div class="row align-items-center"><div class="col-lg-7"><div class="section-title text-left"><span>${T('home.about_eyebrow')}</span><h2>${T('home.about_h')}</h2></div><p>${esc(wechatOn() ? S('aboutText').replace('通过 WhatsApp ', '通过微信') : S('aboutText'))}</p><a class="primary-btn" href="${lp('/about/')}">${T('home.about_btn')}</a></div><div class="col-lg-5 text-lg-right mt-4 mt-lg-0"><p class="mb-2"><i class="fa fa-phone"></i> ${telLink()}</p><p class="mb-3"><i class="fa fa-envelope"></i> ${mailLink()}</p>${wechatOn() ? wcBtn('wc-btn') : waBtn(waMsg.general(), 'wa-btn', T('chat_wa'))}</div></div></div></section>`;
   return layout({
     title: T('home.title', { site: settings.siteName }),
     description: T('home.desc'),
