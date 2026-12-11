@@ -50,6 +50,33 @@
   };
   stayEl.setAttribute('data-default', stayEl.textContent);
 
+  /* ---- estimate for the chosen dates (an estimate only: the team confirms the price) ---- */
+  var estEl = $('rd-est'), estSeq = 0;
+  var estimate = function () {
+    var a = parse(f.inn.value), b = parse(f.out.value);
+    if (!window.NDRent || !a || !b || b <= a || a < today()) return null;
+    try { return window.NDRent.quote(cfg.rates, state.slug, { checkIn: iso(a), checkOut: iso(b) }); } catch (e) { return null; } // no rates for this option
+  };
+  var baht = function (n) { return LANG === 'ru' ? n.toLocaleString('ru-RU') + ' ฿' : '฿' + n.toLocaleString('en-US'); };
+  var refreshEstimate = function () {
+    var q = estimate(), seq = ++estSeq;
+    estEl.hidden = !q;
+    if (!q) return;
+    var show = function (other) {
+      estEl.firstChild.textContent = q.totalThb === null ? tr('est_none')
+        : tr('est', { total: baht(q.totalThb) + (other ? ' (≈ ' + other + ')' : ''), nights: tr('nights', { n: q.count }) });
+    };
+    show('');
+    estEl.lastChild.textContent = tr('est_note');
+    var fx = window.NDFX; // same rates and rounding as the sale prices (CNY on Chinese pages)
+    if (!fx || q.totalThb === null) return;
+    fx.getRate().then(function (c) {
+      if (!c || seq !== estSeq) return;
+      var cny = c.target === 'CNY', v = fx.convert(q.totalThb, c.rate, cny);
+      show(cny ? fx.formatCny(v) : fx.formatUsd(v, LANG) + (LANG === 'ru' ? '' : ' USD'));
+    });
+  };
+
   /* ---- capacity hint (recommended capacity, never a hard limit) ---- */
   var refreshCapacity = function () {
     var guests = (parseInt(f.adults.value, 10) || 0) + (parseInt(f.children.value, 10) || 0);
@@ -72,7 +99,7 @@
     toggleOther();
     clearErrors(); done.hidden = true; unlock();
     capHint.hidden = true; // capacity is shown on the card/page; the dialog only warns when exceeded
-    refreshDates(); refreshCapacity();
+    refreshDates(); refreshCapacity(); refreshEstimate();
     if (typeof dlg.showModal === 'function') { if (!dlg.open) dlg.showModal(); } else { dlg.setAttribute('open', ''); }
     try { document.documentElement.classList.add('rd-open'); } catch (e) { /* ignore */ }
     try { (f.inn.value ? f.name : f.inn).focus(); } catch (e) { /* ignore */ }
@@ -96,8 +123,8 @@
   var chosen = function () { return boxes().filter(function (b) { return b.checked; }).map(function (b) { return b.value; }); };
   var toggleOther = function () { var o = chosen().indexOf('other') > -1; f.otherWrap.hidden = !o; if (!o) f.other.value = ''; };
   f.locs.addEventListener('change', toggleOther);
-  f.inn.addEventListener('change', function () { var a = parse(f.inn.value), b = parse(f.out.value); if (a && b && b <= a) f.out.value = ''; refreshDates(); });
-  f.out.addEventListener('change', refreshDates);
+  f.inn.addEventListener('change', function () { var a = parse(f.inn.value), b = parse(f.out.value); if (a && b && b <= a) f.out.value = ''; refreshDates(); refreshEstimate(); });
+  f.out.addEventListener('change', function () { refreshDates(); refreshEstimate(); });
   f.adults.addEventListener('input', refreshCapacity);
   f.children.addEventListener('input', refreshCapacity);
 
@@ -119,7 +146,7 @@
     var sel = chosen();
     if (!sel.length) mark(f.locset, tr('err.location'));
     else if (sel.indexOf('other') > -1 && !f.other.value.trim()) mark(f.other, tr('err.location_other'));
-    if (f.budget.value !== '' && !(isFinite(parseFloat(f.budget.value)) && parseFloat(f.budget.value) > 0)) mark(f.budget, tr('err.budget'));
+    if (!(isFinite(parseFloat(f.budget.value)) && parseFloat(f.budget.value) > 0)) mark(f.budget, tr('err.budget'));
     if (!f.name.value.trim()) mark(f.name, tr('err.name'));
     var phone = f.phone.value.trim();
     var digits = phone.replace(/\D/g, '');
@@ -143,16 +170,18 @@
   var buildMessage = function (d) {
     var nights = nightsBetween(d.a, d.b);
     var locTxt = chosen().map(function (k) { return k === 'other' ? f.other.value.trim() : (cfg.locEn[k] || k); }).join(', ');
-    var budget = f.budget.value !== '' ? Number(f.budget.value).toLocaleString('en-US', { maximumFractionDigits: 2 }) + ' ' + f.cur.value + ' ' + periodEn[f.per.value] : 'not specified';
+    var budget = Number(f.budget.value).toLocaleString('en-US', { maximumFractionDigits: 2 }) + ' ' + f.cur.value + ' ' + periodEn[f.per.value];
     var typeTxt = state.type || '';
     var now = new Date();
+    var q = estimate();
+    var estTxt = q && q.totalThb !== null ? 'Website estimate (not confirmed): THB ' + q.totalThb.toLocaleString('en-US') + ' (' + q.categories.join(', ') + ')' : 'Website estimate: not available';
     var lines = [
       'New rental inquiry received.', '',
       'Property: ' + f.property.value,
       'Property type: ' + (typeTxt === 'Condo' ? 'Condominium' : typeTxt || 'n/a'),
       'Adults: ' + d.adults, 'Children: ' + d.kids, '',
       'Check-in: ' + fmtDate(d.a, 'en-GB'), 'Check-out: ' + fmtDate(d.b, 'en-GB'),
-      'Duration: ' + nights + (nights === 1 ? ' night' : ' nights'), '',
+      'Duration: ' + nights + (nights === 1 ? ' night' : ' nights'), estTxt, '',
       'Preferred locations: ' + locTxt, '',
       'Budget: ' + budget, '',
       'Additional requirements:', f.notes.value.trim() ? f.notes.value.trim() : '(none)', '',

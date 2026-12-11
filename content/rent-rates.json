@@ -1,0 +1,119 @@
+{
+  "_note": "THB per night. PUBLIC: sent to the browser to estimate a stay. The visitor sees an estimate; the team confirms the final price. null = no rate.",
+  "defaults": {
+    "seasons": {
+      "high": [
+        [
+          "11-01",
+          "04-30"
+        ]
+      ],
+      "low": [
+        [
+          "05-01",
+          "10-31"
+        ]
+      ]
+    },
+    "christmas": [
+      [
+        "12-23",
+        "12-27"
+      ]
+    ],
+    "newYear": [
+      [
+        "12-28",
+        "01-05"
+      ]
+    ],
+    "weekend": {
+      "days": [
+        5,
+        6
+      ],
+      "percent": null
+    },
+    "specialDates": [],
+    "minNights": null
+  },
+  "projects": {
+    "one-bedroom-condo": {
+      "rates": {
+        "default": null,
+        "low": 1200,
+        "high": 2400,
+        "christmas": 2900,
+        "newYear": 5500
+      },
+      "recommendedGuests": 2,
+      "minNights": null
+    },
+    "one-bedroom-plus-condo": {
+      "rates": {
+        "default": null,
+        "low": 1400,
+        "high": 3400,
+        "christmas": 3400,
+        "newYear": 5500
+      },
+      "recommendedGuests": 2,
+      "minNights": null
+    },
+    "two-bedroom-condo": {
+      "rates": {
+        "default": null,
+        "low": 2100,
+        "high": 5900,
+        "christmas": 6900,
+        "newYear": 10500
+      },
+      "recommendedGuests": 4,
+      "minNights": null
+    },
+    "two-bedroom-luxury-condo": {
+      "rates": {
+        "default": null,
+        "low": 2600,
+        "high": 7200,
+        "christmas": 7200,
+        "newYear": 11800
+      },
+      "recommendedGuests": 4,
+      "minNights": null
+    },
+    "three-bedroom-condo": {
+      "rates": {
+        "default": null,
+        "low": 3900,
+        "high": 12800,
+        "christmas": 12800,
+        "newYear": 20700
+      },
+      "recommendedGuests": 6,
+      "minNights": null
+    },
+    "small-pool-villa": {
+      "rates": {
+        "default": null,
+        "low": 5700,
+        "high": 11800,
+        "christmas": 12600,
+        "newYear": 25900
+      },
+      "recommendedGuests": 6,
+      "minNights": null
+    },
+    "luxury-pool-villa": {
+      "rates": {
+        "default": null,
+        "low": 7500,
+        "high": 15600,
+        "christmas": 20500,
+        "newYear": 26700
+      },
+      "recommendedGuests": 6,
+      "minNights": null
+    }
+  }
+}

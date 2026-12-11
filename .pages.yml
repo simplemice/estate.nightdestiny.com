@@ -103,7 +103,7 @@ content:
       - { name: publishedAt, label: Publication date, type: date, required: true, options: { format: yyyy-MM-dd } }
       - { name: propertyType, label: Property type, type: select, required: true, options: { values: [Condo, Villa, House, Townhouse, Apartment, Land, Commercial] } }
       - { name: location, label: Location / area, type: string, required: true, description: "e.g. Kata, Rawai, Patong. Used by the Location filter, keep spelling consistent." }
-      - { name: price, label: Price, type: number, required: true }
+      - { name: price, label: "Starting price (leave empty to show 'Price on request')", type: number, description: "Only a verified starting price. Seasonal rates are internal and are NOT entered here." }
       - { name: currency, label: Currency, type: select, default: THB, options: { values: [THB, USD] } }
       - { name: pricePeriod, label: Rent price period (rent only), type: select, default: month, options: { values: [month, night, year] } }
       - { name: bedrooms, label: Bedrooms, type: number }

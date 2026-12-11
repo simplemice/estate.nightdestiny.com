@@ -149,7 +149,7 @@
     for (i = 0; i < els.length; i++) {
       el = els[i];
       txt = c ? formatCny(convert(el.getAttribute('data-thb'), c.rate, true)) : '';
-      if (txt) { el.textContent = (el.getAttribute('data-prefix') || '\u7EA6 ') + txt; shown++; } // same label as the THB line (起价 / 约)
+      if (txt) { el.textContent = (el.getAttribute('data-prefix') || '\u7EA6 ') + txt + (el.getAttribute('data-suffix') || ''); shown++; } // same label as the THB line (起价 / 约)
       else el.textContent = '';
     }
     var notes = doc.querySelectorAll('[data-usd-note]');
@@ -167,7 +167,7 @@
     for (i = 0; i < els.length; i++) {
       el = els[i];
       txt = c ? formatUsd(convert(el.getAttribute('data-thb'), c.rate), ru ? 'ru' : zh ? 'zh' : 'en') : '';
-      if (txt) { el.textContent = (el.getAttribute('data-prefix') || (ru ? '\u2248 ' : zh ? '约 ' : 'Approx. ')) + txt + (ru ? '' : zh ? ' 美元' : ' USD'); shown++; }
+      if (txt) { el.textContent = (el.getAttribute('data-prefix') || (ru ? '\u2248 ' : zh ? '约 ' : 'Approx. ')) + txt + (ru ? '' : zh ? ' 美元' : ' USD') + (el.getAttribute('data-suffix') || ''); shown++; }
       else el.textContent = '';
     }
     var notes = doc.querySelectorAll('[data-usd-note]');
