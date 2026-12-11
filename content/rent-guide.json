@@ -39,12 +39,12 @@
     ],
     "short": {
       "heading": "Short stays",
-      "text": "Short stays from 3 nights are priced per night or week and depend on the season, the property and the length of stay. Tell us your dates and we will send current options and prices. You can also see our [available rentals](/rent/#rentals) below."
+      "text": "Short stays from 3 nights are priced per night or week and depend on the season, the property and the length of stay. Each of our [available rentals](/rent/#rentals) shows a starting nightly price; choose your dates in the request form to see an estimate. Our team confirms availability and the final price."
     }
   },
   "prices": {
     "heading": "How much does it cost to rent in Phuket?",
-    "intro": "Typical monthly asking prices for long-term contracts (12 months), by area and property type. Ranges show the middle half of the prices we researched, so the cheapest and most luxurious properties are left out. Short stays are priced per night or week: ask us for current rates.",
+    "intro": "Typical monthly asking prices for long-term contracts (12 months), by area and property type. Ranges show the middle half of the prices we researched, so the cheapest and most luxurious properties are left out. Short stays are priced per night: see the starting prices on our rentals below.",
     "disclaimer": "Rental prices are indicative asking-price ranges based on publicly available listings. Actual rental prices depend on location, property condition, furnishings, contract duration, season and availability. Prices may change.",
     "method": "Based on our research of long-term rental asking prices across Phuket in November 2026. Only properties offered on contracts of at least 12 months are included, so holiday and month-to-month rates are left out. Each range is the middle half (25th to 75th percentile) of the monthly asking prices for that area and property type. Where there are not enough comparable properties, the price is available by request. These are asking prices, not agreed rents: the final rent is often lower and depends on the property and the contract.",
     "updated": "2026-11-28",
@@ -516,7 +516,7 @@
     },
     {
       "question": "Can I rent a property in Phuket for a few days or weeks?",
-      "answer": "Yes. Short stays from about 3 nights are possible, and weekly, 10-day and two-week stays are common. Prices are per night or week and depend on the season. Send us your dates through the request form and we will check availability."
+      "answer": "Yes. Short stays from about 3 nights are possible, and weekly, 10-day and two-week stays are common. Prices are per night or week and depend on the season, with separate rates for Christmas and New Year. Choose your dates in the request form to see an estimate; our team then checks availability and confirms the final price."
     },
     {
       "question": "Is it cheaper to rent a property for 12 months?",

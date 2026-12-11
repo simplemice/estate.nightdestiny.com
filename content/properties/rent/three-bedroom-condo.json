@@ -23,5 +23,6 @@
   "images": [
     "/img/room/room-details.jpg"
   ],
-  "availability": "Available"
+  "availability": "Available",
+  "lastVerified": "2026-12-11"
 }

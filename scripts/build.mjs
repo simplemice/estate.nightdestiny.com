@@ -367,12 +367,12 @@ function projDesc(p) {
 function propDesc(p) {
   if (LANG !== DEFAULT_LANG) {
     const sd = String(fld(p, 'shortDescription') || '').replace(/\s+/g, ' ').trim();
-    const pr = num(p.price) ? ' ' + priceText(p).replace(/<[^>]+>/g, '') + '.' : '';
+    const pr = num(p.price) ? ' ' + (p.category === 'rent' ? T('from') + ' ' : '') + priceText(p).replace(/<[^>]+>/g, '') + '.' : '';
     return clip(`${T(p.category === 'rent' ? 'seo.prop_rent' : 'seo.prop_sale', { title: fld(p, 'title'), type: tx(p.propertyType, 'type').toLowerCase(), where: whereRu(p.location) })}${sd ? ' ' + sd : ''}${pr} ${T('seo.cta_short')}`);
   }
   const verb = p.category === 'rent' ? 'for rent' : 'for sale';
   const sd = (p.shortDescription || '').replace(/\s+/g, ' ').trim();
-  return clip(`${title(p)}: ${p.propertyType} ${verb} in ${p.location === 'Phuket' ? 'Phuket' : `${p.location}, Phuket`}.${sd ? ' ' + sd : ''}${num(p.price) ? ' ' + priceText(p).replace(/<[^>]+>/g, '') + '.' : ''} Enquire on WhatsApp.`);
+  return clip(`${title(p)}: ${p.propertyType} ${verb} in ${p.location === 'Phuket' ? 'Phuket' : `${p.location}, Phuket`}.${sd ? ' ' + sd : ''}${num(p.price) ? ` ${p.category === 'rent' ? 'From ' : ''}${priceText(p).replace(/<[^>]+>/g, '')}.` : ''} Enquire on WhatsApp.`);
 }
 
 /* ---------- layout ---------- */
@@ -1423,9 +1423,9 @@ function propertyPage(p) {
   const ld = {
     '@context': 'https://schema.org', '@type': 'RealEstateListing', name: t, url: SITE + url(p), inLanguage: LANG_META[LANG].htmlLang, description: desc,
     image: [p.cover, ...p.images].filter(Boolean).map((i) => SITE + i), datePosted: p.publishedAt,
-    offers: cat === 'rent' && !(num(p.price) > 0) ? undefined : { '@type': cat === 'rent' ? 'AggregateOffer' : 'Offer', ...(cat === 'rent' ? { lowPrice: num(p.price) } : { price: num(p.price) }), priceCurrency: p.currency || 'THB', ...(cat === 'rent' ? {} : { availability: p.availability === 'Available' ? 'https://schema.org/InStock' : 'https://schema.org/SoldOut' }) }, // rentals are booked by request: no availability claim
+    offers: cat === 'rent' && !(num(p.price) > 0) ? undefined : { '@type': cat === 'rent' ? 'AggregateOffer' : 'Offer', ...(cat === 'rent' ? { lowPrice: num(p.price), priceSpecification: { '@type': 'UnitPriceSpecification', minPrice: num(p.price), priceCurrency: p.currency || 'THB', unitCode: { night: 'DAY', week: 'WEE', month: 'MON', year: 'ANN' }[p.pricePeriod || 'month'] } } : { price: num(p.price) }), priceCurrency: p.currency || 'THB', ...(cat === 'rent' ? {} : { availability: p.availability === 'Available' ? 'https://schema.org/InStock' : 'https://schema.org/SoldOut' }) }, // rentals are booked by request: no availability claim
     
-    about: { '@type': 'Accommodation', numberOfBedrooms: num(p.bedrooms) ?? undefined, numberOfBathroomsTotal: num(p.bathrooms) ?? undefined, floorSize: num(p.livingArea) ? { '@type': 'QuantitativeValue', ...(p.areaUpTo === true ? { maxValue: num(p.livingArea) } : { value: num(p.livingArea) }), unitCode: 'MTK' } : undefined, address: { '@type': 'PostalAddress', addressLocality: loc, addressCountry: 'TH' } },
+    about: { '@type': 'Accommodation', amenityFeature: cat === 'rent' && p.facilities?.length ? fldArr(p, 'facilities').map((name) => ({ '@type': 'LocationFeatureSpecification', name, value: true })) : undefined, numberOfBedrooms: num(p.bedrooms) ?? undefined, numberOfBathroomsTotal: num(p.bathrooms) ?? undefined, floorSize: num(p.livingArea) ? { '@type': 'QuantitativeValue', ...(p.areaUpTo === true ? { maxValue: num(p.livingArea) } : { value: num(p.livingArea) }), unitCode: 'MTK' } : undefined, address: { '@type': 'PostalAddress', addressLocality: loc, addressCountry: 'TH' } },
   };
   const rf = cat === 'rent' ? rentFacts(p) : null;
   const rentLead = (() => {
@@ -1855,6 +1855,8 @@ write('sitemap.xml', `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="htt
   A(`- [Property for sale in Phuket](${U('/sale/')}): condos, villas and new projects with a published price`);
   A(`- [New development projects](${U('/projects/')}): projects without a public price`);
   A(`- [Rentals in Phuket](${U('/rent/')}): short- and long-term rentals, monthly rent ranges by area, renting tips`);
+  rentL.forEach((p) => { const f = rentFacts(p); A(`  - [${title(p)}](${U(url(p))}): ${[p.propertyType, f.beds ? `${f.beds} bedroom${f.beds === 1 ? '' : 's'}` : '', f.cap ? `recommended for up to ${f.cap.max} guests` : '', f.area ? `${f.areaUpTo ? 'up to ' : ''}${f.area} sqm` : '', f.pool ? 'private pool' : '', num(p.price) ? `from ${thb(num(p.price))} per ${p.pricePeriod || 'month'}` : 'price on request'].filter(Boolean).join(', ')}`); });
+  A('  - Rentals are by request, not instant booking. Nightly prices change with the season, Christmas and New Year; the request form shows an estimate for chosen dates and the team confirms the final price.');
   A(`- [Phuket areas](${U('/locations/')}): guides to ${LOCS.length} areas with their projects, prices and FAQs`);
   A(`- [Buyer guides](${U('/guides/')})`);
   A(`- [About](${U('/about/')}) and [Contact](${U('/contact/')})`); A();
