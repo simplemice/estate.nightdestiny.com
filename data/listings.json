@@ -96,6 +96,19 @@
  "sale": [],
  "projects": [
   {
+   "slug": "glory-green-hills-villas",
+   "url": "/projects/glory-green-hills-villas/",
+   "kind": "project",
+   "title": "Glory Green Hills Villas",
+   "location": "Si Sunthon",
+   "type": "pool villa",
+   "price": 11900000,
+   "currency": "THB",
+   "cover": "/assets/images/projects/glory-green-hills-villas/glory-green-hills-villas-villa-exterior-pool-terrace.jpg",
+   "publishedAt": "2026-12-11",
+   "featured": false
+  },
+  {
    "slug": "sunti-residence",
    "url": "/projects/sunti-residence/",
    "kind": "project",

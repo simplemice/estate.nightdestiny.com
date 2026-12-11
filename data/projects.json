@@ -1,5 +1,34 @@
 [
  {
+  "id": "glory-green-hills-villas",
+  "name": "Glory Green Hills Villas",
+  "url": "/projects/glory-green-hills-villas/",
+  "category": "Villa",
+  "propertyType": "pool villa",
+  "developer": "Glory Green Hills",
+  "location": "Si Sunthon",
+  "startingPrice": 11900000,
+  "currency": "THB",
+  "priceStatus": "advertised",
+  "bedrooms": [
+   3,
+   3
+  ],
+  "bathrooms": [
+   4,
+   4
+  ],
+  "builtUpArea": [
+   273.58,
+   284.9
+  ],
+  "status": "Off-plan",
+  "completionDate": null,
+  "cover": "/assets/images/projects/glory-green-hills-villas/glory-green-hills-villas-villa-exterior-pool-terrace.jpg",
+  "imageCount": 17,
+  "lastVerified": "2026-12-11"
+ },
+ {
   "id": "sunti-residence",
   "name": "SUNTI Residence",
   "url": "/projects/sunti-residence/",

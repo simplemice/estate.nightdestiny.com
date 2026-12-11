@@ -1,0 +1,14 @@
+{
+  "title": "Glory Green Hills Villas",
+  "published": true,
+  "featured": false,
+  "publishedAt": "2026-12-11",
+  "project": "content/projects/glory-green-hills-villas.json",
+  "propertyType": "Villa",
+  "location": "Si Sunthon",
+  "currency": "THB",
+  "shortDescription": "Single-storey private pool villas with 3 bedrooms in Si Sunthon, Thalang, on plots of 335 to 608 sqm among green hills.",
+  "availability": "Available",
+  "price": 11900000,
+  "cover": "/assets/images/projects/glory-green-hills-villas/glory-green-hills-villas-villa-exterior-pool-terrace.jpg"
+}

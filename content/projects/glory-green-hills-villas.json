@@ -1,0 +1,311 @@
+{
+  "name": "Glory Green Hills Villas",
+  "developer": "Glory Green Hills",
+  "category": "Villa",
+  "projectType": "pool villa",
+  "location": "Si Sunthon",
+  "area": "Si Sunthon",
+  "nearbyAreas": [
+    "Thalang",
+    "Cherng Talay"
+  ],
+  "locationStatus": "verified",
+  "currency": "THB",
+  "published": true,
+  "featured": false,
+  "publishedAt": "2026-12-11",
+  "shortDescription": "Single-storey private pool villas with 3 bedrooms in Si Sunthon, Thalang, on plots of 335 to 608 sqm among green hills.",
+  "description": "Glory Green Hills Villas (also written Glory Green Hill Villas) is a villa development in Si Sunthon, Thalang district, Phuket, Thailand. It sits inland in the Ban Lipon area, with hills around it and a natural stream along one edge, towards Khao Phra Thaeo and Pa Klok.\n\nThe villas are single-storey, contemporary tropical homes with flat roofs, stone and timber finishes and full-height glazing. Living, dining and kitchen share one open room that faces a private pool, listed at 4 x 8 m, with a pool terrace and garden around it. Each home has covered parking for two cars.\n\nEight villas are currently advertised, all with 3 bedrooms and 4 bathrooms, at 273.58 or 284.90 sqm on plots from 334.64 to 608.06 sqm. The developer's marketing also mentions 4-bedroom villas, but we found none offered with a price.\n\nListings describe 20 villas in total. The developer's master plan numbers plots G1 to G12 and B1 to B5, the B plots being much larger, from about 1,043 to 2,822 sqm. Ask us for the current status of any plot.\n\nVillas are sold off-plan. They are advertised unfurnished with a Western kitchen, so the furniture shown in the renders is illustrative. Confirm specification, completion date and availability in writing before reserving.",
+  "cardDescription": "Pool villas in Si Sunthon, Thalang: 3 bedrooms, 4 bathrooms, plots up to 608 sqm. Off-plan.",
+  "cardImageAlt": "Villa with private pool and terrace at Glory Green Hills Villas in Si Sunthon (render)",
+  "seoTitle": "Glory Green Hills Villas Phuket: Pool Villas in Si Sunthon",
+  "seoDescription": "Glory Green Hills Villas for sale in Si Sunthon, Thalang: 3-bedroom private pool villas from ฿11.9M, plots 335–608 sqm. Prices, floor plan, payments.",
+  "primaryKeyword": "Glory Green Hills Villas Phuket",
+  "secondaryKeywords": [
+    "Glory Green Hill Villas Phuket",
+    "Glory Green Hills Villas Si Sunthon",
+    "villas for sale in Si Sunthon",
+    "3 bedroom villas Phuket",
+    "private pool villas in Thalang"
+  ],
+  "constructionStatus": "Off-plan",
+  "totalUnits": 20,
+  "floors": "Single-storey",
+  "startingPrice": 11900000,
+  "priceStatus": "advertised",
+  "priceType": "Advertised price",
+  "priceNote": "Villa G10, 3 bedrooms.",
+  "priceSourceUrl": "https://www.fazwaz.com/projects/thailand/phuket/thalang/si-sunthon/glory-green-hills-villas",
+  "lastVerified": "2026-12-11",
+  "bedroomsMin": 3,
+  "bedroomsMax": 3,
+  "bathroomsMin": 4,
+  "bathroomsMax": 4,
+  "builtUpMin": 273.58,
+  "builtUpMax": 284.9,
+  "landMin": 334.64,
+  "landMax": 608.06,
+  "privatePool": "yes",
+  "parking": "Covered parking for two cars",
+  "commonAreaFee": "THB 7,000 (billing period not stated); sinking fund THB 100,000",
+  "ownership": [
+    "Leasehold",
+    "Freehold"
+  ],
+  "coordinates": {
+    "lat": 8.0157117,
+    "lng": 98.3674947
+  },
+  "unitTypes": [
+    {
+      "name": "Villa G10: 3 Bedrooms, 4 Bathrooms",
+      "bedrooms": 3,
+      "bathrooms": 4,
+      "size": "273.58",
+      "landSqm": "334.64",
+      "price": 11900000,
+      "priceType": "Advertised price"
+    },
+    {
+      "name": "Villa G11: 3 Bedrooms, 4 Bathrooms",
+      "bedrooms": 3,
+      "bathrooms": 4,
+      "size": "284.90",
+      "landSqm": "429.77",
+      "price": 12900000,
+      "priceType": "Advertised price",
+      "floorPlan": "/assets/images/floorplans/glory-green-hills-villas/glory-green-hills-villas-type-e-3-bedroom-floor-plan.jpg"
+    },
+    {
+      "name": "Villa G8: 3 Bedrooms, 4 Bathrooms",
+      "bedrooms": 3,
+      "bathrooms": 4,
+      "size": "273.58",
+      "landSqm": "494.44",
+      "price": 13900000,
+      "priceType": "Advertised price"
+    },
+    {
+      "name": "Villa G1: 3 Bedrooms, 4 Bathrooms",
+      "bedrooms": 3,
+      "bathrooms": 4,
+      "size": "284.90",
+      "landSqm": "505.96",
+      "price": 13900000,
+      "priceType": "Advertised price",
+      "floorPlan": "/assets/images/floorplans/glory-green-hills-villas/glory-green-hills-villas-type-e-3-bedroom-floor-plan.jpg"
+    },
+    {
+      "name": "Villa G7: 3 Bedrooms, 4 Bathrooms",
+      "bedrooms": 3,
+      "bathrooms": 4,
+      "size": "284.90",
+      "landSqm": "521.78",
+      "price": 14500000,
+      "priceType": "Advertised price",
+      "floorPlan": "/assets/images/floorplans/glory-green-hills-villas/glory-green-hills-villas-type-e-3-bedroom-floor-plan.jpg"
+    },
+    {
+      "name": "Villa G6: 3 Bedrooms, 4 Bathrooms",
+      "bedrooms": 3,
+      "bathrooms": 4,
+      "size": "284.90",
+      "landSqm": "523.56",
+      "price": 14500000,
+      "priceType": "Advertised price",
+      "floorPlan": "/assets/images/floorplans/glory-green-hills-villas/glory-green-hills-villas-type-e-3-bedroom-floor-plan.jpg"
+    },
+    {
+      "name": "Villa G4: 3 Bedrooms, 4 Bathrooms",
+      "bedrooms": 3,
+      "bathrooms": 4,
+      "size": "284.90",
+      "landSqm": "575.41",
+      "price": 15900000,
+      "priceType": "Advertised price",
+      "floorPlan": "/assets/images/floorplans/glory-green-hills-villas/glory-green-hills-villas-type-e-3-bedroom-floor-plan.jpg"
+    },
+    {
+      "name": "Villa G3: 3 Bedrooms, 4 Bathrooms",
+      "bedrooms": 3,
+      "bathrooms": 4,
+      "size": "284.90",
+      "landSqm": "608.06",
+      "price": 15900000,
+      "priceType": "Advertised price",
+      "floorPlan": "/assets/images/floorplans/glory-green-hills-villas/glory-green-hills-villas-type-e-3-bedroom-floor-plan.jpg"
+    }
+  ],
+  "facilities": [
+    "Private swimming pool for every villa",
+    "Private garden",
+    "Pool terrace",
+    "Western kitchen",
+    "Covered parking for two cars",
+    "24-hour security",
+    "CCTV",
+    "Communal garden"
+  ],
+  "paymentPlan": [
+    "Reservation deposit: THB 200,000",
+    "35% on signing the sale and purchase agreement, within 30 days",
+    "15% at construction start",
+    "20% at the start of roof installation",
+    "10% on completion of the structure and walls",
+    "10% on completion of built-in fittings",
+    "10% on handover"
+  ],
+  "nearby": [
+    {
+      "place": "Makro Thalang",
+      "distance": "5.2 km",
+      "mode": "driving"
+    },
+    {
+      "place": "Thalang Hospital",
+      "distance": "5.6 km",
+      "mode": "driving"
+    },
+    {
+      "place": "Robinson Lifestyle Thalang",
+      "distance": "6.7 km",
+      "mode": "driving"
+    },
+    {
+      "place": "Lotus's Thalang",
+      "distance": "7.8 km",
+      "mode": "driving"
+    },
+    {
+      "place": "Porto de Phuket",
+      "distance": "9.2 km",
+      "mode": "driving"
+    },
+    {
+      "place": "Boat Avenue",
+      "distance": "9.9 km",
+      "mode": "driving"
+    },
+    {
+      "place": "Bang Tao Beach",
+      "distance": "9.9 km",
+      "mode": "driving"
+    },
+    {
+      "place": "Laguna Phuket",
+      "distance": "10.8 km",
+      "mode": "driving"
+    },
+    {
+      "place": "Layan Beach",
+      "distance": "13.4 km",
+      "mode": "driving"
+    },
+    {
+      "place": "Ao Po Grand Marina",
+      "distance": "16.9 km",
+      "mode": "driving"
+    },
+    {
+      "place": "Phuket International Airport",
+      "distance": "18.8 km",
+      "mode": "driving"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Where are Glory Green Hills Villas?",
+      "answer": "In Si Sunthon, Thalang district, Phuket, Thailand, inland near Ban Lipon. Bang Tao Beach and Boat Avenue are about 10 km away by road and Phuket International Airport about 19 km."
+    },
+    {
+      "question": "How much do the villas cost?",
+      "answer": "Advertised prices for eight 3-bedroom villas run from THB 11,900,000 (G10, 334.64 sqm plot) to THB 15,900,000 (G3 and G4). Prices and availability change, so we confirm them before you reserve."
+    },
+    {
+      "question": "Are there 4-bedroom villas?",
+      "answer": "Marketing material mentions 3 and 4 bedrooms, but the villas currently advertised with a price all have 3 bedrooms and 4 bathrooms."
+    },
+    {
+      "question": "Can foreigners buy a villa here?",
+      "answer": "Agencies list both leasehold and freehold options. Foreigners generally cannot own Thai land in their own name, so the usual routes are a registered lease of the land or a Thai company. Take independent legal advice."
+    },
+    {
+      "question": "How does payment work?",
+      "answer": "A THB 200,000 reservation, then 35% on contract, 15% at construction start, 20% at roof installation, 10% for structure and walls, 10% for built-ins and 10% on handover. The contract governs."
+    },
+    {
+      "question": "What are the running costs?",
+      "answer": "The advertised common area fee is THB 7,000, with no billing period stated, plus a THB 100,000 sinking fund. Ask for both in writing, along with transfer fees and taxes."
+    },
+    {
+      "question": "When will the villas be ready?",
+      "answer": "They are sold off-plan and agencies give different timings, from a Q4 2026 target to about 12 months of construction after the first payment. Get the date for your villa in the contract."
+    }
+  ],
+  "imagesStatus": "available",
+  "cover": "/assets/images/projects/glory-green-hills-villas/glory-green-hills-villas-villa-exterior-pool-terrace.jpg",
+  "images": [
+    "/assets/images/projects/glory-green-hills-villas/glory-green-hills-villas-villa-stream-side-view.jpg",
+    "/assets/images/projects/glory-green-hills-villas/glory-green-hills-villas-private-pool-garden.jpg",
+    "/assets/images/projects/glory-green-hills-villas/glory-green-hills-villas-villa-aerial-render.jpg",
+    "/assets/images/projects/glory-green-hills-villas/glory-green-hills-villas-villa-entrance-carport.jpg",
+    "/assets/images/projects/glory-green-hills-villas/glory-green-hills-villas-living-room-pool-view.jpg",
+    "/assets/images/projects/glory-green-hills-villas/glory-green-hills-villas-living-dining-kitchen.jpg",
+    "/assets/images/projects/glory-green-hills-villas/glory-green-hills-villas-dining-area.jpg",
+    "/assets/images/projects/glory-green-hills-villas/glory-green-hills-villas-master-bedroom-pool-view.jpg",
+    "/assets/images/projects/glory-green-hills-villas/glory-green-hills-villas-bedroom-with-bathroom.jpg",
+    "/assets/images/projects/glory-green-hills-villas/glory-green-hills-villas-guest-bedroom.jpg",
+    "/assets/images/projects/glory-green-hills-villas/glory-green-hills-villas-bathroom-vanity-shower.jpg",
+    "/assets/images/projects/glory-green-hills-villas/glory-green-hills-villas-walk-in-shower.jpg",
+    "/assets/images/projects/glory-green-hills-villas/glory-green-hills-villas-outdoor-shower-jacuzzi.jpg",
+    "/assets/images/projects/glory-green-hills-villas/glory-green-hills-villas-entry-courtyard-garden.jpg",
+    "/assets/images/projects/glory-green-hills-villas/glory-green-hills-villas-corridor-timber-screens.jpg",
+    "/assets/images/projects/glory-green-hills-villas/glory-green-hills-villas-laundry-room.jpg"
+  ],
+  "imageCaptions": [
+    "Single-storey villa with private pool and timber terrace at Glory Green Hills Villas (render)",
+    "Villa beside a natural stream with hills behind (render)",
+    "Private pool edged with stone and tropical planting (render)",
+    "Aerial view of the villa layout with pool and terraces (render)",
+    "Villa entrance with covered parking for two cars (render)",
+    "Open living room facing the pool (render)",
+    "Living, dining and kitchen space opening to the pool deck (render)",
+    "Dining table and lounge with full-height glazing (render)",
+    "Master bedroom beside the pool (render)",
+    "Bedroom with armchair and adjoining bathroom (render)",
+    "Bedroom with glass walls and built-in wardrobe (render)",
+    "Bathroom with vanity and walk-in shower (render)",
+    "Glass-enclosed walk-in shower (render)",
+    "Open-air shower beside a plunge pool (render)",
+    "Entry courtyard with stepping stones and a specimen tree (render)",
+    "Walkway screened with timber louvres (render)",
+    "Laundry room with shelving (render)"
+  ],
+  "imageCredit": "Developer renders and floor plan, as published by agencies. They are not photographs of completed villas, and final finishes may differ.",
+  "floorPlans": [
+    "/assets/images/floorplans/glory-green-hills-villas/glory-green-hills-villas-type-e-3-bedroom-floor-plan.jpg"
+  ],
+  "floorPlanCaptions": [
+    "Type E, 3 bedrooms: ground floor, 284.90 sqm living space"
+  ],
+  "sources": [
+    {
+      "label": "FazWaz: project, units, payment plan and fees",
+      "url": "https://www.fazwaz.com/projects/thailand/phuket/thalang/si-sunthon/glory-green-hills-villas"
+    },
+    {
+      "label": "Villa Carte: renders, floor plan and unit sizes",
+      "url": "https://villacarte.com/en/sale/phuket/glory-green-hills-villas"
+    },
+    {
+      "label": "Phuket.Net: unit price list",
+      "url": "https://www.phuket.net/property/project/glory-green-hills-villas/"
+    }
+  ],
+  "relatedProjects": [
+    "sunti-residence",
+    "ayana-soluna-villas",
+    "the-harmony-by-wallaya-villas"
+  ],
+  "researchNotes": "Checked 2026-12-11. Prices, plots and sizes: FazWaz unit pages (8 units), plot sizes match the developer master plan. Phuket.Net lists a different, partly older set (G5 12.65M, G9/G11 12.9M, G12 13.9M, G2 15.9M, G1 sold 13.28M, all 250 sqm). Older FazWaz plan marks G1 sold, G2/G12 reserved while G1 is still listed at 13.9M: confirm availability. Homeinphuket shows 9.9M-15.9M; Lazudi 12.66M. Completion: Papaya says Q4 2026, Villa Carte says built after first payment. Legal company name unconfirmed ('Co., Ltd' per Home in Phuket). Google Maps lists phone 096 895 6392. Distances: OpenStreetMap/OSRM driving from the Google Maps pin; agency claims (e.g. Bang Tao 7 km, Ao Po 5 km) did not match. Image reuse permission not obtained. Master plan not published: only agency-watermarked copies found."
+}
