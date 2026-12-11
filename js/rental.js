@@ -144,8 +144,7 @@
     if (!a || a < today()) mark(f.inn, tr('err.checkin'));
     if (!b || !a || b <= a) mark(f.out, tr('err.checkout'));
     var sel = chosen();
-    if (!sel.length) mark(f.locset, tr('err.location'));
-    else if (sel.indexOf('other') > -1 && !f.other.value.trim()) mark(f.other, tr('err.location_other'));
+    if (sel.indexOf('other') > -1 && !f.other.value.trim()) mark(f.other, tr('err.location_other'));
     if (!(isFinite(parseFloat(f.budget.value)) && parseFloat(f.budget.value) > 0)) mark(f.budget, tr('err.budget'));
     if (!f.name.value.trim()) mark(f.name, tr('err.name'));
     var phone = f.phone.value.trim();
@@ -182,7 +181,7 @@
       'Adults: ' + d.adults, 'Children: ' + d.kids, '',
       'Check-in: ' + fmtDate(d.a, 'en-GB'), 'Check-out: ' + fmtDate(d.b, 'en-GB'),
       'Duration: ' + nights + (nights === 1 ? ' night' : ' nights'), estTxt, '',
-      'Preferred locations: ' + locTxt, '',
+      'Preferred locations: ' + (locTxt || 'not specified'), '',
       'Budget: ' + budget, '',
       'Additional requirements:', f.notes.value.trim() ? f.notes.value.trim() : '(none)', '',
       'Customer:', 'Name: ' + f.name.value.trim(),
@@ -191,7 +190,7 @@
       'Please contact the customer to check availability and provide suitable rental options.'
     ];
     var subject = 'New Rental Inquiry';
-    return { subject: subject + ' – ' + f.property.value + ' – ' + locTxt, body: lines.join('\n') };
+    return { subject: subject + ' – ' + f.property.value + (locTxt ? ' – ' + locTxt : ''), body: lines.join('\n') };
   };
 
   /* ---- send via WhatsApp with duplicate protection ---- */
