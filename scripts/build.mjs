@@ -1615,7 +1615,7 @@ function homePage() {
 				<div class="hero-ctas">
 					<a class="hero-cta" href="${lp('/sale/')}"><i class="fa fa-home"></i> ${T('hero.buy')}</a>
 					<a class="hero-cta" href="${lp('/rent/')}"><i class="fa fa-key"></i> ${T('hero.rent')}</a>
-					<a class="hero-cta" href="${lp('/projects/')}"><i class="fa fa-building"></i> ${T('hero.projects')}</a>
+					<a class="hero-cta" href="${lp('/guides/')}"><i class="fa fa-book"></i> ${T('hero.guides')}</a>
 				</div>
 			</div>
 		</div>
