@@ -1,0 +1,214 @@
+{
+  "category": "buying",
+  "published": "2026-12-13",
+  "modified": "2026-12-13",
+  "title": "New Developments vs Completed Properties in Phuket",
+  "description": "New development or completed property in Phuket? Compare off-plan and ready condos and villas: timing, payment, facilities, rental start and who each suits.",
+  "h1": "New Developments vs Completed Properties in Phuket",
+  "sub": "Off-plan, under construction and ready-to-use homes compared",
+  "image": "/assets/images/projects/the-title-vivi/the-title-vivi-condominium-front-render.jpg",
+  "intro": "Phuket buyers usually meet two kinds of property: new developments, which include off-plan projects and buildings still under construction, and completed properties that already stand and can be visited. Neither is better in every case. This guide explains how they differ in availability, facilities, surroundings, payment and rental timing, so you can see which kind matches your plans before you look at individual projects.",
+  "sections": [
+    {
+      "h2": "What are new developments?",
+      "img": {
+        "src": "/assets/images/projects/the-title-vivi/the-title-vivi-condominium-front-render.jpg",
+        "alt": "Computer-generated render of The Title Vivi, an off-plan condominium in Cherng Talay, Phuket",
+        "credit": "Developer render of The Title Vivi (off-plan, completion listed as December 2027). Computer-generated; the project may change.",
+        "creditUrl": "/projects/the-title-vivi/"
+      },
+      "p": [
+        "A new development is a project sold before or during construction, or one that has only just been finished. In Phuket this covers off-plan condominiums and villa projects that are announced and sold from plans, buildings under construction, and recently completed projects that still have units from the developer.",
+        "Buyers consider them for the layouts and unit choice, for facilities designed as one package such as a rooftop pool, gym or co-working space, and for developer payment plans that spread the price over the build. Typical locations are the areas where land for large projects is still available, including Bang Tao and Cherng Talay, Rawai, Kamala, Naiyang and Kathu. Our catalogue currently lists {n_offplan} projects that are pre-sale or under construction."
+      ]
+    },
+    {
+      "h2": "What are completed properties?",
+      "img": {
+        "src": "/assets/images/projects/the-title-heritage-bang-tao/g1.jpg",
+        "alt": "Completed residential building with lagoon-style pool at The Title Heritage Bang Tao, Phuket",
+        "credit": "Developer render of The Title Heritage Bang Tao (completed, January 2026 in our catalogue). Computer-generated image.",
+        "creditUrl": "/projects/the-title-heritage-bang-tao/"
+      },
+      "p": [
+        "A completed property is already built. It can be a ready condominium bought from the developer, a resale condominium, a finished villa or a unit in an established residential development with working facilities and neighbours.",
+        "Buyers consider them because the unit, building and surroundings can be seen in person, furniture and fittings can be judged on site, and the home can be used sooner. Our catalogue currently lists {n_completed} completed projects."
+      ]
+    },
+    {
+      "h2": "Main differences",
+      "p": [
+        "The table sets the two options side by side. Which column matters most depends on your timeline and purpose."
+      ],
+      "table": {
+        "head": [
+          "Factor",
+          "New developments",
+          "Completed properties"
+        ],
+        "rows": [
+          [
+            "Property condition",
+            "Depends on the construction stage",
+            "Can be viewed in its existing condition"
+          ],
+          [
+            "Availability",
+            "Depends on completion",
+            "Usually available sooner"
+          ],
+          [
+            "Facilities",
+            "May still be under development",
+            "Existing facilities can be inspected"
+          ],
+          [
+            "Surroundings",
+            "May change during development",
+            "More established environment"
+          ],
+          [
+            "Payment structure",
+            "Developer-specific payment plans",
+            "Depends on the seller and the property"
+          ],
+          [
+            "Rental availability",
+            "Depends on completion and readiness",
+            "Potentially available sooner"
+          ],
+          [
+            "Property selection",
+            "Available units and layouts",
+            "Existing inventory"
+          ],
+          [
+            "Interior and furniture",
+            "Depends on the developer specification",
+            "Can be assessed in person"
+          ]
+        ]
+      }
+    },
+    {
+      "h2": "Construction and completion considerations",
+      "p": [
+        "A new project moves through stages: launch and sales, foundations and structure, finishing, then handover. The published completion date is a target, and the stage shown on the project page tells you how far the build has come. For example, The Title Vivi in Cherng Talay is listed as off-plan with completion in December 2027, while The Title Heritage Bang Tao is listed as completed.",
+        "Availability follows construction. A unit in a building that is not finished cannot be lived in or rented, and the date you receive it can differ from the first announcement. What the developer specified in brochures and renders is also not always identical to what is delivered, so computer-generated images should be read as intent, not as a finished photograph. A completed property removes most of that uncertainty because the delivered result is visible."
+      ]
+    },
+    {
+      "h2": "Price and payment differences",
+      "p": [
+        "Developers advertise a starting price, often for the smallest or least expensive unit, and may add promotions or payment plans during construction. The units that are actually available can cost more than the headline figure, and an advertised price is not a guarantee that a unit remains on sale.",
+        "Completed properties are priced by the seller, whether the developer or an owner, and the terms depend on that seller and on the property. Because prices and offers change, check current figures on each project page, where we show the source and the date we last verified them. Our catalogue includes both kinds, for example the off-plan The Title Vivi and the completed Arise Vibe in Si Sunthon."
+      ]
+    },
+    {
+      "h2": "Rental and investment considerations",
+      "p": [
+        "Rental income can only start once a unit exists, is furnished and is ready to let, so a new development usually means a waiting period with no rent, while a completed unit can potentially be let sooner. After that, rent depends on location, property type, how the unit is furnished, the building's facilities and demand in the area, and these vary between projects.",
+        "Running costs also differ: common area fees, sinking fund, management and repairs. No source can promise a rental return or future price growth, and a new development is not automatically a better investment than a completed one. You can model your own assumptions with the calculator and read about management below."
+      ],
+      "block": "calc-link"
+    },
+    {
+      "h2": "Rental management",
+      "p": [
+        "Owners who do not live in Phuket often use a management company for guests, cleaning and maintenance. Fees and services vary, so compare them before you decide."
+      ],
+      "block": "mgmt-link"
+    },
+    {
+      "h2": "Which option may suit different buyers?",
+      "p": [
+        "These are neutral scenarios, not advice for your situation."
+      ],
+      "ul": [
+        "Moving soon: a completed property can be used sooner and viewed before you decide.",
+        "A future holiday home: a new development may fit if you can wait and want to choose a layout early.",
+        "Investors considering rental income: compare the start date of rent, the location and the running costs of each project, not only the price.",
+        "Buyers who want new facilities: new developments are designed with modern shared facilities, which you can compare through renders and later by visiting.",
+        "Buyers who prefer an established environment: completed projects show the real neighbours, traffic, noise and condition of common areas."
+      ]
+    },
+    {
+      "h2": "Next step",
+      "p": [
+        "Considering a new development or a completed property in Phuket? NightDestiny can help you compare available properties and find options that match your requirements.",
+        "Ownership rules for foreigners and the cost of owning a condo are explained in our guides on freehold and leasehold and on condo fees."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "Are new developments cheaper than completed properties in Phuket?",
+      "a": "Not always. Developers often advertise an attractive starting price for a small unit, but what you pay depends on the unit, the project and its location. Completed properties are priced by their sellers. Compare like with like on each project page."
+    },
+    {
+      "q": "Can completed condominiums generate rental income immediately?",
+      "a": "A completed, furnished unit can potentially be let sooner than one still under construction, but income is not guaranteed. It depends on location, condition, the building's rental rules and demand."
+    },
+    {
+      "q": "How long do Phuket developments usually take to complete?",
+      "a": "It varies by project and its size. Rely on the stated completion date and construction stage of the specific project, and remember that dates can move. Our project pages show the stage and the date."
+    },
+    {
+      "q": "Are new developments always a better investment?",
+      "a": "No. A new development can offer new facilities and payment plans, while a completed property offers certainty about the building and surroundings. Neither guarantees returns or price growth."
+    },
+    {
+      "q": "Can foreigners buy completed condominiums in Phuket?",
+      "a": "Foreigners can generally own condominium units in freehold within the foreign quota of a building. Leasehold is another route. Details and limits are in our freehold and leasehold guide, and you should take legal advice for your case."
+    },
+    {
+      "q": "What is the difference between off-plan and newly completed properties?",
+      "a": "Off-plan means the unit is sold from plans before the building is finished. A newly completed property is finished and can be inspected, though the developer may still be handing over units."
+    }
+  ],
+  "projects": [
+    "the-title-vivi",
+    "the-modeva",
+    "the-title-heritage-bang-tao",
+    "the-title-legendary-bang-tao",
+    "the-title-cielo-rawai",
+    "arise-vibe"
+  ],
+  "locations": [
+    "bang-tao",
+    "cherng-talay",
+    "rawai",
+    "naiyang"
+  ],
+  "relatedGuides": [
+    "buying-villa-vs-condominium",
+    "freehold-leasehold",
+    "condo-sinking-fund-common-area-fees-phuket",
+    "best-areas-to-buy-property-phuket",
+    "phuket-rental-yield-calculator",
+    "property-management-phuket",
+    "living-in-phuket-schools-healthcare-infrastructure"
+  ],
+  "related": [
+    {
+      "href": "/sale/",
+      "label": "Properties for sale in Phuket"
+    },
+    {
+      "href": "/projects/",
+      "label": "New projects in Phuket"
+    },
+    {
+      "href": "/contact/",
+      "label": "Contact NightDestiny"
+    }
+  ],
+  "waMsg": "Hello! I am comparing new developments and completed properties in Phuket. Could you suggest options?",
+  "references": [
+    {
+      "label": "Thailand Land Department (official)",
+      "url": "https://www.dol.go.th/"
+    }
+  ],
+  "disclaimer": "General information only, not legal, tax or investment advice. Prices, availability and completion dates change; confirm them with the developer or seller before paying a deposit."
+}
