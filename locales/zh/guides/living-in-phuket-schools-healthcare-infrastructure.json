@@ -1,0 +1,263 @@
+{
+  "category": "lifestyle",
+  "published": "2026-12-13",
+  "modified": "2026-12-13",
+  "title": "普吉岛生活：学校、医疗与日常配套设施",
+  "description": "普吉岛生活：国际学校、医院、购物、交通和日常服务，以及各主要居住区对长期居民的差异。",
+  "h1": "普吉岛生活：学校、医疗与日常配套设施",
+  "sub": "面向家庭、专业人士和退休人士的日常生活实用指南",
+  "image": "/assets/images/guides/phuket-old-town-street-residential.jpg",
+  "intro": "普吉岛既是旅游岛，也是许多人全年居住的地方。日常生活很大程度上取决于您选择的区域：邦涛、卡塔和普吉镇的学校、医院、超市以及每天早晨开车的道路各不相同。本指南根据能够核实的官方网站，介绍岛上有什么、在哪里，以及各区域如何比较。这是一份生活指南，而不是购房指南。",
+  "sections": [
+    {
+      "h2": "普吉岛的日常生活是怎样的？",
+      "img": {
+        "src": "/assets/images/guides/phuket-old-town-street-residential.jpg",
+        "alt": "普吉镇老城的住宅街道，两侧为店屋",
+        "credit": "摄影：JULIANISME，CC BY-SA 4.0，Wikimedia Commons"
+      },
+      "p": [
+        "普吉岛属热带气候，大致从 5 月到 10 月为较湿润的雨季，从 11 月到次年 4 月为较干燥的季节；官方天气预报由泰国气象厅发布。海滩和度假村集中在西海岸，而普吉镇和内陆地区则集中了大部分政府服务、市场和历史悠久的社区。",
+        "岛上几个区域都有国际社区，包括邦涛、切隆泰和拉古纳一带的西北部，拉威、奈汉和查龙一带的南部，以及西海岸的度假区。芭东等旅游区繁忙，夜晚喧闹，而居住区往往更安静，但前往商店和学校需要汽车或摩托车。"
+      ]
+    },
+    {
+      "h2": "普吉岛的国际学校",
+      "p": [
+        "普吉岛有多所分布在全岛的国际学校，因此学校往往决定家庭选择居住的区域。下表列出了官方网站已核实的在运营学校。课程和年龄范围仅在学校官网提供时才注明；招生名额和学费请直接向各学校确认。",
+        "普吉岛还有其他学校。下面列出的是官方网站可以核实或广为人知的学校。"
+      ],
+      "table": {
+        "head": [
+          "学校",
+          "区域",
+          "课程（来自学校信息）"
+        ],
+        "rows": [
+          [
+            "British International School, Phuket (BISP)",
+            "Koh Kaew，孟普吉（Thepkrasattri 路）",
+            "英国国家课程、IGCSE、IB 文凭和 BTEC；44 英亩校园"
+          ],
+          [
+            "BCIS International School Phuket",
+            "查龙",
+            "2 至 18 岁；剑桥（英式）或法国国家课程"
+          ],
+          [
+            "UWC Thailand",
+            "Thalang（Thepkasattri 一带）",
+            "国际文凭（IB）课程（学校介绍为完整的 IB 路径）"
+          ],
+          [
+            "HeadStart International School",
+            "多个校区，包括切隆泰",
+            "英式教育；各校区的年龄范围请另行确认"
+          ],
+          [
+            "Kajonkiet International School Phuket (KISP)",
+            "卡图一带（据学校名录）",
+            "英式年级设置（学校网站提及 Reception 至 Year 13）"
+          ],
+          [
+            "Oak Meadow International School",
+            "Wichit，孟普吉",
+            "幼儿园、小学、初中和高中；29 公顷湖畔校园"
+          ]
+        ]
+      },
+      "p2": [
+        "我们不公布学费、排名或招生名额，因为这些会变化，最好直接向学校确认。"
+      ]
+    },
+    {
+      "h2": "普吉岛的医疗",
+      "p": [
+        "普吉岛的医疗包括许多外籍人士和游客使用的私立医院，以及公共卫生部下属的公立医院。私立医院通常提供国际患者服务和英语工作人员；公立医院服务更广泛的人群，通常更繁忙。",
+        "位于普吉镇的 Bangkok Hospital Phuket 设有急诊与创伤中心，据其网站称全天候运营，并设有提供翻译和保险协调服务的国际患者中心。Bangkok Hospital Siriroj 位于 Chalermprakiat Ror 9 路（机场绕行公路）上的 Wichit 一带；Bangkok Hospital 网站注明其前身为 Phuket International Hospital，一些人仍这样称呼它。Vachira Phuket Hospital 是普吉镇的大型公立区域医院。Thalang 和芭东的公立医院服务北部和西海岸。",
+        "在西北部，最近的医院有一定距离：从切隆泰一带驾车，Thalang Hospital 约 9 公里，Bangkok Hospital Phuket 约 20 公里（OSRM 路线估算）。遇到紧急情况请拨打全国急救号码 1669，并了解您所在区域和楼宇的救护安排。"
+      ],
+      "table": {
+        "head": [
+          "医院",
+          "区域",
+          "类型"
+        ],
+        "rows": [
+          [
+            "Bangkok Hospital Phuket",
+            "普吉镇",
+            "私立，24 小时急诊与创伤中心"
+          ],
+          [
+            "Bangkok Hospital Siriroj（前身为 Phuket International Hospital）",
+            "Wichit，靠近普吉镇",
+            "私立"
+          ],
+          [
+            "Vachira Phuket Hospital",
+            "普吉镇",
+            "公立区域医院"
+          ],
+          [
+            "Thalang Hospital",
+            "Thalang",
+            "公立"
+          ],
+          [
+            "Patong Hospital",
+            "芭东",
+            "公立"
+          ]
+        ]
+      },
+      "p2": [
+        "这不是医疗建议，我们也不对医院进行排名。"
+      ]
+    },
+    {
+      "h2": "购物与日常服务",
+      "img": {
+        "src": "/assets/images/guides/phuket-jungceylon-shopping-centre-patong.jpg",
+        "alt": "普吉岛芭东 Jungceylon 购物中心的喷泉",
+        "credit": "摄影：Christophe95，CC BY-SA 4.0，Wikimedia Commons"
+      },
+      "p": [
+        "普吉岛主要的购物和服务中心分布分散，因此哪一个最近取决于您所在的区域。",
+        "Central Phuket（Wichit）是岛上最大的购物中心综合体，位于普吉镇与卡图之间。Jungceylon 是芭东的主要商场。切隆泰的 Porto de Phuket 是靠近邦涛和拉古纳的购物餐饮区。位于 Si Sunthon、Thepkrasattri 路上的 Robinson Lifestyle Thalang 服务北部，南部的查龙也有 Robinson Lifestyle。每个主要区域都有超市、药店、银行和生鲜市场；普吉镇有历史悠久的市场和周日步行街，芭东有 Banzaan 生鲜市场。"
+      ]
+    },
+    {
+      "h2": "交通与出行",
+      "p": [
+        "大多数居民使用私家车或摩托车。普吉岛没有地铁或火车。有出租车和网约车应用，但在较安静的区域可能价格较高或等车较久，旺季主干道会拥堵。",
+        "据运营方网站，Phuket Smart Bus 运营一条从机场通往岛南部的公交路线，停靠站包括芭东、卡伦和拉威。在日常出行依赖它之前，请向运营方确认最新的路线、时刻表和票价。",
+        "机场位于北部。从邦涛和切隆泰一带驾车约 20 公里，据 OSRM 路线估算非高峰时约 25 至 30 分钟；交通拥堵时更久。住在北部意味着机场便利、以驾车为主的日常生活；住在中部意味着服务近但交通更拥堵；住在南部意味着靠近海滩、节奏更安静，但去机场的路程更长。"
+      ]
+    },
+    {
+      "h2": "居住区域与日常便利",
+      "p": [
+        "以下区域仅作一般性描述，没有哪一个对所有人都最好。各区域页面提供更多项目和详情。"
+      ],
+      "ul": [
+        "邦涛和切隆泰：位于西北部，有 Boat Avenue、Porto de Phuket 和庞大的国际社区。适合接受以驾车为主的家庭和长期居民。医院有一定距离。",
+        "拉古纳：邦涛内带高尔夫和泻湖的度假区。安静且管理完善。适合想要安全度假环境的居民。",
+        "卡马拉：位于素林和芭东之间的西海岸中等规模村庄。适合想要更安静海滩和本地商店的人。",
+        "芭东：最繁忙的旅游区，有 Jungceylon、夜生活和公立医院。适合希望活动和服务近在步行范围内的人。",
+        "卡图：位于芭东和普吉镇之间的内陆区，有高尔夫，更有本地气息。适合想居中、远离海滩的人。",
+        "普吉镇：全岛的行政和文化中心，有医院、市场和老城。适合想要城市服务和历史街区的人。",
+        "拉威：南部海岸，有历史悠久的外籍人士社区和海鲜餐厅。适合想住南部、喜欢村庄氛围的居民。",
+        "奈汉：西南部海湾，有海滩和湖泊，通常较安静。适合重视自然和宁静的人。",
+        "查龙：中南部，有 BCIS Phuket，交通联系良好。适合需要兼顾南部和中部的家庭。",
+        "卡塔和卡伦：西海岸繁忙的海滩区域，有餐厅和商店。适合想要海滩生活且服务就近的人。"
+      ]
+    },
+    {
+      "h2": "运动、休闲与家庭活动",
+      "img": {
+        "src": "/assets/images/areas/bang-tao/bang-tao-sunset.jpg",
+        "alt": "普吉岛邦涛海滩岩石上的日落",
+        "credit": "摄影：Anton Zelenov，CC BY-SA 4.0，Wikimedia Commons"
+      },
+      "p": [
+        "海滩是主要的免费休闲场所，从西北部漫长的邦涛海滩到南部的奈汉和拉威。运动方面，Thalang 的 Thanyapura 是一处设有训练设施的运动与康养度假村。高尔夫球场包括 Blue Canyon、Red Mountain、Loch Palm、Laguna Phuket Golf Club、Mission Hills Phuket 和 Phuket Country Club。",
+        "每个区域都有餐厅和咖啡馆，选择最多的是 Boat Avenue、芭东、卡塔、普吉镇和拉威一带。家长应了解所选学校附近有哪些课外活动。"
+      ]
+    },
+    {
+      "h2": "长期居住的实际考虑",
+      "p": [
+        "大多数区域由省电力局供电、省自来水局供水；一些别墅依靠水井或水箱，所以请先询问。城镇和繁忙区域的手机信号和网络良好，但在安静的山区和新开发项目中会有差异，请按地址确认运营商选项。",
+        "雨季有强降雨，低洼处的道路会有积水，旺季交通更繁忙。我们不公布生活成本数字，因为它们因生活方式差异很大；请按自己的计划比较租金、学费和水电费的最新价格。国际社区、俱乐部和服务在西北部、南部和普吉镇更易获得。"
+      ]
+    },
+    {
+      "h2": "下一步",
+      "p": [
+        "计划在普吉岛生活？NightDestiny 可以帮助您了解各居住区域，并找到适合长期居住的房产。",
+        "可在我们关于邦涛与拉古纳、拉威与奈汉、卡塔与卡伦的指南中比较区域，或查看下方的房源列表。另有一份指南说明新开发项目与现房的区别。"
+      ],
+      "block": "mgmt-link"
+    }
+  ],
+  "faq": [
+    {
+      "q": "普吉岛适合有孩子的家庭吗？",
+      "a": "许多国际家庭居住在普吉岛。岛上有多所国际学校和私立医院，但日常生活通常需要汽车，距离可能较长，因此请围绕学校和工作地点选择区域。"
+    },
+    {
+      "q": "普吉岛有国际学校吗？",
+      "a": "有。包括 British International School, Phuket、BCIS International School Phuket、UWC Thailand、HeadStart International School、Kajonkiet International School Phuket 和 Oak Meadow International School。课程、年龄和名额请向各学校确认。"
+    },
+    {
+      "q": "普吉岛有国际医院吗？",
+      "a": "普吉岛有提供国际患者服务的私立医院，包括 Bangkok Hospital Phuket 和 Bangkok Hospital Siriroj，以及 Vachira Phuket Hospital 等公立医院。服务和接受的保险请向医院确认。"
+    },
+    {
+      "q": "哪些区域受国际居民欢迎？",
+      "a": "西北部的邦涛、切隆泰和拉古纳，南部的拉威、奈汉和查龙，卡塔和卡伦、卡马拉以及普吉镇都有国际居民。受欢迎程度不是排名，每个区域适合不同需求。"
+    },
+    {
+      "q": "在普吉岛生活必须有车吗？",
+      "a": "大多数居住区需要，或使用摩托车。公共交通有限，出租车用于日常出行价格较高。在芭东、卡塔和普吉镇等密集区域，短途可以步行或骑摩托。"
+    },
+    {
+      "q": "普吉岛哪些地方的日常配套设施便利？",
+      "a": "普吉镇和 Central Phuket 一带的医院、市场和商店种类最多。芭东、有 Porto de Phuket 和 Boat Avenue 的切隆泰，以及查龙的服务也很好。哪里便利取决于您工作和学习的地点。"
+    },
+    {
+      "q": "普吉岛适合长期居住吗？",
+      "a": "许多人长期居住在普吉岛。请考虑您的签证状态、学校、医疗、雨季、交通以及与服务设施的距离。签证规定由泰国当局制定且会变化，请查阅官方来源。"
+    }
+  ],
+  "projects": [
+    "the-title-heritage-bang-tao",
+    "the-title-legendary-bang-tao",
+    "the-title-cielo-rawai",
+    "adora-rawai"
+  ],
+  "locations": [
+    "bang-tao",
+    "cherng-talay",
+    "laguna",
+    "kamala",
+    "patong",
+    "kathu",
+    "phuket-town",
+    "rawai",
+    "nai-harn",
+    "chalong",
+    "kata",
+    "karon"
+  ],
+  "relatedGuides": [
+    "best-areas-to-buy-property-phuket",
+    "bang-tao-vs-laguna",
+    "rawai-vs-nai-harn",
+    "kata-vs-karon",
+    "buying-villa-vs-condominium",
+    "property-management-phuket",
+    "new-developments-vs-completed-properties-phuket"
+  ],
+  "related": [
+    {
+      "href": "/sale/",
+      "label": "普吉岛待售房产"
+    },
+    {
+      "href": "/rent/",
+      "label": "普吉岛长期租赁"
+    },
+    {
+      "href": "/locations/",
+      "label": "普吉岛区域"
+    },
+    {
+      "href": "/contact/",
+      "label": "联系 NightDestiny"
+    }
+  ],
+  "waMsg": "您好！我计划在普吉岛生活，能帮我选择区域并找房吗？",
+  "disclaimer": "一般生活信息，不构成医疗、教育、法律或移民建议。详情会变化，请向各学校、医院和运营方确认。行程时间为路线估算，并非保证。"
+}
