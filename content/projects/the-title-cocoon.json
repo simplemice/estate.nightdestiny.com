@@ -9,19 +9,22 @@
   "featured": false,
   "publishedAt": "2026-11-17",
   "developer": "Rhom Bho Property",
-  "shortDescription": "A new seven-storey condominium on Soi Cherngtalay 3 in Choeng Thale, part of the Rhom Bho Property \"The Title\" collection, with one-bedroom apartments open to foreign buyers.",
-  "description": "The Title Cocoon is an upcoming condominium on Soi Cherngtalay 3 in Choeng Thale, on Phuket's northwest side, from Rhom Bho Property, the developer behind the The Title brand. The official project site shows a seven-storey building and one-bedroom apartments on floors 1 to 7, sold within the foreign quota.\n\nThe project site names Bang Tao Beach, Surin Beach, Boat Avenue, Porto de Phuket and Laguna Phuket as nearby, without distances. It advertises 0% instalments for the whole construction period; prices, unit sizes, ownership type, facilities and the completion date had not been published when we checked.\n\nMessage us on WhatsApp for the current price list, unit sizes and handover date.",
-  "cardDescription": "A new seven-storey condominium on Soi Cherngtalay 3 in Choeng Thale, part of the Rhom Bho Property \"The Title\" collection, with one-bedroom apartments open to foreign buyers.",
-  "seoTitle": "The Title Cocoon, New Condominium in Cherng Talay, Phuket",
-  "seoDescription": "The Title Cocoon by Rhom Bho Property: a seven-storey Choeng Thale condominium with one-bedroom units for foreign buyers. Enquire on WhatsApp.",
+  "shortDescription": "Proposed seven-storey condominium in Choeng Thale, near Bang Tao, by Rompho Property (The Title brand). One-bedroom units are marketed under the foreign quota; prices and completion date are not yet announced.",
+  "description": "The Title Cocoon is a proposed condominium in Choeng Thale (Cherng Talay), Thalang district, on Phuket's north-west coast, from Rompho Property PCL, the developer behind The Title brand. It is marketed as a seven-storey building of one-bedroom apartments on floors 1 to 7, sold under the foreign quota. Sales are at the pre-sale stage and the project has not been built.\n\nDeveloper. Rompho Property Public Company Limited (Rhom Bho Property) is a Phuket-focused developer listed on the Stock Exchange of Thailand under the ticker TITLE. Its The Title collection includes resort-style condominiums across the island, among them The Title Heritage Bang-Tao and The Title Legendary Bang-Tao, both also in Choeng Thale.\n\nLocation. The coordinates on the official environmental record put the site about 1 km from Lotus's Cherngtalay and Porto de Phuket, 1.6 km from Boat Avenue and 1.4 km from Bang Tao Beach by road. Surin Beach is about 4.3 km away and the Banyan Tree Phuket resort in the Laguna Phuket area about 4.1 km. Phuket International Airport is about 19 km by road. Distances were measured by driving route from the map marker in the government record, not from a surveyed site boundary. The agency sales site gives the street as Soi Cherngtalay 3; the government record lists only the subdistrict, so we treat the street as reported, not confirmed.\n\nEnvironmental status. Thailand's ONEP Smart EIA Plus database holds report 256910-4 for \"The Title Cocoon Condominium\", an EIA-type report filed by Rompho Property and prepared by Phuket Environmental Services Co., Ltd. for a residential building in Choeng Thale subdistrict. The record shows the project as not yet constructed and lists no approval number or approval date. We therefore describe the project as proposed and do not state that the EIA is approved.\n\nWhat is published. The agency project pages show a seven-storey building, one-bedroom units with one bathroom, unfurnished, and a 0% instalment plan for the whole construction period. Unit sizes, number of units, buildings, facilities, prices, the reservation deposit, the payment schedule, the construction start and the completion date had not been announced when we checked on 13 December 2026. No official developer renders or floor plans exist yet; the images on this page are concept illustrations from an independent site.\n\nMessage us on WhatsApp for the current price list, unit sizes, availability and handover date as soon as the developer releases them.",
+  "cardDescription": "Proposed seven-storey condominium in Choeng Thale, near Bang Tao, by Rompho Property (The Title brand). One-bedroom units are marketed under the foreign quota; prices and completion date are not yet announced.",
+  "seoTitle": "The Title Cocoon Phuket: New Condo in Choeng Thale, Bang Tao",
+  "seoDescription": "The Title Cocoon by Rompho Property (The Title): proposed seven-storey condo in Choeng Thale near Bang Tao Beach, 1-bedroom units, foreign quota. Price on request.",
   "primaryKeyword": "The Title Cocoon",
   "secondaryKeywords": [
+    "The Title Cocoon Phuket",
+    "The Title Cocoon Bang Tao",
     "The Title Cocoon Cherng Talay",
-    "Rhom Bho Property condo Choeng Thale",
-    "one bedroom condo Cherng Talay for sale"
+    "The Title Cocoon condominium",
+    "new condominium Bang Tao Phuket",
+    "upcoming Phuket property developments"
   ],
   "priceStatus": "on-request",
-  "lastVerified": "2026-11-17",
+  "lastVerified": "2026-12-13",
   "bedroomsMin": 1,
   "bedroomsMax": 1,
   "bathroomsMin": 1,
@@ -29,34 +32,73 @@
   "floors": "7",
   "constructionStatus": "Pre-sale",
   "paymentPlan": [
-    "0% instalment for the entire construction period (stated on the official project site); other payment terms to be confirmed"
+    "0% instalment for the entire construction period (stated on the agency sales site; reservation fee, deposit and instalment schedule not announced)"
   ],
-  "website": "https://titlecocoon.com/",
+  "website": "",
   "facilities": [],
   "nearby": [
     {
+      "place": "Porto de Phuket",
+      "distance": "0.9 km",
+      "mode": "driving"
+    },
+    {
+      "place": "Lotus's Cherngtalay",
+      "distance": "1.0 km",
+      "mode": "driving"
+    },
+    {
       "place": "Bang Tao Beach",
-      "distance": "Nearby (no distance published)",
-      "mode": "unspecified"
+      "distance": "1.4 km",
+      "mode": "driving"
     },
     {
       "place": "Boat Avenue",
-      "distance": "Nearby (no distance published)",
-      "mode": "unspecified"
+      "distance": "1.6 km",
+      "mode": "driving"
     },
     {
-      "place": "Porto de Phuket",
-      "distance": "Nearby (no distance published)",
-      "mode": "unspecified"
+      "place": "Banyan Tree Phuket (Laguna Phuket area)",
+      "distance": "4.1 km",
+      "mode": "driving"
+    },
+    {
+      "place": "Surin Beach",
+      "distance": "4.3 km",
+      "mode": "driving"
+    },
+    {
+      "place": "Thalang Hospital",
+      "distance": "7.4 km",
+      "mode": "driving"
+    },
+    {
+      "place": "British International School Phuket",
+      "distance": "12.1 km",
+      "mode": "driving"
+    },
+    {
+      "place": "Phuket International Airport",
+      "distance": "19.1 km",
+      "mode": "driving"
+    },
+    {
+      "place": "Bangkok Hospital Phuket",
+      "distance": "19.2 km",
+      "mode": "driving"
     }
   ],
   "sources": [
     {
-      "label": "Official project site",
+      "label": "ONEP Smart EIA Plus: report 256910-4, The Title Cocoon Condominium",
+      "url": "https://eia.onep.go.th/eia/detail?id=16566"
+    },
+    {
+      "label": "titlecocoon.com (agency sales site, not the developer)",
       "url": "https://titlecocoon.com/"
     },
     {
-      "label": "Pattayahome listing",
+      "label": "Pattayahome listing (same text as the agency sales site)",
       "url": "https://pattayahome.info/en/object/the-title-cocoon"
     },
     {
@@ -64,7 +106,7 @@
       "url": "https://thetitlecocoon.com/"
     }
   ],
-  "researchNotes": "Read the official site 2026-11-17. Stated: Rhom Bho Property, Soi Cherngtalay 3 Choeng Thale, 7 floors, 1BR units, foreign quota, 0% instalment during construction. Stats block says \"Bang Tao\" as district (conflicts with Choeng Thale; we used the footer address). Price, completion, unit sizes, unit count, ownership, facilities all \"Stay tuned\". Site lists a broker phone, not used.",
+  "researchNotes": "Re-researched 2026-12-13. ONEP Smart EIA Plus id 16566 confirms report 256910-4 = The Title Cocoon Condominium (EIA, residential building, Choeng Thale, Thalang 83110, owner Rompho Property PCL, preparer Phuket Environmental Services Co., Ltd.; status not yet constructed; approval number and date empty, so NOT shown as approved). Map marker 7.987721, 98.308871 used for OSRM driving distances (Nominatim geocoding; Laguna Phuket measured to Banyan Tao Phuket resort). titlecocoon.com is an agency lead-generation site (same copy as pattayahome.info, broker phone), not the developer: it gives 7 floors, 1BR, foreign quota, 0% instalment, address Soi Cherngtalay 3 (not in the government record). Not found in search: any developer announcement, SET filing, brochure, unit sizes, unit count, prices, completion, facilities. Earlier note that titlecocoon.com was the 'official project site' was wrong. RU/ZH overlays still describe it as official and state Soi 3 as fact: left untouched pending translation approval.",
   "imagesStatus": "available",
   "cover": "/assets/images/projects/the-title-cocoon/photo-1.webp",
   "images": [
@@ -81,5 +123,44 @@
     "page": "https://thetitlecocoon.com/",
     "rights": "REQUIRES_PERMISSION (developer marketing material, used for listing; confirm authorisation)",
     "checked": "2026-11-17"
-  }
+  },
+  "nearbyAreas": [
+    "Bang Tao",
+    "Surin"
+  ],
+  "coordinates": {
+    "lat": 7.987721,
+    "lng": 98.308871
+  },
+  "locationStatus": "approximate",
+  "faq": [
+    {
+      "question": "Where is The Title Cocoon?",
+      "answer": "In Choeng Thale (Cherng Talay), Thalang district, Phuket, close to Bang Tao. By road it is about 1.4 km from Bang Tao Beach, 1.6 km from Boat Avenue, 0.9 km from Porto de Phuket and 4.3 km from Surin Beach, measured from the map marker in the government environmental record."
+    },
+    {
+      "question": "Who is the developer?",
+      "answer": "Rompho Property Public Company Limited (Rhom Bho Property), listed in Thailand as TITLE and the developer of The Title brand. The company is named as project owner in the ONEP environmental database."
+    },
+    {
+      "question": "Has the project received its environmental approval?",
+      "answer": "Not confirmed. Report 256910-4 for The Title Cocoon Condominium is in the ONEP Smart EIA Plus database, but the record shows no approval number or date and lists the project as not yet constructed. Ask the developer for the approval status."
+    },
+    {
+      "question": "What apartments are planned?",
+      "answer": "One-bedroom apartments with one bathroom on floors 1 to 7 of a seven-storey building, marketed under the foreign quota. Unit sizes, unit count and facilities have not been announced."
+    },
+    {
+      "question": "How much does it cost?",
+      "answer": "No price has been published, so we show price on request. Message us for the price list when it is released. We do not publish agent estimates as official prices."
+    },
+    {
+      "question": "When will it be completed?",
+      "answer": "The completion date has not been announced. The agency sales site shows it as to be announced and the project is not yet under construction."
+    },
+    {
+      "question": "Can foreigners buy here?",
+      "answer": "The sales sites list the one-bedroom units under the foreign quota. Availability of quota units, and whether leasehold is offered, must be confirmed with the developer."
+    }
+  ]
 }
