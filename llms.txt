@@ -28,13 +28,13 @@ Contact: WhatsApp / phone +66942654121, email sales@nightdestiny.com. Office: Ph
 - [Rawai](https://estate.nightdestiny.com/locations/rawai/): 12 projects, from THB 2,900,000
 - [Si Sunthon](https://estate.nightdestiny.com/locations/si-sunthon/): 12 projects, from THB 2,870,000
 - [Cherng Talay](https://estate.nightdestiny.com/locations/cherng-talay/): 11 projects, from THB 3,200,000
-- [Thalang](https://estate.nightdestiny.com/locations/thalang/): 10 projects, from THB 11,970,000
+- [Thalang](https://estate.nightdestiny.com/locations/thalang/): 11 projects, from THB 11,970,000
 - [Karon](https://estate.nightdestiny.com/locations/karon/): 8 projects, from THB 3,700,000
 - [Kamala](https://estate.nightdestiny.com/locations/kamala/): 7 projects, from THB 3,990,000
 - [Layan](https://estate.nightdestiny.com/locations/layan/): 6 projects, from THB 3,300,000
 - [Nai Yang](https://estate.nightdestiny.com/locations/naiyang/): 6 projects, from THB 3,100,000
 - [Chalong](https://estate.nightdestiny.com/locations/chalong/): 5 projects, from THB 2,636,000
-- [Kata](https://estate.nightdestiny.com/locations/kata/): 3 projects, from THB 3,255,000
+- [Kata](https://estate.nightdestiny.com/locations/kata/): 4 projects, from THB 3,255,000
 - [Ko Kaeo](https://estate.nightdestiny.com/locations/ko-kaeo/): 3 projects, from THB 4,900,000
 - [Nai Harn](https://estate.nightdestiny.com/locations/nai-harn/): 3 projects, from THB 3,700,000
 - [Kathu](https://estate.nightdestiny.com/locations/kathu/): 2 projects, from THB 2,290,000
@@ -122,6 +122,7 @@ Contact: WhatsApp / phone +66942654121, email sales@nightdestiny.com. Office: Ph
 
 ### Kata
 
+- [Aurora Kata](https://estate.nightdestiny.com/projects/aurora-kata/): pool villa, by Uni Power Holding Co., Ltd., under construction, completion Q3 2027 (agency-listed; one agency says Q4 2026), 4–7 bedrooms, from THB 61,582,680
 - [So Origin Kata Phuket](https://estate.nightdestiny.com/projects/so-origin-kata-phuket/): Low-rise condominium, by Origin Property PCL, under construction, completion Sep 2027, 1–2 bedrooms, from THB 3,255,000
 - [The Katabello](https://estate.nightdestiny.com/projects/the-katabello/): Condominium, by Rhom Bho Property PLC (The Title), under construction, completion Jun 2027, 1–3 bedrooms, from THB 4,240,000
 - [The Title Fizz](https://estate.nightdestiny.com/projects/fizz/): Condominium, by Rhom Bho Property PLC (The Title), pre-sale, 1–3 bedrooms, from THB 5,154,707
@@ -140,7 +141,7 @@ Contact: WhatsApp / phone +66942654121, email sales@nightdestiny.com. Office: Ph
 ### Laguna
 
 - [Angsana Golf Residences Topaz](https://estate.nightdestiny.com/projects/angsana-golf-residences-topaz/): Low-rise branded residences, by Banyan Group Residences (Banyan Group), under construction, completion Q4 2027 (advertised, not confirmed by developer), 2–3 bedrooms, from THB 22,840,000
-- [Banyan Tree Beach Residences Nerea](https://estate.nightdestiny.com/projects/banyan-tree-beach-residences-nerea/): beachfront duplex residences, by Banyan Group, pre-sale, 3 bedrooms, price on request
+- [Banyan Tree Beach Residences Nerea](https://estate.nightdestiny.com/projects/banyan-tree-beach-residences-nerea/): beachfront duplex residences, by Banyan Group, pre-sale, 3 bedrooms, from THB 100,700,000
 - [Banyan Tree Beach Residences Varuna](https://estate.nightdestiny.com/projects/banyan-tree-beach-residences-varuna/): beachfront townhome with rooftop pool, by Laguna Property / Banyan Group Residences, under construction, 4 bedrooms, from THB 129,900,000
 - [Banyan Tree Grand Residences Seaview](https://estate.nightdestiny.com/projects/banyan-tree-grand-residences-seaview/): Branded low-rise residences, by Banyan Group (Laguna Property), completion Q1 2026 (agent figure, handover not confirmed), 3 bedrooms, from THB 82,200,000
 - [Bellaguna Golf Residences Hibiscus](https://estate.nightdestiny.com/projects/bellaguna-golf-residences-hibiscus/): Low-rise condominium, by Laguna Property (Banyan Group), under construction, completion Oct 2029, 1–3 bedrooms, from THB 11,800,000
@@ -238,10 +239,11 @@ Contact: WhatsApp / phone +66942654121, email sales@nightdestiny.com. Office: Ph
 - [Kahli Terraces](https://estate.nightdestiny.com/projects/kahli-terraces/): townhouse / terrace house, under construction, completion Mar 2027, 2 bedrooms, from THB 11,970,000
 - [Luna Vista by Wilawan](https://estate.nightdestiny.com/projects/luna-vista-by-wilawan/): Pool villa, by Wilawan Greenplace Co., Ltd., under construction, completion Q4 2027, 3–4 bedrooms, from THB 29,900,000
 - [MONO Champaca](https://estate.nightdestiny.com/projects/mono-champaca/): pool villa, by The Attitude Club Co., Ltd., under construction, 3–4 bedrooms, from THB 17,900,000
+- [Monstera Nature](https://estate.nightdestiny.com/projects/monstera-nature/): pool villa, by Neramit Property Co., Ltd., off-plan, 3–4 bedrooms, from THB 12,500,000
 - [Sinara Pool Villas](https://estate.nightdestiny.com/projects/sinara-pool-villas/): pool villa, under construction, 3–4 bedrooms, from THB 17,500,000
 - [The Harmony by Wallaya Villas](https://estate.nightdestiny.com/projects/the-harmony-by-wallaya-villas/): pool villa, by Wallaya Villas, 3–5 bedrooms, from THB 27,382,375
 - [The Headland Cape Yamu](https://estate.nightdestiny.com/projects/the-headland-cape-yamu/): Sea-view villa, by P3 Estates Management Co., Ltd., completed, completion Dec 2023, 4 bedrooms, price on request
-- [The Manour](https://estate.nightdestiny.com/projects/the-manour/): villa, completed, completion Jan 2026, 3 bedrooms, price on request
+- [The Manour](https://estate.nightdestiny.com/projects/the-manour/): villa, completed, completion Jan 2026, 3 bedrooms, from THB 25,780,000
 
 ## Optional
 

@@ -22,8 +22,8 @@
     "beachfront duplex residences Bang Tao",
     "Banyan Tree residences Phuket for sale"
   ],
-  "priceStatus": "on-request",
-  "lastVerified": "2026-11-21",
+  "priceStatus": "advertised",
+  "lastVerified": "2026-12-12",
   "bedroomsMin": 3,
   "bedroomsMax": 3,
   "totalUnits": 6,
@@ -52,9 +52,17 @@
     {
       "label": "Banyan Group Residences, official Nerea page",
       "url": "https://www.banyangroupresidences.com/thailand/phuket/banyan-tree-beach-residences-nerea"
+    },
+    {
+      "label": "Get Your Phuket: Nerea duplex price",
+      "url": "https://getyourphuket.com/en/real-estate/sale/object/banyan-tree-beach-residences-nerea-apartments-3-bedroom/"
+    },
+    {
+      "label": "Siam Real Estate: Nerea 3-bedroom duplex",
+      "url": "https://www.siamrealestate.com/detail/phuket/apartment-condo/foreign-freehold/banyan-tree-beach-residences-nerea-exclusive-3-bedroom-luxury-duplex-with-private-pool-for-sale-in-laguna-phuket"
     }
   ],
-  "researchNotes": "Identity confirmed by official Banyan Group Residences launch release (2026-09-29). Not the same as Banyan Tree Beach Residences Varuna/Oceanus/Nammu/Aegir. No price, completion date, unit sizes or ownership type published in sources found; left blank. Checked 2026-11-17. | Phase 5 (2026-11-20) location corrected: \"Bang Tao\" -> \"Laguna Phuket (Bang Tao Beach)\". Evidence: Banyan Group Residences launch release: six residences inside Laguna Phuket, between a lagoon and the Andaman Sea; project text already says \"within Laguna Phuket\".",
+  "researchNotes": "Identity confirmed by official Banyan Group Residences launch release (2026-09-29). Not the same as Banyan Tree Beach Residences Varuna/Oceanus/Nammu/Aegir. No price, completion date, unit sizes or ownership type published in sources found; left blank. Checked 2026-11-17. | Phase 5 (2026-11-20) location corrected: \"Bang Tao\" -> \"Laguna Phuket (Bang Tao Beach)\". Evidence: Banyan Group Residences launch release: six residences inside Laguna Phuket, between a lagoon and the Andaman Sea; project text already says \"within Laguna Phuket\". | 2026-12-12 price audit: Get Your Phuket lists duplex 100.7-102.3M and penthouse 143.4-145.6M; Siam Real Estate shows about USD 3.01M-4.36M, consistent. Embark Estate also gives 100.7M-145.6M. Sizes: Get Your Phuket 292-304 sqm; Siam Real Estate 292-325 sqm. Banyan Group's own releases publish no prices, so these are agency prices and the project moves to Sale on that basis.",
   "imagesStatus": "available",
   "cover": "/assets/images/projects/banyan-tree-beach-residences-nerea/photo-1.webp",
   "images": [
@@ -88,5 +96,24 @@
   },
   "nearbyAreas": [
     "Bang Tao"
+  ],
+  "priceType": "Agent advertised price",
+  "startingPrice": 100700000,
+  "priceNote": "Three-bedroom duplex from agency listings checked 2026-12-12; the developer has not published a price list that we found.",
+  "priceSourceUrl": "https://getyourphuket.com/en/real-estate/sale/object/banyan-tree-beach-residences-nerea-apartments-3-bedroom/",
+  "unitTypes": [
+    {
+      "name": "3 Bedroom Duplex",
+      "bedrooms": 3,
+      "size": "292 to 304",
+      "price": 100700000,
+      "priceType": "Agent advertised price"
+    },
+    {
+      "name": "3 Bedroom Penthouse",
+      "bedrooms": 3,
+      "price": 143400000,
+      "priceType": "Agent advertised price"
+    }
   ]
 }

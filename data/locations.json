@@ -180,6 +180,7 @@
  {
   "name": "Kata",
   "projects": [
+   "aurora-kata",
    "so-origin-kata-phuket",
    "fizz",
    "the-katabello"
@@ -409,6 +410,7 @@
  {
   "name": "Thalang (Thep Krasattri)",
   "projects": [
+   "monstera-nature",
    "the-manour"
   ]
  },

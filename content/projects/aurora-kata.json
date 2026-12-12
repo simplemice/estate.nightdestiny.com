@@ -1,0 +1,161 @@
+{
+  "name": "Aurora Kata",
+  "developer": "Uni Power Holding Co., Ltd.",
+  "category": "Villa",
+  "projectType": "pool villa",
+  "location": "Kata",
+  "area": "Kata",
+  "nearbyAreas": [
+    "Karon"
+  ],
+  "locationStatus": "approximate",
+  "currency": "THB",
+  "published": true,
+  "featured": false,
+  "publishedAt": "2026-12-12",
+  "shortDescription": "Eight hillside pool villas above Kata Beach with 4 to 7 bedrooms, private infinity pools and Andaman Sea views.",
+  "description": "Aurora Kata (listed by agencies as Aurora Villa or Aurora Villas Kata) is a collection of eight hillside pool villas above Kata Beach, on the south-west coast of Phuket. Agencies name the developer as Uni Power Holding Co., Ltd. and describe the villas as built to take in views of Kata Bay and the Andaman Sea.\n\nEvery villa has a private infinity pool and high ceilings with floor-to-ceiling glass in the living area, which one listing gives as 6 m high. Agencies also list indoor and outdoor lounges, a Western kitchen and landscaped gardens, and a shared clubhouse with a rooftop terrace, cafe and lounge, with concierge and property management services.\n\nThree villa types are advertised: a 4-bedroom villa of about 514 sqm from THB 61.6 million, a 6-bedroom villa of about 885 sqm from THB 99.6 million, and a 7-bedroom villa of about 1,218 to 1,229 sqm priced from THB 139.4 million. Agencies quote about THB 120,000 per sqm.\n\nThe project is under construction. We found no official developer website, brochure or floor plans, so the information here comes from agency listings that differ in places, notably on completion (Q3 2027 on most, Q4 2026 on one). Confirm price, availability and specification in writing before reserving.",
+  "cardDescription": "Eight hillside pool villas above Kata Beach: 4 to 7 bedrooms, infinity pools, sea views. Under construction.",
+  "cardImageAlt": "Aurora Kata hillside villa with infinity pool overlooking the Andaman Sea (render)",
+  "seoTitle": "Aurora Kata Phuket: Sea-View Pool Villas above Kata Beach",
+  "seoDescription": "Aurora Kata villas for sale above Kata Beach: eight 4–7 bedroom sea-view pool villas with infinity pools, from ฿61.6M. Prices, status and payment plan.",
+  "primaryKeyword": "Aurora Kata Phuket",
+  "secondaryKeywords": [
+    "Aurora Villas Kata",
+    "Aurora Villa Kata Phuket",
+    "villas for sale in Kata",
+    "property for sale in Kata",
+    "sea view pool villas Phuket"
+  ],
+  "constructionStatus": "Under construction",
+  "completionDate": "Q3 2027 (agency-listed; one agency says Q4 2026)",
+  "totalUnits": 8,
+  "startingPrice": 61582680,
+  "priceStatus": "advertised",
+  "priceType": "Agent advertised price",
+  "priceNote": "Villa V2, 4 bedrooms, 513.81 sqm, from agency listings checked 2026-12-12. The developer publishes no price list that we could find.",
+  "priceSourceUrl": "https://homeinphuket.com/development/aurora-villa",
+  "lastVerified": "2026-12-12",
+  "bedroomsMin": 4,
+  "bedroomsMax": 7,
+  "builtUpMin": 513.81,
+  "builtUpMax": 1229,
+  "privatePool": "yes",
+  "ownership": [
+    "Leasehold",
+    "Freehold"
+  ],
+  "unitTypes": [
+    {
+      "name": "4 Bedroom Villa (Villa V2)",
+      "bedrooms": 4,
+      "size": "513.81",
+      "price": 61582680,
+      "priceType": "Agent advertised price"
+    },
+    {
+      "name": "6 Bedroom Villa",
+      "bedrooms": 6,
+      "size": "885",
+      "price": 99605763,
+      "priceType": "Agent advertised price"
+    },
+    {
+      "name": "7 Bedroom Villa",
+      "bedrooms": 7,
+      "size": "1,218 to 1,229",
+      "price": 139379000,
+      "priceType": "Agent advertised price"
+    }
+  ],
+  "facilities": [
+    "Private infinity pool for every villa",
+    "High ceilings and floor-to-ceiling glass",
+    "Western kitchen",
+    "Indoor and outdoor lounges",
+    "Landscaped gardens",
+    "Clubhouse with rooftop terrace, cafe and lounge",
+    "Concierge and property management",
+    "Gated estate with 24-hour security"
+  ],
+  "paymentPlan": [
+    "Payment in six stages: 30%, then four stages of 15%, then 10% (MORE Group listing)",
+    "Another agency lists a 2% reservation deposit, 28% on signing the contract and 15% on completion of the foundation"
+  ],
+  "nearby": [
+    {
+      "place": "Kata Beach",
+      "distance": "about 3 min",
+      "mode": "driving"
+    },
+    {
+      "place": "Nearest shopping mall",
+      "distance": "about 7 min",
+      "mode": "driving"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Where is Aurora Kata?",
+      "answer": "On the hillside above Kata Beach, Phuket. Agencies give about 3 minutes by car (16 minutes on foot) to the beach; some listings say Karon, and no map location is confirmed."
+    },
+    {
+      "question": "Who is the developer?",
+      "answer": "Agencies name Uni Power Holding Co., Ltd. We found no official developer website, so confirm the developer in the sale contract."
+    },
+    {
+      "question": "How much do the villas cost?",
+      "answer": "Advertised prices start at THB 61,582,680 for a 4-bedroom villa of 513.81 sqm. A 6-bedroom villa is advertised from THB 99.6 million and a 7-bedroom villa from THB 139.4 million. Prices are agency figures, not a developer price list."
+    },
+    {
+      "question": "How many villas are there?",
+      "answer": "Eight, in a gated hillside estate with a shared clubhouse. We did not find which villas are still available."
+    },
+    {
+      "question": "Is Aurora Kata freehold or leasehold?",
+      "answer": "Listings mention both. Foreigners generally cannot own Thai land in their own name, so the usual routes are a registered lease or a Thai company. Take independent legal advice."
+    },
+    {
+      "question": "What is the payment plan?",
+      "answer": "One agency shows six stages of 30%, 15%, 15%, 15%, 15% and 10%; another shows a 2% deposit then 28% on contract. Plans differ, so get the developer's schedule in writing."
+    },
+    {
+      "question": "When will Aurora Kata be completed?",
+      "answer": "Most listings say Q3 2027 and one says Q4 2026. The project is under construction, so ask for the completion date in the contract."
+    }
+  ],
+  "imagesStatus": "available",
+  "cover": "/assets/images/projects/aurora-kata/aurora-kata-villa-infinity-pool-sea-view.jpg",
+  "images": [
+    "/assets/images/projects/aurora-kata/aurora-kata-villa-entrance-sea-horizon.jpg",
+    "/assets/images/projects/aurora-kata/aurora-kata-double-height-living-room.jpg",
+    "/assets/images/projects/aurora-kata/aurora-kata-bedroom-sea-view.jpg"
+  ],
+  "imageCaptions": [
+    "Hillside Aurora villa with a private infinity pool and sea and mountain views (render)",
+    "Entrance level of an Aurora villa with the sea on the horizon (render)",
+    "Double-height living room with curved ceiling edges (render)",
+    "Bedroom with floor-to-ceiling glass facing the sea (render)"
+  ],
+  "imageCredit": "Renders as published by MORE Group. They are not photographs of completed villas, and final finishes may differ.",
+  "sources": [
+    {
+      "label": "Home in Phuket: project and unit prices",
+      "url": "https://homeinphuket.com/development/aurora-villa"
+    },
+    {
+      "label": "MORE Group: payment plan and key facts",
+      "url": "https://moregroup.estate/projects/aurora-villa/"
+    },
+    {
+      "label": "Aster of Asia: project page",
+      "url": "https://asterofasia.com/property/thailand/phuket/aurora-villas-kata"
+    }
+  ],
+  "relatedProjects": [
+    "hightone-seaview-villas",
+    "panorama-kata-ocean-view-villas",
+    "mali-thai-kata"
+  ],
+  "researchNotes": "Checked 2026-12-12. No official website, brochure or Facebook page found; Google Maps has no listing for the project, so no coordinates and no verified distances. Developer Uni Power Holding Co., Ltd. per several agencies (unverified). Prices: Home in Phuket (4BR 513.81 sqm 61,582,680; 6BR from 99,605,763 at 885 sqm; 7BR 1,229 sqm; range 61.583M-158.593M), MORE Group (V2 61,582,680 = ~120,000 per sqm), Aster of Asia and Keller Henson (similar). 7BR price is the lowest of 139.4M-158.6M quoted by agencies; the 7BR size is 1,218 or 1,229 sqm. Layan RE shows a different figure (about 2.96M USD). Completion Q3 2027 on most agencies, Q4 2026 on one. Payment plan differs between MORE Group (30/15/15/15/15/10) and Aster (2% / 28% / 15%). Some listings say Karon; Kata used. An agency mention of the architect Kerry Hill is not used (unverified). Rental yield claims (6.8%, 8.8%) deliberately not published. Images: four MORE Group renders; origin not confirmed as the developer's, licence not obtained. No floor plans or master plan found."
+}

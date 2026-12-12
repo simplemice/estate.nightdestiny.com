@@ -1,0 +1,14 @@
+{
+  "title": "Aurora Kata",
+  "published": true,
+  "featured": false,
+  "publishedAt": "2026-12-12",
+  "project": "content/projects/aurora-kata.json",
+  "propertyType": "Villa",
+  "location": "Kata",
+  "currency": "THB",
+  "shortDescription": "Eight hillside pool villas above Kata Beach with 4 to 7 bedrooms, private infinity pools and Andaman Sea views.",
+  "availability": "Available",
+  "price": 61582680,
+  "cover": "/assets/images/projects/aurora-kata/aurora-kata-villa-infinity-pool-sea-view.jpg"
+}

@@ -1,0 +1,289 @@
+{
+  "name": "Monstera Nature",
+  "developer": "Neramit Property Co., Ltd.",
+  "category": "Villa",
+  "projectType": "pool villa",
+  "location": "Thalang (Thep Krasattri)",
+  "area": "Thalang",
+  "nearbyAreas": [
+    "Si Sunthon",
+    "Cherng Talay"
+  ],
+  "locationStatus": "verified",
+  "currency": "THB",
+  "published": true,
+  "featured": false,
+  "publishedAt": "2026-12-12",
+  "shortDescription": "Eight single-storey pool villas with 3 or 4 bedrooms in Thep Krasattri, Thalang, a few minutes from UWC Thailand and Thanyapura.",
+  "description": "Monstera Nature is a gated development of eight single-storey pool villas in Thep Krasattri, Thalang district, Phuket, by Neramit Property Co., Ltd. The site is inland, close to UWC Thailand and the Thanyapura sports and health resort, and about 12 km by road from Bang Tao Beach.\n\nEach villa is arranged around its own swimming pool, with an open kitchen, living and dining room under a high timber-lined ceiling, floor-to-ceiling glazing and a garden terrace. The master suite has a walk-in wardrobe, and the layout includes a laundry room, guest bathroom and covered parking for two cars. The renders show a hipped roof over the living area and flat-roofed wings.\n\nThree villa sizes are advertised with prices: 255.75 sqm, 302.78 sqm and 332.66 sqm with 3 bedrooms, and a 391.80 sqm villa with 4 bedrooms. Plots run from 360 to 480 sqm. The developer's master plan numbers the villas M1 to M8, and the 3-bedroom and 4-bedroom floor plans on this page come from the developer's brochure.\n\nThe villas are sold off-plan. Prices come from agency listings and the developer has not published a price list on its website, so confirm availability, price and specification in writing before reserving.",
+  "cardDescription": "Eight single-storey pool villas with 3 to 4 bedrooms in Thep Krasattri, Thalang. Off-plan.",
+  "cardImageAlt": "Monstera Nature villa with private pool and timber-screened living area in Thep Krasattri (render)",
+  "seoTitle": "Monstera Nature Phuket: Pool Villas in Thep Krasattri, Thalang",
+  "seoDescription": "Monstera Nature villas for sale in Thep Krasattri, Thalang: 3-4 bedroom private pool villas by Neramit Property from ฿12.5M, plots 360–480 sqm. Prices, plans.",
+  "primaryKeyword": "Monstera Nature Phuket",
+  "secondaryKeywords": [
+    "Monstera Nature villas Thalang",
+    "Monstera Nature Thep Krasattri",
+    "Monstera Villas Phuket",
+    "Phuket villas for sale",
+    "private pool villas in Thalang"
+  ],
+  "constructionStatus": "Off-plan",
+  "totalUnits": 8,
+  "floors": "Single-storey",
+  "startingPrice": 12500000,
+  "priceStatus": "advertised",
+  "priceType": "Agent advertised price",
+  "priceNote": "3-bedroom villa of 255.75 sqm on a 360 sqm plot, from a FazWaz developer listing dated 2025-05. The developer's own site publishes no prices.",
+  "priceSourceUrl": "https://www.fazwaz.com/projects/thailand/phuket/thalang/thep-krasattri/monstera-nature",
+  "lastVerified": "2026-12-12",
+  "bedroomsMin": 3,
+  "bedroomsMax": 4,
+  "builtUpMin": 255.75,
+  "builtUpMax": 391.8,
+  "landMin": 360,
+  "landMax": 480,
+  "privatePool": "yes",
+  "parking": "Covered parking for two cars",
+  "ownership": [
+    "Leasehold",
+    "Freehold"
+  ],
+  "website": "https://monsteravillas.com",
+  "coordinates": {
+    "lat": 8.040835,
+    "lng": 98.3586508
+  },
+  "unitTypes": [
+    {
+      "name": "3 Bedroom Pool Villa (255.75 sqm)",
+      "bedrooms": 3,
+      "size": "255.75",
+      "landSqm": "360",
+      "price": 12500000,
+      "priceType": "Agent advertised price"
+    },
+    {
+      "name": "3 Bedroom Pool Villa (255.75 sqm)",
+      "bedrooms": 3,
+      "size": "255.75",
+      "landSqm": "364",
+      "price": 12900000,
+      "priceType": "Agent advertised price"
+    },
+    {
+      "name": "3 Bedroom Pool Villa (302.78 sqm)",
+      "bedrooms": 3,
+      "size": "302.78",
+      "landSqm": "360",
+      "price": 17900000,
+      "priceType": "Agent advertised price",
+      "floorPlan": "/assets/images/floorplans/monstera-nature/monstera-nature-type-m5-m7-3-bedroom-floor-plan.jpg"
+    },
+    {
+      "name": "3 Bedroom Pool Villa (302.78 sqm)",
+      "bedrooms": 3,
+      "size": "302.78",
+      "landSqm": "360",
+      "price": 19800000,
+      "priceType": "Agent advertised price",
+      "floorPlan": "/assets/images/floorplans/monstera-nature/monstera-nature-type-m5-m7-3-bedroom-floor-plan.jpg"
+    },
+    {
+      "name": "3 Bedroom Pool Villa (332.66 sqm)",
+      "bedrooms": 3,
+      "size": "332.66",
+      "landSqm": "404",
+      "price": 21900000,
+      "priceType": "Agent advertised price"
+    },
+    {
+      "name": "4 Bedroom Pool Villa (391.80 sqm)",
+      "bedrooms": 4,
+      "size": "391.80",
+      "landSqm": "480",
+      "price": 24900000,
+      "priceType": "Agent advertised price",
+      "floorPlan": "/assets/images/floorplans/monstera-nature/monstera-nature-type-m4-4-bedroom-floor-plan.jpg"
+    }
+  ],
+  "facilities": [
+    "Private swimming pool for every villa",
+    "Private garden and terrace",
+    "Open kitchen, living and dining room",
+    "Walk-in wardrobe in the master suite",
+    "Laundry room",
+    "Covered parking for two cars",
+    "Gated community",
+    "24-hour security",
+    "CCTV"
+  ],
+  "paymentPlan": [
+    "Reservation deposit: 2%",
+    "On signing the contract: 28%",
+    "Instalments during construction: 60%",
+    "On transfer: 10%"
+  ],
+  "nearby": [
+    {
+      "place": "UWC Thailand",
+      "distance": "2.2 km",
+      "mode": "driving"
+    },
+    {
+      "place": "Thanyapura Sports Hotel",
+      "distance": "1.9 km",
+      "mode": "driving"
+    },
+    {
+      "place": "Thalang Hospital",
+      "distance": "5.3 km",
+      "mode": "driving"
+    },
+    {
+      "place": "Makro Thalang",
+      "distance": "7.9 km",
+      "mode": "driving"
+    },
+    {
+      "place": "Porto de Phuket",
+      "distance": "10.8 km",
+      "mode": "driving"
+    },
+    {
+      "place": "Boat Avenue",
+      "distance": "11.2 km",
+      "mode": "driving"
+    },
+    {
+      "place": "Robinson Lifestyle Thalang",
+      "distance": "12.0 km",
+      "mode": "driving"
+    },
+    {
+      "place": "Lotus's Thalang",
+      "distance": "12.1 km",
+      "mode": "driving"
+    },
+    {
+      "place": "Bang Tao Beach",
+      "distance": "12.2 km",
+      "mode": "driving"
+    },
+    {
+      "place": "Layan Beach",
+      "distance": "12.7 km",
+      "mode": "driving"
+    },
+    {
+      "place": "Blue Canyon Country Club",
+      "distance": "14.4 km",
+      "mode": "driving"
+    },
+    {
+      "place": "Nai Thon Beach",
+      "distance": "16.9 km",
+      "mode": "driving"
+    },
+    {
+      "place": "Phuket International Airport",
+      "distance": "18.1 km",
+      "mode": "driving"
+    },
+    {
+      "place": "Ao Po Grand Marina",
+      "distance": "27.9 km",
+      "mode": "driving"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Where is Monstera Nature?",
+      "answer": "In Thep Krasattri, Thalang district, Phuket, near UWC Thailand and Thanyapura. Bang Tao Beach is about 12 km by road and Phuket International Airport about 18 km."
+    },
+    {
+      "question": "Who is the developer of Monstera Nature?",
+      "answer": "Neramit Property Co., Ltd. of Thep Krasattri, Thalang. The developer's website is monsteravillas.com."
+    },
+    {
+      "question": "How much do the villas cost?",
+      "answer": "Agency listings show six 3 and 4-bedroom villas from THB 12,500,000 to THB 24,900,000. The developer does not publish a price list, so confirm current prices and availability before reserving."
+    },
+    {
+      "question": "How many villas are there, and what sizes?",
+      "answer": "Eight villas on one site. Advertised sizes are 255.75, 302.78 and 332.66 sqm with 3 bedrooms, and 391.80 sqm with 4 bedrooms, on plots of 360 to 480 sqm."
+    },
+    {
+      "question": "Is Monstera Nature freehold or leasehold?",
+      "answer": "Listings mention both freehold and leasehold. Foreigners generally cannot own Thai land in their own name, so the usual routes are a registered lease or a Thai company. Take independent legal advice."
+    },
+    {
+      "question": "What is the payment plan?",
+      "answer": "An agency lists a 2% deposit, 28% on signing the contract, 60% in instalments during construction and 10% on transfer. The sale contract governs."
+    },
+    {
+      "question": "When will the villas be completed?",
+      "answer": "No firm date is confirmed. Agencies describe off-plan construction of 10 to 24 months, and one cites Q4 2026. Ask for the completion date for your villa in the contract."
+    }
+  ],
+  "imagesStatus": "available",
+  "cover": "/assets/images/projects/monstera-nature/monstera-nature-villa-pool-front-elevation.jpg",
+  "images": [
+    "/assets/images/projects/monstera-nature/monstera-nature-estate-aerial-view.jpg",
+    "/assets/images/projects/monstera-nature/monstera-nature-villa-aerial-pool-courtyard.jpg",
+    "/assets/images/projects/monstera-nature/monstera-nature-villa-carport-entrance.jpg",
+    "/assets/images/projects/monstera-nature/monstera-nature-living-kitchen-dining.jpg",
+    "/assets/images/projects/monstera-nature/monstera-nature-dining-area-pool-view.jpg",
+    "/assets/images/projects/monstera-nature/monstera-nature-master-bedroom-pool-view.jpg",
+    "/assets/images/projects/monstera-nature/monstera-nature-bedroom-garden-view.jpg",
+    "/assets/images/projects/monstera-nature/monstera-nature-bedroom-with-tv-wall.jpg",
+    "/assets/images/projects/monstera-nature/monstera-nature-wardrobe-bathroom.jpg"
+  ],
+  "imageCaptions": [
+    "Front elevation of a single-storey Monstera Nature villa with a private pool and timber-screened living area (render)",
+    "Aerial view of the eight Monstera Nature villas along a central access road (render)",
+    "Aerial view of one Monstera Nature villa wrapped around its private pool (render)",
+    "Entrance side of a villa with covered parking for two cars (render)",
+    "Open living, kitchen and dining space with timber ceiling facing the pool (render)",
+    "Dining area opening onto the pool terrace (render)",
+    "Bedroom with corner glazing beside the pool (render)",
+    "Bedroom with floor-to-ceiling glass facing the garden (render)",
+    "Bedroom with a panelled wall and built-in desk (render)",
+    "Walk-in wardrobe and bathroom with a soaking tub (render)"
+  ],
+  "imageCredit": "Renders from the developer's website, monsteravillas.com. Master plan and floor plans from the developer's brochure, as published by an agency. They are not photographs of completed villas, and final finishes may differ.",
+  "floorPlans": [
+    "/assets/images/floorplans/monstera-nature/monstera-nature-master-plan-8-villas.jpg",
+    "/assets/images/floorplans/monstera-nature/monstera-nature-type-m5-m7-3-bedroom-floor-plan.jpg",
+    "/assets/images/floorplans/monstera-nature/monstera-nature-type-m4-4-bedroom-floor-plan.jpg"
+  ],
+  "floorPlanCaptions": [
+    "Master plan: eight villas, M1 to M8",
+    "Type M5 to M7, 3 bedrooms: ground floor, 302.78 sqm",
+    "Type M4, 4 bedrooms: ground floor, 391.80 sqm"
+  ],
+  "sources": [
+    {
+      "label": "Monstera Villas: official site",
+      "url": "https://monsteravillas.com/ourprojects/Detail/0-1-MONSTERA-NATURE"
+    },
+    {
+      "label": "FazWaz: project and unit prices",
+      "url": "https://www.fazwaz.com/projects/thailand/phuket/thalang/thep-krasattri/monstera-nature"
+    },
+    {
+      "label": "Emerald Estates: payment plan, plans",
+      "url": "https://thaiemeraldestates.com/en/object/monstera-nature/"
+    },
+    {
+      "label": "Phuket.Net: project summary",
+      "url": "https://www.phuket.net/property/project/monstera-nature/"
+    }
+  ],
+  "relatedProjects": [
+    "glory-green-hills-villas",
+    "the-manour",
+    "silva-villas-phuket"
+  ],
+  "researchNotes": "Checked 2026-12-12. Developer site monsteravillas.com (Neramit Property Co., Ltd., 65/31 Moo 11 Thep Krasattri; tel +66 64 159 2882, info@monsteravillas.com) gives gallery renders and travel times only: no prices, sizes or completion date. Prices and sizes: six FazWaz developer-listed units (12.5M and 12.9M at 255.75 sqm; 17.9M and 19.8M at 302.78; 21.9M at 332.66; 24.9M at 391.8). Emerald Estates shows from 17.9M (302 sqm) and Phuket.Net no prices; a FazWaz unit dated 2025-05 could be out of date. Which of M1-M8 each unit is was not stated, so units are not mapped to plot numbers. Bathrooms not published consistently, left out. Coordinates are the Google Maps listing 'Monstera Villas' (developer address), not independently confirmed as the villa site. Distances: OpenStreetMap/OSRM driving from that pin; the developer's own minutes are shorter (e.g. airport 15 min). Project area 967 sqm on FazWaz looks wrong for 8 villas on 360+ sqm plots, not used. Ownership: FazWaz units list freehold and leasehold options, Emerald freehold. Completion unconfirmed (Q4 2026 on one portal). Master plan and floor plans are agency copies of the developer brochure; image reuse permission not obtained."
+}

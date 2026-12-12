@@ -1,0 +1,14 @@
+{
+  "title": "Monstera Nature",
+  "published": true,
+  "featured": false,
+  "publishedAt": "2026-12-12",
+  "project": "content/projects/monstera-nature.json",
+  "propertyType": "Villa",
+  "location": "Thalang (Thep Krasattri)",
+  "currency": "THB",
+  "shortDescription": "Eight single-storey pool villas with 3 or 4 bedrooms in Thep Krasattri, Thalang, a few minutes from UWC Thailand and Thanyapura.",
+  "availability": "Available",
+  "price": 12500000,
+  "cover": "/assets/images/projects/monstera-nature/monstera-nature-villa-pool-front-elevation.jpg"
+}
