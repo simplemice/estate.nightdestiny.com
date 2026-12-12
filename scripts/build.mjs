@@ -857,6 +857,22 @@ function rentGuide() {
 		${(en ? P.method : (O.prices || {}).method) ? `<details class="area-nearby"><summary>${T('rg.method')}</summary><p class="ds-note">${richText(en ? P.method : O.prices.method)}</p></details>` : ''}
 		<p class="price-disclaimer">${esc(en || (O.prices || {}).disclaimer ? pick(P.disclaimer, (O.prices || {}).disclaimer) : T('rg.disclaimer'))}</p>
 	</div></section>` : '';
+  // 2b. short-stay prices by season (low / high / New Year), nightly, from content/rent-guide.json "seasonal"
+  const SS = G.seasonal || {};
+  const sCols = (SS.columns || []).filter((c) => c && c.key), sRows = (SS.rows || []).filter((r) => r && r.area);
+  const sCell = (r, k) => { const lo = num(r[`${k}Min`]), hi = num(r[`${k}Max`]); if (!(lo > 0)) return null; return hi > lo ? `\u0E3F${fmtNum(lo)}\u2013${fmtNum(hi)}` : `\u0E3F${fmtNum(lo)}`; };
+  const seasonTable = sRows.length && sCols.length ? `<section class="spad-2 rent-prices" id="rental-seasons"><div class="container">
+		<h2 class="sec-h">${T('rg.h_season')}</h2>
+		<p>${T('rg.season_intro')}</p>
+		<div class="table-responsive"><table class="table unit-table rent-table">
+			<caption class="sr-only">${T('rg.season_caption')}</caption>
+			<thead><tr><th scope="col">${T('rg.area')}</th>${sCols.map((c) => `<th scope="col" class="num">${esc(T(`rg.col.${c.key}`))}</th>`).join('')}</tr></thead>
+			<tbody>${sRows.map((r) => `<tr><th scope="row">${groupName(r)}</th>${sCols.map((c) => { const v = sCell(r, c.key); return `<td class="num${v ? '' : ' rp-na'}">${v || T('rg.by_request')}</td>`; }).join('')}</tr>`).join('')}</tbody>
+		</table></div>
+		<p class="ds-note">${T('rg.season_note', { d: esc(SS.updated || '') })}</p>
+		<details class="area-nearby"><summary>${T('rg.method')}</summary><p class="ds-note">${T('rg.season_method')}</p></details>
+		<p class="price-disclaimer">${esc(en || (O.prices || {}).disclaimer ? pick(P.disclaimer, (O.prices || {}).disclaimer) : T('rg.disclaimer'))}</p>
+	</div></section>` : '';
   // 3. area cards (photos reuse the area pages; link to the existing area page when there is one)
   const cards = ((G.areas || {}).cards || []).filter((c) => c && c.name);
   const oc = (O.areas || {}).cards || [];
@@ -880,7 +896,7 @@ function rentGuide() {
   const faq = (en ? G.faq || [] : O.faq || []).filter((x) => x && x.question && x.answer);
   const faqHtml = faq.length ? `<section class="spad-2 rent-faq" id="rent-faq"><div class="container"><h2 class="sec-h">${T('rg.h_faq')}</h2><div class="faq-list">${faq.map((x) => `<details><summary>${esc(x.question)}</summary><p>${richText(x.answer)}</p></details>`).join('')}</div><p class="mt-3">${cta}</p></div></section>` : '';
   const credits = [...photos].filter((x, i, a) => x && x.image && a.findIndex((y) => y && y.image === x.image) === i);
-  return { html: intro + priceTable + areaCards + guide, faqHtml: faqHtml + `<div class="container">${photoCredits(credits, 20)}</div>`, faq, credits };
+  return { html: intro + priceTable + seasonTable + areaCards + guide, faqHtml: faqHtml + `<div class="container">${photoCredits(credits, 20)}</div>`, faq, credits };
 }
 
 function listingPage(category, list, extra = []) {

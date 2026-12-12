@@ -550,5 +550,102 @@
       "question": "What is the best time of year to find long-term rental accommodation in Phuket?",
       "answer": "Choice is usually widest and owners most flexible on price in the low season, roughly May to October. From November to April more properties are taken by holiday guests, especially in beach areas."
     }
-  ]
+  ],
+  "seasonal": {
+    "updated": "2026-12-13",
+    "columns": [
+      {
+        "key": "lo",
+        "label": "Low season (May–Oct)"
+      },
+      {
+        "key": "hi",
+        "label": "High season (Nov–Apr)"
+      },
+      {
+        "key": "ny",
+        "label": "New Year (late Dec–early Jan)"
+      }
+    ],
+    "rows": [
+      {
+        "area": "Patong / Kata / Karon",
+        "pages": [
+          "patong",
+          "kata",
+          "karon"
+        ],
+        "loMin": 1300,
+        "loMax": 2400,
+        "hiMin": 3200,
+        "hiMax": 4900,
+        "nyMin": 6100,
+        "nyMax": 11100
+      },
+      {
+        "area": "Kamala / Surin",
+        "pages": [
+          "kamala",
+          "surin"
+        ],
+        "loMin": 1400,
+        "loMax": 1800,
+        "hiMin": 2700,
+        "hiMax": 4800,
+        "nyMin": 5400,
+        "nyMax": 7100
+      },
+      {
+        "area": "Bang Tao / Layan / Laguna",
+        "pages": [
+          "bang-tao",
+          "layan",
+          "laguna"
+        ],
+        "loMin": 1100,
+        "loMax": 2200,
+        "hiMin": 4400,
+        "hiMax": 5900,
+        "nyMin": 6100,
+        "nyMax": 9800
+      },
+      {
+        "area": "Rawai / Nai Harn",
+        "pages": [
+          "rawai",
+          "nai-harn"
+        ],
+        "loMin": 1200,
+        "loMax": 2300,
+        "hiMin": 2300,
+        "hiMax": 4600,
+        "nyMin": 4000,
+        "nyMax": 6800
+      },
+      {
+        "area": "Chalong",
+        "pages": [
+          "chalong"
+        ],
+        "loMin": 1200,
+        "loMax": 2100,
+        "hiMin": 1800,
+        "hiMax": 2600,
+        "nyMin": 2100,
+        "nyMax": 4700
+      },
+      {
+        "area": "Phuket Town",
+        "pages": [
+          "phuket-town"
+        ],
+        "loMin": 1200,
+        "loMax": 1800,
+        "hiMin": 1700,
+        "hiMax": 2400,
+        "nyMin": 3500,
+        "nyMax": 5500
+      }
+    ]
+  }
 }
