@@ -261,76 +261,58 @@
   "waMsg": "Hello! I am planning to live in Phuket. Could you help me choose an area and find a property?",
   "references": [
     {
-      "label": "British International School, Phuket",
-      "url": "https://www.bisphuket.ac.th/"
+      "label": "British International School, Phuket"
     },
     {
-      "label": "BCIS International School Phuket",
-      "url": "https://www.bcisphuket.ac.th/"
+      "label": "BCIS International School Phuket"
     },
     {
-      "label": "UWC Thailand",
-      "url": "https://www.uwcthailand.ac.th/"
+      "label": "UWC Thailand"
     },
     {
-      "label": "HeadStart International School Phuket",
-      "url": "https://headstartphuket.com/"
+      "label": "HeadStart International School Phuket"
     },
     {
-      "label": "Kajonkiet International School Phuket (KISP)",
-      "url": "https://www.kisp.academy/"
+      "label": "Kajonkiet International School Phuket (KISP)"
     },
     {
-      "label": "Oak Meadow International School Phuket",
-      "url": "https://oakmeadow.ac.th/"
+      "label": "Oak Meadow International School Phuket"
     },
     {
-      "label": "Bangkok Hospital Phuket",
-      "url": "https://www.bangkokhospital.com/en/phuket"
+      "label": "Bangkok Hospital Phuket"
     },
     {
-      "label": "Bangkok Hospital Siriroj",
-      "url": "https://www.bangkokhospital.com/en/siriroj"
+      "label": "Bangkok Hospital Siriroj"
     },
     {
-      "label": "Vachira Phuket Hospital",
-      "url": "https://www.vachiraphuket.go.th/"
+      "label": "Vachira Phuket Hospital"
     },
     {
-      "label": "Central Phuket",
-      "url": "https://www.centralphuket.com/en"
+      "label": "Central Phuket"
     },
     {
-      "label": "Jungceylon, Patong",
-      "url": "https://www.jungceylon.com/en"
+      "label": "Jungceylon, Patong"
     },
     {
-      "label": "Porto de Phuket",
-      "url": "https://www.portodephuket.com/"
+      "label": "Porto de Phuket"
     },
     {
-      "label": "Robinson Lifestyle Thalang (Central Group)",
-      "url": "https://tourist.centralgroup.com/highlights/38/be-ready-to-design-your-own-journey-at-thalang-phuket"
+      "label": "Robinson Lifestyle Thalang (Central Group)"
     },
     {
-      "label": "Phuket Smart Bus",
-      "url": "https://www.phuketsmartbus.com/"
+      "label": "Phuket Smart Bus"
     },
     {
-      "label": "Thanyapura sports and wellness resort",
-      "url": "https://thanyapura.com/"
+      "label": "Thanyapura sports and wellness resort"
     },
     {
-      "label": "Thai Meteorological Department",
-      "url": "https://www.tmd.go.th/"
+      "label": "Thai Meteorological Department"
     },
     {
-      "label": "Provincial Electricity Authority",
-      "url": "https://www.pea.co.th/"
+      "label": "Provincial Electricity Authority"
     },
     {
-      "label": "Provincial Waterworks Authority",
-      "url": "https://www.pwa.co.th/"
+      "label": "Provincial Waterworks Authority"
     }
   ],
   "disclaimer": "General lifestyle information, not medical, educational, legal or immigration advice. Details change; confirm them with each school, hospital and operator. Travel times are routing estimates, not guarantees."
