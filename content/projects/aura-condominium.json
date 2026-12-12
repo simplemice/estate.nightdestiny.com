@@ -22,7 +22,7 @@
   "completionDate": "Jun 2027",
   "totalUnits": "241",
   "floors": "2 buildings, 7 floors",
-  "startingPrice": 2900000,
+  "startingPrice": 2914560,
   "priceStatus": "advertised",
   "priceNote": "Lowest price on the portal project page.",
   "priceSourceUrl": "https://www.fazwaz.com/projects/thailand/phuket/phuket-town/rawai/aura-condominium",
@@ -119,12 +119,12 @@
       "url": "https://www.fazwaz.com/property-sales/2-bedroom-condo-for-sale-at-aura-condominium-in-rawai-phuket-u1866614"
     }
   ],
-  "researchNotes": "Name: brief writes \"AURA Condominium\"; FazWaz uses \"Aura Condominium\". No official site found. Location: FazWaz area Rawai, but landmarks are Chalong. No beach distance listed on FazWaz, none claimed. Some sources show a wrong \"Dec 2011 / completed\" build date (neighbouring data); ignored. Freehold under the 49% foreign quota per FazWaz FAQ text; not checked against the title documents. | Images 2026-11-25: 13 renders from the developer-group site theonephuket.com/aura/eng (The One Phuket), no watermarks.",
+  "researchNotes": "Name: brief writes \"AURA Condominium\"; FazWaz uses \"Aura Condominium\". No official site found. Location: FazWaz area Rawai, but landmarks are Chalong. No beach distance listed on FazWaz, none claimed. Some sources show a wrong \"Dec 2011 / completed\" build date (neighbouring data); ignored. Freehold under the 49% foreign quota per FazWaz FAQ text; not checked against the title documents. | Images 2026-11-25: 13 renders from the developer-group site theonephuket.com/aura/eng (The One Phuket), no watermarks. | 2026-12-12 price update: from price 2,900,000 to 2,914,560 (FazWaz project page \"units from\" price).",
   "currency": "THB",
   "published": true,
   "featured": false,
   "publishedAt": "2026-11-25",
-  "lastVerified": "2026-11-25",
+  "lastVerified": "2026-12-12",
   "imagesStatus": "available",
   "cover": "/assets/images/projects/aura-condominium/aura-condominium-building-exterior-pool-view.jpg",
   "images": [

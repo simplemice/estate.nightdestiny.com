@@ -20,7 +20,7 @@
   "completionDate": "Q1 2026 (agent figure, handover not confirmed)",
   "totalUnits": "24 (agent figure)",
   "floors": "4",
-  "startingPrice": 82200000,
+  "startingPrice": 84100000,
   "bedroomsMin": 3,
   "bedroomsMax": 3,
   "bathroomsMin": 3,
@@ -36,7 +36,7 @@
       "bedrooms": 3,
       "bathrooms": 3,
       "size": "354-498",
-      "price": 82200000,
+      "price": 84100000,
       "priceType": "Lowest advertised price"
     }
   ],
@@ -90,12 +90,12 @@
     }
   ],
   "priceSourceUrl": "https://kellerhenson.com/project/banyan-tree-grand-residences-seaview-residences",
-  "researchNotes": "Added 2026-11-27. The official project page mixes in text from Banyan Tree Beach Residences Sirena (separate project), so only the Jan 2025 news item and Keller Henson are used. Units: 24 (Keller Henson) vs 5 buildings x 8 units on thailand-property (that listing appears to be Sirena), not combined. Completion 2026 Q1 (Keller Henson, July 2026), not confirmed. Prices THB 82.2-137.4M (Keller Henson, July 2026). Ownership: foreign freehold quota (Keller Henson); a DDProperty resale listing says leasehold. Not the same as Banyan Tree Beach Residences Nerea or Varuna (already on the site). No images. 2026-11-27: 6 images and 0 plans added from https://www.banyangroupresidences.com/thailand/phuket/banyan-tree-grand-residences-seaview-residences (see IMAGE_SOURCES_AND_LICENSES.md).",
+  "researchNotes": "Added 2026-11-27. The official project page mixes in text from Banyan Tree Beach Residences Sirena (separate project), so only the Jan 2025 news item and Keller Henson are used. Units: 24 (Keller Henson) vs 5 buildings x 8 units on thailand-property (that listing appears to be Sirena), not combined. Completion 2026 Q1 (Keller Henson, July 2026), not confirmed. Prices THB 82.2-137.4M (Keller Henson, July 2026). Ownership: foreign freehold quota (Keller Henson); a DDProperty resale listing says leasehold. Not the same as Banyan Tree Beach Residences Nerea or Varuna (already on the site). No images. 2026-11-27: 6 images and 0 plans added from https://www.banyangroupresidences.com/thailand/phuket/banyan-tree-grand-residences-seaview-residences (see IMAGE_SOURCES_AND_LICENSES.md). | 2026-12-12 price update: from price 82,200,000 to 84,100,000 (Keller Henson \"starting at\" price).",
   "currency": "THB",
   "published": true,
   "featured": false,
   "publishedAt": "2026-11-27",
-  "lastVerified": "2026-11-27",
+  "lastVerified": "2026-12-12",
   "imagesStatus": "available",
   "floorPlans": [],
   "priceStatus": "advertised",

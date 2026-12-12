@@ -28,7 +28,7 @@
       "bedrooms": 1,
       "bathrooms": 1,
       "size": "30-55.5",
-      "price": 4201101,
+      "price": 4142362,
       "priceType": "Lowest advertised price",
       "availability": "147 units advertised"
     },
@@ -45,10 +45,10 @@
   "featured": false,
   "published": true,
   "publishedAt": "2026-11-12",
-  "startingPrice": 4201101,
+  "startingPrice": 4142362,
   "priceStatus": "advertised",
   "priceSourceUrl": "https://www.fazwaz.com/projects/thailand/phuket/kathu/kamala/the-title-vivana-kamala",
-  "lastVerified": "2026-11-21",
+  "lastVerified": "2026-12-12",
   "priceNote": "Lowest advertised price.",
   "ownership": [
     "Freehold"
@@ -62,7 +62,7 @@
       "url": "https://www.fazwaz.com/projects/thailand/phuket/kathu/kamala/the-title-vivana-kamala"
     }
   ],
-  "researchNotes": "Phase 4 (2026-11-19) a property portal fields filled where empty: floors, completionDate, furniture. a property portal is a portal; values not confirmed by the developer. Property portal audit 2026-11-21: starting price, units advertised, completion, floors/buildings and unit table taken from the portal project and listing pages (unit table replaced). Nearby places refreshed 2026-11-23 from the FazWaz project page (drive distances). Nearby places refreshed 2026-11-23: beaches, hospitals, big stores (Tesco Lotus, Big C, Makro), markets, schools and kindergartens added from OpenStreetMap as straight-line distances from the FazWaz project coordinates (not road distance). Where a category already had a distance from the developer or a portal, it was kept and not replaced.",
+  "researchNotes": "Phase 4 (2026-11-19) a property portal fields filled where empty: floors, completionDate, furniture. a property portal is a portal; values not confirmed by the developer. Property portal audit 2026-11-21: starting price, units advertised, completion, floors/buildings and unit table taken from the portal project and listing pages (unit table replaced). Nearby places refreshed 2026-11-23 from the FazWaz project page (drive distances). Nearby places refreshed 2026-11-23: beaches, hospitals, big stores (Tesco Lotus, Big C, Makro), markets, schools and kindergartens added from OpenStreetMap as straight-line distances from the FazWaz project coordinates (not road distance). Where a category already had a distance from the developer or a portal, it was kept and not replaced. | 2026-12-12 price update: from price 4,201,101 to 4,142,362 (FazWaz project page \"units from\" price).",
   "nearby": [
     {
       "place": "Kamala Beach",

@@ -84,7 +84,7 @@
   "completionDate": null,
   "cover": "/assets/images/projects/glory-green-hills-villas/glory-green-hills-villas-villa-exterior-pool-terrace.jpg",
   "imageCount": 17,
-  "lastVerified": "2026-12-11"
+  "lastVerified": "2026-12-12"
  },
  {
   "id": "sunti-residence",
@@ -113,7 +113,7 @@
   "completionDate": "2027",
   "cover": "/assets/images/projects/sunti-residence/sunti-residence-villa-exterior-pool-garden.jpg",
   "imageCount": 17,
-  "lastVerified": "2026-12-10"
+  "lastVerified": "2026-12-12"
  },
  {
   "id": "sea-heaven",
@@ -229,7 +229,7 @@
   "completionDate": "Q1 2029",
   "cover": "/assets/images/projects/millennium-condominium/millennium-condo-bang-tao-courtyard-pool.jpg",
   "imageCount": 21,
-  "lastVerified": "2026-12-03"
+  "lastVerified": "2026-12-12"
  },
  {
   "id": "9-nile-residence",
@@ -258,7 +258,7 @@
   "completionDate": "Dec 2027",
   "cover": "/assets/images/projects/9-nile-residence/9-nile-residence-pool-villa.jpg",
   "imageCount": 10,
-  "lastVerified": "2026-11-28"
+  "lastVerified": "2026-12-12"
  },
  {
   "id": "andaman-bay-view-residences",
@@ -268,7 +268,7 @@
   "propertyType": "Boutique condominium",
   "developer": "Fabulous Real Estate",
   "location": "Chalong (Soi Chao Fa 46)",
-  "startingPrice": 6900000,
+  "startingPrice": 6200000,
   "currency": "THB",
   "priceStatus": "advertised",
   "bedrooms": [
@@ -287,7 +287,7 @@
   "completionDate": "Mar 2025",
   "cover": "/assets/images/projects/andaman-bay-view-residences/andaman-bay-view-residences-building.jpg",
   "imageCount": 10,
-  "lastVerified": "2026-11-28"
+  "lastVerified": "2026-12-12"
  },
  {
   "id": "botanica-chalong-bay",
@@ -316,7 +316,7 @@
   "completionDate": null,
   "cover": "/assets/images/projects/botanica-chalong-bay/botanica-chalong-bay-villa-pool.jpg",
   "imageCount": 9,
-  "lastVerified": "2026-11-28"
+  "lastVerified": "2026-12-12"
  },
  {
   "id": "the-terrace-by-ayana",
@@ -374,7 +374,7 @@
   "completionDate": "Built to order (about 14 months); 2028 Q1 per agent",
   "cover": "/assets/images/projects/unique-eco-viva/unique-eco-viva-villa-type-a.jpg",
   "imageCount": 9,
-  "lastVerified": "2026-11-28"
+  "lastVerified": "2026-12-12"
  },
  {
   "id": "wyndham-fantasea-condo-chalong",
@@ -403,7 +403,7 @@
   "completionDate": "Apr 2027 (sources give Q4 2026 to Apr 2027)",
   "cover": "/assets/images/projects/wyndham-fantasea-condo-chalong/wyndham-fantasea-condo-chalong-building.jpg",
   "imageCount": 10,
-  "lastVerified": "2026-11-28"
+  "lastVerified": "2026-12-12"
  },
  {
   "id": "anchan-emerald",
@@ -432,7 +432,7 @@
   "completionDate": null,
   "cover": "/assets/images/projects/anchan-emerald/anchan-emerald-aerial.jpg",
   "imageCount": 6,
-  "lastVerified": "2026-11-27"
+  "lastVerified": "2026-12-12"
  },
  {
   "id": "ayana-commons",
@@ -461,7 +461,7 @@
   "completionDate": null,
   "cover": "/assets/images/projects/ayana-commons/ayana-commons-building.jpg",
   "imageCount": 4,
-  "lastVerified": "2026-11-27"
+  "lastVerified": "2026-12-12"
  },
  {
   "id": "banyan-tree-grand-residences-seaview",
@@ -471,7 +471,7 @@
   "propertyType": "Branded low-rise residences",
   "developer": "Banyan Group (Laguna Property)",
   "location": "Laguna Phuket (Bang Tao Beach)",
-  "startingPrice": 82200000,
+  "startingPrice": 84100000,
   "currency": "THB",
   "priceStatus": "advertised",
   "bedrooms": [
@@ -490,7 +490,7 @@
   "completionDate": "Q1 2026 (agent figure, handover not confirmed)",
   "cover": "/assets/images/projects/banyan-tree-grand-residences-seaview/banyan-tree-grand-residences-seaview-beachfront.jpg",
   "imageCount": 6,
-  "lastVerified": "2026-11-27"
+  "lastVerified": "2026-12-12"
  },
  {
   "id": "botanica-grand-sea-through",
@@ -519,7 +519,7 @@
   "completionDate": "Q3 2026 (agent figure, not confirmed)",
   "cover": "/assets/images/projects/botanica-grand-sea-through/botanica-grand-sea-through-exterior.jpg",
   "imageCount": 9,
-  "lastVerified": "2026-11-27"
+  "lastVerified": "2026-12-12"
  },
  {
   "id": "hightone-seaview-villas",
@@ -548,7 +548,7 @@
   "completionDate": "Q1 2026 target (agent figure; check current stage)",
   "cover": "/assets/images/projects/hightone-seaview-villas/hightone-seaview-villas-aerial-hillside.jpg",
   "imageCount": 7,
-  "lastVerified": "2026-11-27"
+  "lastVerified": "2026-12-12"
  },
  {
   "id": "layan-verde",
@@ -577,7 +577,7 @@
   "completionDate": "2028 (phased)",
   "cover": "/assets/images/projects/layan-verde/layan-verde-aerial.jpg",
   "imageCount": 11,
-  "lastVerified": "2026-11-27"
+  "lastVerified": "2026-12-12"
  },
  {
   "id": "luna-vista-by-wilawan",
@@ -606,7 +606,7 @@
   "completionDate": "Q4 2027",
   "cover": "/assets/images/projects/luna-vista-by-wilawan/luna-vista-by-wilawan-pool-terrace.jpg",
   "imageCount": 10,
-  "lastVerified": "2026-11-27"
+  "lastVerified": "2026-12-12"
  },
  {
   "id": "origin-residences-phuket-bangtao",
@@ -693,7 +693,7 @@
   "completionDate": "Q3 2027",
   "cover": "/assets/images/projects/sudara-residences/sudara-residences-balcony-pool-view.jpg",
   "imageCount": 2,
-  "lastVerified": "2026-11-27"
+  "lastVerified": "2026-12-12"
  },
  {
   "id": "the-headland-cape-yamu",
@@ -732,7 +732,7 @@
   "propertyType": "Lake-view condominium",
   "developer": "Metrix Ideal Group",
   "location": "Cherng Talay (Bang Tao)",
-  "startingPrice": 3200000,
+  "startingPrice": 3230000,
   "currency": "THB",
   "priceStatus": "advertised",
   "bedrooms": [
@@ -751,7 +751,7 @@
   "completionDate": "Q3 2026 (agent figure)",
   "cover": "/assets/images/projects/vega-condominium/vega-condominium-exterior.jpg",
   "imageCount": 11,
-  "lastVerified": "2026-11-27"
+  "lastVerified": "2026-12-12"
  },
  {
   "id": "vista-del-mar-phuket",
@@ -780,7 +780,7 @@
   "completionDate": "Built to order (about 12-15 months)",
   "cover": "/assets/images/projects/vista-del-mar-phuket/vista-del-mar-phuket-type-lb-exterior.jpg",
   "imageCount": 9,
-  "lastVerified": "2026-11-27"
+  "lastVerified": "2026-12-12"
  },
  {
   "id": "wallaya-residence-nai-harn",
@@ -809,7 +809,7 @@
   "completionDate": "Dec 2027 (phase 1)",
   "cover": "/assets/images/projects/wallaya-residence-nai-harn/wallaya-residence-nai-harn-aerial-pool.jpg",
   "imageCount": 6,
-  "lastVerified": "2026-11-27"
+  "lastVerified": "2026-12-12"
  },
  {
   "id": "aura-condominium",
@@ -819,7 +819,7 @@
   "propertyType": "Condominium",
   "developer": "The One Aura",
   "location": "Rawai (near Chalong)",
-  "startingPrice": 2900000,
+  "startingPrice": 2914560,
   "currency": "THB",
   "priceStatus": "advertised",
   "bedrooms": [
@@ -838,7 +838,7 @@
   "completionDate": "Jun 2027",
   "cover": "/assets/images/projects/aura-condominium/aura-condominium-building-exterior-pool-view.jpg",
   "imageCount": 13,
-  "lastVerified": "2026-11-25"
+  "lastVerified": "2026-12-12"
  },
  {
   "id": "botanica-modern-sea-karon",
@@ -867,7 +867,7 @@
   "completionDate": null,
   "cover": "/assets/images/projects/botanica-modern-sea-karon/botanica-modern-sea-karon-villa-terraced-pool-facade.jpg",
   "imageCount": 10,
-  "lastVerified": "2026-11-25"
+  "lastVerified": "2026-12-12"
  },
  {
   "id": "botanica-montazure",
@@ -896,7 +896,7 @@
   "completionDate": "Jun 2026",
   "cover": "/assets/images/projects/botanica-montazure/botanica-montazure-type-4c-pool-terrace.jpg",
   "imageCount": 13,
-  "lastVerified": "2026-11-25"
+  "lastVerified": "2026-12-12"
  },
  {
   "id": "laguna-lakeside-residences",
@@ -935,7 +935,7 @@
   "propertyType": "Hillside pool villa",
   "developer": null,
   "location": "Karon (near Kata)",
-  "startingPrice": 11000000,
+  "startingPrice": 11044000,
   "currency": "THB",
   "priceStatus": "advertised",
   "bedrooms": [
@@ -954,7 +954,7 @@
   "completionDate": "Mar 2027 (portal; sources differ)",
   "cover": "/assets/images/projects/panorama-kata-ocean-view-villas/panorama-kata-ocean-view-villas-hillside-aerial.jpg",
   "imageCount": 5,
-  "lastVerified": "2026-11-25"
+  "lastVerified": "2026-12-12"
  },
  {
   "id": "silva-villas-phuket",
@@ -983,7 +983,7 @@
   "completionDate": "Sep 2027",
   "cover": "/assets/images/projects/silva-villas-phuket/silva-villas-phuket-villa-facade.jpg",
   "imageCount": 11,
-  "lastVerified": "2026-11-25"
+  "lastVerified": "2026-12-12"
  },
  {
   "id": "the-petit-tycoon",
@@ -993,7 +993,7 @@
   "propertyType": "Luxury low-rise condominium",
   "developer": "The Chardonnay Co., Ltd.",
   "location": "Surin",
-  "startingPrice": 10600000,
+  "startingPrice": 9000000,
   "currency": "THB",
   "priceStatus": "advertised",
   "bedrooms": [
@@ -1012,7 +1012,7 @@
   "completionDate": "Aug 2026",
   "cover": "/assets/images/projects/the-petit-tycoon/the-petit-tycoon-building-exterior-street-view.jpg",
   "imageCount": 15,
-  "lastVerified": "2026-11-25"
+  "lastVerified": "2026-12-12"
  },
  {
   "id": "vip-space-odyssey",
@@ -1099,7 +1099,7 @@
   "completionDate": null,
   "cover": "/assets/images/projects/aileen-rawai-townhouses/aerial-sunset.jpg",
   "imageCount": 11,
-  "lastVerified": "2026-11-22"
+  "lastVerified": "2026-12-12"
  },
  {
   "id": "ashiyana-heights",
@@ -1128,7 +1128,7 @@
   "completionDate": "Dec 2028",
   "cover": "/assets/images/projects/ashiyana-heights/exterior-render-1.jpg",
   "imageCount": 8,
-  "lastVerified": "2026-11-22"
+  "lastVerified": "2026-12-12"
  },
  {
   "id": "ayana-heights",
@@ -1157,7 +1157,7 @@
   "completionDate": "Jun 2027",
   "cover": "/assets/images/projects/ayana-heights/render-1.jpg",
   "imageCount": 5,
-  "lastVerified": "2026-11-22"
+  "lastVerified": "2026-12-12"
  },
  {
   "id": "babylon-sky-garden-2",
@@ -1186,7 +1186,7 @@
   "completionDate": "Dec 2025",
   "cover": "/assets/images/projects/babylon-sky-garden-2/exterior-aerial.jpg",
   "imageCount": 16,
-  "lastVerified": "2026-11-22"
+  "lastVerified": "2026-12-12"
  },
  {
   "id": "babylon-sky-garden",
@@ -1215,7 +1215,7 @@
   "completionDate": "Sep 2018",
   "cover": "/assets/images/projects/babylon-sky-garden/aerial-building.jpg",
   "imageCount": 18,
-  "lastVerified": "2026-11-22"
+  "lastVerified": "2026-12-12"
  },
  {
   "id": "botanica-skyport",
@@ -1244,7 +1244,7 @@
   "completionDate": null,
   "cover": "/assets/images/projects/botanica-skyport/skyport-2.jpg",
   "imageCount": 7,
-  "lastVerified": "2026-11-22"
+  "lastVerified": "2026-12-12"
  },
  {
   "id": "botanica-verdant",
@@ -1273,7 +1273,7 @@
   "completionDate": null,
   "cover": "/assets/images/projects/botanica-verdant/exterior-front.jpg",
   "imageCount": 5,
-  "lastVerified": "2026-11-22"
+  "lastVerified": "2026-12-12"
  },
  {
   "id": "dcondo-reef-kathu",
@@ -1302,7 +1302,7 @@
   "completionDate": "Sep 2024",
   "cover": "/assets/images/projects/dcondo-reef-kathu/exterior.jpg",
   "imageCount": 18,
-  "lastVerified": "2026-11-22"
+  "lastVerified": "2026-12-12"
  },
  {
   "id": "mali-thai-kata",
@@ -1331,7 +1331,7 @@
   "completionDate": null,
   "cover": "/assets/images/projects/mali-thai-kata/villa-1.jpeg",
   "imageCount": 3,
-  "lastVerified": "2026-11-22"
+  "lastVerified": "2026-12-12"
  },
  {
   "id": "the-one-naiharn",
@@ -1360,7 +1360,7 @@
   "completionDate": "Mar 2026",
   "cover": "/assets/images/projects/the-one-naiharn/rooftop-pool.jpg",
   "imageCount": 6,
-  "lastVerified": "2026-11-22"
+  "lastVerified": "2026-12-12"
  },
  {
   "id": "the-zero-bang-tao",
@@ -1389,7 +1389,7 @@
   "completionDate": "Mar 2027",
   "cover": "/assets/images/projects/the-zero-bang-tao/exterior-render.jpg",
   "imageCount": 2,
-  "lastVerified": "2026-11-22"
+  "lastVerified": "2026-12-12"
  },
  {
   "id": "vibe-karon",
@@ -1418,7 +1418,7 @@
   "completionDate": "Oct 2028",
   "cover": "/assets/images/projects/vibe-karon/aerial.jpg",
   "imageCount": 22,
-  "lastVerified": "2026-11-22"
+  "lastVerified": "2026-12-12"
  },
  {
   "id": "arise-vibe",
@@ -1447,7 +1447,7 @@
   "completionDate": "Nov 2026",
   "cover": "/assets/images/projects/arise-vibe/photo-1.webp",
   "imageCount": 8,
-  "lastVerified": "2026-11-21"
+  "lastVerified": "2026-12-12"
  },
  {
   "id": "ayana-soluna-villas",
@@ -1476,7 +1476,7 @@
   "completionDate": "Sep 2026",
   "cover": "/assets/images/projects/ayana-soluna-villas/photo-1.jpg",
   "imageCount": 15,
-  "lastVerified": "2026-11-21"
+  "lastVerified": "2026-12-12"
  },
  {
   "id": "banyan-tree-beach-residences-nerea",
@@ -1515,7 +1515,7 @@
   "propertyType": "condominium",
   "developer": null,
   "location": "Karon",
-  "startingPrice": 4727938,
+  "startingPrice": 4788784,
   "currency": "THB",
   "priceStatus": "advertised",
   "bedrooms": [
@@ -1534,7 +1534,7 @@
   "completionDate": "Mar 2028",
   "cover": "/assets/images/projects/ever-prime-residences/photo-1.webp",
   "imageCount": 11,
-  "lastVerified": "2026-11-21"
+  "lastVerified": "2026-12-12"
  },
  {
   "id": "laguna-beach-residences-bayside",
@@ -1563,7 +1563,7 @@
   "completionDate": "Oct 2028",
   "cover": "/assets/images/projects/laguna-beach-residences-bayside/photo-1.jpg",
   "imageCount": 10,
-  "lastVerified": "2026-11-21"
+  "lastVerified": "2026-12-12"
  },
  {
   "id": "maviston-mai-khao",
@@ -1592,7 +1592,7 @@
   "completionDate": "Dec 2026",
   "cover": "/assets/images/projects/maviston-mai-khao/photo-1.jpg",
   "imageCount": 12,
-  "lastVerified": "2026-11-21"
+  "lastVerified": "2026-12-12"
  },
  {
   "id": "mouana-mai-khao",
@@ -1621,7 +1621,7 @@
   "completionDate": null,
   "cover": "/assets/images/projects/mouana-mai-khao/photo-1.jpg",
   "imageCount": 18,
-  "lastVerified": "2026-11-23"
+  "lastVerified": "2026-12-12"
  },
  {
   "id": "naturale-kamala",
@@ -1650,7 +1650,7 @@
   "completionDate": "Q2 2028",
   "cover": "/assets/images/projects/naturale-kamala/photo-1.jpg",
   "imageCount": 9,
-  "lastVerified": "2026-11-21"
+  "lastVerified": "2026-12-12"
  },
  {
   "id": "silhouette-by-the-zero-phuket",
@@ -1660,7 +1660,7 @@
   "propertyType": "condominium",
   "developer": "The Zero",
   "location": "Naiyang",
-  "startingPrice": 4712625,
+  "startingPrice": 4668840,
   "currency": "THB",
   "priceStatus": "advertised",
   "bedrooms": [
@@ -1679,7 +1679,7 @@
   "completionDate": "Jun 2028",
   "cover": "/assets/images/projects/silhouette-by-the-zero-phuket/photo-1.webp",
   "imageCount": 13,
-  "lastVerified": "2026-11-21"
+  "lastVerified": "2026-12-12"
  },
  {
   "id": "the-origin-kathu-patong",
@@ -1689,7 +1689,7 @@
   "propertyType": "condominium",
   "developer": "Origin Property",
   "location": "Kathu-Patong",
-  "startingPrice": 2290000,
+  "startingPrice": 2150000,
   "currency": "THB",
   "priceStatus": "advertised",
   "bedrooms": [
@@ -1708,7 +1708,7 @@
   "completionDate": "Jun 2026",
   "cover": "/assets/images/projects/the-origin-kathu-patong/photo-1.jpg",
   "imageCount": 17,
-  "lastVerified": "2026-11-21"
+  "lastVerified": "2026-12-12"
  },
  {
   "id": "the-title-cocoon",
@@ -1766,7 +1766,7 @@
   "completionDate": "Dec 2026",
   "cover": "/assets/images/projects/vip-galaxy-villas/photo-1.jpg",
   "imageCount": 17,
-  "lastVerified": "2026-11-21"
+  "lastVerified": "2026-12-12"
  },
  {
   "id": "amber-chamber",
@@ -1795,7 +1795,7 @@
   "completionDate": null,
   "cover": "/assets/images/projects/amber-chamber/photo-1.jpg",
   "imageCount": 6,
-  "lastVerified": "2026-11-21"
+  "lastVerified": "2026-12-12"
  },
  {
   "id": "angsana-golf-residences-topaz",
@@ -1824,7 +1824,7 @@
   "completionDate": "Q4 2027 (advertised, not confirmed by developer)",
   "cover": "/assets/images/projects/angsana-golf-residences-topaz/photo-1.jpg",
   "imageCount": 8,
-  "lastVerified": "2026-11-14"
+  "lastVerified": "2026-12-12"
  },
  {
   "id": "bellaguna-golf-residences-hibiscus",
@@ -1863,7 +1863,7 @@
   "propertyType": "Low-rise condominium",
   "developer": "Sansiri PCL",
   "location": "Patong",
-  "startingPrice": 3990000,
+  "startingPrice": 4771000,
   "currency": "THB",
   "priceStatus": "advertised",
   "bedrooms": [
@@ -1882,7 +1882,7 @@
   "completionDate": "Jul 2028",
   "cover": "/assets/images/projects/brisa-patong/photo-1.jpg",
   "imageCount": 2,
-  "lastVerified": "2026-11-21"
+  "lastVerified": "2026-12-12"
  },
  {
   "id": "gardens-of-eden-park-residences",
@@ -1911,7 +1911,7 @@
   "completionDate": "Dec 2026",
   "cover": "/assets/images/projects/gardens-of-eden-park-residences/photo-1.jpg",
   "imageCount": 6,
-  "lastVerified": "2026-11-21"
+  "lastVerified": "2026-12-12"
  },
  {
   "id": "hythe-by-botanica",
@@ -1940,7 +1940,7 @@
   "completionDate": "Dec 2025",
   "cover": "/assets/images/projects/hythe-by-botanica/photo-1.jpg",
   "imageCount": 10,
-  "lastVerified": "2026-11-21"
+  "lastVerified": "2026-12-12"
  },
  {
   "id": "kiara-reserve-residences",
@@ -1969,7 +1969,7 @@
   "completionDate": "Dec 2025",
   "cover": "/assets/images/projects/kiara-reserve-residences/photo-1.jpg",
   "imageCount": 7,
-  "lastVerified": "2026-11-21"
+  "lastVerified": "2026-12-12"
  },
  {
   "id": "laguna-lake-residences-aster",
@@ -1998,7 +1998,7 @@
   "completionDate": "Apr 2028",
   "cover": "/assets/images/projects/laguna-lake-residences-aster/photo-1.jpg",
   "imageCount": 9,
-  "lastVerified": "2026-11-21"
+  "lastVerified": "2026-12-12"
  },
  {
   "id": "layan-green-park-phase-2",
@@ -2027,7 +2027,7 @@
   "completionDate": "Dec 2026",
   "cover": "/assets/images/projects/layan-green-park-phase-2/photo-1.jpg",
   "imageCount": 12,
-  "lastVerified": "2026-11-21"
+  "lastVerified": "2026-12-12"
  },
  {
   "id": "monetaria",
@@ -2056,7 +2056,7 @@
   "completionDate": "Apr 2025",
   "cover": "/assets/images/projects/monetaria/photo-1.jpg",
   "imageCount": 9,
-  "lastVerified": "2026-11-21"
+  "lastVerified": "2026-12-12"
  },
  {
   "id": "next-point-rawai",
@@ -2085,7 +2085,7 @@
   "completionDate": "Feb 2028",
   "cover": "/assets/images/projects/next-point-rawai/photo-1.jpg",
   "imageCount": 10,
-  "lastVerified": "2026-11-21"
+  "lastVerified": "2026-12-12"
  },
  {
   "id": "purita-phuket-bangtao",
@@ -2114,7 +2114,7 @@
   "completionDate": "Nov 2028",
   "cover": "/assets/images/projects/purita-phuket-bangtao/photo-1.jpg",
   "imageCount": 9,
-  "lastVerified": "2026-11-21"
+  "lastVerified": "2026-12-12"
  },
  {
   "id": "skypark-elara-lakelands",
@@ -2143,7 +2143,7 @@
   "completionDate": "Jul 2028",
   "cover": "/assets/images/projects/skypark-elara-lakelands/photo-1.jpg",
   "imageCount": 7,
-  "lastVerified": "2026-11-21"
+  "lastVerified": "2026-12-12"
  },
  {
   "id": "so-origin-kata-phuket",
@@ -2172,7 +2172,7 @@
   "completionDate": "Sep 2027",
   "cover": "/assets/images/projects/so-origin-kata-phuket/photo-1.jpg",
   "imageCount": 6,
-  "lastVerified": "2026-11-21"
+  "lastVerified": "2026-12-12"
  },
  {
   "id": "surfhouse-residences",
@@ -2201,7 +2201,7 @@
   "completionDate": "Jan 2027",
   "cover": "/assets/images/projects/surfhouse-residences/photo-1.jpg",
   "imageCount": 9,
-  "lastVerified": "2026-11-21"
+  "lastVerified": "2026-12-12"
  },
  {
   "id": "the-base-cherngtalay",
@@ -2230,7 +2230,7 @@
   "completionDate": "Jun 2026",
   "cover": "/assets/images/projects/the-base-cherngtalay/photo-1.jpg",
   "imageCount": 10,
-  "lastVerified": "2026-11-21"
+  "lastVerified": "2026-12-12"
  },
  {
   "id": "the-tales-story-one-bangjo",
@@ -2259,7 +2259,7 @@
   "completionDate": "Jan 2026",
   "cover": "/assets/images/projects/the-tales-story-one-bangjo/photo-1.jpg",
   "imageCount": 8,
-  "lastVerified": "2026-11-21"
+  "lastVerified": "2026-12-12"
  },
  {
   "id": "wynn",
@@ -2288,7 +2288,7 @@
   "completionDate": null,
   "cover": "/assets/images/projects/wynn/photo-7.jpg",
   "imageCount": 9,
-  "lastVerified": "2026-11-21"
+  "lastVerified": "2026-12-12"
  },
  {
   "id": "adora-rawai",
@@ -2317,7 +2317,7 @@
   "completionDate": "Mar 2027",
   "cover": "/assets/images/projects/adora-rawai/adora-exterior-1.jpg",
   "imageCount": 10,
-  "lastVerified": "2026-11-21"
+  "lastVerified": "2026-12-12"
  },
  {
   "id": "aileen-villas-layan",
@@ -2346,7 +2346,7 @@
   "completionDate": null,
   "cover": "/assets/images/projects/aileen-villas-layan/photo-1.jpg",
   "imageCount": 4,
-  "lastVerified": "2026-11-12"
+  "lastVerified": "2026-12-12"
  },
  {
   "id": "azalea-bangtao-villas",
@@ -2375,7 +2375,7 @@
   "completionDate": "Nov 2025",
   "cover": "/assets/images/projects/azalea-bangtao-villas/photo-1.jpg",
   "imageCount": 15,
-  "lastVerified": "2026-11-21"
+  "lastVerified": "2026-12-12"
  },
  {
   "id": "banyan-tree-beach-residences-varuna",
@@ -2404,7 +2404,7 @@
   "completionDate": null,
   "cover": "/assets/images/projects/banyan-tree-beach-residences-varuna/photo-1.jpg",
   "imageCount": 5,
-  "lastVerified": "2026-11-21"
+  "lastVerified": "2026-12-12"
  },
  {
   "id": "biancana",
@@ -2433,7 +2433,7 @@
   "completionDate": "Mar 2028",
   "cover": "/assets/images/projects/biancana/g1.jpg",
   "imageCount": 6,
-  "lastVerified": "2026-11-21"
+  "lastVerified": "2026-12-12"
  },
  {
   "id": "botanica-four-seasons",
@@ -2462,7 +2462,7 @@
   "completionDate": null,
   "cover": "/assets/images/projects/botanica-four-seasons/photo-1.jpg",
   "imageCount": 8,
-  "lastVerified": "2026-11-12"
+  "lastVerified": "2026-12-12"
  },
  {
   "id": "casa-curve-phuket",
@@ -2520,7 +2520,7 @@
   "completionDate": "Jul 2029",
   "cover": "/assets/images/projects/casa-de-monte/monte-banner-d.jpg",
   "imageCount": 8,
-  "lastVerified": "2026-11-21"
+  "lastVerified": "2026-12-12"
  },
  {
   "id": "clover-residence",
@@ -2549,7 +2549,7 @@
   "completionDate": "Aug 2024",
   "cover": "/assets/images/projects/clover-residence/photo-5.jpg",
   "imageCount": 5,
-  "lastVerified": "2026-11-21"
+  "lastVerified": "2026-12-12"
  },
  {
   "id": "coralina-kamala",
@@ -2578,7 +2578,7 @@
   "completionDate": "Nov 2027",
   "cover": "/assets/images/projects/coralina-kamala/g1.jpg",
   "imageCount": 6,
-  "lastVerified": "2026-11-21"
+  "lastVerified": "2026-12-12"
  },
  {
   "id": "fizz",
@@ -2607,7 +2607,7 @@
   "completionDate": null,
   "cover": "/assets/images/projects/fizz/entrance.jpg",
   "imageCount": 12,
-  "lastVerified": "2026-11-21"
+  "lastVerified": "2026-12-12"
  },
  {
   "id": "goldena-city-gems-villas",
@@ -2636,7 +2636,7 @@
   "completionDate": null,
   "cover": "/assets/images/projects/goldena-city-gems-villas/photo-2.jpg",
   "imageCount": 1,
-  "lastVerified": "2026-11-12"
+  "lastVerified": "2026-12-12"
  },
  {
   "id": "goldena-twin",
@@ -2665,7 +2665,7 @@
   "completionDate": "Nov 2024",
   "cover": "/assets/images/projects/goldena-twin/photo-1.jpg",
   "imageCount": 8,
-  "lastVerified": "2026-11-21"
+  "lastVerified": "2026-12-12"
  },
  {
   "id": "kahli-terraces",
@@ -2694,7 +2694,7 @@
   "completionDate": "Mar 2027",
   "cover": "/assets/images/projects/kahli-terraces/photo-9.jpg",
   "imageCount": 7,
-  "lastVerified": "2026-11-21"
+  "lastVerified": "2026-12-12"
  },
  {
   "id": "laguna-park-2",
@@ -2723,7 +2723,7 @@
   "completionDate": "Sep 2023",
   "cover": "/assets/images/projects/laguna-park-2/photo-1.jpg",
   "imageCount": 5,
-  "lastVerified": "2026-11-21"
+  "lastVerified": "2026-12-12"
  },
  {
   "id": "lakelands-waterfront-villas",
@@ -2752,7 +2752,7 @@
   "completionDate": null,
   "cover": "/assets/images/projects/laguna-lakelands-waterfront-villas/photo-1.jpg",
   "imageCount": 6,
-  "lastVerified": "2026-11-21"
+  "lastVerified": "2026-12-12"
  },
  {
   "id": "manor",
@@ -2781,7 +2781,7 @@
   "completionDate": "Sep 2026",
   "cover": "/assets/images/projects/manor-phuket/photo-1.jpg",
   "imageCount": 7,
-  "lastVerified": "2026-11-21"
+  "lastVerified": "2026-12-12"
  },
  {
   "id": "mono-champaca",
@@ -2810,7 +2810,7 @@
   "completionDate": null,
   "cover": "/assets/images/projects/mono-champaca/photo-4.jpg",
   "imageCount": 4,
-  "lastVerified": "2026-11-21"
+  "lastVerified": "2026-12-12"
  },
  {
   "id": "mono-oxygen-bangtao-beach",
@@ -2839,7 +2839,7 @@
   "completionDate": "Listed as January 2024 / completed 2024",
   "cover": "/assets/images/projects/mono-oxygen-bangtao-beach/photo-9.jpg",
   "imageCount": 6,
-  "lastVerified": "2026-11-12"
+  "lastVerified": "2026-12-12"
  },
  {
   "id": "mori",
@@ -2868,7 +2868,7 @@
   "completionDate": "Feb 2027",
   "cover": "/assets/images/projects/mori/photo-3.jpg",
   "imageCount": 5,
-  "lastVerified": "2026-11-21"
+  "lastVerified": "2026-12-12"
  },
  {
   "id": "mouana-serenity-cherng-talay",
@@ -2897,7 +2897,7 @@
   "completionDate": "Jan 2025",
   "cover": "/assets/images/projects/mouana-serenity-cherng-talay/photo-1.jpg",
   "imageCount": 5,
-  "lastVerified": "2026-11-21"
+  "lastVerified": "2026-12-12"
  },
  {
   "id": "mount-mono",
@@ -2926,7 +2926,7 @@
   "completionDate": null,
   "cover": "/assets/images/projects/mount-mono/photo-6.jpg",
   "imageCount": 6,
-  "lastVerified": "2026-11-12"
+  "lastVerified": "2026-12-12"
  },
  {
   "id": "naturale-cherng-talay",
@@ -2955,7 +2955,7 @@
   "completionDate": "Dec 2025",
   "cover": "/assets/images/projects/naturale-cherng-talay/photo-1.jpg",
   "imageCount": 6,
-  "lastVerified": "2026-11-21"
+  "lastVerified": "2026-12-12"
  },
  {
   "id": "pavara-vhana-collection",
@@ -2984,7 +2984,7 @@
   "completionDate": "Dec 2027",
   "cover": "/assets/images/projects/pavara-vhana-collection/photo-1.jpg",
   "imageCount": 6,
-  "lastVerified": "2026-11-21"
+  "lastVerified": "2026-12-12"
  },
  {
   "id": "redwood-lakeside",
@@ -3013,7 +3013,7 @@
   "completionDate": null,
   "cover": "/assets/images/projects/redwood-lakeside/photo-1.jpg",
   "imageCount": 4,
-  "lastVerified": "2026-11-21"
+  "lastVerified": "2026-12-12"
  },
  {
   "id": "sinara-pool-villas",
@@ -3042,7 +3042,7 @@
   "completionDate": null,
   "cover": "/assets/images/projects/sinara-pool-villas/photo-1.jpg",
   "imageCount": 7,
-  "lastVerified": "2026-11-21"
+  "lastVerified": "2026-12-12"
  },
  {
   "id": "sri-panwa-lagoon",
@@ -3071,7 +3071,7 @@
   "completionDate": null,
   "cover": "/assets/images/projects/sri-panwa-lagoon/photo-1.jpg",
   "imageCount": 5,
-  "lastVerified": "2026-11-21"
+  "lastVerified": "2026-12-12"
  },
  {
   "id": "sunny-moon-village",
@@ -3100,7 +3100,7 @@
   "completionDate": null,
   "cover": "/assets/images/projects/sunny-moon-village/photo-1.jpg",
   "imageCount": 5,
-  "lastVerified": "2026-11-12"
+  "lastVerified": "2026-12-12"
  },
  {
   "id": "sunrise-valley",
@@ -3129,7 +3129,7 @@
   "completionDate": "Dec 2025",
   "cover": "/assets/images/projects/sunrise-valley/photo-1.jpg",
   "imageCount": 7,
-  "lastVerified": "2026-11-21"
+  "lastVerified": "2026-12-12"
  },
  {
   "id": "the-balcony",
@@ -3139,7 +3139,7 @@
   "propertyType": "Condominium",
   "developer": "Rhom Bho Property PLC (The Title)",
   "location": "Naiyang",
-  "startingPrice": 5742030,
+  "startingPrice": 6082545,
   "currency": "THB",
   "priceStatus": "advertised",
   "bedrooms": [
@@ -3158,7 +3158,7 @@
   "completionDate": "Dec 2027",
   "cover": "/assets/images/projects/the-balcony/g1.jpg",
   "imageCount": 1,
-  "lastVerified": "2026-11-21"
+  "lastVerified": "2026-12-12"
  },
  {
   "id": "the-harmony-by-wallaya-villas",
@@ -3187,7 +3187,7 @@
   "completionDate": null,
   "cover": "/assets/images/projects/the-harmony-by-wallaya-villas/photo-1.jpg",
   "imageCount": 11,
-  "lastVerified": "2026-11-21"
+  "lastVerified": "2026-12-12"
  },
  {
   "id": "the-katabello",
@@ -3197,7 +3197,7 @@
   "propertyType": "Condominium",
   "developer": "Rhom Bho Property PLC (The Title)",
   "location": "Kata",
-  "startingPrice": 4240000,
+  "startingPrice": 3873684,
   "currency": "THB",
   "priceStatus": "advertised",
   "bedrooms": [
@@ -3216,7 +3216,7 @@
   "completionDate": "Jun 2027",
   "cover": "/assets/images/projects/the-katabello/g1.jpg",
   "imageCount": 6,
-  "lastVerified": "2026-11-21"
+  "lastVerified": "2026-12-12"
  },
  {
   "id": "the-kuartz",
@@ -3245,7 +3245,7 @@
   "completionDate": null,
   "cover": "/assets/images/projects/the-kuartz/hero.jpg",
   "imageCount": 4,
-  "lastVerified": "2026-11-21"
+  "lastVerified": "2026-12-12"
  },
  {
   "id": "the-manour",
@@ -3303,7 +3303,7 @@
   "completionDate": "Dec 2026",
   "cover": "/assets/images/projects/the-modeva/g1.jpg",
   "imageCount": 6,
-  "lastVerified": "2026-11-21"
+  "lastVerified": "2026-12-12"
  },
  {
   "id": "the-olive",
@@ -3332,7 +3332,7 @@
   "completionDate": null,
   "cover": "/assets/images/projects/the-olive/g1.jpg",
   "imageCount": 6,
-  "lastVerified": "2026-11-21"
+  "lastVerified": "2026-12-12"
  },
  {
   "id": "the-passion-residence-lagoon",
@@ -3390,7 +3390,7 @@
   "completionDate": "Sep 2026",
   "cover": "/assets/images/projects/the-title-cielo-rawai/the-title-cielo-rawai-main-entrance.jpg",
   "imageCount": 9,
-  "lastVerified": "2026-11-21"
+  "lastVerified": "2026-12-12"
  },
  {
   "id": "the-title-halo-1",
@@ -3400,7 +3400,7 @@
   "propertyType": "Condominium",
   "developer": "Rhom Bho Property PLC (The Title)",
   "location": "Naiyang",
-  "startingPrice": 3900000,
+  "startingPrice": 3700000,
   "currency": "THB",
   "priceStatus": "advertised",
   "bedrooms": [
@@ -3419,7 +3419,7 @@
   "completionDate": "May 2024",
   "cover": "/assets/images/projects/the-title-halo-1/g1.jpg",
   "imageCount": 6,
-  "lastVerified": "2026-11-21"
+  "lastVerified": "2026-12-12"
  },
  {
   "id": "the-title-heritage-bang-tao",
@@ -3448,7 +3448,7 @@
   "completionDate": "Jan 2026",
   "cover": "/assets/images/projects/the-title-heritage-bang-tao/g1.jpg",
   "imageCount": 6,
-  "lastVerified": "2026-11-21"
+  "lastVerified": "2026-12-12"
  },
  {
   "id": "the-title-legendary-bang-tao",
@@ -3477,7 +3477,7 @@
   "completionDate": "Jan 2025",
   "cover": "/assets/images/projects/the-title-legendary-bang-tao/g1.jpg",
   "imageCount": 6,
-  "lastVerified": "2026-11-21"
+  "lastVerified": "2026-12-12"
  },
  {
   "id": "the-title-serenity-naiyang",
@@ -3506,7 +3506,7 @@
   "completionDate": "Dec 2026",
   "cover": "/assets/images/projects/the-title-serenity-naiyang/g1.jpg",
   "imageCount": 6,
-  "lastVerified": "2026-11-23"
+  "lastVerified": "2026-12-12"
  },
  {
   "id": "the-title-sierra",
@@ -3516,7 +3516,7 @@
   "propertyType": "Condominium",
   "developer": "Rhom Bho Property PLC (The Title)",
   "location": "Bang Tao",
-  "startingPrice": 2906700,
+  "startingPrice": 3145400,
   "currency": "THB",
   "priceStatus": "advertised",
   "bedrooms": [
@@ -3535,7 +3535,7 @@
   "completionDate": "Jul 2028",
   "cover": "/assets/images/projects/the-title-sierra/g1.jpg",
   "imageCount": 6,
-  "lastVerified": "2026-11-21"
+  "lastVerified": "2026-12-12"
  },
  {
   "id": "the-title-vivana",
@@ -3545,7 +3545,7 @@
   "propertyType": "Condominium",
   "developer": "Rhom Bho Property PLC (The Title)",
   "location": "Kamala",
-  "startingPrice": 4201101,
+  "startingPrice": 4142362,
   "currency": "THB",
   "priceStatus": "advertised",
   "bedrooms": [
@@ -3564,7 +3564,7 @@
   "completionDate": "Apr 2029",
   "cover": "/assets/images/projects/the-title-vivana/g1.jpg",
   "imageCount": 6,
-  "lastVerified": "2026-11-21"
+  "lastVerified": "2026-12-12"
  },
  {
   "id": "villa-kirara",
@@ -3593,7 +3593,7 @@
   "completionDate": "Dec 2027",
   "cover": "/assets/images/projects/villa-kirara/g1.jpg",
   "imageCount": 6,
-  "lastVerified": "2026-11-21"
+  "lastVerified": "2026-12-12"
  },
  {
   "id": "villa-sumalee",
@@ -3622,7 +3622,7 @@
   "completionDate": "Dec 2017",
   "cover": "/assets/images/projects/villa-sumalee/photo-1.webp",
   "imageCount": 1,
-  "lastVerified": "2026-11-21"
+  "lastVerified": "2026-12-12"
  },
  {
   "id": "zenithy-la-ville",
@@ -3651,6 +3651,6 @@
   "completionDate": null,
   "cover": "/assets/images/projects/zenithy-la-ville/zenithy-la-ville-tropical-villa-pool.jpg",
   "imageCount": 25,
-  "lastVerified": "2026-12-04"
+  "lastVerified": "2026-12-12"
  }
 ]

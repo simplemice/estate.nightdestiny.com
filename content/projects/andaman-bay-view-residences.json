@@ -7,9 +7,9 @@
   "area": "Chalong",
   "shortDescription": "Completed boutique condominium of 57 apartments on six floors near Wat Chalong, with a rooftop pool and units from 1 to 4 bedrooms.",
   "description": "Andaman Bay View Residences is a small condominium of 57 apartments in a single six-storey building on Soi Chao Fa 46 in Chalong, a short drive from Wat Chalong. The building was completed in 2025 and is distinguished by curved, planted balconies and interiors that use Thai textiles.\nApartments range from about 47 to 194 sqm, from one-bedroom suites to three-bedroom duplexes and a four-bedroom unit; recent listings show a 55 sqm one-bedroom and a 117 sqm three-bedroom. Residents have a rooftop pool and garden, a residents' bar, a gym on the fifth floor, a lobby with a cafe, key-card access, two lifts and 24-hour security.\nUnits are sold freehold within the foreign quota. Chalong's supermarkets, schools and the roads to Rawai, Kata and Phuket Town are within easy reach; the airport is about 54 minutes by car.",
-  "cardDescription": "Completed 57-unit boutique condo near Wat Chalong with a rooftop pool, from THB 6.9M.",
+  "cardDescription": "Completed 57-unit boutique condo near Wat Chalong with a rooftop pool, from THB 6.2M.",
   "seoTitle": "Andaman Bay View Residences | Boutique Condos in Chalong",
-  "seoDescription": "Andaman Bay View Residences, Chalong: completed boutique condominium of 57 apartments of 47-194 sqm with a rooftop pool near Wat Chalong. From THB 6.9M.",
+  "seoDescription": "Andaman Bay View Residences, Chalong: completed boutique condominium of 57 apartments of 47-194 sqm with a rooftop pool near Wat Chalong. From THB 6.2M.",
   "primaryKeyword": "Andaman Bay View Residences",
   "secondaryKeywords": [
     "condo for sale Chalong",
@@ -21,7 +21,7 @@
   "totalUnits": "57",
   "floors": "6",
   "buildings": "1",
-  "startingPrice": 6900000,
+  "startingPrice": 6200000,
   "bedroomsMin": 1,
   "bedroomsMax": 4,
   "bathroomsMin": 1,
@@ -37,7 +37,7 @@
       "bedrooms": 1,
       "bathrooms": 1,
       "size": "55",
-      "price": 6900000,
+      "price": 6200000,
       "priceType": "Advertised price"
     },
     {
@@ -97,7 +97,7 @@
     "wyndham-fantasea-condo-chalong",
     "aura-condominium"
   ],
-  "researchNotes": "Added 2026-11-28. Developer Fabulous Real Estate (FazWaz text); no official site found. Completed Mar 2025 (FazWaz), \"2025\" (thailand-property). Units 57 (FazWaz); other listings say 50. Price from THB 6.9M (2 listings: 1BR 55 sqm 6.9M, 3BR 117 sqm 13.92M); FazWaz header THB 6.87M. Bathroom counts on the plan list include half-baths; rounded down. Wat Chalong 0.6 km (FAQ) vs 1.4 km drive. FazWaz-made unit plan images carry a FazWaz watermark: not used. Pets not allowed.",
+  "researchNotes": "Added 2026-11-28. Developer Fabulous Real Estate (FazWaz text); no official site found. Completed Mar 2025 (FazWaz), \"2025\" (thailand-property). Units 57 (FazWaz); other listings say 50. Price from THB 6.2M (2 listings: 1BR 55 sqm 6.9M, 3BR 117 sqm 13.92M); FazWaz header THB 6.87M. Bathroom counts on the plan list include half-baths; rounded down. Wat Chalong 0.6 km (FAQ) vs 1.4 km drive. FazWaz-made unit plan images carry a FazWaz watermark: not used. Pets not allowed. | 2026-12-12 price update: from price 6,900,000 to 6,200,000 (FazWaz-network project page, lowest unit for sale).",
   "cover": "/assets/images/projects/andaman-bay-view-residences/andaman-bay-view-residences-building.jpg",
   "images": [
     "/assets/images/projects/andaman-bay-view-residences/andaman-bay-view-residences-facade.jpg",
@@ -129,7 +129,7 @@
   "published": true,
   "featured": false,
   "publishedAt": "2026-11-28",
-  "lastVerified": "2026-11-28",
+  "lastVerified": "2026-12-12",
   "priceStatus": "advertised",
   "priceNote": "Advertised price from the source named below; may change. Ask us for the current price list."
 }

@@ -20,7 +20,7 @@
   "completionDate": "Q3 2026 (agent figure)",
   "totalUnits": "146-147",
   "floors": "7",
-  "startingPrice": 3200000,
+  "startingPrice": 3230000,
   "bedroomsMin": 0,
   "bedroomsMax": 1,
   "bathroomsMin": 1,
@@ -36,7 +36,7 @@
       "bedrooms": 0,
       "bathrooms": 1,
       "size": "34",
-      "price": 3200000,
+      "price": 3230000,
       "priceType": "Lowest advertised price"
     },
     {
@@ -92,12 +92,12 @@
     }
   ],
   "priceSourceUrl": "https://kellerhenson.com/project/vega-condominium",
-  "researchNotes": "Added 2026-11-27. Brief name \"Vega Condo\". Only Keller Henson (Aug 2026) read; FazWaz blocked and its mirror URL showed a different project (Sun Hills Lake Side), not used. Developer named Metrix Ideal Group (Keller Henson); a snippet named Metrics Development Thailand. Units 146 (Keller Henson) vs 147 (FazWaz snippet). Completion 2026 Q3 (Keller Henson) vs Aug 2026 (FazWaz snippet); status unconfirmed. Price THB 3.2-6.5M (header) vs 3.23-5.72M (FAQ). No images. 2026-11-27: 11 images and 0 plans added from https://kellerhenson.com/project/vega-condominium (see IMAGE_SOURCES_AND_LICENSES.md).",
+  "researchNotes": "Added 2026-11-27. Brief name \"Vega Condo\". Only Keller Henson (Aug 2026) read; FazWaz blocked and its mirror URL showed a different project (Sun Hills Lake Side), not used. Developer named Metrix Ideal Group (Keller Henson); a snippet named Metrics Development Thailand. Units 146 (Keller Henson) vs 147 (FazWaz snippet). Completion 2026 Q3 (Keller Henson) vs Aug 2026 (FazWaz snippet); status unconfirmed. Price THB 3.2-6.5M (header) vs 3.23-5.72M (FAQ). No images. 2026-11-27: 11 images and 0 plans added from https://kellerhenson.com/project/vega-condominium (see IMAGE_SOURCES_AND_LICENSES.md). | 2026-12-12 price update: from price 3,200,000 to 3,230,000 (Keller Henson \"starting at\" price).",
   "currency": "THB",
   "published": true,
   "featured": false,
   "publishedAt": "2026-11-27",
-  "lastVerified": "2026-11-27",
+  "lastVerified": "2026-12-12",
   "imagesStatus": "available",
   "floorPlans": [],
   "priceStatus": "advertised",

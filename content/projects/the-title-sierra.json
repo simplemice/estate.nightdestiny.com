@@ -28,7 +28,7 @@
       "bedrooms": 1,
       "bathrooms": 1,
       "size": "28.4-59.7",
-      "price": 2906700,
+      "price": 3145400,
       "priceType": "Lowest advertised price",
       "availability": "266 units advertised"
     },
@@ -95,10 +95,10 @@
   "featured": false,
   "published": true,
   "publishedAt": "2026-11-12",
-  "startingPrice": 2906700,
+  "startingPrice": 3145400,
   "priceStatus": "advertised",
   "priceSourceUrl": "https://www.fazwaz.com/projects/thailand/phuket/thalang/choeng-thale/the-title-sierra",
-  "lastVerified": "2026-11-21",
+  "lastVerified": "2026-12-12",
   "priceNote": "Lowest advertised price.",
   "ownership": [
     "Freehold"
@@ -112,7 +112,7 @@
       "url": "https://www.fazwaz.com/projects/thailand/phuket/thalang/choeng-thale/the-title-sierra"
     }
   ],
-  "researchNotes": "Phase 4 (2026-11-19) a property portal fields filled where empty: floors, completionDate, furniture. a property portal is a portal; values not confirmed by the developer. Property portal audit 2026-11-21: starting price, units advertised, completion, floors/buildings and unit table taken from the portal project and listing pages (unit table replaced). Nearby places refreshed 2026-11-23: beaches, hospitals, big stores (Tesco Lotus, Big C, Makro), markets, schools and kindergartens added from OpenStreetMap as straight-line distances from the FazWaz project coordinates (not road distance). Where a category already had a distance from the developer or a portal, it was kept and not replaced. 2026-11-27 SEO audit: title/meta description updated.",
+  "researchNotes": "Phase 4 (2026-11-19) a property portal fields filled where empty: floors, completionDate, furniture. a property portal is a portal; values not confirmed by the developer. Property portal audit 2026-11-21: starting price, units advertised, completion, floors/buildings and unit table taken from the portal project and listing pages (unit table replaced). Nearby places refreshed 2026-11-23: beaches, hospitals, big stores (Tesco Lotus, Big C, Makro), markets, schools and kindergartens added from OpenStreetMap as straight-line distances from the FazWaz project coordinates (not road distance). Where a category already had a distance from the developer or a portal, it was kept and not replaced. 2026-11-27 SEO audit: title/meta description updated. | 2026-12-12 price update: from price 2,906,700 to 3,145,400 (FazWaz project page \"units from\" price).",
   "seoTitle": "The Title Sierra Bang Tao | Mountain-View Condos",
   "seoDescription": "The Title Sierra, Bang Tao: mountain-view condominium of 452 one- and two-bedroom units, 28-63 sqm, by Rhom Bho Property. Pre-sale from THB 2.9M, due Jul 2028."
 }

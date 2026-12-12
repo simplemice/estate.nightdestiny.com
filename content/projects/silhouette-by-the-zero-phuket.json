@@ -21,12 +21,12 @@
     "Nai Yang condominium for sale",
     "Silhouette Phuket condo"
   ],
-  "startingPrice": 4712625,
+  "startingPrice": 4668840,
   "priceStatus": "advertised",
   "priceNote": "Lowest advertised price.",
   "priceType": "Developer price",
   "priceSourceUrl": "https://www.fazwaz.com/projects/thailand/phuket/thalang/sakhu/silouette-by-the-zero-phuket",
-  "lastVerified": "2026-11-21",
+  "lastVerified": "2026-12-12",
   "totalUnits": 150,
   "constructionStatus": "Under construction",
   "completionDate": "Jun 2028",
@@ -64,7 +64,7 @@
       "url": "https://www.fazwaz.com/projects/thailand/phuket/thalang/sakhu/silouette-by-the-zero-phuket"
     }
   ],
-  "researchNotes": "It is a condominium, not villas as the brief assumed (the villas belong to The Zero Bang Tao). Q3 2028 from Asia Property Awards; others say Q2/June 2028. ROI claims in press deliberately not used. Ownership not stated. Checked 2026-11-17. | Phase 4 (2026-11-19) a property portal fields filled where empty: floors. a property portal is a portal; values not confirmed by the developer. | Phase 4 (2026-11-19) portal unit listings (a sample, may not cover every unit type) used for: bedrooms, bathrooms, built-up area. FazWaz audit 2026-11-21: filled unitTypes (+6). Source https://www.fazwaz.com/projects/thailand/phuket/thalang/sakhu/silouette-by-the-zero-phuket. Property portal audit 2026-11-21: starting price, units advertised, completion, floors/buildings and unit table taken from the portal project and listing pages (unit table replaced).",
+  "researchNotes": "It is a condominium, not villas as the brief assumed (the villas belong to The Zero Bang Tao). Q3 2028 from Asia Property Awards; others say Q2/June 2028. ROI claims in press deliberately not used. Ownership not stated. Checked 2026-11-17. | Phase 4 (2026-11-19) a property portal fields filled where empty: floors. a property portal is a portal; values not confirmed by the developer. | Phase 4 (2026-11-19) portal unit listings (a sample, may not cover every unit type) used for: bedrooms, bathrooms, built-up area. FazWaz audit 2026-11-21: filled unitTypes (+6). Source https://www.fazwaz.com/projects/thailand/phuket/thalang/sakhu/silouette-by-the-zero-phuket. Property portal audit 2026-11-21: starting price, units advertised, completion, floors/buildings and unit table taken from the portal project and listing pages (unit table replaced). | 2026-12-12 price update: from price 4,712,625 to 4,668,840 (FazWaz project page \"units from\" price).",
   "imagesStatus": "available",
   "cover": "/assets/images/projects/silhouette-by-the-zero-phuket/photo-1.webp",
   "images": [
@@ -127,7 +127,7 @@
       "bedrooms": 0,
       "bathrooms": 1,
       "size": "29.5-36.3",
-      "price": 4712625,
+      "price": 4668840,
       "priceType": "Lowest advertised price",
       "availability": "5 units advertised"
     },
