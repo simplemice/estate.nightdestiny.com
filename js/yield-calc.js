@@ -498,6 +498,37 @@
       update();
     });
 
+    // "recommended values": fills only EMPTY fields of one strategy with typical Phuket figures (published ranges, see the research notes).
+    // It does not touch the maths; the user can edit every value. Repairs are a THB amount worked out from the income at that moment.
+    function recommend(pre) {
+      var villa = el('type').value === 'villa';
+      var fill = function (n, v) {
+        var e = el(pre + '_' + n);
+        if (!e || e.value !== '' || !(v > 0)) return;
+        e.value = String(Math.round(v)); e.removeAttribute('data-example');
+        e.dispatchEvent(new Event('input', { bubbles: true }));
+      };
+      var size = val('size'), camrate = val('camrate') > 0 ? val('camrate') : 80;
+      var income = 0;
+      if (pre === 'lt') {
+        fill('mgmt', villa ? 30 : 15); fill('vac', 1);
+        income = pos(val('lt_rent')) * (12 - pos(val('lt_vac')));
+      } else {
+        fill('mgmt', villa ? 30 : 15);
+        if (!el('st_season').checked) fill('nights', 365 * 0.6);
+        if (el('st_plat').value === '') { el('st_plat').value = '10'; el('st_platu').value = 'pct'; el('st_plat').dispatchEvent(new Event('input', { bubbles: true })); }
+        var s = readStrat('st'); income = pos(s.rate) * pos(s.nights);
+        fill('utl', villa ? 132000 : 48000);
+        if (villa && pos(s.nights) > 0) fill('cln', pos(s.nights) / 5 * 2500);
+      }
+      if (!villa && size > 0) fill('cam', size * camrate * 12);
+      if (villa) fill('mnt', (3500 + 2000) * 12);
+      fill('ins', villa ? 10000 : 5000);
+      fill('rep', income * (villa ? 0.04 : 0.02));
+      var st = $('status'); st.textContent = t('rec_done'); setTimeout(function () { st.textContent = ''; }, 6000);
+    }
+    Array.prototype.forEach.call(form.querySelectorAll('[data-yc-rec]'), function (b) { b.addEventListener('click', function () { recommend(b.getAttribute('data-yc-rec')); }); });
+
     form.addEventListener('input', function (ev) {
       var e = ev.target;
       if (e && e.removeAttribute) e.removeAttribute('data-example');

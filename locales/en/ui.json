@@ -872,5 +872,8 @@
   "yc.pj_gain": "Total gain including resale",
   "yc.pj_note": "An estimate from your figures, not a forecast. Selling costs, financing and exchange rates are not included.",
   "yc.err_growth": "Growth must be between -50 and 50 percent.",
-  "yc.be_zero": "no costs entered"
+  "yc.be_zero": "no costs entered",
+  "yc.rec_btn": "Use recommended Phuket values",
+  "yc.rec_hint": "Fills only the empty fields with typical Phuket figures from published ranges (management, vacancy, common area fee, pool and garden, utilities, insurance, repairs). They are estimates, not quotes. Edit every one.",
+  "yc.rec_done": "Recommended values filled into the empty fields. Enter your own rent or nightly rate and check each figure."
 }

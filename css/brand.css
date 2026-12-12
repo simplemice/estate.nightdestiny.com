@@ -395,3 +395,5 @@ html.wc-open { overflow: hidden; }
 .yc2 .yc-table th, .yc2 .yc-table td { overflow-wrap: anywhere; padding: 8px 6px; }
 .yc2 .yc-table th, .yc2 .yc-table td { white-space: normal; word-break: normal; }
 .yc2 .yc-table th:first-child { font-size: 0.82rem; }
+.yc2 .yc-rec { margin: 0 0 12px; }
+.yc2 .yc-rec .yc-link { padding: 0 8px 0 0; color: var(--gold, #c9a45c); font-size: 0.85rem; }

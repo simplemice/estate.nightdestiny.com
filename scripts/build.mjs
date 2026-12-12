@@ -1143,7 +1143,7 @@ function yieldCalc() {
 		${ex('oth', 'e_oth')}
 		<div class="yc-row">${num_(pre + '_tax', E('e_tax'), '', { step: 1, hint: E('e_tax_h') })}${sel(pre + '_taxu', E('e_tax'), [['y', E('fixed_y')], ['pct', E('u_pct_noi')]], { sr: true })}</div>
 		</details>`;
-    return `<fieldset class="yc-fs yc-strat" data-strat="${pre}"><legend>${E(pre)}</legend>${income}${mgmt}${opex}${isLt ? '' : `<p class="ds-note yc-legal">${E('legal_st')}</p>`}</fieldset>`;
+    return `<fieldset class="yc-fs yc-strat" data-strat="${pre}"><legend>${E(pre)}</legend><p class="ds-note yc-rec"><button type="button" class="yc-link" data-yc-rec="${pre}">${E('rec_btn')}</button> <small>${E('rec_hint')}</small></p>${income}${mgmt}${opex}${isLt ? '' : `<p class="ds-note yc-legal">${E('legal_st')}</p>`}</fieldset>`;
   };
   const hybrid = () => {
     const pre = 'hy';
