@@ -94,6 +94,7 @@ h2.sec-h{font-size:28px}
 
 /* home */
 .home-section .section-title{margin-bottom:34px}
+.home-section.spad-2{padding-top:20px;padding-bottom:30px}
 .loc-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:14px}
 .loc-chip{display:block;border:1px solid #ebebeb;padding:18px 20px;color:#19191a;transition:.2s}
 .loc-chip:hover{border-color:#dfa974;text-decoration:none;color:#19191a}
