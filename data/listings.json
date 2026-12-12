@@ -871,6 +871,7 @@
    "type": "condominium",
    "price": null,
    "currency": "THB",
+   "cover": "/assets/images/areas/bang-tao/bang-tao-beach.jpg",
    "publishedAt": "2026-11-17",
    "featured": false
   },
