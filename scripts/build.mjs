@@ -935,11 +935,11 @@ function catalogFilter(list, lock) {
 </form>`;
 }
 
-function catalogPage({ pathname, h1, ttl, sub, desc, list, lock = '', active, crumbs, key = '', noindex = false }) {
+function catalogPage({ pathname, h1, ttl, sub, desc, list, lock = '', active, crumbs, key = '', noindex = false, filter = true }) {
   const body = `${pageHead(h1, sub, crumbs)}
 	<section class="rooms-section spad estate-listing" data-listing="catalog">
 		<div class="container">
-			${catalogFilter(list, lock)}
+			${filter ? catalogFilter(list, lock) : ''}
 			<p class="result-count" id="result-count" aria-live="polite">${countLine(list.length, 'project')}</p>
 			<div class="row" id="listing" data-page-size="6">${list.map((p) => projCard(p, { filterable: true })).join('\n')}</div>
 			<nav id="pager" class="pager" aria-label="${esc(T('pagination'))}" hidden></nav>
@@ -953,7 +953,7 @@ function catalogPage({ pathname, h1, ttl, sub, desc, list, lock = '', active, cr
   return layout({ title: `${ttl || h1} | ${settings.siteName}`, description: desc, pathname, active, body, ogImage: list[0]?.cover, i18nJs: true, noindex });
 }
 
-const projectsPage = (list) => catalogPage({ key: 'projects', pathname: '/projects/', ttl: T('projects.ttl'), h1: T('projects.h1'), sub: T('projects.sub'), desc: T('projects.desc'), list, active: 'projects', crumbs: [['/', T('nav.home')], ['', T('nav.projects')]] });
+const projectsPage = (list) => catalogPage({ filter: false, key: 'projects', pathname: '/projects/', ttl: T('projects.ttl'), h1: T('projects.h1'), sub: T('projects.sub'), desc: T('projects.desc'), list, active: 'projects', crumbs: [['/', T('nav.home')], ['', T('nav.projects')]] });
 
 
 /* ---------- location landing pages (built only from catalogue data; optional editorial text in content/locations/<slug>.json) ---------- */
