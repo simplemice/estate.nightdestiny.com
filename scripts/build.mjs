@@ -1852,7 +1852,7 @@ const imgsOf = (p) => [p.cover, ...(p.images || [])].filter(Boolean).filter((v, 
 const entry = (loc, lastmod, changefreq, priority, p, only) => (only || readyLangs(p)).map((l, _i, all) => `<url><loc>${SITE}${lpFor(l, loc)}</loc><lastmod>${lastmod}</lastmod><changefreq>${changefreq}</changefreq><priority>${priority}</priority>${all.length > 1 ? `${all.map((a) => `<xhtml:link rel="alternate" hreflang="${LANG_META[a].hreflang}" href="${SITE}${lpFor(a, loc)}"/>`).join('')}<xhtml:link rel="alternate" hreflang="x-default" href="${SITE}${lpFor(DEFAULT_LANG, loc)}"/>` : ''}${p ? imgsOf(p).map((i, n) => `<image:image><image:loc>${xesc(SITE + i)}</image:loc><image:title>${xesc(`${title(p)}${n ? ' - photo ' + (n + 1) : ''}`)}</image:title></image:image>`).join('') : ''}</url>`).join('\n');
 const urls = [
   ['/', latest(allListings), 'weekly', '1.0'],
-  ['/rent/', latest(rentL), 'weekly', '0.9'],
+  ['/rent/', [latest(rentL), (RENT_GUIDE?.seasonal || {}).updated, (RENT_GUIDE?.prices || {}).updated].filter(Boolean).sort().pop(), 'weekly', '0.9'],
   ['/sale/', latest(saleAll.length ? saleAll.concat(saleL) : saleL), 'weekly', '0.9'],
   ['/projects/', latest(projL.filter((x) => !facts(x).price)), 'weekly', '0.9'],
   ['/locations/', [...LOCS.map(locMod), ...OTHER_LOCS.map((g) => latest(g.projects))].sort().pop(), 'weekly', '0.8'],
@@ -1877,7 +1877,7 @@ write('sitemap.xml', `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="htt
   A('## Main pages'); A();
   A(`- [Property for sale in Phuket](${U('/sale/')}): condos, villas and new projects with a published price`);
   A(`- [New development projects](${U('/projects/')}): projects without a public price`);
-  A(`- [Rentals in Phuket](${U('/rent/')}): short- and long-term rentals, monthly rent ranges by area, renting tips`);
+  A(`- [Rentals in Phuket](${U('/rent/')}): short- and long-term rentals, monthly rent ranges by area, nightly prices by season (low, high, New Year), renting tips`);
   rentL.forEach((p) => { const f = rentFacts(p); A(`  - [${title(p)}](${U(url(p))}): ${[p.propertyType, f.beds ? `${f.beds} bedroom${f.beds === 1 ? '' : 's'}` : '', f.cap ? `recommended for up to ${f.cap.max} guests` : '', f.area ? `${f.areaUpTo ? 'up to ' : ''}${f.area} sqm` : '', f.pool ? 'private pool' : '', num(p.price) ? `from ${thb(num(p.price))} per ${p.pricePeriod || 'month'}` : 'price on request'].filter(Boolean).join(', ')}`); });
   A('  - Rentals are by request, not instant booking. Nightly prices change with the season, Christmas and New Year; the request form shows an estimate for chosen dates and the team confirms the final price.');
   A(`- [Phuket areas](${U('/locations/')}): guides to ${LOCS.length} areas with their projects, prices and FAQs`);
