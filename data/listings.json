@@ -96,6 +96,19 @@
  "sale": [],
  "projects": [
   {
+   "slug": "the-title-vivi",
+   "url": "/projects/the-title-vivi/",
+   "kind": "project",
+   "title": "The Title Vivi",
+   "location": "Cherng Talay",
+   "type": "condominium",
+   "price": 3412340,
+   "currency": "THB",
+   "cover": "/assets/images/projects/the-title-vivi/the-title-vivi-condominium-front-render.jpg",
+   "publishedAt": "2026-12-13",
+   "featured": false
+  },
+  {
    "slug": "aurora-kata",
    "url": "/projects/aurora-kata/",
    "kind": "project",

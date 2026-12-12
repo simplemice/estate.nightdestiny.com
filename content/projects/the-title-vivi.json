@@ -1,0 +1,245 @@
+{
+  "name": "The Title Vivi",
+  "category": "Condominium",
+  "projectType": "condominium",
+  "location": "Cherng Talay",
+  "area": "Cherng Talay",
+  "nearbyAreas": [
+    "Bang Tao"
+  ],
+  "locationStatus": "approximate",
+  "currency": "THB",
+  "published": true,
+  "featured": false,
+  "publishedAt": "2026-12-13",
+  "developer": "Rhom Bho Property PLC (The Title)",
+  "shortDescription": "Eight-storey off-plan condominium of 181 one-bedroom apartments in Choeng Thale, about 600 m by road from Bang Tao Beach. Freehold foreign quota, due December 2027.",
+  "description": "The Title Vivi is an off-plan condominium of 181 apartments in a single eight-storey building in Choeng Thale (Cherng Talay), Thalang district, on Phuket's north-west coast. It is developed by Rhom Bho Property PLC (The Title brand), a Stock Exchange of Thailand listed developer controlled by AssetWise. The address given by portals is Soi Aow Bangtao 2, and by road the site is about 600 m from Bang Tao Beach.\n\nThe building has a curved white façade with wave-shaped balconies. The developer's floor plans show only one-bedroom layouts, in three types: 1 Bedroom S (27.91 sqm), 1 Bedroom M (29.81 sqm) and 1 Bedroom Plus (46.70 to 52.30 sqm). Units are sold furnished according to portal listings, under the foreign quota as freehold.\n\nThe developer's presentation lists 20 facilities: a rooftop lap pool with pool deck, cabana and sun club, a gym and steam room on the 3rd floor, a sauna on the 8th floor, co-living, theatre, game zone and café corner on the 2nd floor, and on the ground floor a garden, event lawn, playground, lobby lounge, co-working space, laundry room, medical room and bike parking. Security with CCTV is listed by portals.\n\nCompletion is scheduled for December 2027 (Q4 2027). Portals show the lowest asking prices from about THB 3.4 million; these are agency and resale listings, not an official developer price list, so confirm current prices and availability before reserving. Message us on WhatsApp for the latest price list and unit availability.",
+  "seoTitle": "The Title Vivi Bang Tao Phuket: 1-Bedroom Condos from THB 3.4M",
+  "seoDescription": "The Title Vivi by Rhom Bho Property: 181 one-bedroom condos in an 8-storey building in Choeng Thale, 600 m from Bang Tao Beach. Freehold quota, due Dec 2027.",
+  "primaryKeyword": "The Title Vivi Phuket",
+  "secondaryKeywords": [
+    "The Title Vivi Bang Tao",
+    "The Title Vivi Cherng Talay",
+    "The Title Vivi condominium",
+    "one bedroom condo Bang Tao for sale",
+    "Rhom Bho Property Vivi"
+  ],
+  "constructionStatus": "Off-plan",
+  "totalUnits": 181,
+  "floors": "8 (single building)",
+  "completionDate": "Dec 2027",
+  "furniture": "Fully furnished (portal listings)",
+  "bedroomsMin": 1,
+  "bedroomsMax": 1,
+  "bathroomsMin": 1,
+  "bathroomsMax": 1,
+  "ownership": [
+    "Freehold"
+  ],
+  "startingPrice": 3412340,
+  "priceStatus": "advertised",
+  "priceType": "Lowest advertised price (resale listing)",
+  "priceNote": "Lowest asking price for a 28 sqm unit on FazWaz and Dot Property (a resale listing, flagged leasehold there). Papaya Property shows a project 'from' of THB 3,160,000, and the sales partner's site shows two promotional units at THB 3,367,200 and 3,440,310 until 31 December 2026. Not an official developer price list.",
+  "priceSourceUrl": "https://www.fazwaz.com/projects/thailand/phuket/thalang/choeng-thale/the-title-vivi",
+  "lastVerified": "2026-12-13",
+  "unitTypes": [
+    {
+      "name": "1 Bedroom S",
+      "bedrooms": 1,
+      "bathrooms": 1,
+      "size": "27.91",
+      "price": 3412340,
+      "priceType": "Lowest advertised price (resale listing)"
+    },
+    {
+      "name": "1 Bedroom M",
+      "bedrooms": 1,
+      "bathrooms": 1,
+      "size": "29.81",
+      "price": 3570000,
+      "priceType": "Advertised resale price"
+    },
+    {
+      "name": "1 Bedroom Plus",
+      "bedrooms": 1,
+      "bathrooms": 1,
+      "size": "46.70-52.30"
+    }
+  ],
+  "paymentPlan": [
+    "Reservation: THB 100,000",
+    "On signing the contract: 25%",
+    "Initial payment, part 1: 25%",
+    "Initial payment, part 2: 25%",
+    "On transfer: 25%"
+  ],
+  "facilities": [
+    "Rooftop lap pool with pool deck and cabana",
+    "Rooftop sun club (multi-purpose area)",
+    "Gym and health corner",
+    "Steam room",
+    "Sauna",
+    "Co-living space",
+    "Theatre room",
+    "Game zone",
+    "Café corner",
+    "Garden and event lawn",
+    "Playground",
+    "Lobby lounge",
+    "Co-working space",
+    "Laundry room",
+    "Medical room",
+    "Bike parking",
+    "Car parking",
+    "24-hour security and CCTV"
+  ],
+  "nearby": [
+    {
+      "place": "Bang Tao Beach",
+      "distance": "0.6 km",
+      "mode": "driving"
+    },
+    {
+      "place": "Lotus's Cherngtalay",
+      "distance": "1.5 km",
+      "mode": "driving"
+    },
+    {
+      "place": "Porto de Phuket",
+      "distance": "2.1 km",
+      "mode": "driving"
+    },
+    {
+      "place": "Boat Avenue",
+      "distance": "2.5 km",
+      "mode": "driving"
+    },
+    {
+      "place": "Banyan Tree Phuket (Laguna Phuket area)",
+      "distance": "4.3 km",
+      "mode": "driving"
+    },
+    {
+      "place": "Surin Beach",
+      "distance": "4.8 km",
+      "mode": "driving"
+    },
+    {
+      "place": "Thalang Hospital",
+      "distance": "8.6 km",
+      "mode": "driving"
+    },
+    {
+      "place": "British International School Phuket",
+      "distance": "13.4 km",
+      "mode": "driving"
+    },
+    {
+      "place": "Phuket International Airport",
+      "distance": "20.4 km",
+      "mode": "driving"
+    },
+    {
+      "place": "Bangkok Hospital Phuket",
+      "distance": "20.4 km",
+      "mode": "driving"
+    }
+  ],
+  "coordinates": {
+    "lat": 7.9898175,
+    "lng": 98.2945665
+  },
+  "faq": [
+    {
+      "question": "Where is The Title Vivi?",
+      "answer": "In Choeng Thale (Cherng Talay), Thalang district, Phuket, at Soi Aow Bangtao 2 according to portals. Bang Tao Beach is about 600 m by road, Boat Avenue 2.5 km and Phuket International Airport about 20 km."
+    },
+    {
+      "question": "Who is the developer and when is it finished?",
+      "answer": "Rhom Bho Property PLC (The Title), listed on the Stock Exchange of Thailand. Completion is scheduled for December 2027."
+    },
+    {
+      "question": "What apartments are available?",
+      "answer": "One-bedroom apartments only: Type S 27.91 sqm, Type M 29.81 sqm and Type Plus 46.70 to 52.30 sqm, in one eight-storey building of 181 units."
+    },
+    {
+      "question": "How much does it cost?",
+      "answer": "Portals show asking prices from about THB 3.4 million for a 28 sqm unit, and about THB 3.57 million for a 29.81 sqm unit. These are agency and resale listings, not an official price list. Message us for the current list."
+    },
+    {
+      "question": "What is the payment plan?",
+      "answer": "Reported structure: THB 100,000 reservation, then 25% on signing the contract, 25% and 25% in two initial payments and 25% on transfer. Confirm the schedule with the developer before booking."
+    },
+    {
+      "question": "Can foreigners buy freehold?",
+      "answer": "Yes, within the foreign quota (49% of the building). Check quota availability for the unit you choose."
+    },
+    {
+      "question": "What facilities does the project have?",
+      "answer": "A rooftop lap pool and sun club, gym, steam room, sauna, co-working space, lobby lounge, garden, playground and 24-hour security, among 20 facilities listed by the developer."
+    }
+  ],
+  "imagesStatus": "available",
+  "cover": "/assets/images/projects/the-title-vivi/the-title-vivi-condominium-front-render.jpg",
+  "images": [
+    "/assets/images/projects/the-title-vivi/the-title-vivi-rooftop-pool-render.jpg",
+    "/assets/images/projects/the-title-vivi/the-title-vivi-facilities-overview.jpg"
+  ],
+  "imageCaptions": [
+    "Computer-generated render of The Title Vivi, front elevation and entrance",
+    "Computer-generated render of the rooftop pool and sun club at The Title Vivi",
+    "Developer presentation slide listing the 20 facilities of The Title Vivi"
+  ],
+  "floorPlans": [
+    "/assets/images/floorplans/the-title-vivi/the-title-vivi-1-bedroom-s-27-91-sqm.jpg",
+    "/assets/images/floorplans/the-title-vivi/the-title-vivi-1-bedroom-m-29-81-sqm.jpg",
+    "/assets/images/floorplans/the-title-vivi/the-title-vivi-1-bedroom-plus-46-70-sqm.jpg",
+    "/assets/images/floorplans/the-title-vivi/the-title-vivi-6th-floor-plan.jpg"
+  ],
+  "floorPlanCaptions": [
+    "Unit plan: 1 Bedroom S, 27.91 sqm",
+    "Unit plan: 1 Bedroom M, 29.81 sqm",
+    "Unit plan: 1 Bedroom Plus, 46.70 sqm",
+    "6th floor plan with unit numbers and sizes"
+  ],
+  "imageCredit": "Renders, facilities slide and plans: developer marketing material (Rhom Bho Property / AssetWise) as published by its sales partner DOMA on the-title-vivi.com. Computer-generated images; the project may change.",
+  "imageSources": {
+    "page": "https://the-title-vivi.com/",
+    "rights": "REQUIRES_PERMISSION (developer marketing material via an agency site; confirm authorisation)",
+    "checked": "2026-12-13"
+  },
+  "website": "",
+  "relatedProjects": [
+    "the-title-sierra",
+    "the-title-heritage-bang-tao",
+    "the-title-legendary-bang-tao"
+  ],
+  "sources": [
+    {
+      "label": "FazWaz: project page (units, floors, completion, facilities, coordinates, prices)",
+      "url": "https://www.fazwaz.com/projects/thailand/phuket/thalang/choeng-thale/the-title-vivi"
+    },
+    {
+      "label": "Phuket.pro: project page (payment system, floor plans, completion 12/2027, developer)",
+      "url": "https://phuket.pro/en/project/the-title-vivi/"
+    },
+    {
+      "label": "Rumavi: project profile (181 units, 8 floors, address, distance to beach, foreign quota)",
+      "url": "https://rumavi.com/en/new-developments/thailand/bang-tao/the-title-vivi"
+    },
+    {
+      "label": "Papaya Property: project 'from' price",
+      "url": "https://papayaproperty.com/rhom-bho-property-the-title"
+    },
+    {
+      "label": "Dot Property / Thailand-Property: project page",
+      "url": "https://www.thailand-property.com/condo/48874/the-title-vivi"
+    },
+    {
+      "label": "the-title-vivi.com (sales partner DOMA: renders, plans, promotional prices)",
+      "url": "https://the-title-vivi.com/"
+    }
+  ],
+  "researchNotes": "Added 2026-12-13 after the user spotted a Vivi render. Confirmed across portals: Rhom Bho Property PLC, 181 units, 8 floors, one building, completion Dec 2027, freehold foreign quota, Soi Aow Bangtao 2 (Rumavi), 400-700 m from Bang Tao Beach (Rumavi; road distance 0.6 km computed from FazWaz marker 7.9898175, 98.2945665, which is approximate). Layouts S 27.91 / M 29.81 / Plus 46.70-52.30 sqm from the developer unit plans; the 6th-floor plan shows only 1BR types (portal listings that show 2 bedrooms were ignored). Prices: no official developer list seen (phuket.pro has a 2026-10-21 price list behind a form). FazWaz/Dot Property lowest unit 3,412,340 (resale, leasehold flag), FazWaz project 'from' 3,420,000, Papaya 3,160,000, Rumavi USD 90,286-190,857, partner site promo units 3,367,200 and 3,440,310 until 2026-12-31. Used 3,412,340 as advertised-from and flagged the spread. Payment system from phuket.pro (to be confirmed with developer). Facilities from the developer slide (20 facilities) and FazWaz. Portal says pets not allowed (not shown). Images: agency-site copies of developer renders/plans, REQUIRES_PERMISSION. Developer is SET-listed and AssetWise-controlled (Rumavi, SET news)."
+}

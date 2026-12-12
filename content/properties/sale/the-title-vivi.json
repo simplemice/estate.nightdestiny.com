@@ -1,0 +1,15 @@
+{
+  "title": "The Title Vivi",
+  "published": true,
+  "featured": false,
+  "publishedAt": "2026-12-13",
+  "project": "content/projects/the-title-vivi.json",
+  "propertyType": "Condo",
+  "location": "Cherng Talay",
+  "currency": "THB",
+  "shortDescription": "Eight-storey off-plan condominium of 181 one-bedroom apartments in Choeng Thale, about 600 m by road from Bang Tao Beach. Freehold foreign quota, due December 2027.",
+  "availability": "Available",
+  "price": 3412340,
+  "ownership": "Freehold",
+  "cover": "/assets/images/projects/the-title-vivi/the-title-vivi-condominium-front-render.jpg"
+}
