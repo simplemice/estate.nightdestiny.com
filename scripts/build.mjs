@@ -1100,7 +1100,7 @@ const areaPhotos = (photos, nm) => {
 // Attribution for licensed photos (CC BY / CC BY-SA require it): one collapsed line at the end of the page instead of captions.
 const photoCredits = (photos, max = 3) => {
   const ok = (photos || []).filter((x) => x && x.image && x.author && !/public domain|cc0/i.test(x.license || '')).slice(0, max);
-  return ok.length ? `<details class="photo-credits"><summary>${T('area.credits')}</summary><p>${ok.map((x) => `${esc(x.alt || '')}: ${esc(x.author)}, ${x.licenseUrl ? `<a href="${esc(x.licenseUrl)}" target="_blank" rel="noopener nofollow">${esc(x.license)}</a>` : esc(x.license || '')}${x.sourceUrl ? `, <a href="${esc(x.sourceUrl)}" target="_blank" rel="noopener nofollow">${T('area.photo_src')}</a>` : ''}`).join('<br>')}</p></details>` : '';
+  return ok.length ? `<details class="photo-credits"><summary>${T('area.credits')}</summary><p>${ok.map((x) => `${esc(x.alt || '')}: ${esc(x.author)}, ${esc(x.license || '')}`).join('<br>')}</p></details>` : '';
 };
 const accordion = (items) => `<div class="faq-list area-acc">${(items || []).filter((x) => x && x.title && x.text).map((x) => `<details><summary>${esc(x.title)}</summary><p>${esc(x.text)}</p></details>`).join('')}</div>`;
 // Rental yield & investment calculator (guide page). Plain HTML inputs in THB; js/yield-calc.js does the maths and fills the results.
@@ -1698,8 +1698,8 @@ function guideFees() {
 // Static comparison table from the guide JSON (head + rows).
 // rows: [[...cells]] or [{cells: [...]}] (the object form is editable in Pages CMS)
 const guideTable = (t) => `<div class="table-responsive"><table class="comp-table"><thead><tr>${t.head.map((h) => `<th scope="col">${esc(h)}</th>`).join('')}</tr></thead><tbody>${t.rows.map((r) => `<tr>${(Array.isArray(r) ? r : r.cells || []).map((c, i) => (i === 0 ? `<th scope="row">${esc(c)}</th>` : `<td>${esc(c)}</td>`)).join('')}</tr>`).join('')}</tbody></table></div>`;
-// Optional photo inside a guide section: { src, alt, credit, creditUrl }; reuses the area-photo figure styles
-const guideFigure = (i) => `<div class="area-photos n1"><figure>${img(i.src, i.alt, { sizes: '(min-width: 992px) 50vw, 100vw' })}</figure></div>${i.credit ? `<p class="ds-note">${i.creditUrl ? `<a href="${esc(i.creditUrl)}" target="_blank" rel="noopener noreferrer">${esc(i.credit)}</a>` : esc(i.credit)}</p>` : ''}`;
+// Optional photo inside a guide section: { src, alt, credit } (credit is plain text: no external links on image credits); reuses the area-photo figure styles
+const guideFigure = (i) => `<div class="area-photos n1"><figure>${img(i.src, i.alt, { sizes: '(min-width: 992px) 50vw, 100vw' })}</figure></div>${i.credit ? `<p class="ds-note">${esc(i.credit)}</p>` : ''}`;
 // Guides that hold the rental yield calculator and the property management information (the management page links to the calculator)
 const CALC_GUIDE = 'phuket-rental-yield-calculator', MGMT_GUIDE = 'property-management-phuket';
 function guidePage(slug, g) {
