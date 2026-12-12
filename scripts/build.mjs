@@ -892,7 +892,6 @@ function listingPage(category, list, extra = []) {
   const body = `${pageHead(h1, T(rentC ? 'rent.sub' : 'sale.sub'), [['/', T('nav.home')], ['', T(rentC ? 'nav.rent' : 'nav.sale')]])}${rentC ? `
 	<section class="spad-2 rent-top"><div class="container">
 		<p class="rent-notice"><i class="fa fa-calendar-check-o"></i> ${esc(T('rental.notice'))}</p>
-		${filterForm(list.concat(extra), category)}
 	</div></section>${rg ? rg.html : ''}` : ''}
 	<section class="rooms-section spad estate-listing" data-listing="${category}" id="${rentC ? 'rentals' : 'listings'}">
 		<div class="container">
