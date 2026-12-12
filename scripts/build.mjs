@@ -1590,14 +1590,18 @@ function homePage() {
     const f = all.filter((x) => (x._saleEntry || x).featured);
     return (f.length ? f : all).slice(0, 3);
   };
-  // Featured sale cards: the HTML ships the usual 3 (stable for crawlers); js/estate.js swaps them for 3 random ones on every page load, taken from this pool: everything listed on /sale/.
+  // Featured sale cards: 2 of the 3 come from /sale/ and 1 from /projects/ (new developments with price on request).
+  // The HTML ships a stable default set for crawlers/no-JS; js/estate.js swaps it for a random set on every page load (2 from the sale pool, 1 from the projects pool, in random order).
   const featSaleSection = () => {
     const card = (x) => (x._saleEntry ? projSaleCard(x) : propCard(x));
-    const first = featSale();
-    const rest = [...saleL, ...saleProjects].filter((x) => !first.includes(x)); // every /sale/ item (future ones too) is in the random pool
-    const base = section(T('home.featured_sale'), T('for_sale_cap'), first.map(card), lp('/sale/'), T('home.view_sale'));
-    if (!base || !rest.length) return base;
-    return base.replace('<div class="row">', '<div class="row" id="home-featured-sale">').replace('</section>', `<template id="home-featured-pool">${first.concat(rest).map(card).join('')}</template></section>`);
+    const proj = projL.filter((p) => !facts(p).price); // the same set that /projects/ lists
+    const saleFirst = featSale().slice(0, proj.length ? 2 : 3), projFirst = proj.slice(0, 1);
+    const first = [...saleFirst.map(card), ...projFirst.map(projCard)];
+    const saleRest = [...saleL, ...saleProjects].filter((x) => !saleFirst.includes(x)).map(card);
+    const base = section(T('home.featured_sale'), T('for_sale_cap'), first, lp('/sale/'), T('home.view_sale'));
+    if (!base || !(saleRest.length || proj.length > 1)) return base;
+    const salePool = saleFirst.map(card).concat(saleRest);
+    return base.replace('<div class="row">', '<div class="row" id="home-featured-sale">').replace('</section>', `<template id="home-featured-pool">${salePool.join('')}</template>${proj.length ? `<template id="home-featured-projects">${proj.map(projCard).join('')}</template>` : ''}</section>`);
   };
   const locs = {};
   const L = (l) => (locs[l] ||= { rent: 0, sale: 0 });
