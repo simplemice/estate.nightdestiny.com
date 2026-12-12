@@ -1604,12 +1604,13 @@ function homePage() {
     return base.replace('<div class="row">', '<div class="row" id="home-featured-sale">').replace('</section>', `<template id="home-featured-pool">${salePool.join('')}</template>${proj.length ? `<template id="home-featured-projects">${proj.map(projCard).join('')}</template>` : ''}</section>`);
   };
   const locs = {};
-  const L = (l) => (locs[l] ||= { rent: 0, sale: 0 });
+  const L = (l) => (locs[l] ||= { rent: 0, sale: 0, proj: 0 });
   rentL.forEach((p) => L(areaKey(p)).rent++);
   saleL.forEach((p) => L(areaKey(p)).sale++);
   saleProjects.forEach((p) => L(areaKey({ ...p, location: p._saleEntry?.location || p.location })).sale++); // developments listed on SALE
-  const locCards = Object.entries(locs).filter(([l]) => l !== 'Phuket' && locPageFor({ location: l })).sort((a, b) => b[1].rent + b[1].sale - a[1].rent - a[1].sale || a[0].localeCompare(b[0]))
-    .map(([l, c]) => `<a class="loc-chip" href="${locPageFor({ location: l }) ? lp(locPageFor({ location: l }).url) : `${lp(`/${c.sale ? 'sale' : 'rent'}/`)}?location=${encodeURIComponent(l)}`}"><strong>${esc(areaName(l))}</strong><span>${[c.rent ? T('n_for_rent', { n: c.rent }) : '', c.sale ? T('n_for_sale', { n: c.sale }) : ''].filter(Boolean).join(' &middot; ')}</span></a>`).join('');
+  projL.filter((p) => !facts(p).price).forEach((p) => L(areaKey(p)).proj++); // new projects without a published price (listed on /projects/)
+  const locCards = Object.entries(locs).filter(([l]) => l !== 'Phuket' && locPageFor({ location: l })).sort((a, b) => b[1].rent + b[1].sale + b[1].proj - a[1].rent - a[1].sale - a[1].proj || a[0].localeCompare(b[0]))
+    .map(([l, c]) => `<a class="loc-chip" href="${locPageFor({ location: l }) ? lp(locPageFor({ location: l }).url) : `${lp(`/${c.sale ? 'sale' : 'rent'}/`)}?location=${encodeURIComponent(l)}`}"><strong>${esc(areaName(l))}</strong><span>${[c.rent ? T('n_for_rent', { n: c.rent }) : '', c.sale ? T('n_for_sale', { n: c.sale }) : '', c.proj ? countLine(c.proj, 'project') : ''].filter(Boolean).join(' &middot; ')}</span></a>`).join('');
   const body = `
 	<section class="estate-hero">
 		${img(settings.heroImage, T('hero.alt'), { lazy: false, sizes: '100vw', cls: 'hero-img', priority: true })}
