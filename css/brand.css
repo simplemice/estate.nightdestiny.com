@@ -400,3 +400,5 @@ html.wc-open { overflow: hidden; }
 .yc2 .yc-rec { margin: 0 0 12px; }
 .yc2 .yc-rec .yc-link { padding: 0 8px 0 0; color: var(--gold, #c9a45c); font-size: 0.85rem; }
 .contact-box .wa-btn.wa-block{display:inline-block;width:auto;padding:12px 28px;font-size:15px}
+
+button.wa-btn{border:0;cursor:pointer;font-family:inherit;line-height:inherit}

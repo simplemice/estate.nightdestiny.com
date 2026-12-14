@@ -82,8 +82,10 @@ const wcQr = (cls = 'wc-qr') => { const d = DIMS[WECHAT.qrImage] || [320, 320]; 
 const wcId = () => { const id = String(WECHAT.id || '').trim(); return id ? `<p class="wc-id">${T('wechat.id_label')} <code>${esc(id)}</code> <button type="button" class="wc-copy" data-wechat-copy="${esc(id)}" data-done="${esc(T('wechat.copied'))}">${T('wechat.copy')}</button></p>` : ''; };
 const wcBtn = (cls = 'wc-btn wa-block') => (wechatOn() ? `<button type="button" class="${cls}" data-wechat-open aria-haspopup="dialog" aria-controls="wechat-modal"><i class="fa fa-weixin" aria-hidden="true"></i> ${T('wechat.btn')}</button>` : '');
 const wcModal = () => `<div class="wc-modal" id="wechat-modal" role="dialog" aria-modal="true" aria-labelledby="wc-title" hidden><div class="wc-box"><button type="button" class="wc-close" data-wechat-close aria-label="${esc(T('wechat.close'))}">&times;</button><p class="wc-title" id="wc-title"><i class="fa fa-weixin" aria-hidden="true"></i> ${T('wechat.title')}</p>${WECHAT.displayName ? `<p class="wc-name">${esc(WECHAT.displayName)}</p>` : ''}${wcQr()}<p class="wc-text">${esc(wcText())}</p>${wcId()}</div></div>`;
-const waBtn = (msg, cls = 'wa-btn', label = 'WhatsApp') =>
-  `<a class="${cls}" href="${esc(waLink(msg))}" target="_blank" rel="noopener noreferrer"><i class="fa fa-whatsapp"></i> ${label}</a>`;
+// Chinese site: every WhatsApp button becomes a WeChat button that opens the QR modal (owner request 2026-12-15)
+const waBtn = (msg, cls = 'wa-btn', label = 'WhatsApp') => wechatOn()
+  ? `<button type="button" class="${cls}" data-wechat-open aria-haspopup="dialog" aria-controls="wechat-modal"><i class="fa fa-weixin" aria-hidden="true"></i> ${T('wechat.short')}</button>`
+  : `<a class="${cls}" href="${esc(waLink(msg))}" target="_blank" rel="noopener noreferrer"><i class="fa fa-whatsapp"></i> ${label}</a>`;
 
 /* ---------- images ---------- */
 // Optimized variants live in /assets/optimized/<path-without-ext>-<w>.webp (made by scripts/optimize-images.mjs)
@@ -471,7 +473,7 @@ ${alternates}	<meta property="og:title" content="${esc(ogTitle || t)}">
 						<div class="tn-right">
 							${socialBlock('top-social')}
 							${langSwitch(switchPath, '', langs)}
-							${home && wechatOn() ? wcBtn('bk-btn') : `<a href="${esc(waLink(waMsg.general()))}" class="bk-btn" target="_blank" rel="noopener noreferrer">${T('whatsapp_us')}</a>`}
+							${wechatOn() ? wcBtn('bk-btn') : `<a href="${esc(waLink(waMsg.general()))}" class="bk-btn" target="_blank" rel="noopener noreferrer">${T('whatsapp_us')}</a>`}
 						</div>
 					</div>
 				</div>
@@ -524,15 +526,15 @@ ${alternates}	<meta property="og:title" content="${esc(ogTitle || t)}">
 		</div>
 	</footer>
 
-	${home && wechatOn() ? '' : `<a class="wa-float" href="${esc(waLink(waMsg.general()))}" target="_blank" rel="noopener noreferrer" aria-label="${esc(T('wa.chat_aria'))}"><i class="fa fa-whatsapp"></i></a>`}${(wechat || home) && wechatOn() ? `
-	<button type="button" class="wc-float${home ? ' wc-solo' : ''}" data-wechat-open aria-haspopup="dialog" aria-controls="wechat-modal" aria-label="${esc(T('wechat.btn'))}"><i class="fa fa-weixin" aria-hidden="true"></i></button>
+	${wechatOn() ? '' : `<a class="wa-float" href="${esc(waLink(waMsg.general()))}" target="_blank" rel="noopener noreferrer" aria-label="${esc(T('wa.chat_aria'))}"><i class="fa fa-whatsapp"></i></a>`}${wechatOn() ? `
+	<button type="button" class="wc-float wc-solo" data-wechat-open aria-haspopup="dialog" aria-controls="wechat-modal" aria-label="${esc(T('wechat.btn'))}"><i class="fa fa-weixin" aria-hidden="true"></i></button>
 	${wcModal()}` : ''}
 
 	${i18nJs ? `<script type="application/json" id="i18n-data">${JSON.stringify(Object.fromEntries(Object.entries(I.ui).filter(([k]) => k.startsWith('js.')))).replace(/</g, '\\u003c')}</script>\n\t` : ''}<script src="/js/jquery-3.3.1.min.js" defer></script>
 	${lightbox ? '<script src="/js/jquery.magnific-popup.min.js" defer></script>' : ''}
 	<script src="/js/jquery.slicknav.js" defer></script>
 	<script src="/js/main.js?v=${JS_V.main}" defer></script>
-	<script src="/js/estate.js?v=${JS_V.estate}" defer></script>${(wechat || home) && wechatOn() ? `
+	<script src="/js/estate.js?v=${JS_V.estate}" defer></script>${wechatOn() ? `
 	<script src="/js/wechat.js?v=${fileHash('js/wechat.js')}" defer></script>` : ''}
 	${scripts}
 	<script src="/js/fx.js?v=${JS_V.fx}" defer></script>
