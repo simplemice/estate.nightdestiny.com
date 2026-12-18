@@ -1,5 +1,34 @@
 [
  {
+  "id": "your-space-private-pool-villas-chalong",
+  "name": "Your Space Private Pool Villas",
+  "url": "/projects/your-space-private-pool-villas-chalong/",
+  "category": "Villa",
+  "propertyType": "Pool villa",
+  "developer": null,
+  "location": "Chalong",
+  "startingPrice": null,
+  "currency": "THB",
+  "priceStatus": "on-request",
+  "bedrooms": [
+   3,
+   3
+  ],
+  "bathrooms": [
+   3,
+   3
+  ],
+  "builtUpArea": [
+   230.5,
+   245.85
+  ],
+  "status": "Pre-sale",
+  "completionDate": null,
+  "cover": "/assets/images/projects/your-space-private-pool-villas-chalong/your-space-private-pool-villas-chalong-pool-courtyard-villa.jpg",
+  "imageCount": 12,
+  "lastVerified": "2026-12-18"
+ },
+ {
   "id": "the-title-vivi",
   "name": "The Title Vivi",
   "url": "/projects/the-title-vivi/",

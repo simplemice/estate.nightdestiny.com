@@ -1,0 +1,160 @@
+{
+  "name": "Your Space Private Pool Villas",
+  "category": "Villa",
+  "projectType": "Pool villa",
+  "location": "Chalong",
+  "area": "Chalong",
+  "locationStatus": "probable",
+  "currency": "THB",
+  "published": true,
+  "featured": false,
+  "publishedAt": "2026-12-18",
+  "shortDescription": "Off-plan boutique estate of 18 single-storey, 3-bedroom private pool villas in Chalong, Phuket.",
+  "description": "Your Space Private Pool Villas is a boutique off-plan estate of 18 single-storey villas with private pools in Chalong, in the south of Phuket. Every villa has three bedrooms, three bathrooms plus a guest toilet, and a garage for two cars.\nType A totals 245.85 sqm on the floor plan (161.50 sqm indoor including the garage, 84.35 sqm outdoor) and wraps around a planted courtyard, with a 20.70 sqm pool. Type B totals 230.50 sqm (173.70 sqm indoor including the garage, 56.80 sqm outdoor), with the bedrooms and living space set either side of a 21.60 sqm pool. Advertised plots are about 287 sqm for Type A and 304 sqm for Type B.\nChalong is a practical year-round base. Wat Chalong, the island's best-known temple, Chalong Pier and the Chalong roundabout with its supermarkets are all in the district. Phuket Town and the beaches of Rawai, Nai Harn and Kata are reached by car. Families can look at international schools serving the south of the island, and hospitals in Chalong and Phuket Town; check the drive from the plot itself, as the exact address is not yet published.\nPrices are on request until a current developer price list is confirmed.",
+  "cardDescription": "18 single-storey 3-bedroom private pool villas in Chalong. Price on request.",
+  "seoTitle": "Your Space Private Pool Villas Phuket | Chalong",
+  "seoDescription": "Your Space Villas Chalong: 18 single-storey 3-bedroom private pool villas in Phuket. Floor plans, masterplan and gallery. Price on request.",
+  "primaryKeyword": "Your Space Private Pool Villas Phuket",
+  "secondaryKeywords": [
+    "Your Space Villas Chalong",
+    "private pool villas for sale in Chalong",
+    "Chalong villas for sale",
+    "luxury villas in Chalong Phuket"
+  ],
+  "constructionStatus": "Pre-sale",
+  "totalUnits": "18",
+  "floors": "1",
+  "priceStatus": "on-request",
+  "lastVerified": "2026-12-18",
+  "bedroomsMin": 3,
+  "bedroomsMax": 3,
+  "bathroomsMin": 3,
+  "bathroomsMax": 3,
+  "builtUpMin": 230.5,
+  "builtUpMax": 245.85,
+  "landMin": 287,
+  "landMax": 304,
+  "privatePool": "yes",
+  "parking": "2 cars per villa",
+  "ownership": [
+    "Freehold",
+    "Leasehold"
+  ],
+  "unitTypes": [
+    {
+      "name": "Type A",
+      "bedrooms": 3,
+      "bathrooms": 3,
+      "size": "245.85",
+      "landSqm": "287",
+      "floorPlan": "/assets/images/projects/your-space-private-pool-villas-chalong/your-space-private-pool-villas-chalong-floor-plan-type-a.jpeg"
+    },
+    {
+      "name": "Type B",
+      "bedrooms": 3,
+      "bathrooms": 3,
+      "size": "230.5",
+      "landSqm": "304",
+      "floorPlan": "/assets/images/projects/your-space-private-pool-villas-chalong/your-space-private-pool-villas-chalong-floor-plan-type-b.jpg"
+    }
+  ],
+  "facilities": [
+    "Private swimming pool at every villa",
+    "Garage for two cars",
+    "Security post at the entrance",
+    "Residential juristic person (estate management) office"
+  ],
+  "commonAreaFee": "THB 40 per sqm per month (agency-advertised)",
+  "sinkingFund": "THB 250 per sqm, one-time (agency-advertised)",
+  "paymentPlan": [
+    "Reservation fee 2%",
+    "33% contract payment, 30 days after reservation",
+    "25% when foundation posts are complete (estimated 5 months)",
+    "25% after walls, floor and roof slab (estimated 5 months)",
+    "10% on completed construction and ownership transfer (estimated 7 months)",
+    "5% on handover (estimated 1 month)"
+  ],
+  "faq": [
+    {
+      "question": "Where is Your Space Private Pool Villas?",
+      "answer": "In Chalong, in the south of Phuket. A street address has not been published, so ask us to confirm the exact plot location before a visit."
+    },
+    {
+      "question": "How much does a villa cost?",
+      "answer": "Price on request. We have not yet confirmed a current price list with the developer. Send us a message and we will check current prices and available plots."
+    },
+    {
+      "question": "What villa types are there?",
+      "answer": "Two main 3-bedroom, single-storey types: Type A with 245.85 sqm total built area and Type B with 230.50 sqm. Both totals include the garage, terraces and pool. The masterplan shows 18 plots, some marked with an S and laid out differently."
+    },
+    {
+      "question": "Can foreigners buy?",
+      "answer": "Villas are advertised with Thai freehold or leasehold. Foreigners are offered a leasehold structure. Have a lawyer check the title and contract before paying a deposit."
+    },
+    {
+      "question": "When will the villas be completed?",
+      "answer": "No completion date is published. The villas are sold off plan and built to order."
+    }
+  ],
+  "relatedProjects": [
+    "botanica-chalong-bay",
+    "9-nile-residence",
+    "unique-eco-viva"
+  ],
+  "cover": "/assets/images/projects/your-space-private-pool-villas-chalong/your-space-private-pool-villas-chalong-pool-courtyard-villa.jpg",
+  "images": [
+    "/assets/images/projects/your-space-private-pool-villas-chalong/your-space-private-pool-villas-chalong-aerial-view-estate.jpeg",
+    "/assets/images/projects/your-space-private-pool-villas-chalong/your-space-private-pool-villas-chalong-villa-exterior-garage.webp",
+    "/assets/images/projects/your-space-private-pool-villas-chalong/your-space-private-pool-villas-chalong-entrance-gate.jpg",
+    "/assets/images/projects/your-space-private-pool-villas-chalong/your-space-private-pool-villas-chalong-pool-between-wings.jpg",
+    "/assets/images/projects/your-space-private-pool-villas-chalong/your-space-private-pool-villas-chalong-living-kitchen-pool.webp",
+    "/assets/images/projects/your-space-private-pool-villas-chalong/your-space-private-pool-villas-chalong-dining-kitchen.webp",
+    "/assets/images/projects/your-space-private-pool-villas-chalong/your-space-private-pool-villas-chalong-living-room.jpg",
+    "/assets/images/projects/your-space-private-pool-villas-chalong/your-space-private-pool-villas-chalong-master-bedroom.jpg",
+    "/assets/images/projects/your-space-private-pool-villas-chalong/your-space-private-pool-villas-chalong-bedroom.jpg",
+    "/assets/images/projects/your-space-private-pool-villas-chalong/your-space-private-pool-villas-chalong-bathroom.jpg",
+    "/assets/images/projects/your-space-private-pool-villas-chalong/your-space-private-pool-villas-chalong-garden-courtyard.jpg"
+  ],
+  "imageCaptions": [
+    "Your Space Private Pool Villas private pool and open living area of a villa, render",
+    "Your Space Private Pool Villas aerial view of the villa estate, render",
+    "Your Space Private Pool Villas villa exterior with two-car garage, render",
+    "Your Space Private Pool Villas entrance gate of the estate, render",
+    "Your Space Private Pool Villas pool and timber deck between the two wings of a villa, render",
+    "Your Space Private Pool Villas living room and kitchen opening to the pool, render",
+    "Your Space Private Pool Villas dining area under a timber vaulted ceiling, render",
+    "Your Space Private Pool Villas living room beside the courtyard, render",
+    "Your Space Private Pool Villas bedroom with courtyard view, render",
+    "Your Space Private Pool Villas bedroom with timber wall panels, render",
+    "Your Space Private Pool Villas bathroom with stone vanity, render",
+    "Your Space Private Pool Villas planted courtyard walkway, render"
+  ],
+  "imagesStatus": "available",
+  "floorPlans": [
+    "/assets/images/projects/your-space-private-pool-villas-chalong/your-space-private-pool-villas-chalong-floor-plan-type-a.jpeg",
+    "/assets/images/projects/your-space-private-pool-villas-chalong/your-space-private-pool-villas-chalong-floor-plan-type-b.jpg",
+    "/assets/images/projects/your-space-private-pool-villas-chalong/your-space-private-pool-villas-chalong-masterplan.jpg"
+  ],
+  "floorPlanCaptions": [
+    "Type A floor plan, total built area 245.85 sqm",
+    "Type B floor plan, total built area 230.50 sqm",
+    "Masterplan: 18 villa plots, Type A and Type B, security and estate office"
+  ],
+  "imageCredit": "Developer renders and plans for Your Space Private Pool Villas. Final layouts and finishes may differ.",
+  "imageSources": {
+    "page": "https://yourspaceproperty.com/ (media library); floor plans, masterplan, aerial, garage, living and dining renders from https://stormphuket.com/projects/your-space-private-pool-villas-phuket/",
+    "rights": "REQUIRES_PERMISSION (developer marketing material; confirm authorisation)",
+    "checked": "2026-12-18"
+  },
+  "sources": [
+    {
+      "label": "Developer website",
+      "url": "https://yourspaceproperty.com/"
+    },
+    {
+      "label": "Storm Phuket project page",
+      "url": "https://stormphuket.com/projects/your-space-private-pool-villas-phuket/"
+    }
+  ],
+  "researchNotes": "UNCONFIRMED, do not publish until the developer confirms: Storm Phuket advertises Type A from THB 25,843,095 and Type B from THB 27,291,336 (checked 2026-12-18). To list on /sale/: set priceStatus \"advertised\", startingPrice 25843095 and unit prices. Conflicts: agency listing gives Type B 223 sqm and its FAQ 256+ sqm, floor plan says 230.50. Agency map pin (7.8425072, 98.3032756) falls near Karon, not central Chalong, so it is not used. Fees, payment plan and ownership come from the agency page only. Developer company, completion date, furniture package, reservation terms and availability unknown. Developer website is an unfinished template."
+}

@@ -96,6 +96,19 @@
  "sale": [],
  "projects": [
   {
+   "slug": "your-space-private-pool-villas-chalong",
+   "url": "/projects/your-space-private-pool-villas-chalong/",
+   "kind": "project",
+   "title": "Your Space Private Pool Villas",
+   "location": "Chalong",
+   "type": "Pool villa",
+   "price": null,
+   "currency": "THB",
+   "cover": "/assets/images/projects/your-space-private-pool-villas-chalong/your-space-private-pool-villas-chalong-pool-courtyard-villa.jpg",
+   "publishedAt": "2026-12-18",
+   "featured": false
+  },
+  {
    "slug": "the-title-vivi",
    "url": "/projects/the-title-vivi/",
    "kind": "project",
