@@ -10,10 +10,10 @@
   "featured": false,
   "publishedAt": "2026-12-18",
   "shortDescription": "Off-plan boutique estate of 18 single-storey, 3-bedroom private pool villas in Chalong, Phuket.",
-  "description": "Your Space Private Pool Villas is a boutique off-plan estate of 18 single-storey villas with private pools in Chalong, in the south of Phuket. Every villa has three bedrooms, three bathrooms plus a guest toilet, and a garage for two cars.\nType A totals 245.85 sqm on the floor plan (161.50 sqm indoor including the garage, 84.35 sqm outdoor) and wraps around a planted courtyard, with a 20.70 sqm pool. Type B totals 230.50 sqm (173.70 sqm indoor including the garage, 56.80 sqm outdoor), with the bedrooms and living space set either side of a 21.60 sqm pool. Advertised plots are about 287 sqm for Type A and 304 sqm for Type B.\nChalong is a practical year-round base. Wat Chalong, the island's best-known temple, Chalong Pier and the Chalong roundabout with its supermarkets are all in the district. Phuket Town and the beaches of Rawai, Nai Harn and Kata are reached by car. Families can look at international schools serving the south of the island, and hospitals in Chalong and Phuket Town; check the drive from the plot itself, as the exact address is not yet published.\nPrices are on request until a current developer price list is confirmed.",
-  "cardDescription": "18 single-storey 3-bedroom private pool villas in Chalong. Price on request.",
+  "description": "Your Space Private Pool Villas is a boutique off-plan estate of 18 single-storey villas with private pools in Chalong, in the south of Phuket. Every villa has three bedrooms, three bathrooms plus a guest toilet, and a garage for two cars.\nType A totals 245.85 sqm on the floor plan (161.50 sqm indoor including the garage, 84.35 sqm outdoor) and wraps around a planted courtyard, with a 20.70 sqm pool. Type B totals 230.50 sqm (173.70 sqm indoor including the garage, 56.80 sqm outdoor), with the bedrooms and living space set either side of a 21.60 sqm pool. Advertised plots are about 287 sqm for Type A and 304 sqm for Type B.\nChalong is a practical year-round base. Wat Chalong, the island's best-known temple, Chalong Pier and the Chalong roundabout with its supermarkets are all in the district. Phuket Town and the beaches of Rawai, Nai Harn and Kata are reached by car. Families can look at international schools serving the south of the island, and hospitals in Chalong and Phuket Town; check the drive from the plot itself, as the exact address is not yet published.\nPromotion prices include furniture: Type A from THB 25,843,095 and Type B from THB 27,291,336.",
+  "cardDescription": "18 single-storey 3-bedroom private pool villas in Chalong. From THB 25.8M, furniture included.",
   "seoTitle": "Your Space Private Pool Villas Phuket | Chalong",
-  "seoDescription": "Your Space Villas Chalong: 18 single-storey 3-bedroom private pool villas in Phuket. Floor plans, masterplan and gallery. Price on request.",
+  "seoDescription": "Your Space Villas Chalong: 18 single-storey 3-bedroom private pool villas in Phuket. From THB 25.8M with furniture. Floor plans and masterplan.",
   "primaryKeyword": "Your Space Private Pool Villas Phuket",
   "secondaryKeywords": [
     "Your Space Villas Chalong",
@@ -24,7 +24,7 @@
   "constructionStatus": "Pre-sale",
   "totalUnits": "18",
   "floors": "1",
-  "priceStatus": "on-request",
+  "priceStatus": "advertised",
   "lastVerified": "2026-12-18",
   "bedroomsMin": 3,
   "bedroomsMax": 3,
@@ -47,7 +47,8 @@
       "bathrooms": 3,
       "size": "245.85",
       "landSqm": "287",
-      "floorPlan": "/assets/images/projects/your-space-private-pool-villas-chalong/your-space-private-pool-villas-chalong-floor-plan-type-a.jpeg"
+      "floorPlan": "/assets/images/projects/your-space-private-pool-villas-chalong/your-space-private-pool-villas-chalong-floor-plan-type-a.jpeg",
+      "price": 25843095
     },
     {
       "name": "Type B",
@@ -55,7 +56,8 @@
       "bathrooms": 3,
       "size": "230.5",
       "landSqm": "304",
-      "floorPlan": "/assets/images/projects/your-space-private-pool-villas-chalong/your-space-private-pool-villas-chalong-floor-plan-type-b.jpg"
+      "floorPlan": "/assets/images/projects/your-space-private-pool-villas-chalong/your-space-private-pool-villas-chalong-floor-plan-type-b.jpg",
+      "price": 27291336
     }
   ],
   "facilities": [
@@ -81,7 +83,7 @@
     },
     {
       "question": "How much does a villa cost?",
-      "answer": "Price on request. We have not yet confirmed a current price list with the developer. Send us a message and we will check current prices and available plots."
+      "answer": "Promotion prices start from THB 25,843,095 for Type A and THB 27,291,336 for Type B, furniture included. Ask us to confirm that the promotion and your chosen plot are still available."
     },
     {
       "question": "What villa types are there?",
@@ -156,5 +158,9 @@
       "url": "https://stormphuket.com/projects/your-space-private-pool-villas-phuket/"
     }
   ],
-  "researchNotes": "UNCONFIRMED, do not publish until the developer confirms: Storm Phuket advertises Type A from THB 25,843,095 and Type B from THB 27,291,336 (checked 2026-12-18). To list on /sale/: set priceStatus \"advertised\", startingPrice 25843095 and unit prices. Conflicts: agency listing gives Type B 223 sqm and its FAQ 256+ sqm, floor plan says 230.50. Agency map pin (7.8425072, 98.3032756) falls near Karon, not central Chalong, so it is not used. Fees, payment plan and ownership come from the agency page only. Developer company, completion date, furniture package, reservation terms and availability unknown. Developer website is an unfinished template."
+  "researchNotes": "Prices (Type A THB 25,843,095, Type B THB 27,291,336, promotion, furniture included) supplied by the site owner 2026-12-18; promotion end date and furniture package contents unknown. Conflicts: agency listing gives Type B 223 sqm and its FAQ 256+ sqm, floor plan says 230.50. Agency map pin (7.8425072, 98.3032756) falls near Karon, not central Chalong, so it is not used. Fees, payment plan and ownership come from the agency page only. Developer company, completion date, reservation terms and availability unknown. Developer website is an unfinished template.",
+  "startingPrice": 25843095,
+  "furniture": "Furniture included",
+  "priceNote": "Promotion price, furniture included.",
+  "promotions": "Promotion prices with furniture included: Type A from THB 25,843,095, Type B from THB 27,291,336."
 }
