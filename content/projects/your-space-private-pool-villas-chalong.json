@@ -42,38 +42,197 @@
   ],
   "unitTypes": [
     {
-      "name": "Type A",
+      "name": "A1S",
+      "bedrooms": 3,
+      "bathrooms": 3,
+      "size": "306.15",
+      "landSqm": "362.92",
+      "price": 33855908,
+      "furniturePrice": 1900000,
+      "ownership": "Freehold"
+    },
+    {
+      "name": "A2",
       "bedrooms": 3,
       "bathrooms": 3,
       "size": "245.85",
-      "landSqm": "287–402",
+      "landSqm": "286.73",
+      "price": 25843095,
+      "ownership": "Freehold",
+      "listPrice": 27203259,
       "floorPlan": "/assets/images/projects/your-space-private-pool-villas-chalong/your-space-private-pool-villas-chalong-floor-plan-type-a.jpeg",
-      "price": 25843095
+      "furnitureIncluded": true
     },
     {
-      "name": "Type A, S plots",
+      "name": "B3S",
       "bedrooms": 3,
       "bathrooms": 3,
-      "size": "306–448",
-      "landSqm": "363–725",
-      "price": 33855908
+      "size": "277.27",
+      "landSqm": "372.41",
+      "price": 33469867,
+      "furniturePrice": 1700000,
+      "ownership": "Leasehold"
     },
     {
-      "name": "Type B",
+      "name": "A4",
+      "bedrooms": 3,
+      "bathrooms": 3,
+      "size": "245.85",
+      "landSqm": "288",
+      "price": 25961871,
+      "ownership": "Leasehold",
+      "listPrice": 27328286,
+      "floorPlan": "/assets/images/projects/your-space-private-pool-villas-chalong/your-space-private-pool-villas-chalong-floor-plan-type-a.jpeg",
+      "furnitureIncluded": true
+    },
+    {
+      "name": "A5",
+      "bedrooms": 3,
+      "bathrooms": 3,
+      "size": "245.85",
+      "landSqm": "288",
+      "price": 27328286,
+      "furniturePrice": 1500000,
+      "ownership": "Leasehold",
+      "floorPlan": "/assets/images/projects/your-space-private-pool-villas-chalong/your-space-private-pool-villas-chalong-floor-plan-type-a.jpeg"
+    },
+    {
+      "name": "A6",
+      "bedrooms": 3,
+      "bathrooms": 3,
+      "size": "245.85",
+      "landSqm": "288",
+      "price": 27328286,
+      "furniturePrice": 1500000,
+      "ownership": "Leasehold",
+      "floorPlan": "/assets/images/projects/your-space-private-pool-villas-chalong/your-space-private-pool-villas-chalong-floor-plan-type-a.jpeg"
+    },
+    {
+      "name": "A7",
+      "bedrooms": 3,
+      "bathrooms": 3,
+      "size": "245.85",
+      "landSqm": "288",
+      "price": 27328286,
+      "furniturePrice": 1500000,
+      "ownership": "Leasehold",
+      "floorPlan": "/assets/images/projects/your-space-private-pool-villas-chalong/your-space-private-pool-villas-chalong-floor-plan-type-a.jpeg"
+    },
+    {
+      "name": "B8S",
+      "bedrooms": 3,
+      "bathrooms": 3,
+      "size": "256.63",
+      "landSqm": "298.28",
+      "price": 29825836,
+      "furniturePrice": 1600000,
+      "ownership": "Leasehold"
+    },
+    {
+      "name": "A9S",
+      "bedrooms": 3,
+      "bathrooms": 3,
+      "size": "324.36",
+      "landSqm": "415.35",
+      "price": 36435401,
+      "furniturePrice": 1900000,
+      "ownership": "Leasehold"
+    },
+    {
+      "name": "A10",
+      "bedrooms": 3,
+      "bathrooms": 3,
+      "size": "245.85",
+      "landSqm": "401.86",
+      "price": 30378568,
+      "furniturePrice": 1500000,
+      "ownership": "Leasehold",
+      "floorPlan": "/assets/images/projects/your-space-private-pool-villas-chalong/your-space-private-pool-villas-chalong-floor-plan-type-a.jpeg"
+    },
+    {
+      "name": "A11",
+      "bedrooms": 3,
+      "bathrooms": 3,
+      "size": "245.85",
+      "landSqm": "306",
+      "price": 27734729,
+      "furniturePrice": 1500000,
+      "ownership": "Leasehold",
+      "floorPlan": "/assets/images/projects/your-space-private-pool-villas-chalong/your-space-private-pool-villas-chalong-floor-plan-type-a.jpeg"
+    },
+    {
+      "name": "A12S",
+      "bedrooms": 3,
+      "bathrooms": 3,
+      "size": "343.47",
+      "landSqm": "460",
+      "price": 39055840,
+      "furniturePrice": 2000000,
+      "ownership": "Leasehold"
+    },
+    {
+      "name": "A13",
+      "bedrooms": 3,
+      "bathrooms": 3,
+      "size": "245.85",
+      "landSqm": "295.35",
+      "price": 27441000,
+      "furniturePrice": 1500000,
+      "ownership": "Leasehold",
+      "floorPlan": "/assets/images/projects/your-space-private-pool-villas-chalong/your-space-private-pool-villas-chalong-floor-plan-type-a.jpeg"
+    },
+    {
+      "name": "A14",
+      "bedrooms": 3,
+      "bathrooms": 3,
+      "size": "245.85",
+      "landSqm": "380.59",
+      "price": 29791937,
+      "furniturePrice": 1500000,
+      "ownership": "Leasehold",
+      "floorPlan": "/assets/images/projects/your-space-private-pool-villas-chalong/your-space-private-pool-villas-chalong-floor-plan-type-a.jpeg"
+    },
+    {
+      "name": "A15S",
+      "bedrooms": 3,
+      "bathrooms": 3,
+      "size": "447.86",
+      "landSqm": "725.33",
+      "price": 54068346,
+      "furniturePrice": 2600000,
+      "ownership": "Leasehold"
+    },
+    {
+      "name": "B16S",
+      "bedrooms": 3,
+      "bathrooms": 3,
+      "size": "223",
+      "landSqm": "303.56",
+      "price": 27291336,
+      "furniturePrice": 1400000,
+      "ownership": "Freehold"
+    },
+    {
+      "name": "A17",
+      "bedrooms": 3,
+      "bathrooms": 3,
+      "size": "245.85",
+      "landSqm": "315",
+      "price": 27982951,
+      "furniturePrice": 1500000,
+      "ownership": "Freehold",
+      "floorPlan": "/assets/images/projects/your-space-private-pool-villas-chalong/your-space-private-pool-villas-chalong-floor-plan-type-a.jpeg"
+    },
+    {
+      "name": "B18",
       "bedrooms": 3,
       "bathrooms": 3,
       "size": "230.5",
-      "landSqm": "306",
-      "floorPlan": "/assets/images/projects/your-space-private-pool-villas-chalong/your-space-private-pool-villas-chalong-floor-plan-type-b.jpg",
-      "price": 27870391
-    },
-    {
-      "name": "Type B, S plots",
-      "bedrooms": 3,
-      "bathrooms": 3,
-      "size": "223–277",
-      "landSqm": "298–372",
-      "price": 27291336
+      "landSqm": "306.11",
+      "price": 27870391,
+      "furniturePrice": 1400000,
+      "ownership": "Freehold",
+      "floorPlan": "/assets/images/projects/your-space-private-pool-villas-chalong/your-space-private-pool-villas-chalong-floor-plan-type-b.jpg"
     }
   ],
   "facilities": [
@@ -108,7 +267,7 @@
     },
     {
       "question": "What villa types are there?",
-      "answer": "Two 3-bedroom, single-storey types: Type A (245.85 sqm on the standard plan) and Type B (230.50 sqm). Totals include the garage, terraces and pool. Eight of the 18 units are marked S and differ in size, from 223 to 448 sqm."
+      "answer": "Two 3-bedroom, single-storey types: Type A (245.85 sqm on the standard plan) and Type B (230.50 sqm). Totals include the garage, terraces and pool. Seven of the 18 units are marked S and differ in size, from 223 to 448 sqm."
     },
     {
       "question": "Can foreigners buy?",
@@ -183,5 +342,12 @@
   "startingPrice": 25843095,
   "furniture": "Furniture package optional",
   "priceNote": "Promotion price for unit A2, fully furnished (price list of 24 November 2026).",
-  "promotions": "Fully furnished at a reduced price: unit A2 (freehold) THB 25,843,095 and unit A4 (leasehold) THB 25,961,871. Ask us whether they are still available."
+  "promotions": "Fully furnished at a reduced price: unit A2 (freehold) THB 25,843,095 and unit A4 (leasehold) THB 25,961,871. Ask us whether they are still available.",
+  "priceListNote": "Developer price list dated 24 November 2026. Only A2 and A4 are on promotion with furniture included in the price (old price struck through). For all other villas the furniture package is not included and is paid extra. Kitchen, air conditioning, built-in furniture and water heaters are included in every villa price. Prices can change without notice.",
+  "extraCosts": [
+    "Transfer fee and taxes: shared 50/50 between buyer and seller",
+    "Electricity and water meter installation: THB 20,000",
+    "EV charger and solar panels: THB 1,000,000",
+    "Furniture package: THB 1,400,000 to 2,600,000, depending on the villa"
+  ]
 }
