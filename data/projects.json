@@ -1,5 +1,34 @@
 [
  {
+  "id": "i-leaf-prive-thalang-phuket",
+  "name": "I Leaf Prive Thalang-Phuket",
+  "url": "/projects/i-leaf-prive-thalang-phuket/",
+  "category": "Townhouse",
+  "propertyType": "Townhouse",
+  "developer": "Kanda Property Co., Ltd.",
+  "location": "Thalang (Thep Krasattri)",
+  "startingPrice": 2790000,
+  "currency": "THB",
+  "priceStatus": "advertised",
+  "bedrooms": [
+   4,
+   4
+  ],
+  "bathrooms": [
+   3,
+   3
+  ],
+  "builtUpArea": [
+   126,
+   197
+  ],
+  "status": "Pre-sale",
+  "completionDate": "Jan 2031",
+  "cover": "/assets/images/projects/i-leaf-prive-thalang-phuket/i-leaf-prive-thalang-phuket-cattleya-townhouses.webp",
+  "imageCount": 8,
+  "lastVerified": "2026-12-19"
+ },
+ {
   "id": "your-space-private-pool-villas-chalong",
   "name": "Your Space Private Pool Villas",
   "url": "/projects/your-space-private-pool-villas-chalong/",

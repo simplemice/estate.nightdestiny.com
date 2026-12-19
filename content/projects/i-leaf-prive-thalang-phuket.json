@@ -1,0 +1,212 @@
+{
+  "name": "I Leaf Prive Thalang-Phuket",
+  "developer": "Kanda Property Co., Ltd.",
+  "category": "Townhouse",
+  "projectType": "Townhouse",
+  "location": "Thalang (Thep Krasattri)",
+  "area": "Thalang",
+  "currency": "THB",
+  "published": true,
+  "featured": false,
+  "publishedAt": "2026-12-19",
+  "shortDescription": "New Kanda Property estate in Thalang with 187 two-storey townhouses and semi-detached homes, each with 4 bedrooms and 3 bathrooms.",
+  "description": "I Leaf Prive Thalang-Phuket is a new residential development by Kanda Property in Thep Krasattri, Thalang, in the north of Phuket. It plans 187 homes on a site of 22-2-47.86 rai (about 36,190 sqm), in a Modern Oriental Living style, with a large communal park and 24-hour security.\nBuyers choose between two house types. Cattleya and Cattleya Plus are townhouses with 126 to 159 sqm of usable area, from THB 2.79 million. Camellia and Camellia Plus are semi-detached homes with 165 to 197 sqm, on plots from about 140 sqm, from THB 4.49 million. All have two floors, 4 bedrooms, 3 bathrooms, 2 kitchens and parking for 2 cars, so rooms can serve as bedrooms for several generations, a study or a home office.\nKanda Property is a Thai developer that says it has been building in Phuket for more than 14 years, with four earlier residential projects on the island. This project is separate from the older I Leaf Prime Thalang and I Leaf Prime 2 estates.\nThe location suits people who work at the airport or in the north of Phuket: the developer gives 8.3 km to Phuket International Airport, 6.7 km to Thalang Hospital and 1.3 km to Muang Thalang School. North-west coast beaches such as Nai Yang and Nai Thon are reached by car. The homes can be bought to live in or to let; no rental income is promised.",
+  "cardDescription": "187 two-storey 4-bedroom townhouses and semi-detached homes by Kanda in Thalang, from THB 2.79M.",
+  "seoTitle": "I Leaf Prive Thalang Phuket | New Townhouses by Kanda",
+  "seoDescription": "Townhouses for sale in Thalang, Phuket: I Leaf Prive by Kanda Property. 187 new 4-bedroom homes from THB 2.79M, floor plans and location map.",
+  "primaryKeyword": "I Leaf Prive Thalang Phuket",
+  "secondaryKeywords": [
+    "I Leaf Prive Phuket",
+    "townhouses for sale in Thalang Phuket",
+    "new townhouses in Phuket",
+    "Kanda Property Phuket"
+  ],
+  "constructionStatus": "Pre-sale",
+  "constructionStart": "Jan 2026",
+  "completionDate": "Jan 2031",
+  "totalUnits": "187",
+  "floors": "2",
+  "startingPrice": 2790000,
+  "priceStatus": "advertised",
+  "priceNote": "Developer launch price.",
+  "lastVerified": "2026-12-19",
+  "bedroomsMin": 4,
+  "bedroomsMax": 4,
+  "bathroomsMin": 3,
+  "bathroomsMax": 3,
+  "builtUpMin": 126,
+  "builtUpMax": 197,
+  "parking": "2 cars per home",
+  "privatePool": "no",
+  "unitTypes": [
+    {
+      "name": "Cattleya / Cattleya Plus townhouse",
+      "bedrooms": 4,
+      "bathrooms": 3,
+      "size": "126-159",
+      "price": 2790000,
+      "floorPlan": "/assets/images/projects/i-leaf-prive-thalang-phuket/i-leaf-prive-thalang-phuket-cattleya-floor-plan.webp"
+    },
+    {
+      "name": "Camellia / Camellia Plus semi-detached",
+      "bedrooms": 4,
+      "bathrooms": 3,
+      "size": "165-197",
+      "landSqm": "140+",
+      "price": 4490000,
+      "floorPlan": "/assets/images/projects/i-leaf-prive-thalang-phuket/i-leaf-prive-thalang-phuket-camellia-floor-plan.webp"
+    }
+  ],
+  "facilities": [
+    "Large communal park",
+    "24-hour security",
+    "Flood protection system"
+  ],
+  "paymentPlan": [
+    "The developer has not published a payment schedule. Ask us for current booking and payment terms."
+  ],
+  "promotions": "Launch offer announced by the developer in December 2026: THB 200,000 discount for the first 30 units, with master bedroom furniture, air conditioning, water tank, water and electricity meters, transfer and mortgage registration fees and 3 years of common area fees included. Developer conditions apply.",
+  "faq": [
+    {
+      "question": "Where is I Leaf Prive Thalang-Phuket?",
+      "answer": "In Thep Krasattri subdistrict, Thalang, in the north of Phuket. The developer gives 8.3 km to Phuket International Airport."
+    },
+    {
+      "question": "How much do the homes cost?",
+      "answer": "Cattleya townhouses are advertised from THB 2.79 million and Camellia semi-detached homes from THB 4.49 million. Ask us to confirm current prices and availability."
+    },
+    {
+      "question": "How many bedrooms and bathrooms are there?",
+      "answer": "All four designs, Cattleya, Cattleya Plus, Camellia and Camellia Plus, have 4 bedrooms, 3 bathrooms, 2 kitchens and parking for 2 cars, on two floors."
+    },
+    {
+      "question": "What is the difference between Cattleya and Camellia?",
+      "answer": "Cattleya is a townhouse with 126 to 159 sqm of usable area. Camellia is a semi-detached home with 165 to 197 sqm, on plots from about 140 sqm (35 square wah)."
+    },
+    {
+      "question": "When will the project be completed?",
+      "answer": "The developer brochure gives a construction start in January 2026 and expected completion in January 2031 for the whole project. Ask about the handover date of a specific unit. The brochure also states that the land subdivision permit was being applied for."
+    },
+    {
+      "question": "Is this the same as I Leaf Prime?",
+      "answer": "No. I Leaf Prive is a new project. I Leaf Prime Thalang and I Leaf Prime 2 are earlier, separate Kanda developments."
+    }
+  ],
+  "nearby": [
+    {
+      "place": "Muang Thalang School",
+      "distance": "1.3 km",
+      "mode": "unspecified"
+    },
+    {
+      "place": "Lotus's Thalang",
+      "distance": "6.4 km",
+      "mode": "unspecified"
+    },
+    {
+      "place": "Makro Thalang",
+      "distance": "6.4 km",
+      "mode": "unspecified"
+    },
+    {
+      "place": "Thalang Hospital",
+      "distance": "6.7 km",
+      "mode": "unspecified"
+    },
+    {
+      "place": "HomePro Thalang",
+      "distance": "7.1 km",
+      "mode": "unspecified"
+    },
+    {
+      "place": "Phuket International Airport",
+      "distance": "8.3 km",
+      "mode": "unspecified"
+    },
+    {
+      "place": "Robinson Lifestyle Thalang",
+      "distance": "12 km",
+      "mode": "unspecified"
+    },
+    {
+      "place": "Mission Hospital Phuket",
+      "distance": "21.3 km",
+      "mode": "unspecified"
+    },
+    {
+      "place": "Phuket Rajabhat University",
+      "distance": "21.5 km",
+      "mode": "unspecified"
+    },
+    {
+      "place": "Bangkok Hospital Phuket",
+      "distance": "23.1 km",
+      "mode": "unspecified"
+    }
+  ],
+  "coordinates": {
+    "lat": 8.0687918,
+    "lng": 98.3481386
+  },
+  "relatedProjects": [
+    "kahli-terraces",
+    "anchan-emerald",
+    "botanica-verdant"
+  ],
+  "cover": "/assets/images/projects/i-leaf-prive-thalang-phuket/i-leaf-prive-thalang-phuket-cattleya-townhouses.webp",
+  "images": [
+    "/assets/images/projects/i-leaf-prive-thalang-phuket/i-leaf-prive-thalang-phuket-camellia-semi-detached.webp",
+    "/assets/images/projects/i-leaf-prive-thalang-phuket/i-leaf-prive-thalang-phuket-entrance-gate.webp",
+    "/assets/images/projects/i-leaf-prive-thalang-phuket/i-leaf-prive-thalang-phuket-living-room.webp",
+    "/assets/images/projects/i-leaf-prive-thalang-phuket/i-leaf-prive-thalang-phuket-dining-kitchen.webp",
+    "/assets/images/projects/i-leaf-prive-thalang-phuket/i-leaf-prive-thalang-phuket-bedroom.webp",
+    "/assets/images/projects/i-leaf-prive-thalang-phuket/i-leaf-prive-thalang-phuket-study-bedroom.webp",
+    "/assets/images/projects/i-leaf-prive-thalang-phuket/i-leaf-prive-thalang-phuket-home-office.webp"
+  ],
+  "imageCaptions": [
+    "I Leaf Prive Thalang-Phuket Cattleya townhouse row, developer render",
+    "I Leaf Prive Thalang-Phuket Camellia semi-detached homes, developer render",
+    "I Leaf Prive Thalang-Phuket entrance gate, developer render",
+    "I Leaf Prive Thalang-Phuket living and dining area, developer render",
+    "I Leaf Prive Thalang-Phuket dining area and kitchen, developer render",
+    "I Leaf Prive Thalang-Phuket bedroom with green feature wall, developer render",
+    "I Leaf Prive Thalang-Phuket room with desk and window seat, developer render",
+    "I Leaf Prive Thalang-Phuket home office for two, developer render"
+  ],
+  "imagesStatus": "available",
+  "floorPlans": [
+    "/assets/images/projects/i-leaf-prive-thalang-phuket/i-leaf-prive-thalang-phuket-cattleya-floor-plan.webp",
+    "/assets/images/projects/i-leaf-prive-thalang-phuket/i-leaf-prive-thalang-phuket-cattleya-plus-floor-plan.webp",
+    "/assets/images/projects/i-leaf-prive-thalang-phuket/i-leaf-prive-thalang-phuket-camellia-floor-plan.webp",
+    "/assets/images/projects/i-leaf-prive-thalang-phuket/i-leaf-prive-thalang-phuket-camellia-plus-floor-plan.webp",
+    "/assets/images/projects/i-leaf-prive-thalang-phuket/i-leaf-prive-thalang-phuket-location-map.webp"
+  ],
+  "floorPlanCaptions": [
+    "Cattleya townhouse: ground and upper floor plans",
+    "Cattleya Plus townhouse: ground and upper floor plans",
+    "Camellia semi-detached home: ground and upper floor plans",
+    "Camellia Plus semi-detached home: ground and upper floor plans",
+    "Developer location map with distances"
+  ],
+  "imageCredit": "Renders, floor plans and location map from the Kanda Property brochure. Final layouts and finishes may differ.",
+  "imageSources": {
+    "page": "https://www.kd.co.th/ official I Leaf Prive Thalang brochure PDF",
+    "rights": "REQUIRES_PERMISSION (developer marketing material; confirm authorisation)",
+    "checked": "2026-12-19"
+  },
+  "sources": [
+    {
+      "label": "Kanda Property project page and brochure",
+      "url": "https://www.kd.co.th/"
+    },
+    {
+      "label": "Bangkokbiznews launch article",
+      "url": "https://www.bangkokbiznews.com/business/property/1263693"
+    },
+    {
+      "label": "MGR Online launch article",
+      "url": "https://mgronline.com/stockmarket/detail/9690000114565"
+    }
+  ],
+  "researchNotes": "Owner-supplied \"3 bedrooms\" and \"Magnolia\" were wrong: brochure, developer page and launch press give Cattleya and Camellia, 4 bed 3 bath; Magnolia is a PARQ Villa model. Developer web page also lists LILY semi-detached 165-197 sqm from THB 4.59M and ASTER detached; not in this brochure, so not published. Ownership, payment schedule, common fee rate and site plan not published. Land subdivision permit pending per brochure. No yield or ownership claims."
+}

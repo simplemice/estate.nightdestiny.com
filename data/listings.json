@@ -96,6 +96,19 @@
  "sale": [],
  "projects": [
   {
+   "slug": "i-leaf-prive-thalang-phuket",
+   "url": "/projects/i-leaf-prive-thalang-phuket/",
+   "kind": "project",
+   "title": "I Leaf Prive Thalang-Phuket",
+   "location": "Thalang (Thep Krasattri)",
+   "type": "Townhouse",
+   "price": 2790000,
+   "currency": "THB",
+   "cover": "/assets/images/projects/i-leaf-prive-thalang-phuket/i-leaf-prive-thalang-phuket-cattleya-townhouses.webp",
+   "publishedAt": "2026-12-19",
+   "featured": false
+  },
+  {
    "slug": "your-space-private-pool-villas-chalong",
    "url": "/projects/your-space-private-pool-villas-chalong/",
    "kind": "project",
