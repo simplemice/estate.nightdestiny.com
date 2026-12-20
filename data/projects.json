@@ -3451,35 +3451,6 @@
   "lastVerified": "2026-12-20"
  },
  {
-  "id": "the-title-halo-1",
-  "name": "The Title Halo 1",
-  "url": "/projects/the-title-halo-1/",
-  "category": "Condominium",
-  "propertyType": "Condominium",
-  "developer": "Rhom Bho Property PLC (The Title)",
-  "location": "Naiyang",
-  "startingPrice": 5000000,
-  "currency": "THB",
-  "priceStatus": "advertised",
-  "bedrooms": [
-   1,
-   2
-  ],
-  "bathrooms": [
-   1,
-   2
-  ],
-  "builtUpArea": [
-   36,
-   64
-  ],
-  "status": "Completed",
-  "completionDate": "May 2024",
-  "cover": "/assets/images/projects/the-title-halo-1/g1.jpg",
-  "imageCount": 6,
-  "lastVerified": "2026-12-20"
- },
- {
   "id": "the-title-heritage-bang-tao",
   "name": "The Title Heritage Bang Tao",
   "url": "/projects/the-title-heritage-bang-tao/",

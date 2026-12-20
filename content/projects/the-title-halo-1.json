@@ -89,7 +89,7 @@
     }
   ],
   "featured": false,
-  "published": true,
+  "published": false,
   "publishedAt": "2026-11-12",
   "startingPrice": 5000000,
   "priceStatus": "advertised",

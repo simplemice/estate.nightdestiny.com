@@ -1643,19 +1643,6 @@
    "featured": true
   },
   {
-   "slug": "the-title-halo-1",
-   "url": "/projects/the-title-halo-1/",
-   "kind": "project",
-   "title": "The Title Halo 1",
-   "location": "Naiyang",
-   "type": "Condominium",
-   "price": 5000000,
-   "currency": "THB",
-   "cover": "/assets/images/projects/the-title-halo-1/g1.jpg",
-   "publishedAt": "2026-11-12",
-   "featured": false
-  },
-  {
    "slug": "the-title-heritage-bang-tao",
    "url": "/projects/the-title-heritage-bang-tao/",
    "kind": "project",
