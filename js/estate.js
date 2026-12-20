@@ -52,6 +52,8 @@
       $pager.html(h + '</ul>').prop('hidden', false);
     };
 
+    var defaultSort = $form.find('[name=sort] option').filter(function () { return this.defaultSelected; }).val() || 'new';
+
     var apply = function (keepPage) {
       if (keepPage !== true) page = 1;
       var q = $.trim($form.find('[name=q]').val()).toLowerCase();
@@ -83,6 +85,9 @@
 
       var sorted = $cards.get().sort(function (a, b) {
         var da = $(a).data(), db = $(b).data();
+        // priority listings (The Title on /sale/) stay first under every sort option
+        var first = (db.priority || 0) - (da.priority || 0);
+        if (first) return first;
         // listings without a price ("price on request") always go last for price sorts
         if (sort === 'alpha') return String(da.name || '').localeCompare(String(db.name || ''));
         var pa = da.price === '' ? null : da.price, pb = db.price === '' ? null : db.price;
@@ -109,7 +114,7 @@
       // keep state in URL so filtered views are shareable
       try {
         var p = new URLSearchParams();
-        $form.serializeArray().forEach(function (f) { if (f.value && !(f.name === 'sort' && f.value === 'new')) p.set(f.name, f.value); });
+        $form.serializeArray().forEach(function (f) { if (f.value && !(f.name === 'sort' && f.value === defaultSort)) p.set(f.name, f.value); });
         if (page > 1) p.set('page', page);
         history.replaceState(null, '', location.pathname + (p.toString() ? '?' + p : ''));
       } catch (e) { /* ignore */ }

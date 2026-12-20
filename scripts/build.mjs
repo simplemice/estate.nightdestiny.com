@@ -698,6 +698,8 @@ function propCard(p, { filterable = false } = {}) {
 const maxNum = (arr) => { const v = arr.flatMap((x) => String(x ?? '').match(/[\d.]+/g) || []).map(Number).filter((n) => !isNaN(n)); return v.length ? Math.max(...v) : 0; };
 const projAlt = (p) => T('alt.project', { t: p.name, noun: nounOf(p)[1], place: placeOf(p) });
 const placeOf = (p) => (LANG === DEFAULT_LANG ? withPhuket(areaOf(p.location)) : withPhuketRu(areaName(areaOf(p.location))));
+// The Title (Rhom Bho) developments are listed first on /sale/ under every sort option (js/estate.js reads data-priority).
+const isTitle = (p) => /rhom bho|the title/i.test(p.developer || '');
 // Project shown inside the SALE listing: same card look, links to the project page, filterable.
 function projSaleCard(proj) {
   const e = proj._saleEntry || {};
@@ -725,7 +727,7 @@ function projSaleCard(proj) {
   ].join('');
   const typeKey = p.projectType === 'Villas' ? 'Villa' : p.projectType === 'Condominium' ? 'Condo' : p.projectType;
   const searchParts = [t, p.developer, p.location, p.projectType, sdEn, ...(e.facilities?.length ? e.facilities : p.facilities || [])];
-  const data = ` data-kind="project" data-price="${sp ?? ''}" data-beds="${beds}" data-baths="${baths}" data-area="${area}" data-date="${Date.parse(e.publishedAt || p.publishedAt) || 0}" data-location="${esc(areaKey(p))}" data-type="${esc(typeKey)}" data-ownership="${esc(own)}" data-search="${LANG === DEFAULT_LANG ? esc(searchParts.join(' ').toLowerCase()) : both(searchParts, loc, type, sd, fldArr(proj, 'facilities'))}"`;
+  const data = ` data-kind="project"${isTitle(p) ? ' data-priority="1"' : ''} data-price="${sp ?? ''}" data-beds="${beds}" data-baths="${baths}" data-area="${area}" data-date="${Date.parse(e.publishedAt || p.publishedAt) || 0}" data-location="${esc(areaKey(p))}" data-type="${esc(typeKey)}" data-ownership="${esc(own)}" data-search="${LANG === DEFAULT_LANG ? esc(searchParts.join(' ').toLowerCase()) : both(searchParts, loc, type, sd, fldArr(proj, 'facilities'))}"`;
   return `<div class="col-lg-4 col-md-6 js-card"${data}>
 	<article class="estate-card">
 		<a class="ec-img" href="${url(proj)}">${p.cover ? img(p.cover, (LANG === DEFAULT_LANG && proj.cardImageAlt) || projAlt(p)) : NOPHOTO()}${badge(avail && avail !== 'Available' ? avail : '') || `<span class="status status-proj">${esc(tx(p.constructionStatus, 'status'))}</span>`}${own ? `<span class="own">${esc(ownName(own, false))}</span>` : `<span class="own">${T('new_project')}</span>`}</a>
@@ -795,7 +797,7 @@ ${priced ? `<div class="form-group col-lg-2 col-md-4 col-6"><label for="f-min">$
 		<div class="form-group col-lg-2 col-md-4 col-4"><label for="f-area">${T('f.min_size')}</label><input id="f-area" name="area" class="form-control" type="number" min="0" inputmode="numeric"></div>
 		<div class="form-group col-lg-2 col-md-4 col-12 d-flex align-items-end"><button type="reset" class="btn-reset" id="f-reset">${T('f.reset')}</button></div>
 	</div>
-	${sale_ ? `<div class="form-row"><div class="form-group col-lg-3 col-md-6"><label for="f-sort-s">${T('f.sort')}</label><select id="f-sort-s" name="sort" class="form-control js-sort">${sortOpts(false)}</select></div></div>` : ''}
+	${sale_ ? `<div class="form-row"><div class="form-group col-lg-3 col-md-6"><label for="f-sort-s">${T('f.sort')}</label><select id="f-sort-s" name="sort" class="form-control js-sort">${sortOpts(false).replace('value="low"', 'value="low" selected')}</select></div></div>` : ''}
 </form>`;
 }
 
@@ -901,6 +903,12 @@ function rentGuide() {
   return { html: intro + priceTable + seasonTable + areaCards + guide, faqHtml: faqHtml + `<div class="container">${photoCredits(credits, 20)}</div>`, faq, credits };
 }
 
+function saleOrder(list, extra) {
+  const rows = list.map((p) => ({ first: 0, price: num(p.price), html: propCard(p, { filterable: true }) }))
+    .concat(extra.map((p) => ({ first: isTitle(p) ? 1 : 0, price: facts(p).price ?? num(p._saleEntry?.price), html: projSaleCard(p) })));
+  return rows.sort((a, b) => b.first - a.first || (a.price ?? Infinity) - (b.price ?? Infinity)).map((r) => r.html);
+}
+
 function listingPage(category, list, extra = []) {
   const rentC = category === 'rent';
   const total = list.length + extra.length;
@@ -916,7 +924,7 @@ function listingPage(category, list, extra = []) {
 			${category === 'sale' ? `${typeTabs(list.concat(extra))}${filterForm(list.concat(extra), category)}` : ''}
 			<p class="result-count" id="result-count" aria-live="polite">${countLine(total, 'listing')}</p>
 			<div class="row" id="listing" data-page-size="${rentC ? 100 : 6}">
-				${list.map((p) => propCard(p, { filterable: true })).concat(extra.map(projSaleCard)).join('\n')}
+				${(rentC ? list.map((p) => propCard(p, { filterable: true })).concat(extra.map(projSaleCard)) : saleOrder(list, extra)).join('\n')}
 			</div>
 			<nav id="pager" class="pager" aria-label="${esc(T('pagination'))}" hidden></nav>
 			<p class="no-results" id="no-results" hidden>${T('no_match_props')} <a href="#" id="f-reset-2">${T('reset_filters')}</a></p>
