@@ -10,49 +10,27 @@
   "description": "Coastal condominium in Rawai on Phuket's west coast, designed around sea views and a Mediterranean-inspired concept.\nUnits range from 30 sqm one-bedroom layouts to 87 sqm two-bedroom layouts. Construction progress was reported at about 69% in October 2026.\nPrices, availability and the full facilities list are provided on request: message us on WhatsApp.",
   "unitTypes": [
     {
-      "name": "Studio",
-      "bedrooms": 0,
-      "bathrooms": 1,
-      "size": "37",
-      "price": 5473684,
-      "priceType": "Lowest advertised price",
-      "availability": "1 units advertised"
-    },
-    {
       "name": "1 Bedroom",
       "bedrooms": 1,
       "bathrooms": 1,
-      "size": "30-60",
-      "price": 4845263,
-      "priceType": "Lowest advertised price",
-      "availability": "108 units advertised"
+      "size": "37-48",
+      "price": 5332000,
+      "priceType": "Lowest advertised price"
     },
     {
-      "name": "1 Bedroom Apartment",
+      "name": "1 Bedroom Plus",
       "bedrooms": 1,
       "bathrooms": 1,
-      "size": "57",
-      "price": 7368421,
-      "priceType": "Lowest advertised price",
-      "availability": "1 units advertised"
+      "size": "49-60",
+      "price": 7105000,
+      "priceType": "Lowest advertised price"
     },
     {
       "name": "2 Bedroom",
       "bedrooms": 2,
-      "bathrooms": 1,
-      "size": "57",
-      "price": 7000000,
-      "priceType": "Lowest advertised price",
-      "availability": "2 units advertised"
-    },
-    {
-      "name": "2 Bedroom",
-      "bedrooms": 2,
-      "bathrooms": 2,
       "size": "67-81",
       "price": 10586000,
-      "priceType": "Lowest advertised price",
-      "availability": "5 units advertised"
+      "priceType": "Lowest advertised price"
     }
   ],
   "nearby": [
@@ -139,10 +117,9 @@
   "published": true,
   "publishedAt": "2026-11-12",
   "developer": "Rhom Bho Property PLC (The Title)",
-  "startingPrice": 4845263,
+  "startingPrice": 5332000,
   "priceStatus": "advertised",
-  "priceSourceUrl": "https://www.fazwaz.com/projects/thailand/phuket/phuket-town/rawai/the-title-adora-rawai",
-  "lastVerified": "2026-12-12",
+  "lastVerified": "2026-12-20",
   "priceNote": "Lowest advertised price.",
   "ownership": [
     "Freehold"
@@ -156,7 +133,7 @@
       "url": "https://www.fazwaz.com/projects/thailand/phuket/phuket-town/rawai/the-title-adora-rawai"
     }
   ],
-  "researchNotes": "Phase 4 (2026-11-19) a property portal fields filled where empty: totalUnits, floors, furniture. a property portal is a portal; values not confirmed by the developer. | Phase 4 (2026-11-19) portal unit listings (a sample, may not cover every unit type) used for: bathrooms. Property portal audit 2026-11-21: starting price, units advertised, completion, floors/buildings and unit table taken from the portal project and listing pages (unit table replaced). Nearby places refreshed 2026-11-23 from the FazWaz project page (drive distances). Nearby places refreshed 2026-11-23: beaches, hospitals, big stores (Tesco Lotus, Big C, Makro), markets, schools and kindergartens added from OpenStreetMap as straight-line distances from the FazWaz project coordinates (not road distance). Where a category already had a distance from the developer or a portal, it was kept and not replaced.",
+  "researchNotes": "Phase 4 (2026-11-19) a property portal fields filled where empty: totalUnits, floors, furniture. a property portal is a portal; values not confirmed by the developer. | Phase 4 (2026-11-19) portal unit listings (a sample, may not cover every unit type) used for: bathrooms. Property portal audit 2026-11-21: starting price, units advertised, completion, floors/buildings and unit table taken from the portal project and listing pages (unit table replaced). Nearby places refreshed 2026-11-23 from the FazWaz project page (drive distances). Nearby places refreshed 2026-11-23: beaches, hospitals, big stores (Tesco Lotus, Big C, Makro), markets, schools and kindergartens added from OpenStreetMap as straight-line distances from the FazWaz project coordinates (not road distance). Where a category already had a distance from the developer or a portal, it was kept and not replaced. | 2026-12-20: starting price and unit table replaced with lowest available price per unit type from the developer price list updated 04.12.26.",
   "bathroomsMin": 1,
   "bathroomsMax": 2
 }

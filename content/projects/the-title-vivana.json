@@ -24,22 +24,75 @@
   ],
   "unitTypes": [
     {
-      "name": "1 Bedroom",
+      "name": "1 Bedroom Medium",
       "bedrooms": 1,
       "bathrooms": 1,
-      "size": "30-55.5",
+      "size": "32.5-36",
       "price": 4142362,
-      "priceType": "Lowest advertised price",
-      "availability": "147 units advertised"
+      "priceType": "Lowest advertised price"
     },
     {
-      "name": "2 Bedroom",
+      "name": "1 Bedroom Small",
+      "bedrooms": 1,
+      "bathrooms": 1,
+      "size": "30",
+      "price": 4322886,
+      "priceType": "Lowest advertised price"
+    },
+    {
+      "name": "1 Bedroom Large",
+      "bedrooms": 1,
+      "bathrooms": 1,
+      "size": "40.5-43.5",
+      "price": 5125870,
+      "priceType": "Lowest advertised price"
+    },
+    {
+      "name": "1 Bedroom Plus",
+      "bedrooms": 1,
+      "bathrooms": 1,
+      "size": "50-56",
+      "price": 6646738,
+      "priceType": "Lowest advertised price"
+    },
+    {
+      "name": "2 Bedroom Medium",
       "bedrooms": 2,
       "bathrooms": 2,
-      "size": "60-128.5",
+      "size": "60-66",
       "price": 7990467,
-      "priceType": "Lowest advertised price",
-      "availability": "47 units advertised"
+      "priceType": "Lowest advertised price"
+    },
+    {
+      "name": "2 Bedroom Large",
+      "bedrooms": 2,
+      "bathrooms": 2,
+      "size": "89-100",
+      "price": 11912757,
+      "priceType": "Lowest advertised price"
+    },
+    {
+      "name": "2 Bedroom Penthouse",
+      "bedrooms": 2,
+      "bathrooms": 2,
+      "size": "81-105",
+      "price": 11988000,
+      "priceType": "Lowest advertised price"
+    },
+    {
+      "name": "2 Bedroom Extra Large",
+      "bedrooms": 2,
+      "bathrooms": 2,
+      "size": "120.5-128.5",
+      "price": 16015570,
+      "priceType": "Lowest advertised price"
+    },
+    {
+      "name": "3 Bedroom Penthouse",
+      "bedrooms": 3,
+      "size": "113.5-123",
+      "price": 16798000,
+      "priceType": "Lowest advertised price"
     }
   ],
   "featured": false,
@@ -47,8 +100,7 @@
   "publishedAt": "2026-11-12",
   "startingPrice": 4142362,
   "priceStatus": "advertised",
-  "priceSourceUrl": "https://www.fazwaz.com/projects/thailand/phuket/kathu/kamala/the-title-vivana-kamala",
-  "lastVerified": "2026-12-12",
+  "lastVerified": "2026-12-20",
   "priceNote": "Lowest advertised price.",
   "ownership": [
     "Freehold"
@@ -62,7 +114,7 @@
       "url": "https://www.fazwaz.com/projects/thailand/phuket/kathu/kamala/the-title-vivana-kamala"
     }
   ],
-  "researchNotes": "Phase 4 (2026-11-19) a property portal fields filled where empty: floors, completionDate, furniture. a property portal is a portal; values not confirmed by the developer. Property portal audit 2026-11-21: starting price, units advertised, completion, floors/buildings and unit table taken from the portal project and listing pages (unit table replaced). Nearby places refreshed 2026-11-23 from the FazWaz project page (drive distances). Nearby places refreshed 2026-11-23: beaches, hospitals, big stores (Tesco Lotus, Big C, Makro), markets, schools and kindergartens added from OpenStreetMap as straight-line distances from the FazWaz project coordinates (not road distance). Where a category already had a distance from the developer or a portal, it was kept and not replaced. | 2026-12-12 price update: from price 4,201,101 to 4,142,362 (FazWaz project page \"units from\" price).",
+  "researchNotes": "Phase 4 (2026-11-19) a property portal fields filled where empty: floors, completionDate, furniture. a property portal is a portal; values not confirmed by the developer. Property portal audit 2026-11-21: starting price, units advertised, completion, floors/buildings and unit table taken from the portal project and listing pages (unit table replaced). Nearby places refreshed 2026-11-23 from the FazWaz project page (drive distances). Nearby places refreshed 2026-11-23: beaches, hospitals, big stores (Tesco Lotus, Big C, Makro), markets, schools and kindergartens added from OpenStreetMap as straight-line distances from the FazWaz project coordinates (not road distance). Where a category already had a distance from the developer or a portal, it was kept and not replaced. | 2026-12-12 price update: from price 4,201,101 to 4,142,362 (FazWaz project page \"units from\" price). | 2026-12-20: starting price and unit table replaced with lowest available price per unit type from the developer price list updated 04.09.26.",
   "nearby": [
     {
       "place": "Kamala Beach",

@@ -70,6 +70,7 @@ const DIST_RULES = [
 const ruDist = (s) => DIST_RULES.reduce((r, [re, to]) => r.replace(re, to), s);
 
 const UNIT_WORDS = [
+  [/\bExtra Large\b/g, 'очень большая'], [/\bSmall\b/g, 'малая'], [/\bMedium\b/g, 'средняя'], [/\bLarge\b/g, 'большая'], [/\bShop\b/g, 'торговое помещение'],
   [/\bPool Villa\b/gi, 'вилла с бассейном'], [/\bVilla\b/gi, 'вилла'], [/\bTownhouse\b/gi, 'таунхаус'], [/\bDuplex\b/gi, 'дуплекс'],
   [/\bPenthouse\b/gi, 'пентхаус'], [/\bStudio\b/gi, 'студия'], [/\bMulti-Flex House\b/gi, 'дом Multi-Flex'], [/\bpool access\b/gi, 'с доступом к бассейну'],
   [/\bgarden\/pool view\b/gi, 'вид на сад и бассейн'], [/\bmountain view\b/gi, 'вид на горы'], [/\bgarden view\b/gi, 'вид на сад'], [/\bpool view\b/gi, 'вид на бассейн'],
@@ -173,6 +174,7 @@ const ZH_DIST_RULES = [
 ];
 const zhDist = (s) => ZH_DIST_RULES.reduce((r, [re, to]) => r.replace(re, to), s);
 const ZH_UNIT_WORDS = [
+  [/\bExtra Large\b/g, '超大户型'], [/\bSmall\b/g, '小户型'], [/\bMedium\b/g, '中户型'], [/\bLarge\b/g, '大户型'], [/\bShop\b/g, '商铺'],
   [/\bPool Villa\b/gi, '泳池别墅'], [/\bVilla\b/gi, '别墅'], [/\bTownhouse\b/gi, '联排别墅'], [/\bDuplex\b/gi, '复式'],
   [/\bPenthouse\b/gi, '顶层公寓'], [/\bStudio\b/gi, '开间'], [/\bMulti-Flex House\b/gi, 'Multi-Flex 住宅'], [/\bpool access\b/gi, '直通泳池'],
   [/\bgarden\/pool view\b/gi, '花园/泳池景观'], [/\bmountain view\b/gi, '山景'], [/\bgarden view\b/gi, '花园景观'], [/\bpool view\b/gi, '泳池景观'], [/\bsea view\b/gi, '海景'],

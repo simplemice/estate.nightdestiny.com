@@ -24,49 +24,50 @@
   ],
   "unitTypes": [
     {
-      "name": "Studio",
-      "bedrooms": 0,
-      "bathrooms": 1,
-      "size": "31",
-      "price": 5513000,
-      "priceType": "Lowest advertised price",
-      "availability": "3 units advertised"
-    },
-    {
       "name": "1 Bedroom",
       "bedrooms": 1,
       "bathrooms": 1,
-      "size": "31-62",
-      "price": 5950000,
-      "priceType": "Lowest advertised price",
-      "availability": "27 units advertised"
+      "size": "31-43",
+      "price": 6115200,
+      "priceType": "Lowest advertised price"
+    },
+    {
+      "name": "1 Bedroom Plus",
+      "bedrooms": 1,
+      "bathrooms": 1,
+      "size": "49-62",
+      "price": 10000200,
+      "priceType": "Lowest advertised price"
     },
     {
       "name": "2 Bedroom",
       "bedrooms": 2,
       "bathrooms": 2,
-      "size": "49-100",
-      "price": 9700000,
-      "priceType": "Lowest advertised price",
-      "availability": "71 units advertised"
+      "size": "62-86",
+      "price": 12493900,
+      "priceType": "Lowest advertised price"
     },
     {
-      "name": "3 Bedroom",
-      "bedrooms": 3,
-      "bathrooms": 3,
+      "name": "2 Bedroom Plus",
+      "bedrooms": 2,
+      "bathrooms": 2,
+      "size": "90-110",
+      "price": 19642100,
+      "priceType": "Lowest advertised price"
+    },
+    {
+      "name": "Penthouse",
       "size": "131",
       "price": 27609000,
-      "priceType": "Lowest advertised price",
-      "availability": "6 units advertised"
+      "priceType": "Lowest advertised price"
     }
   ],
   "featured": false,
   "published": true,
   "publishedAt": "2026-11-12",
-  "startingPrice": 5513000,
+  "startingPrice": 6115200,
   "priceStatus": "advertised",
-  "priceSourceUrl": "https://www.fazwaz.com/projects/thailand/phuket/thalang/choeng-thale/biancana-title",
-  "lastVerified": "2026-12-12",
+  "lastVerified": "2026-12-20",
   "priceNote": "Lowest advertised price.",
   "ownership": [
     "Freehold"
@@ -80,7 +81,7 @@
       "url": "https://www.fazwaz.com/projects/thailand/phuket/thalang/choeng-thale/biancana-title"
     }
   ],
-  "researchNotes": "Phase 4 (2026-11-19) a property portal fields filled where empty: floors, completionDate, furniture. a property portal is a portal; values not confirmed by the developer. | Phase 4 (2026-11-19) portal unit listings (a sample, may not cover every unit type) used for: bathrooms. Property portal audit 2026-11-21: starting price, units advertised, completion, floors/buildings and unit table taken from the portal project and listing pages (unit table replaced). Nearby places refreshed 2026-11-23 from the FazWaz project page (drive distances). Nearby places refreshed 2026-11-23: beaches, hospitals, big stores (Tesco Lotus, Big C, Makro), markets, schools and kindergartens added from OpenStreetMap as straight-line distances from the FazWaz project coordinates (not road distance). Where a category already had a distance from the developer or a portal, it was kept and not replaced.",
+  "researchNotes": "Phase 4 (2026-11-19) a property portal fields filled where empty: floors, completionDate, furniture. a property portal is a portal; values not confirmed by the developer. | Phase 4 (2026-11-19) portal unit listings (a sample, may not cover every unit type) used for: bathrooms. Property portal audit 2026-11-21: starting price, units advertised, completion, floors/buildings and unit table taken from the portal project and listing pages (unit table replaced). Nearby places refreshed 2026-11-23 from the FazWaz project page (drive distances). Nearby places refreshed 2026-11-23: beaches, hospitals, big stores (Tesco Lotus, Big C, Makro), markets, schools and kindergartens added from OpenStreetMap as straight-line distances from the FazWaz project coordinates (not road distance). Where a category already had a distance from the developer or a portal, it was kept and not replaced. | 2026-12-20: starting price and unit table replaced with lowest available price per unit type from the developer price list updated 27.11.26.",
   "bathroomsMin": 1,
   "bathroomsMax": 3,
   "nearby": [

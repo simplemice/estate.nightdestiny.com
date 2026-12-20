@@ -37,46 +37,47 @@
   "developer": "Rhom Bho Property PLC (The Title)",
   "startingPrice": 5154707,
   "priceStatus": "advertised",
-  "priceSourceUrl": "https://www.fazwaz.com/projects/thailand/phuket/phuket-town/karon/the-title-fizz",
-  "lastVerified": "2026-12-12",
+  "lastVerified": "2026-12-20",
   "priceNote": "Lowest advertised price.",
   "unitTypes": [
     {
-      "name": "1 Bedroom",
+      "name": "1 Bedroom Medium",
       "bedrooms": 1,
       "bathrooms": 1,
-      "size": "32.2-44.3",
+      "size": "31.7-33",
       "price": 5154707,
-      "priceType": "Lowest advertised price",
-      "availability": "121 units advertised",
-      "floorPlan": "/assets/images/floorplans/fizz/unit-plan-1-bedroom.jpg"
+      "priceType": "Lowest advertised price"
     },
     {
-      "name": "2 Bedroom",
+      "name": "1 Bedroom Plus",
+      "bedrooms": 1,
+      "bathrooms": 1,
+      "size": "44.3-52",
+      "price": 7462331,
+      "priceType": "Lowest advertised price"
+    },
+    {
+      "name": "2 Bedroom Medium",
       "bedrooms": 2,
       "bathrooms": 2,
       "size": "58.2",
       "price": 10358818,
-      "priceType": "Lowest advertised price",
-      "availability": "5 units advertised"
+      "priceType": "Lowest advertised price"
     },
     {
       "name": "2 Bedroom Penthouse",
       "bedrooms": 2,
       "bathrooms": 2,
-      "size": "61.6",
+      "size": "64.5-77.4",
       "price": 12313848,
-      "priceType": "Lowest advertised price",
-      "availability": "6 units advertised"
+      "priceType": "Lowest advertised price"
     },
     {
       "name": "3 Bedroom Penthouse",
       "bedrooms": 3,
-      "bathrooms": 5,
-      "size": "105.1",
+      "size": "105.1-110.7",
       "price": 20028931,
-      "priceType": "Lowest advertised price",
-      "availability": "3 units advertised"
+      "priceType": "Lowest advertised price"
     }
   ],
   "ownership": [
@@ -96,7 +97,7 @@
       "url": "https://www.fazwaz.com/projects/thailand/phuket/phuket-town/karon/the-title-fizz"
     }
   ],
-  "researchNotes": "Phase 3 (2026-11-19): a property portal (browser read 2026-11-19): Rhom Bho Property PLC; 135 units, 1 building, 7 floors, 3,801 sqm project area; design concept Wave/Pop/Bubble; pet-friendly; private clubhouse; communal pool; shuttle to beach; unit types 1BR, 1BR Plus, 2BR, 2BR Penthouse, 3BR Penthouse; units tagged Foreign Quota. a property portal places it in Karon; other listings say Kata area (about 700 m from Kata Beach); location left as Kata. Completion: Q4 2029 on one listing, none on others: not published. No official project website found. | Phase 4 (2026-11-19) portal unit listings (a sample, may not cover every unit type) used for: bathrooms. Property portal audit 2026-11-21: starting price, units advertised, completion, floors/buildings and unit table taken from the portal project and listing pages (unit table replaced). Nearby places refreshed 2026-11-23 from the FazWaz project page (drive distances). Nearby places refreshed 2026-11-23: beaches, hospitals, big stores (Tesco Lotus, Big C, Makro), markets, schools and kindergartens added from OpenStreetMap as straight-line distances from the FazWaz project coordinates (not road distance). Where a category already had a distance from the developer or a portal, it was kept and not replaced. 2026-11-27 SEO audit: title/meta description updated.",
+  "researchNotes": "Phase 3 (2026-11-19): a property portal (browser read 2026-11-19): Rhom Bho Property PLC; 135 units, 1 building, 7 floors, 3,801 sqm project area; design concept Wave/Pop/Bubble; pet-friendly; private clubhouse; communal pool; shuttle to beach; unit types 1BR, 1BR Plus, 2BR, 2BR Penthouse, 3BR Penthouse; units tagged Foreign Quota. a property portal places it in Karon; other listings say Kata area (about 700 m from Kata Beach); location left as Kata. Completion: Q4 2029 on one listing, none on others: not published. No official project website found. | Phase 4 (2026-11-19) portal unit listings (a sample, may not cover every unit type) used for: bathrooms. Property portal audit 2026-11-21: starting price, units advertised, completion, floors/buildings and unit table taken from the portal project and listing pages (unit table replaced). Nearby places refreshed 2026-11-23 from the FazWaz project page (drive distances). Nearby places refreshed 2026-11-23: beaches, hospitals, big stores (Tesco Lotus, Big C, Makro), markets, schools and kindergartens added from OpenStreetMap as straight-line distances from the FazWaz project coordinates (not road distance). Where a category already had a distance from the developer or a portal, it was kept and not replaced. 2026-11-27 SEO audit: title/meta description updated. | 2026-12-20: starting price and unit table replaced with lowest available price per unit type from the developer price list updated 11.12.26.",
   "bathroomsMin": 1,
   "bathroomsMax": 2,
   "nearby": [

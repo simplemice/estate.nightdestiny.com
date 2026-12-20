@@ -25,22 +25,44 @@
   ],
   "unitTypes": [
     {
-      "name": "1 Bedroom",
+      "name": "1 Bedroom Medium",
       "bedrooms": 1,
       "bathrooms": 1,
-      "size": "33-49.85",
+      "size": "33-35.6",
       "price": 6082545,
-      "priceType": "Lowest advertised price",
-      "availability": "43 units advertised"
+      "priceType": "Lowest advertised price"
     },
     {
-      "name": "2 Bedroom",
+      "name": "1 Bedroom Large",
+      "bedrooms": 1,
+      "bathrooms": 1,
+      "size": "37.34-49.85",
+      "price": 6490890,
+      "priceType": "Lowest advertised price"
+    },
+    {
+      "name": "1 Bedroom Plus",
+      "bedrooms": 1,
+      "bathrooms": 1,
+      "size": "44.93-45.07",
+      "price": 7867335,
+      "priceType": "Lowest advertised price"
+    },
+    {
+      "name": "2 Bedroom Small",
       "bedrooms": 2,
       "bathrooms": 2,
-      "size": "50.03-62.9",
-      "price": 8367300,
-      "priceType": "Lowest advertised price",
-      "availability": "49 units advertised"
+      "size": "50.03-52.14",
+      "price": 8785665,
+      "priceType": "Lowest advertised price"
+    },
+    {
+      "name": "2 Bedroom Medium",
+      "bedrooms": 2,
+      "bathrooms": 2,
+      "size": "62.63-62.9",
+      "price": 11189955,
+      "priceType": "Lowest advertised price"
     }
   ],
   "nearby": [
@@ -93,8 +115,7 @@
   "publishedAt": "2026-11-12",
   "startingPrice": 6082545,
   "priceStatus": "advertised",
-  "priceSourceUrl": "https://www.fazwaz.com/projects/thailand/phuket/thalang/sakhu/the-title-balcony",
-  "lastVerified": "2026-12-12",
+  "lastVerified": "2026-12-20",
   "priceNote": "Lowest advertised price.",
   "ownership": [
     "Freehold"
@@ -107,7 +128,7 @@
       "url": "https://www.fazwaz.com/projects/thailand/phuket/thalang/sakhu/the-title-balcony"
     }
   ],
-  "researchNotes": "Phase 4 (2026-11-19) a property portal fields filled where empty: floors, completionDate. a property portal is a portal; values not confirmed by the developer. | Phase 4 (2026-11-19) portal unit listings (a sample, may not cover every unit type) used for: bathrooms. Property portal audit 2026-11-21: starting price, units advertised, completion, floors/buildings and unit table taken from the portal project and listing pages (unit table replaced). Nearby places refreshed 2026-11-23: beaches, hospitals, big stores (Tesco Lotus, Big C, Makro), markets, schools and kindergartens added from OpenStreetMap as straight-line distances from the FazWaz project coordinates (not road distance). Where a category already had a distance from the developer or a portal, it was kept and not replaced. | 2026-12-12 price update: from price 5,742,030 to 6,082,545 (FazWaz project page \"units from\" price).",
+  "researchNotes": "Phase 4 (2026-11-19) a property portal fields filled where empty: floors, completionDate. a property portal is a portal; values not confirmed by the developer. | Phase 4 (2026-11-19) portal unit listings (a sample, may not cover every unit type) used for: bathrooms. Property portal audit 2026-11-21: starting price, units advertised, completion, floors/buildings and unit table taken from the portal project and listing pages (unit table replaced). Nearby places refreshed 2026-11-23: beaches, hospitals, big stores (Tesco Lotus, Big C, Makro), markets, schools and kindergartens added from OpenStreetMap as straight-line distances from the FazWaz project coordinates (not road distance). Where a category already had a distance from the developer or a portal, it was kept and not replaced. | 2026-12-12 price update: from price 5,742,030 to 6,082,545 (FazWaz project page \"units from\" price). | 2026-12-20: starting price and unit table replaced with lowest available price per unit type from the developer price list updated 04.12.26.",
   "bathroomsMin": 1,
   "bathroomsMax": 2
 }

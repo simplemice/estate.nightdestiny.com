@@ -34,64 +34,57 @@
       "name": "1 Bedroom",
       "bedrooms": 1,
       "bathrooms": 1,
-      "size": "32-62.39",
-      "price": 4100000,
-      "priceType": "Lowest advertised price",
-      "availability": "238 units advertised"
+      "size": "32.62-61.16",
+      "price": 5588573,
+      "priceType": "Lowest advertised price"
     },
     {
-      "name": "1 Bedroom",
-      "bedrooms": 1,
-      "bathrooms": 5,
-      "size": "36",
-      "price": 6100000,
-      "priceType": "Lowest advertised price",
-      "availability": "1 units advertised"
-    },
-    {
-      "name": "1 Bedroom Apartment",
+      "name": "1 Bedroom Plus",
       "bedrooms": 1,
       "bathrooms": 1,
-      "size": "32-36",
-      "price": 4850000,
-      "priceType": "Lowest advertised price",
-      "availability": "3 units advertised"
-    },
-    {
-      "name": "2 Bedroom",
-      "bedrooms": 2,
-      "bathrooms": 1,
-      "size": "56",
-      "price": 8250000,
-      "priceType": "Lowest advertised price",
-      "availability": "3 units advertised"
+      "size": "57.51-57.61",
+      "price": 9557499,
+      "priceType": "Lowest advertised price"
     },
     {
       "name": "2 Bedroom",
       "bedrooms": 2,
       "bathrooms": 2,
-      "size": "64.24-143.88",
-      "price": 10500000,
-      "priceType": "Lowest advertised price",
-      "availability": "51 units advertised"
+      "size": "64.24-104.75",
+      "price": 11002068,
+      "priceType": "Lowest advertised price"
     },
     {
       "name": "3 Bedroom",
       "bedrooms": 3,
       "bathrooms": 3,
-      "size": "166-184.55",
-      "price": 29548000,
-      "priceType": "Lowest advertised price",
-      "availability": "4 units advertised"
+      "size": "121.42-130.06",
+      "price": 21545979,
+      "priceType": "Lowest advertised price"
+    },
+    {
+      "name": "2 Bedroom Penthouse",
+      "bedrooms": 2,
+      "bathrooms": 2,
+      "size": "124.64-143.88",
+      "price": 23295216,
+      "priceType": "Lowest advertised price"
+    },
+    {
+      "name": "3 Bedroom Penthouse",
+      "bedrooms": 3,
+      "bathrooms": 3,
+      "size": "162.37-184.55",
+      "price": 27115790,
+      "priceType": "Lowest advertised price"
     }
   ],
   "featured": false,
   "published": true,
   "publishedAt": "2026-11-12",
-  "startingPrice": 4100000,
+  "startingPrice": 5588573,
   "priceStatus": "advertised",
-  "priceSourceUrl": "https://www.fazwaz.com/projects/thailand/phuket/thalang/choeng-thale/the-title-heritage-bang-tao",
-  "lastVerified": "2026-12-12",
+  "lastVerified": "2026-12-20",
   "priceNote": "Lowest advertised price.",
   "ownership": [
     "Freehold"
@@ -106,7 +99,7 @@
       "url": "https://www.fazwaz.com/projects/thailand/phuket/thalang/choeng-thale/the-title-heritage-bang-tao"
     }
   ],
-  "researchNotes": "Phase 4 (2026-11-19) a property portal fields filled where empty: totalUnits, floors, completionDate, furniture. a property portal is a portal; values not confirmed by the developer. | Phase 4 (2026-11-19) portal unit listings (a sample, may not cover every unit type) used for: bathrooms. Property portal audit 2026-11-21: starting price, units advertised, completion, floors/buildings and unit table taken from the portal project and listing pages (unit table replaced). Nearby places refreshed 2026-11-23 from the FazWaz project page (drive distances). Nearby places refreshed 2026-11-23: beaches, hospitals, big stores (Tesco Lotus, Big C, Makro), markets, schools and kindergartens added from OpenStreetMap as straight-line distances from the FazWaz project coordinates (not road distance). Where a category already had a distance from the developer or a portal, it was kept and not replaced.",
+  "researchNotes": "Phase 4 (2026-11-19) a property portal fields filled where empty: totalUnits, floors, completionDate, furniture. a property portal is a portal; values not confirmed by the developer. | Phase 4 (2026-11-19) portal unit listings (a sample, may not cover every unit type) used for: bathrooms. Property portal audit 2026-11-21: starting price, units advertised, completion, floors/buildings and unit table taken from the portal project and listing pages (unit table replaced). Nearby places refreshed 2026-11-23 from the FazWaz project page (drive distances). Nearby places refreshed 2026-11-23: beaches, hospitals, big stores (Tesco Lotus, Big C, Makro), markets, schools and kindergartens added from OpenStreetMap as straight-line distances from the FazWaz project coordinates (not road distance). Where a category already had a distance from the developer or a portal, it was kept and not replaced. | 2026-12-20: unit table and starting price replaced with lowest available price per unit type from the developer price list updated 4 December 2026.",
   "bathroomsMin": 1,
   "bathroomsMax": 2,
   "nearby": [

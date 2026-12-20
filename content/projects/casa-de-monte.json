@@ -15,40 +15,77 @@
   ],
   "unitTypes": [
     {
-      "name": "Studio",
-      "bedrooms": 0,
-      "bathrooms": 1,
-      "size": "83-217",
-      "price": 11779000,
-      "priceType": "Lowest advertised price",
-      "availability": "25 units advertised"
+      "name": "3 Bedroom Villa",
+      "bedrooms": 3,
+      "bathrooms": 4,
+      "size": "297",
+      "landSqm": "400",
+      "price": 30276000,
+      "priceType": "Lowest advertised price"
     },
     {
-      "name": "3 Bedroom",
+      "name": "3 Bedroom Villa",
       "bedrooms": 3,
       "bathrooms": 3,
       "size": "310",
-      "price": 30661000,
-      "priceType": "Lowest advertised price",
-      "availability": "23 units advertised"
+      "landSqm": "287.62-584.78",
+      "price": 30563000,
+      "priceType": "Lowest advertised price"
     },
     {
-      "name": "3 Bedroom",
+      "name": "3 Bedroom Villa",
       "bedrooms": 3,
       "bathrooms": 4,
-      "size": "267-374",
-      "price": 30276000,
-      "priceType": "Lowest advertised price",
-      "availability": "3 units advertised"
+      "size": "374",
+      "landSqm": "500",
+      "price": 37979000,
+      "priceType": "Lowest advertised price"
     },
     {
-      "name": "4 Bedroom",
+      "name": "4 Bedroom Villa",
       "bedrooms": 4,
       "bathrooms": 6,
-      "size": "424-450",
+      "size": "424",
+      "landSqm": "400-419.87",
       "price": 42343000,
-      "priceType": "Lowest advertised price",
-      "availability": "7 units advertised"
+      "priceType": "Lowest advertised price"
+    },
+    {
+      "name": "4 Bedroom Villa",
+      "bedrooms": 4,
+      "bathrooms": 6,
+      "size": "450",
+      "landSqm": "600",
+      "price": 47268000,
+      "priceType": "Lowest advertised price"
+    },
+    {
+      "name": "Shop",
+      "size": "83",
+      "landSqm": "117.31-145.88",
+      "price": 11779000,
+      "priceType": "Lowest advertised price"
+    },
+    {
+      "name": "Shop",
+      "size": "111",
+      "landSqm": "178.39",
+      "price": 16910000,
+      "priceType": "Lowest advertised price"
+    },
+    {
+      "name": "Shop",
+      "size": "126",
+      "landSqm": "64.05-103.96",
+      "price": 12081000,
+      "priceType": "Lowest advertised price"
+    },
+    {
+      "name": "Shop",
+      "size": "217",
+      "landSqm": "95.88-99.74",
+      "price": 20805000,
+      "priceType": "Lowest advertised price"
     }
   ],
   "cover": "/assets/images/projects/casa-de-monte/monte-banner-d.jpg",
@@ -71,8 +108,7 @@
   "developer": "Rhom Bho Property PLC (The Title)",
   "startingPrice": 11779000,
   "priceStatus": "advertised",
-  "priceSourceUrl": "https://www.fazwaz.com/projects/thailand/phuket/phuket-town/ko-kaeo/casa-de-monte",
-  "lastVerified": "2026-12-12",
+  "lastVerified": "2026-12-20",
   "priceNote": "Lowest advertised price.",
   "ownership": [
     "Freehold"
@@ -85,7 +121,7 @@
       "url": "https://www.fazwaz.com/projects/thailand/phuket/phuket-town/ko-kaeo/casa-de-monte"
     }
   ],
-  "researchNotes": "Phase 4 (2026-11-19) a property portal fields filled where empty: totalUnits, completionDate. a property portal is a portal; values not confirmed by the developer. | Phase 4: privatePool set to yes from the project description (\"pool villas\"). | Phase 4 (2026-11-19) portal unit listings (a sample, may not cover every unit type) used for: bedrooms, bathrooms, built-up area. Property portal audit 2026-11-21: starting price, units advertised, completion, floors/buildings and unit table taken from the portal project and listing pages (unit table replaced). Nearby places refreshed 2026-11-23 from the FazWaz project page (drive distances). Nearby places refreshed 2026-11-23: beaches, hospitals, big stores (Tesco Lotus, Big C, Makro), markets, schools and kindergartens added from OpenStreetMap as straight-line distances from the FazWaz project coordinates (not road distance). Where a category already had a distance from the developer or a portal, it was kept and not replaced.",
+  "researchNotes": "Phase 4 (2026-11-19) a property portal fields filled where empty: totalUnits, completionDate. a property portal is a portal; values not confirmed by the developer. | Phase 4: privatePool set to yes from the project description (\"pool villas\"). | Phase 4 (2026-11-19) portal unit listings (a sample, may not cover every unit type) used for: bedrooms, bathrooms, built-up area. Property portal audit 2026-11-21: starting price, units advertised, completion, floors/buildings and unit table taken from the portal project and listing pages (unit table replaced). Nearby places refreshed 2026-11-23 from the FazWaz project page (drive distances). Nearby places refreshed 2026-11-23: beaches, hospitals, big stores (Tesco Lotus, Big C, Makro), markets, schools and kindergartens added from OpenStreetMap as straight-line distances from the FazWaz project coordinates (not road distance). Where a category already had a distance from the developer or a portal, it was kept and not replaced. | 2026-12-20: starting price and unit table replaced with lowest available price per unit type from the developer price list updated 22.05.26.",
   "privatePool": "yes",
   "bedroomsMin": 3,
   "bedroomsMax": 4,

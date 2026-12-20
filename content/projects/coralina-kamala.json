@@ -24,58 +24,51 @@
   ],
   "unitTypes": [
     {
-      "name": "1 Bedroom",
+      "name": "1 Bedroom Medium",
       "bedrooms": 1,
       "bathrooms": 1,
-      "size": "26-49",
-      "price": 3990000,
-      "priceType": "Lowest advertised price",
-      "availability": "93 units advertised"
+      "size": "30-31",
+      "price": 5236272,
+      "priceType": "Lowest advertised price"
     },
     {
-      "name": "1 Bedroom Apartment",
+      "name": "1 Bedroom Large",
       "bedrooms": 1,
       "bathrooms": 1,
-      "size": "27",
-      "price": 3990000,
-      "priceType": "Lowest advertised price",
-      "availability": "1 units advertised"
+      "size": "40-44",
+      "price": 6130080,
+      "priceType": "Lowest advertised price"
+    },
+    {
+      "name": "1 Bedroom Plus",
+      "bedrooms": 1,
+      "bathrooms": 1,
+      "size": "46-49",
+      "price": 6884352,
+      "priceType": "Lowest advertised price"
     },
     {
       "name": "2 Bedroom",
       "bedrooms": 2,
       "bathrooms": 2,
-      "size": "64-122",
+      "size": "64-68",
       "price": 9379584,
-      "priceType": "Lowest advertised price",
-      "availability": "100 units advertised"
+      "priceType": "Lowest advertised price"
     },
     {
-      "name": "2 Bedroom Penthouse",
+      "name": "2 Bedroom Plus",
       "bedrooms": 2,
       "bathrooms": 2,
-      "size": "122",
-      "price": 20227752,
-      "priceType": "Lowest advertised price",
-      "availability": "2 units advertised"
+      "size": "98-122",
+      "price": 14788008,
+      "priceType": "Lowest advertised price"
     },
     {
-      "name": "3 Bedroom Penthouse",
+      "name": "3 Bedroom",
       "bedrooms": 3,
-      "bathrooms": 2,
-      "size": "91",
-      "price": 15600000,
-      "priceType": "Lowest advertised price",
-      "availability": "1 units advertised"
-    },
-    {
-      "name": "3 Bedroom Penthouse",
-      "bedrooms": 3,
-      "bathrooms": 3,
       "size": "128",
       "price": 21217248,
-      "priceType": "Lowest advertised price",
-      "availability": "3 units advertised"
+      "priceType": "Lowest advertised price"
     }
   ],
   "nearby": [
@@ -133,10 +126,9 @@
   "featured": false,
   "published": true,
   "publishedAt": "2026-11-12",
-  "startingPrice": 3990000,
+  "startingPrice": 5236272,
   "priceStatus": "advertised",
-  "priceSourceUrl": "https://www.fazwaz.com/projects/thailand/phuket/kathu/kamala/the-title-coralina-kamala",
-  "lastVerified": "2026-12-12",
+  "lastVerified": "2026-12-20",
   "priceNote": "Lowest advertised price.",
   "ownership": [
     "Freehold"
@@ -150,7 +142,7 @@
       "url": "https://www.fazwaz.com/projects/thailand/phuket/kathu/kamala/the-title-coralina-kamala"
     }
   ],
-  "researchNotes": "Phase 4 (2026-11-19) a property portal fields filled where empty: floors, completionDate, furniture. a property portal is a portal; values not confirmed by the developer. | Phase 4 (2026-11-19) portal unit listings (a sample, may not cover every unit type) used for: bathrooms. Property portal audit 2026-11-21: starting price, units advertised, completion, floors/buildings and unit table taken from the portal project and listing pages (unit table replaced). Nearby places refreshed 2026-11-23: beaches, hospitals, big stores (Tesco Lotus, Big C, Makro), markets, schools and kindergartens added from OpenStreetMap as straight-line distances from the FazWaz project coordinates (not road distance). Where a category already had a distance from the developer or a portal, it was kept and not replaced.",
+  "researchNotes": "Phase 4 (2026-11-19) a property portal fields filled where empty: floors, completionDate, furniture. a property portal is a portal; values not confirmed by the developer. | Phase 4 (2026-11-19) portal unit listings (a sample, may not cover every unit type) used for: bathrooms. Property portal audit 2026-11-21: starting price, units advertised, completion, floors/buildings and unit table taken from the portal project and listing pages (unit table replaced). Nearby places refreshed 2026-11-23: beaches, hospitals, big stores (Tesco Lotus, Big C, Makro), markets, schools and kindergartens added from OpenStreetMap as straight-line distances from the FazWaz project coordinates (not road distance). Where a category already had a distance from the developer or a portal, it was kept and not replaced. | 2026-12-20: unit table and starting price replaced with lowest available price per unit type from the developer price list updated 6 November 2026.",
   "bathroomsMin": 1,
   "bathroomsMax": 3
 }

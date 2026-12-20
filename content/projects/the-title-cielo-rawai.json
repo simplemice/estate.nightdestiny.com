@@ -21,46 +21,24 @@
       "name": "1 Bedroom",
       "bedrooms": 1,
       "bathrooms": 1,
-      "size": "31-56",
-      "price": 4600000,
-      "priceType": "Lowest advertised price",
-      "availability": "11 units advertised"
+      "size": "47.8-48.55",
+      "price": 6500000,
+      "priceType": "Lowest advertised price"
     },
     {
-      "name": "1 Bedroom Apartment",
+      "name": "1 Bedroom Plus",
       "bedrooms": 1,
       "bathrooms": 1,
-      "size": "42",
-      "price": 6350000,
-      "priceType": "Lowest advertised price",
-      "availability": "1 units advertised"
+      "size": "55.6",
+      "price": 8056440,
+      "priceType": "Lowest advertised price"
     },
     {
       "name": "2 Bedroom",
       "bedrooms": 2,
-      "bathrooms": 1,
-      "size": "56-57",
-      "price": 7200000,
-      "priceType": "Lowest advertised price",
-      "availability": "7 units advertised"
-    },
-    {
-      "name": "2 Bedroom",
-      "bedrooms": 2,
-      "bathrooms": 2,
-      "size": "72-87",
-      "price": 11304000,
-      "priceType": "Lowest advertised price",
-      "availability": "9 units advertised"
-    },
-    {
-      "name": "2 Bedroom Apartment",
-      "bedrooms": 2,
-      "bathrooms": 2,
-      "size": "81",
-      "price": 10900000,
-      "priceType": "Lowest advertised price",
-      "availability": "1 units advertised"
+      "size": "72.8-85.3",
+      "price": 12001080,
+      "priceType": "Lowest advertised price"
     }
   ],
   "cover": "/assets/images/projects/the-title-cielo-rawai/the-title-cielo-rawai-main-entrance.jpg",
@@ -83,10 +61,9 @@
   "published": true,
   "publishedAt": "2026-11-12",
   "developer": "Rhom Bho Property PLC (The Title)",
-  "startingPrice": 4600000,
+  "startingPrice": 6500000,
   "priceStatus": "advertised",
-  "priceSourceUrl": "https://www.fazwaz.com/projects/thailand/phuket/phuket-town/rawai/the-title-cielo-rawai",
-  "lastVerified": "2026-12-12",
+  "lastVerified": "2026-12-20",
   "priceNote": "Lowest advertised price.",
   "ownership": [
     "Freehold"
@@ -101,7 +78,7 @@
       "url": "https://www.fazwaz.com/projects/thailand/phuket/phuket-town/rawai/the-title-cielo-rawai"
     }
   ],
-  "researchNotes": "Phase 4 (2026-11-19) a property portal fields filled where empty: totalUnits, floors, completionDate, furniture. a property portal is a portal; values not confirmed by the developer. | Phase 4 (2026-11-19) portal unit listings (a sample, may not cover every unit type) used for: bathrooms. Property portal audit 2026-11-21: starting price, units advertised, completion, floors/buildings and unit table taken from the portal project and listing pages (unit table replaced). Nearby places refreshed 2026-11-23 from the FazWaz project page (drive distances). Nearby places refreshed 2026-11-23: beaches, hospitals, big stores (Tesco Lotus, Big C, Makro), markets, schools and kindergartens added from OpenStreetMap as straight-line distances from the FazWaz project coordinates (not road distance). Where a category already had a distance from the developer or a portal, it was kept and not replaced.",
+  "researchNotes": "Phase 4 (2026-11-19) a property portal fields filled where empty: totalUnits, floors, completionDate, furniture. a property portal is a portal; values not confirmed by the developer. | Phase 4 (2026-11-19) portal unit listings (a sample, may not cover every unit type) used for: bathrooms. Property portal audit 2026-11-21: starting price, units advertised, completion, floors/buildings and unit table taken from the portal project and listing pages (unit table replaced). Nearby places refreshed 2026-11-23 from the FazWaz project page (drive distances). Nearby places refreshed 2026-11-23: beaches, hospitals, big stores (Tesco Lotus, Big C, Makro), markets, schools and kindergartens added from OpenStreetMap as straight-line distances from the FazWaz project coordinates (not road distance). Where a category already had a distance from the developer or a portal, it was kept and not replaced. | 2026-12-20: starting price and unit table replaced with lowest available price per unit type from the developer price list updated 27.11.26.",
   "bathroomsMin": 1,
   "bathroomsMax": 2,
   "nearby": [
