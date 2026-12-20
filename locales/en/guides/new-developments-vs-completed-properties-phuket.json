@@ -6,15 +6,15 @@
   "description": "New development or completed property in Phuket? Compare off-plan and ready condos and villas: timing, payment, facilities, rental start and who each suits.",
   "h1": "New Developments vs Completed Properties in Phuket",
   "sub": "Off-plan, under construction and ready-to-use homes compared",
-  "image": "/assets/images/projects/the-title-vivi/the-title-vivi-condominium-front-render.jpg",
+  "image": "/assets/images/projects/the-title-sierra/g1.jpg",
   "intro": "Phuket buyers usually meet two kinds of property: new developments, which include off-plan projects and buildings still under construction, and completed properties that already stand and can be visited. Neither is better in every case. This guide explains how they differ in availability, facilities, surroundings, payment and rental timing, so you can see which kind matches your plans before you look at individual projects.",
   "sections": [
     {
       "h2": "What are new developments?",
       "img": {
-        "src": "/assets/images/projects/the-title-vivi/the-title-vivi-condominium-front-render.jpg",
-        "alt": "Computer-generated render of The Title Vivi, an off-plan condominium in Cherng Talay, Phuket",
-        "credit": "Developer render of The Title Vivi (off-plan, completion listed as December 2027). Computer-generated; the project may change."
+        "src": "/assets/images/projects/the-title-sierra/g1.jpg",
+        "alt": "Image of The Title Sierra, a pre-sale condominium in Bang Tao, Phuket",
+        "credit": "Developer image of The Title Sierra (pre-sale, completion listed as July 2028). The project may change."
       },
       "p": [
         "A new development is a project sold before or during construction, or one that has only just been finished. In Phuket this covers off-plan condominiums and villa projects that are announced and sold from plans, buildings under construction, and recently completed projects that still have units from the developer.",
@@ -91,7 +91,7 @@
     {
       "h2": "Construction and completion considerations",
       "p": [
-        "A new project moves through stages: launch and sales, foundations and structure, finishing, then handover. The published completion date is a target, and the stage shown on the project page tells you how far the build has come. For example, The Title Vivi in Cherng Talay is listed as off-plan with completion in December 2027, while The Title Heritage Bang Tao is listed as completed.",
+        "A new project moves through stages: launch and sales, foundations and structure, finishing, then handover. The published completion date is a target, and the stage shown on the project page tells you how far the build has come. For example, The Title Sierra in Bang Tao is listed as pre-sale with completion in July 2028, while The Title Heritage Bang Tao is listed as completed.",
         "Availability follows construction. A unit in a building that is not finished cannot be lived in or rented, and the date you receive it can differ from the first announcement. What the developer specified in brochures and renders is also not always identical to what is delivered, so computer-generated images should be read as intent, not as a finished photograph. A completed property removes most of that uncertainty because the delivered result is visible."
       ]
     },
@@ -99,7 +99,7 @@
       "h2": "Price and payment differences",
       "p": [
         "Developers advertise a starting price, often for the smallest or least expensive unit, and may add promotions or payment plans during construction. The units that are actually available can cost more than the headline figure, and an advertised price is not a guarantee that a unit remains on sale.",
-        "Completed properties are priced by the seller, whether the developer or an owner, and the terms depend on that seller and on the property. Because prices and offers change, check current figures on each project page, where we show the source and the date we last verified them. Our catalogue includes both kinds, for example the off-plan The Title Vivi and the completed Arise Vibe in Si Sunthon."
+        "Completed properties are priced by the seller, whether the developer or an owner, and the terms depend on that seller and on the property. Because prices and offers change, check current figures on each project page, where we show the source and the date we last verified them. Our catalogue includes both kinds, for example the pre-sale The Title Sierra and the completed Arise Vibe in Si Sunthon."
       ]
     },
     {
@@ -165,7 +165,7 @@
     }
   ],
   "projects": [
-    "the-title-vivi",
+    "the-title-sierra",
     "the-modeva",
     "the-title-heritage-bang-tao",
     "the-title-legendary-bang-tao",

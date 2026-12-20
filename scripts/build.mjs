@@ -362,7 +362,7 @@ function projDesc(p) {
   const lead = `${t} is a ${noun} project in ${withPhuket(a)}${dev ? ` by ${dev}` : ''}.`;
   const st = p.constructionStatus && p.constructionStatus !== 'Status on request' ? p.constructionStatus.toLowerCase() : '';
   const beds = bedRng(f.bedMin, f.bedMax);
-  const facts_ = [beds ? `${beds} bedrooms` : '', st, f.price ? `from ${money(f.price, p.currency || 'THB')}` : ''].filter(Boolean).join(', ');
+  const facts_ = [beds ? `${beds} bedroom${String(beds) === '1' ? '' : 's'}` : '', st, f.price ? `from ${money(f.price, p.currency || 'THB')}` : ''].filter(Boolean).join(', ');
   const cta = 'See unit types, facilities and enquire on WhatsApp.';
   const opts = [`${lead} ${facts_ ? facts_[0].toUpperCase() + facts_.slice(1) + '. ' : ''}${cta}`, `${lead} ${facts_ ? facts_[0].toUpperCase() + facts_.slice(1) + '. ' : ''}Enquire on WhatsApp.`, `${lead} ${cta}`, lead];
   return opts.find((o) => o.length <= 160) || clip(opts[opts.length - 1], 160);
@@ -1905,7 +1905,7 @@ write('sitemap.xml', `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="htt
   const byArea = new Map(); projL.forEach((p) => { const k = areaKey(p); (byArea.get(k) || byArea.set(k, []).get(k)).push(p); });
   [...byArea.entries()].sort((a, b) => a[0].localeCompare(b[0])).forEach(([area, ps]) => {
     A(`### ${area}`); A();
-    ps.sort((a, b) => a.name.localeCompare(b.name)).forEach((p) => { const f = facts(p); const bits = [p.projectType || p.category, p.developer ? `by ${p.developer}` : '', p.constructionStatus && p.constructionStatus !== 'Status on request' ? p.constructionStatus.toLowerCase() : '', p.completionDate ? `completion ${p.completionDate}` : '', bedRng(f.bedMin, f.bedMax) ? `${bedRng(f.bedMin, f.bedMax)} bedrooms` : '', f.price ? `from ${thb(f.price)}` : 'price on request'].filter(Boolean); A(`- [${p.name}](${U(url(p))}): ${bits.join(', ')}`); });
+    ps.sort((a, b) => a.name.localeCompare(b.name)).forEach((p) => { const f = facts(p); const bits = [p.projectType || p.category, p.developer ? `by ${p.developer}` : '', p.constructionStatus && p.constructionStatus !== 'Status on request' ? p.constructionStatus.toLowerCase() : '', p.completionDate ? `completion ${p.completionDate}` : '', bedRng(f.bedMin, f.bedMax) ? `${bedRng(f.bedMin, f.bedMax)} bedroom${bedRng(f.bedMin, f.bedMax) === '1' ? '' : 's'}` : '', f.price ? `from ${thb(f.price)}` : 'price on request'].filter(Boolean); A(`- [${p.name}](${U(url(p))}): ${bits.join(', ')}`); });
     A();
   });
   A('## Optional'); A();

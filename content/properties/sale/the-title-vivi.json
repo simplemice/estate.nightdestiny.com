@@ -1,6 +1,6 @@
 {
   "title": "The Title Vivi",
-  "published": true,
+  "published": false,
   "featured": false,
   "publishedAt": "2026-12-13",
   "project": "content/projects/the-title-vivi.json",
