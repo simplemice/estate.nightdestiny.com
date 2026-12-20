@@ -11,29 +11,28 @@
     "Kamala"
   ],
   "locationStatus": "probable",
-  "shortDescription": "Completed luxury condominium of 101 units in Surin, 0.8 km from Surin Beach, with 1 to 4-bedroom apartments, pool, spa and cinema room.",
-  "description": "The Petit Tycoon is a luxury condominium in Surin, Choeng Thale, in the beach area known for its upmarket villas and restaurants. FazWaz lists it as completed in August 2026 with 101 units in 2 buildings of 6 floors, developed by The Chardonnay Co., Ltd. Other sources give different unit counts, so treat the number as indicative.\nApartments range from one-bedroom units of about 45 sqm to four-bedroom units of about 290 sqm, with two-bedroom units of about 65 to 99 sqm and three-bedroom units of about 95 to 198 sqm. Listed facilities include a communal pool, bar, spa and sauna, a music room, indoor games room and mini theatre, a gym and yoga area, a lobby, 24-hour security and CCTV. Listed fees are THB 56 per sqm per month for common areas with a sinking fund of THB 500 per sqm.\nSurin Beach is about 0.8 km away in a straight line, Laem Sing 1.6 km, Cafe Del Mar 3.3 km and Kamala Beach 3.9 km; Boat Avenue is about 4.8 km. Advertised prices start at about THB 9 million for available units; prices change, so ask us for current availability.",
-  "cardDescription": "A completed luxury condominium in Surin, 0.8 km from Surin Beach, with 1 to 4-bedroom apartments and resort-style facilities.",
+  "shortDescription": "Luxury low-rise condominium of 77 residences near Surin Beach, about 400 m from the sea, with 2 to 5-bedroom apartments, pool villas and penthouses.",
+  "description": "The Petit Tycoon is a luxury low-rise condominium near Surin Beach in Choeng Thale, Thalang, developed by The Chardonnay. The project has 77 residences, including apartments, 8 pool villas and 6 penthouses, and is due for completion in 2026 in stages.\nTwo-bedroom residences measure about 65 to 99 sqm and start from THB 11,280,000. Three-bedroom residences measure about 96 to 198 sqm and start from THB 15,580,000. Four-bedroom residences measure about 169 to 310 sqm and start from THB 27,280,000. Five-bedroom penthouses and villas reach up to 349 sqm; ask us for their price. The average is about THB 153,000 to 170,000 per sqm.\nAmenities include a glass-edge swimming pool, fitness centre, yoga room, spa and sauna, private elevators, home theatre, game room, the on-site Tycoon Marche shopping gallery and the Whispering Woods gardens. Three interior finish packages are offered: Magnate, Magnate Exclusive and Tycoon.\nThe beach is about 400 m away. Prices and availability change, so ask us for the current list.",
+  "cardDescription": "A luxury low-rise condominium about 400 m from Surin Beach, with 2 to 5-bedroom residences, pool villas and penthouses, due 2026.",
   "seoTitle": "The Petit Tycoon Surin Phuket | Luxury Condos for Sale",
-  "seoDescription": "The Petit Tycoon in Surin, Phuket: completed luxury condos of 1 to 4 bedrooms, 0.8 km from Surin Beach, with pool, spa and gym. Sizes and facilities.",
+  "seoDescription": "The Petit Tycoon near Surin Beach, Phuket: 2 to 5-bedroom luxury condos and pool villas from THB 11.28M, about 400 m from the sea. Due 2026.",
   "primaryKeyword": "The Petit Tycoon Phuket",
   "secondaryKeywords": [
     "Petit Tycoon Surin",
     "condos for sale Surin Beach",
     "luxury condos Phuket Surin"
   ],
-  "constructionStatus": "Completed",
-  "completionDate": "Aug 2026",
-  "totalUnits": "101 (portal figure; other sources differ)",
+  "constructionStatus": "Under construction",
+  "completionDate": "2026",
+  "totalUnits": "77 (including 8 pool villas and 6 penthouses)",
   "floors": "2 buildings, 6 floors",
-  "startingPrice": 9000000,
+  "startingPrice": 11280000,
   "priceStatus": "advertised",
-  "priceNote": "Lowest advertised price on portals; confirm with the developer.",
-  "priceSourceUrl": "https://www.fazwaz.com/projects/thailand/phuket/thalang/choeng-thale/the-petit-tycoon",
-  "bedroomsMin": 1,
-  "bedroomsMax": 4,
-  "builtUpMin": 45.14,
-  "builtUpMax": 289.7,
+  "priceNote": "\"From\" price per unit type from the price list supplied by the site owner, 2026-12-21.",
+  "bedroomsMin": 2,
+  "bedroomsMax": 5,
+  "builtUpMin": 65,
+  "builtUpMax": 349,
   "commonAreaFee": "THB 56 per sqm per month",
   "sinkingFund": "THB 500 per sqm",
   "ownership": [
@@ -41,39 +40,42 @@
   ],
   "unitTypes": [
     {
-      "name": "1 Bedroom",
-      "bedrooms": 1,
-      "bathrooms": 1,
-      "size": "45.14"
-    },
-    {
       "name": "2 Bedroom",
       "bedrooms": 2,
       "bathrooms": "1-2",
-      "size": "65.26-98.96"
+      "size": "65-99",
+      "price": 11280000
     },
     {
       "name": "3 Bedroom",
       "bedrooms": 3,
       "bathrooms": "2-4",
-      "size": "95.64-197.81"
+      "size": "96-198",
+      "price": 15580000
     },
     {
       "name": "4 Bedroom",
       "bedrooms": 4,
       "bathrooms": 4,
-      "size": "289.70"
+      "size": "169-310",
+      "price": 27280000
+    },
+    {
+      "name": "5 Bedroom",
+      "bedrooms": 5,
+      "size": "≤ 349"
     }
   ],
   "facilities": [
-    "Communal swimming pool",
-    "Bar",
-    "Spa and sauna",
-    "Music room",
-    "Indoor games room",
-    "Mini theatre",
+    "Glass-edge swimming pool",
     "Fitness / gym",
-    "Yoga area",
+    "Yoga room",
+    "Spa and sauna",
+    "Private elevators",
+    "Home theatre",
+    "Game room",
+    "Tycoon Marche shopping gallery",
+    "Whispering Woods gardens",
     "Reception / lobby",
     "24-hour security",
     "CCTV"
@@ -81,8 +83,8 @@
   "nearby": [
     {
       "place": "Surin Beach",
-      "distance": "0.8 km",
-      "mode": "straight line"
+      "distance": "0.4 km",
+      "mode": "unspecified"
     },
     {
       "place": "Haad Laem Sing",
@@ -124,12 +126,12 @@
       "url": "https://www.hipflat.co.th/en/projects/-ll73l84c18cnl30eu28c2huc3291e2u9"
     }
   ],
-  "researchNotes": "No official developer site verified. Units: FazWaz 101 / 2 buildings / 6 floors; other sources 22, 77, 125 units and 4-5 floors. Completion Aug 2026 (FazWaz; some listings still say scheduled). Price start ~THB 10.6M from portal summary; FazWaz max 48.75M, other sources up to 55.9M. Freehold under the 49% foreign quota per portal text. Bathroom counts per type vary between listings. | Images 2026-11-25: 15 developer renders taken from the-petittycoon.com on the site owner's instruction. That site states it is an independent marketing platform (TOPS.ME Guide / Exima Global Limited), not the developer's official site; reuse permission from The Chardonnay Co., Ltd. is not documented. | 2026-12-12 price update: from price 10,600,000 to 9,000,000 (FazWaz project page \"units from\" price). Floor/site plan images added 2026-12-20 from: cdn.kellerhenson.com.",
+  "researchNotes": "No official developer site verified. Units: FazWaz 101 / 2 buildings / 6 floors; other sources 22, 77, 125 units and 4-5 floors. Completion Aug 2026 (FazWaz; some listings still say scheduled). Price start ~THB 10.6M from portal summary; FazWaz max 48.75M, other sources up to 55.9M. Freehold under the 49% foreign quota per portal text. Bathroom counts per type vary between listings. | Images 2026-11-25: 15 developer renders taken from the-petittycoon.com on the site owner's instruction. That site states it is an independent marketing platform (TOPS.ME Guide / Exima Global Limited), not the developer's official site; reuse permission from The Chardonnay Co., Ltd. is not documented. | 2026-12-12 price update: from price 10,600,000 to 9,000,000 (FazWaz project page \"units from\" price). Floor/site plan images added 2026-12-20 from: cdn.kellerhenson.com. | 2026-12-21: units, sizes, From prices, completion, beach distance, amenities and finish packages updated from details supplied by the site owner as verified.",
   "currency": "THB",
   "published": true,
   "featured": false,
   "publishedAt": "2026-11-25",
-  "lastVerified": "2026-12-20",
+  "lastVerified": "2026-12-21",
   "imagesStatus": "available",
   "cover": "/assets/images/projects/the-petit-tycoon/the-petit-tycoon-building-exterior-street-view.jpg",
   "images": [

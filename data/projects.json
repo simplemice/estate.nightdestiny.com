@@ -1051,26 +1051,26 @@
   "propertyType": "Luxury low-rise condominium",
   "developer": "The Chardonnay Co., Ltd.",
   "location": "Surin",
-  "startingPrice": 9000000,
+  "startingPrice": 11280000,
   "currency": "THB",
   "priceStatus": "advertised",
   "bedrooms": [
-   1,
-   4
+   2,
+   5
   ],
   "bathrooms": [
    null,
    null
   ],
   "builtUpArea": [
-   45.14,
-   289.7
+   65,
+   349
   ],
-  "status": "Completed",
-  "completionDate": "Aug 2026",
+  "status": "Under construction",
+  "completionDate": "2026",
   "cover": "/assets/images/projects/the-petit-tycoon/the-petit-tycoon-building-exterior-street-view.jpg",
   "imageCount": 15,
-  "lastVerified": "2026-12-20"
+  "lastVerified": "2026-12-21"
  },
  {
   "id": "vip-space-odyssey",
