@@ -110,12 +110,12 @@
       "url": "https://www.hipflat.com/projects/3lc14nt71897h4nh93ea3euutthll1uc"
     }
   ],
-  "researchNotes": "Developer from FazWaz. Units: FazWaz 27, others 8/24. Completion Q2 2026 vs 2027 conflict: not stated. Price start ~THB 52M approximated from portal summaries (FazWaz max 59.6M); not read from a price list. Private pool assumed from \"pool villa\" marketing; not confirmed per villa. Clubhouse/playground mentioned by listing sites only. Ownership: some sites say leasehold, one says freehold for Thai buyers; not stated. Brochure PDF exists on Papaya, not downloaded. | Images 2026-11-25: 10 renders from the developer site botanicaluxuryvilla.com/projects/botanica-modern-sea-karon/, no watermarks. Factsheet from same page: price THB 47.8-88.39M, plot 386-704 sqm, villa 622.05-737.35 sqm, 2 storeys, 4 bedrooms, 4 bathrooms, 2 parking spaces, pool 10 x 4 m, sea views except plot 9. 2026-11-27 SEO audit: meta description lengthened.",
+  "researchNotes": "Developer from FazWaz. Units: FazWaz 27, others 8/24. Completion Q2 2026 vs 2027 conflict: not stated. Price start ~THB 52M approximated from portal summaries (FazWaz max 59.6M); not read from a price list. Private pool assumed from \"pool villa\" marketing; not confirmed per villa. Clubhouse/playground mentioned by listing sites only. Ownership: some sites say leasehold, one says freehold for Thai buyers; not stated. Brochure PDF exists on Papaya, not downloaded. | Images 2026-11-25: 10 renders from the developer site botanicaluxuryvilla.com/projects/botanica-modern-sea-karon/, no watermarks. Factsheet from same page: price THB 47.8-88.39M, plot 386-704 sqm, villa 622.05-737.35 sqm, 2 storeys, 4 bedrooms, 4 bathrooms, 2 parking spaces, pool 10 x 4 m, sea views except plot 9. 2026-11-27 SEO audit: meta description lengthened. Floor/site plan images added 2026-12-20 from: cdn.kellerhenson.com, www.botanicaluxuryvilla.com.",
   "currency": "THB",
   "published": true,
   "featured": false,
   "publishedAt": "2026-11-25",
-  "lastVerified": "2026-12-12",
+  "lastVerified": "2026-12-20",
   "imagesStatus": "available",
   "cover": "/assets/images/projects/botanica-modern-sea-karon/botanica-modern-sea-karon-villa-terraced-pool-facade.jpg",
   "images": [
@@ -144,5 +144,15 @@
   "imageCredit": "Developer marketing renders (artist impressions). Layouts and finishes may differ from the completed project.",
   "landMin": 386,
   "landMax": 704,
-  "floors": "2"
+  "floors": "2",
+  "floorPlans": [
+    "/assets/images/floorplans/botanica-modern-sea-karon/site-plan.jpg",
+    "/assets/images/floorplans/botanica-modern-sea-karon/unit-plan-type-a-level-ground.jpg",
+    "/assets/images/floorplans/botanica-modern-sea-karon/unit-plan-type-b-level-ground.jpg"
+  ],
+  "floorPlanCaptions": [
+    "Site plan",
+    "Layout: Type A Level ground",
+    "Layout: Type B Level ground"
+  ]
 }

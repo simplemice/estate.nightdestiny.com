@@ -14,7 +14,7 @@
   "description": "Lakefront residences within a 60-rai mixed-use development in Bang Tao, comprising 16 pool villas and 12 Multi-Flex houses delivered as customisable shells. Architecture is by Habita Architects with interiors by Studio Chemistri, and the project is limited to 28 homes.",
   "startingPrice": 39800000,
   "priceStatus": "advertised",
-  "lastVerified": "2026-12-12",
+  "lastVerified": "2026-12-20",
   "bedroomsMin": 3,
   "bedroomsMax": 6,
   "bathroomsMin": 3,
@@ -151,14 +151,21 @@
     "/assets/images/projects/sri-panwa-lagoon/photo-5.jpg",
     "/assets/images/projects/sri-panwa-lagoon/photo-3.jpg"
   ],
-  "floorPlans": [],
+  "floorPlans": [
+    "/assets/images/floorplans/sri-panwa-lagoon/unit-plan-copper-glow-level-1.jpg",
+    "/assets/images/floorplans/sri-panwa-lagoon/unit-plan-moonlit-whisper-level-1.jpg",
+    "/assets/images/floorplans/sri-panwa-lagoon/unit-plan-multi-flex-type-a.jpg",
+    "/assets/images/floorplans/sri-panwa-lagoon/unit-plan-diamond-radiance-level-1.jpg",
+    "/assets/images/floorplans/sri-panwa-lagoon/unit-plan-multi-flex-type-b.jpg",
+    "/assets/images/floorplans/sri-panwa-lagoon/unit-plan-golden-aura-level-1.jpg"
+  ],
   "sources": [
     {
       "label": "Keller Henson project page",
       "url": "https://kellerhenson.com/project/sri-panwa-lagoon"
     }
   ],
-  "researchNotes": "Official developer site not found/fetched. Images may be renders (not stated). Keller Henson page has internal inconsistencies (price/sqm, FAQ built-up 565-572 sqm). Papaya range 45.5M-126M. Ownership: freehold via Thai company/national, 30+30+30 lease for foreigners. | Keller Henson header shows from THB 41.0M (3BR/4BR Multi-Flex House); its FAQ says 49.3M. a property portal and Asterofasia (via search snippets, pages not readable) show 39.8M, which matches the claim but could not be verified on-page. Cheapest pool villa 45.7M. | claimed price 39800000 Property portal audit 2026-11-21: starting price, units advertised, completion, floors/buildings and unit table taken from the portal project and listing pages (unit table replaced). Nearby places refreshed 2026-11-23: beaches, hospitals, big stores (Tesco Lotus, Big C, Makro), markets, schools and kindergartens added from OpenStreetMap as straight-line distances from the FazWaz project coordinates (not road distance). Where a category already had a distance from the developer or a portal, it was kept and not replaced.",
+  "researchNotes": "Official developer site not found/fetched. Images may be renders (not stated). Keller Henson page has internal inconsistencies (price/sqm, FAQ built-up 565-572 sqm). Papaya range 45.5M-126M. Ownership: freehold via Thai company/national, 30+30+30 lease for foreigners. | Keller Henson header shows from THB 41.0M (3BR/4BR Multi-Flex House); its FAQ says 49.3M. a property portal and Asterofasia (via search snippets, pages not readable) show 39.8M, which matches the claim but could not be verified on-page. Cheapest pool villa 45.7M. | claimed price 39800000 Property portal audit 2026-11-21: starting price, units advertised, completion, floors/buildings and unit table taken from the portal project and listing pages (unit table replaced). Nearby places refreshed 2026-11-23: beaches, hospitals, big stores (Tesco Lotus, Big C, Makro), markets, schools and kindergartens added from OpenStreetMap as straight-line distances from the FazWaz project coordinates (not road distance). Where a category already had a distance from the developer or a portal, it was kept and not replaced. Floor/site plan images added 2026-12-20 from: cdn.kellerhenson.com.",
   "imagesStatus": "available",
   "cover": "/assets/images/projects/sri-panwa-lagoon/photo-1.jpg",
   "imageCaptions": [
@@ -169,5 +176,13 @@
   ],
   "imageCredit": "Marketing images, mostly artist renders. Layouts and finishes may differ from the final product.",
   "priceNote": "Lowest advertised price.",
-  "priceSourceUrl": "https://www.fazwaz.com/projects/thailand/phuket/thalang/choeng-thale/sri-panwa-lagoon"
+  "priceSourceUrl": "https://www.fazwaz.com/projects/thailand/phuket/thalang/choeng-thale/sri-panwa-lagoon",
+  "floorPlanCaptions": [
+    "Layout: Copper Glow Level 1",
+    "Layout: Moonlit Whisper Level 1",
+    "Layout: Multi Flex Type A",
+    "Layout: Diamond Radiance Level 1",
+    "Layout: Multi Flex Type B",
+    "Layout: Golden Aura Level 1"
+  ]
 }

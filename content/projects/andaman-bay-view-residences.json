@@ -97,7 +97,7 @@
     "wyndham-fantasea-condo-chalong",
     "aura-condominium"
   ],
-  "researchNotes": "Added 2026-11-28. Developer Fabulous Real Estate (FazWaz text); no official site found. Completed Mar 2025 (FazWaz), \"2025\" (thailand-property). Units 57 (FazWaz); other listings say 50. Price from THB 6.2M (2 listings: 1BR 55 sqm 6.9M, 3BR 117 sqm 13.92M); FazWaz header THB 6.87M. Bathroom counts on the plan list include half-baths; rounded down. Wat Chalong 0.6 km (FAQ) vs 1.4 km drive. FazWaz-made unit plan images carry a FazWaz watermark: not used. Pets not allowed. | 2026-12-12 price update: from price 6,900,000 to 6,200,000 (FazWaz-network project page, lowest unit for sale).",
+  "researchNotes": "Added 2026-11-28. Developer Fabulous Real Estate (FazWaz text); no official site found. Completed Mar 2025 (FazWaz), \"2025\" (thailand-property). Units 57 (FazWaz); other listings say 50. Price from THB 6.2M (2 listings: 1BR 55 sqm 6.9M, 3BR 117 sqm 13.92M); FazWaz header THB 6.87M. Bathroom counts on the plan list include half-baths; rounded down. Wat Chalong 0.6 km (FAQ) vs 1.4 km drive. FazWaz-made unit plan images carry a FazWaz watermark: not used. Pets not allowed. | 2026-12-12 price update: from price 6,900,000 to 6,200,000 (FazWaz-network project page, lowest unit for sale). Floor/site plan images added 2026-12-20 from: cdn.fazwaz.com.",
   "cover": "/assets/images/projects/andaman-bay-view-residences/andaman-bay-view-residences-building.jpg",
   "images": [
     "/assets/images/projects/andaman-bay-view-residences/andaman-bay-view-residences-facade.jpg",
@@ -124,12 +124,17 @@
   ],
   "imageCredit": "Developer marketing renders (artist impressions); the building was completed in 2025.",
   "imagesStatus": "available",
-  "floorPlans": [],
+  "floorPlans": [
+    "/assets/images/floorplans/andaman-bay-view-residences/site-plan.jpg"
+  ],
   "currency": "THB",
   "published": true,
   "featured": false,
   "publishedAt": "2026-11-28",
-  "lastVerified": "2026-12-12",
+  "lastVerified": "2026-12-20",
   "priceStatus": "advertised",
-  "priceNote": "Advertised price from the source named below; may change. Ask us for the current price list."
+  "priceNote": "Advertised price from the source named below; may change. Ask us for the current price list.",
+  "floorPlanCaptions": [
+    "Site plan"
+  ]
 }

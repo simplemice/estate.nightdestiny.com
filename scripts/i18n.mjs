@@ -102,6 +102,7 @@ const FURN = { 'fully furnished': 'полностью с мебелью', 'partl
 const ruPl = (n, f) => { const a = n % 100, b = n % 10; return a > 10 && a < 20 ? f[2] : b === 1 ? f[0] : b > 1 && b < 5 ? f[1] : f[2]; };
 // Generic caption patterns ("<Project> photo 3", "Brochure page 14").
 const PATTERNS = [
+  [/^Floor plan(?: (\d+))?$/, (m) => `Поэтажный план${m[1] ? ` ${m[1]}` : ''}`],
   // Floor and site plan captions.
   [/^Site plan$/, () => 'Генеральный план'],
   [/^Site plan, rooftop$/, () => 'Генеральный план, крыша'],
@@ -207,6 +208,7 @@ const ZH_MONTH = { Jan: 1, Feb: 2, Mar: 3, Apr: 4, May: 5, Jun: 6, Jul: 7, Aug: 
 const ZH_FURN = { 'fully furnished': '全装修带家具', 'partly furnished': '部分家具', unfurnished: '不带家具' };
 // Nearby places from OpenStreetMap: the proper name stays in English, the generic word is translated.
 const ZH_PATTERNS = [
+  [/^Floor plan(?: (\d+))?$/, (m) => `楼层平面图${m[1] ? ` ${m[1]}` : ''}`],
   // Floor and site plan captions.
   [/^Site plan$/, () => '总平面图'],
   [/^Site plan, rooftop$/, () => '总平面图，屋顶'],

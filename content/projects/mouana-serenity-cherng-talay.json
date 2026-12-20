@@ -12,7 +12,7 @@
   "description": "Mouana Serenity Cherng Talay is a development of single-storey private pool villas by Mouana Phuket in Thep Krasattri, in the Cherng Talay area of Thalang. Project listings count 20 villas on a site of about 12,700 m², in modern tropical architecture with landscaped gardens.\nThe villas have three or four bedrooms, with about 360 to 413 m² of built-up area on plots of roughly 490 to 680 m². Parking is covered, and listings quote a starting price from about THB 26.7 million. Foreign buyers are offered the villas on a leasehold basis, with a reservation fee of THB 200,000, a 30% deposit at contract signing and the remaining 70% in instalments tied to construction progress.\nListings place the project about 8 minutes from Cherng Talay Beach and about 7 minutes from Boat Avenue. Sources disagree on the unit count (16 or 20) and on whether the villas were completed in January 2025 or are due in 2026, so please ask us to confirm the current status and availability.",
   "startingPrice": 36400000,
   "priceStatus": "advertised",
-  "lastVerified": "2026-12-12",
+  "lastVerified": "2026-12-20",
   "bedroomsMin": 3,
   "bedroomsMax": 4,
   "builtUpMin": 360,
@@ -127,7 +127,11 @@
     "/assets/images/projects/mouana-serenity-cherng-talay/photo-4.jpg",
     "/assets/images/projects/mouana-serenity-cherng-talay/photo-5.jpg"
   ],
-  "floorPlans": [],
+  "floorPlans": [
+    "/assets/images/floorplans/mouana-serenity-cherng-talay/unit-plan-type-b3.jpg",
+    "/assets/images/floorplans/mouana-serenity-cherng-talay/unit-plan-type-a2.jpg",
+    "/assets/images/floorplans/mouana-serenity-cherng-talay/unit-plan-type-a1.jpg"
+  ],
   "sources": [
     {
       "label": "Keller Henson",
@@ -138,7 +142,7 @@
       "url": "https://www.fazwaz.com/projects/thailand/phuket/thalang/thep-krasattri/mouana-serenity-cherngtalay"
     }
   ],
-  "researchNotes": "Source discrepancies: built-up 357-465, land 468-678, unit count 16 vs 20, bedrooms 3-4 vs 4-5, completion. Ranges stored from source project-details values. Image kinds/render status unverified. | Client says price on request, but Keller Henson advertises 26.7M-32.2M THB; other portals 26.7M-36.9M. Verify. | Phase 3 (2026-11-19): a property portal (browser read 2026-11-19): Mouana Phuket; 20 units, 1 building, 12,732 sqm; says completed Jan 2025 (Keller Henson: Q3 2026, status in our data: under construction: unresolved). Distances 8 min (4.7 km) Cherng Talay Beach and 7 min (3.7 km) Boat Avenue from listing summaries; mode not stated. Property portal audit 2026-11-21: starting price, units advertised, completion, floors/buildings and unit table taken from the portal project and listing pages (unit table replaced). Nearby places refreshed 2026-11-23: beaches, hospitals, big stores (Tesco Lotus, Big C, Makro), markets, schools and kindergartens added from OpenStreetMap as straight-line distances from the FazWaz project coordinates (not road distance). Where a category already had a distance from the developer or a portal, it was kept and not replaced.",
+  "researchNotes": "Source discrepancies: built-up 357-465, land 468-678, unit count 16 vs 20, bedrooms 3-4 vs 4-5, completion. Ranges stored from source project-details values. Image kinds/render status unverified. | Client says price on request, but Keller Henson advertises 26.7M-32.2M THB; other portals 26.7M-36.9M. Verify. | Phase 3 (2026-11-19): a property portal (browser read 2026-11-19): Mouana Phuket; 20 units, 1 building, 12,732 sqm; says completed Jan 2025 (Keller Henson: Q3 2026, status in our data: under construction: unresolved). Distances 8 min (4.7 km) Cherng Talay Beach and 7 min (3.7 km) Boat Avenue from listing summaries; mode not stated. Property portal audit 2026-11-21: starting price, units advertised, completion, floors/buildings and unit table taken from the portal project and listing pages (unit table replaced). Nearby places refreshed 2026-11-23: beaches, hospitals, big stores (Tesco Lotus, Big C, Makro), markets, schools and kindergartens added from OpenStreetMap as straight-line distances from the FazWaz project coordinates (not road distance). Where a category already had a distance from the developer or a portal, it was kept and not replaced. Floor/site plan images added 2026-12-20 from: cdn.kellerhenson.com.",
   "imagesStatus": "available",
   "cover": "/assets/images/projects/mouana-serenity-cherng-talay/photo-1.jpg",
   "imageCaptions": [
@@ -150,5 +154,10 @@
   "imageCredit": "Marketing images, mostly artist renders. Layouts and finishes may differ from the final product.",
   "priceNote": "Lowest advertised price.",
   "priceSourceUrl": "https://www.fazwaz.com/projects/thailand/phuket/thalang/thep-krasattri/mouana-serenity-cherngtalay",
-  "completionDate": "Jan 2025"
+  "completionDate": "Jan 2025",
+  "floorPlanCaptions": [
+    "Layout: Type B3",
+    "Layout: Type A2",
+    "Layout: Type A1"
+  ]
 }

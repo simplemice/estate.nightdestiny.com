@@ -14,7 +14,7 @@
   "description": "The Wynn Phuket is a small gated collection of single-storey tropical-modern pool villas in the Pasak area of Cherng Talay, with villas on plots of roughly 478 to 732 sqm. The advertised 3-bedroom, 4-bathroom villas have around 435 sqm of built-up area, vaulted timber ceilings and open-plan living leading to a private pool and garden. Boat Avenue, Porto De Phuket and the Bang Tao and Layan beaches are in the surrounding area.",
   "startingPrice": 25900000,
   "priceStatus": "advertised",
-  "lastVerified": "2026-12-12",
+  "lastVerified": "2026-12-20",
   "bedroomsMin": 3,
   "bedroomsMax": 3,
   "bathroomsMin": 4,
@@ -134,7 +134,12 @@
     "/assets/images/projects/wynn/photo-8.jpg",
     "/assets/images/projects/wynn/photo-9.jpg"
   ],
-  "floorPlans": [],
+  "floorPlans": [
+    "/assets/images/floorplans/wynn/site-plan.jpg",
+    "/assets/images/floorplans/wynn/unit-plan-type-w4.jpg",
+    "/assets/images/floorplans/wynn/unit-plan-type-w2.jpg",
+    "/assets/images/floorplans/wynn/unit-plan-type-w9.jpg"
+  ],
   "sources": [
     {
       "label": "Keller Henson",
@@ -153,7 +158,7 @@
       "url": "https://www.fazwaz.com/projects/thailand/phuket/thalang/choeng-thale/the-wynn-phuket"
     }
   ],
-  "researchNotes": "Developer's own site not found. Not Wynn Resorts. Conflicts: completion 2027 Q4 (KH details) vs 2026 Q1 (KH FAQ) vs completed 2025 (a property portal); units 9 (KH) vs 5 (Hipflat); Thailand-Property lists built-up 380-650 sqm and 3-5 bedrooms in some listings. Unit land sizes per type unknown. Nearby distances are straight-line per Keller Henson. Images are renders. | Keller Henson FAQ lists the 3BR pool villa at THB 29.89M (headline THB 29.9M) and the large-plot version at THB 39.85M (headline 39.9M). Other portals quote different ranges (Thailand-Property from 25.9M, Lazudi 30.89-40.85M, a property portal 35.9-49.9M) and are not used. | Phase 4 (2026-11-19) a property portal fields filled where empty: totalUnits. a property portal is a portal; values not confirmed by the developer. Property portal audit 2026-11-21: starting price, units advertised, completion, floors/buildings and unit table taken from the portal project and listing pages (unit table replaced). Nearby places refreshed 2026-11-23: beaches, hospitals, big stores (Tesco Lotus, Big C, Makro), markets, schools and kindergartens added from OpenStreetMap as straight-line distances from the FazWaz project coordinates (not road distance). Where a category already had a distance from the developer or a portal, it was kept and not replaced.",
+  "researchNotes": "Developer's own site not found. Not Wynn Resorts. Conflicts: completion 2027 Q4 (KH details) vs 2026 Q1 (KH FAQ) vs completed 2025 (a property portal); units 9 (KH) vs 5 (Hipflat); Thailand-Property lists built-up 380-650 sqm and 3-5 bedrooms in some listings. Unit land sizes per type unknown. Nearby distances are straight-line per Keller Henson. Images are renders. | Keller Henson FAQ lists the 3BR pool villa at THB 29.89M (headline THB 29.9M) and the large-plot version at THB 39.85M (headline 39.9M). Other portals quote different ranges (Thailand-Property from 25.9M, Lazudi 30.89-40.85M, a property portal 35.9-49.9M) and are not used. | Phase 4 (2026-11-19) a property portal fields filled where empty: totalUnits. a property portal is a portal; values not confirmed by the developer. Property portal audit 2026-11-21: starting price, units advertised, completion, floors/buildings and unit table taken from the portal project and listing pages (unit table replaced). Nearby places refreshed 2026-11-23: beaches, hospitals, big stores (Tesco Lotus, Big C, Makro), markets, schools and kindergartens added from OpenStreetMap as straight-line distances from the FazWaz project coordinates (not road distance). Where a category already had a distance from the developer or a portal, it was kept and not replaced. Floor/site plan images added 2026-12-20 from: cdn.kellerhenson.com.",
   "imagesStatus": "available",
   "cover": "/assets/images/projects/wynn/photo-7.jpg",
   "imageCaptions": [
@@ -169,5 +174,11 @@
   "imageCredit": "Marketing images, mostly artist renders. Layouts and finishes may differ from the final product.",
   "priceSourceUrl": "https://www.fazwaz.com/projects/thailand/phuket/thalang/choeng-thale/the-wynn-phuket",
   "totalUnits": "9",
-  "priceNote": "Lowest advertised price."
+  "priceNote": "Lowest advertised price.",
+  "floorPlanCaptions": [
+    "Site plan",
+    "Layout: Type W4",
+    "Layout: Type W2",
+    "Layout: Type W9"
+  ]
 }

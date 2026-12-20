@@ -109,14 +109,17 @@
     }
   ],
   "priceSourceUrl": "https://kellerhenson.com/project/wilawan-luna-vista-phuket",
-  "researchNotes": "Added 2026-11-27. Location: FazWaz Thep Krasattri; Keller Henson Naiyang, Thalang. Prices THB 29.9-36.9M (Keller Henson, Aug 2026; FazWaz 4-bed up to 37.08M). Sinking fund THB 100,000 (fixed vs \"per sqm\" conflict), not shown. Payment plan conflicts within Keller Henson, not shown. Freehold for Thai buyers per Keller Henson. Separate from Wilawan Luxury Villas (not on site). No images. 2026-11-27: 10 images and 0 plans added from https://kellerhenson.com/project/wilawan-luna-vista-phuket (see IMAGE_SOURCES_AND_LICENSES.md).",
+  "researchNotes": "Added 2026-11-27. Location: FazWaz Thep Krasattri; Keller Henson Naiyang, Thalang. Prices THB 29.9-36.9M (Keller Henson, Aug 2026; FazWaz 4-bed up to 37.08M). Sinking fund THB 100,000 (fixed vs \"per sqm\" conflict), not shown. Payment plan conflicts within Keller Henson, not shown. Freehold for Thai buyers per Keller Henson. Separate from Wilawan Luxury Villas (not on site). No images. 2026-11-27: 10 images and 0 plans added from https://kellerhenson.com/project/wilawan-luna-vista-phuket (see IMAGE_SOURCES_AND_LICENSES.md). Floor/site plan images added 2026-12-20 from: cdn.kellerhenson.com.",
   "currency": "THB",
   "published": true,
   "featured": false,
   "publishedAt": "2026-11-27",
-  "lastVerified": "2026-12-12",
+  "lastVerified": "2026-12-20",
   "imagesStatus": "available",
-  "floorPlans": [],
+  "floorPlans": [
+    "/assets/images/floorplans/luna-vista-by-wilawan/unit-plan-type-luna-level-ground.jpg",
+    "/assets/images/floorplans/luna-vista-by-wilawan/unit-plan-type-dara-level-ground.jpg"
+  ],
   "priceStatus": "advertised",
   "priceNote": "Advertised price from the source named below; may change. Ask us for the current price list.",
   "relatedProjects": [
@@ -146,5 +149,9 @@
     "Covered terrace and garden, photo",
     "Pool at night, photo"
   ],
-  "imageCredit": "Photos published by the sales agent for this project; they may show a show villa or a completed sister villa."
+  "imageCredit": "Photos published by the sales agent for this project; they may show a show villa or a completed sister villa.",
+  "floorPlanCaptions": [
+    "Layout: Type Luna Level Ground",
+    "Layout: Type Dara Level Ground"
+  ]
 }

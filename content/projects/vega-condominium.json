@@ -92,14 +92,17 @@
     }
   ],
   "priceSourceUrl": "https://kellerhenson.com/project/vega-condominium",
-  "researchNotes": "Added 2026-11-27. Brief name \"Vega Condo\". Only Keller Henson (Aug 2026) read; FazWaz blocked and its mirror URL showed a different project (Sun Hills Lake Side), not used. Developer named Metrix Ideal Group (Keller Henson); a snippet named Metrics Development Thailand. Units 146 (Keller Henson) vs 147 (FazWaz snippet). Completion 2026 Q3 (Keller Henson) vs Aug 2026 (FazWaz snippet); status unconfirmed. Price THB 3.2-6.5M (header) vs 3.23-5.72M (FAQ). No images. 2026-11-27: 11 images and 0 plans added from https://kellerhenson.com/project/vega-condominium (see IMAGE_SOURCES_AND_LICENSES.md). | 2026-12-12 price update: from price 3,200,000 to 3,230,000 (Keller Henson \"starting at\" price).",
+  "researchNotes": "Added 2026-11-27. Brief name \"Vega Condo\". Only Keller Henson (Aug 2026) read; FazWaz blocked and its mirror URL showed a different project (Sun Hills Lake Side), not used. Developer named Metrix Ideal Group (Keller Henson); a snippet named Metrics Development Thailand. Units 146 (Keller Henson) vs 147 (FazWaz snippet). Completion 2026 Q3 (Keller Henson) vs Aug 2026 (FazWaz snippet); status unconfirmed. Price THB 3.2-6.5M (header) vs 3.23-5.72M (FAQ). No images. 2026-11-27: 11 images and 0 plans added from https://kellerhenson.com/project/vega-condominium (see IMAGE_SOURCES_AND_LICENSES.md). | 2026-12-12 price update: from price 3,200,000 to 3,230,000 (Keller Henson \"starting at\" price). Floor/site plan images added 2026-12-20 from: cdn.kellerhenson.com.",
   "currency": "THB",
   "published": true,
   "featured": false,
   "publishedAt": "2026-11-27",
-  "lastVerified": "2026-12-12",
+  "lastVerified": "2026-12-20",
   "imagesStatus": "available",
-  "floorPlans": [],
+  "floorPlans": [
+    "/assets/images/floorplans/vega-condominium/unit-plan-1-bedroom-52-sq-m.jpg",
+    "/assets/images/floorplans/vega-condominium/unit-plan-studio-layout-34-sq-m.jpg"
+  ],
   "priceStatus": "advertised",
   "priceNote": "Advertised price from the source named below; may change. Ask us for the current price list.",
   "cover": "/assets/images/projects/vega-condominium/vega-condominium-exterior.jpg",
@@ -131,5 +134,9 @@
   "imageCredit": "Developer marketing renders (artist impressions). Layouts and finishes may differ from the completed project.",
   "nearbyAreas": [
     "Bang Tao"
+  ],
+  "floorPlanCaptions": [
+    "Layout: 1 bedroom 52 sq.m",
+    "Layout: Studio layout 34 sq.m."
   ]
 }

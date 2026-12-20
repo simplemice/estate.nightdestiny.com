@@ -13,7 +13,7 @@
   "description": "A six-villa low-density pool villa development of about 3,500 sqm in Khao Phra Thaeo, with large plots, floor-to-ceiling glazing and a greenery and stream setting. Villas come as 3BR or 4BR, each with a private pool and two parking spaces.",
   "startingPrice": 17500000,
   "priceStatus": "advertised",
-  "lastVerified": "2026-12-12",
+  "lastVerified": "2026-12-20",
   "bedroomsMin": 3,
   "bedroomsMax": 4,
   "bathroomsMin": 4,
@@ -122,14 +122,17 @@
     "/assets/images/projects/sinara-pool-villas/photo-6.jpg",
     "/assets/images/projects/sinara-pool-villas/photo-7.jpg"
   ],
-  "floorPlans": [],
+  "floorPlans": [
+    "/assets/images/floorplans/sinara-pool-villas/unit-plan-type-b-level-ground.jpg",
+    "/assets/images/floorplans/sinara-pool-villas/unit-plan-type-a-level-ground.jpg"
+  ],
   "sources": [
     {
       "label": "Keller Henson project page",
       "url": "https://kellerhenson.com/project/sinara-pool-villas"
     }
   ],
-  "researchNotes": "Official site not found. Images likely renders (not stated). Keller Henson quotes rental ROI 7.4-7.7% (promotional, omitted). Payment plan conflicts within page. Brochure PDF not read - could provide more detail. | Keller Henson range THB 26.9M-29.9M (Type A 3BR 26.9M), matches claim. | claimed price 26900000 Property portal audit 2026-11-21: starting price, units advertised, completion, floors/buildings and unit table taken from the portal project and listing pages (unit table replaced). Nearby places refreshed 2026-11-23: beaches, hospitals, big stores (Tesco Lotus, Big C, Makro), markets, schools and kindergartens added from OpenStreetMap as straight-line distances from the FazWaz project coordinates (not road distance). Where a category already had a distance from the developer or a portal, it was kept and not replaced.",
+  "researchNotes": "Official site not found. Images likely renders (not stated). Keller Henson quotes rental ROI 7.4-7.7% (promotional, omitted). Payment plan conflicts within page. Brochure PDF not read - could provide more detail. | Keller Henson range THB 26.9M-29.9M (Type A 3BR 26.9M), matches claim. | claimed price 26900000 Property portal audit 2026-11-21: starting price, units advertised, completion, floors/buildings and unit table taken from the portal project and listing pages (unit table replaced). Nearby places refreshed 2026-11-23: beaches, hospitals, big stores (Tesco Lotus, Big C, Makro), markets, schools and kindergartens added from OpenStreetMap as straight-line distances from the FazWaz project coordinates (not road distance). Where a category already had a distance from the developer or a portal, it was kept and not replaced. Floor/site plan images added 2026-12-20 from: cdn.kellerhenson.com.",
   "imagesStatus": "available",
   "cover": "/assets/images/projects/sinara-pool-villas/photo-1.jpg",
   "imageCaptions": [
@@ -142,5 +145,9 @@
   ],
   "imageCredit": "Marketing images, mostly artist renders. Layouts and finishes may differ from the final product.",
   "priceNote": "Lowest advertised price.",
-  "priceSourceUrl": "https://www.fazwaz.com/projects/thailand/phuket/thalang/thep-krasattri/sinara-pool-villas"
+  "priceSourceUrl": "https://www.fazwaz.com/projects/thailand/phuket/thalang/thep-krasattri/sinara-pool-villas",
+  "floorPlanCaptions": [
+    "Layout: Type B Level Ground",
+    "Layout: Type A Level Ground"
+  ]
 }

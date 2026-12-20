@@ -15,7 +15,7 @@
   "description": "Kiara Reserve Residences is a branded beachfront condominium by Minor International at Layan Beach in Phuket, adjacent to the Anantara Layan resort and managed with Anantara. The condominium building has 5 floors and 25 units in three- and four-bedroom layouts, including duplexes and penthouses. Built-up areas run from about 251 sqm upward, with owners able to join a rental programme.",
   "startingPrice": 44000000,
   "priceStatus": "advertised",
-  "lastVerified": "2026-12-12",
+  "lastVerified": "2026-12-20",
   "bedroomsMin": 3,
   "bedroomsMax": 4,
   "bathroomsMin": 3,
@@ -137,7 +137,10 @@
     "/assets/images/projects/kiara-reserve-residences/photo-6.jpg",
     "/assets/images/projects/kiara-reserve-residences/photo-7.jpg"
   ],
-  "floorPlans": [],
+  "floorPlans": [
+    "/assets/images/floorplans/kiara-reserve-residences/unit-plan-3-bedroom-typical.jpg",
+    "/assets/images/floorplans/kiara-reserve-residences/unit-plan-3-bedroom-duplex-level-1.jpg"
+  ],
   "sources": [
     {
       "label": "Keller Henson - condominium",
@@ -152,7 +155,7 @@
       "url": "https://www.fazwaz.com/projects/thailand/phuket/thalang/choeng-thale/kiara-reserve-residence"
     }
   ],
-  "researchNotes": "Project has two products: a condominium (25 units, used here) and villas (17 per EdgeProp, sold separately); supplied name 'Residences' matches the condominium listing. Developer: Minor International; EdgeProp also names Kajima Corporation as partner. Ownership conflict: Keller Henson says freehold (foreign quota 49%) but also mentions 'lease registration' and Papaya reportedly lists leasehold - verify with lawyer. Papaya page was 404. Completion dates conflict (2025/Dec 2025/2026 Q1). Unit count 25 here vs 29 in another source. Address (Layan Beach Soi 4 per a Sotheby's listing) not verified. Distances unspecified mode. | Keller Henson: 3BR typical THB 44.5M, 3BR duplex 67.5M, range up to 115.5M. Separate villa product (Keller Henson villa page) is listed from about THB 75M and is not included. EdgeProp (launch article) quoted US$1-3M. | Phase 4 (2026-11-19) a property portal fields filled where empty: completionDate, furniture. a property portal is a portal; values not confirmed by the developer. Property portal audit 2026-11-21: starting price, units advertised, completion, floors/buildings and unit table taken from the portal project and listing pages (unit table replaced). Nearby places refreshed 2026-11-23: beaches, hospitals, big stores (Tesco Lotus, Big C, Makro), markets, schools and kindergartens added from OpenStreetMap as straight-line distances from the FazWaz project coordinates (not road distance). Where a category already had a distance from the developer or a portal, it was kept and not replaced.",
+  "researchNotes": "Project has two products: a condominium (25 units, used here) and villas (17 per EdgeProp, sold separately); supplied name 'Residences' matches the condominium listing. Developer: Minor International; EdgeProp also names Kajima Corporation as partner. Ownership conflict: Keller Henson says freehold (foreign quota 49%) but also mentions 'lease registration' and Papaya reportedly lists leasehold - verify with lawyer. Papaya page was 404. Completion dates conflict (2025/Dec 2025/2026 Q1). Unit count 25 here vs 29 in another source. Address (Layan Beach Soi 4 per a Sotheby's listing) not verified. Distances unspecified mode. | Keller Henson: 3BR typical THB 44.5M, 3BR duplex 67.5M, range up to 115.5M. Separate villa product (Keller Henson villa page) is listed from about THB 75M and is not included. EdgeProp (launch article) quoted US$1-3M. | Phase 4 (2026-11-19) a property portal fields filled where empty: completionDate, furniture. a property portal is a portal; values not confirmed by the developer. Property portal audit 2026-11-21: starting price, units advertised, completion, floors/buildings and unit table taken from the portal project and listing pages (unit table replaced). Nearby places refreshed 2026-11-23: beaches, hospitals, big stores (Tesco Lotus, Big C, Makro), markets, schools and kindergartens added from OpenStreetMap as straight-line distances from the FazWaz project coordinates (not road distance). Where a category already had a distance from the developer or a portal, it was kept and not replaced. Floor/site plan images added 2026-12-20 from: cdn.kellerhenson.com.",
   "cover": "/assets/images/projects/kiara-reserve-residences/photo-1.jpg",
   "imageCaptions": [
     "Kiara Reserve Residences photo 1",
@@ -172,5 +175,9 @@
   "seoTitle": "Kiara Reserve Residences | Layan Beach Condos for Sale",
   "nearbyAreas": [
     "Cherng Talay"
+  ],
+  "floorPlanCaptions": [
+    "Layout: 3 Bedroom Typical",
+    "Layout: 3 Bedroom Duplex Level 1"
   ]
 }

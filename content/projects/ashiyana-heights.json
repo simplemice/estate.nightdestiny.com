@@ -174,9 +174,28 @@
   "publishedAt": "2026-11-22",
   "priceStatus": "advertised",
   "priceNote": "Lowest advertised price.",
-  "lastVerified": "2026-12-12",
-  "floorPlans": [],
+  "lastVerified": "2026-12-20",
+  "floorPlans": [
+    "/assets/images/floorplans/ashiyana-heights/floor-plan-1.jpg",
+    "/assets/images/floorplans/ashiyana-heights/floor-plan-2.jpg",
+    "/assets/images/floorplans/ashiyana-heights/floor-plan-3.jpg",
+    "/assets/images/floorplans/ashiyana-heights/floor-plan-4.jpg",
+    "/assets/images/floorplans/ashiyana-heights/floor-plan-5.jpg",
+    "/assets/images/floorplans/ashiyana-heights/floor-plan-6.jpg",
+    "/assets/images/floorplans/ashiyana-heights/floor-plan-7.jpg",
+    "/assets/images/floorplans/ashiyana-heights/floor-plan-8.jpg"
+  ],
   "imagesStatus": "available",
   "imageCredit": "Marketing images, mostly artist renders. Layouts and finishes may differ from the final product.",
-  "researchNotes": "New project added 2026-11-22. Completion Dec 2028 (portal) vs Q2 2028 and Dec 2026 on other pages; unresolved. Developer entity: Ashiyana Estates (one listing says Kata Heights Co., Ltd.). CAM fee 60 vs 70 per sqm on different portal pages. Freehold premium 10% (portal). Floor-plan images on developer site not identified per unit, so not published. All figures are advertised/third-party and not confirmed by the developer unless noted. Nearby places refreshed 2026-11-23: beaches, hospitals, big stores (Tesco Lotus, Big C, Makro), markets, schools and kindergartens added from OpenStreetMap as straight-line distances from the FazWaz project coordinates (not road distance). Where a category already had a distance from the developer or a portal, it was kept and not replaced."
+  "researchNotes": "New project added 2026-11-22. Completion Dec 2028 (portal) vs Q2 2028 and Dec 2026 on other pages; unresolved. Developer entity: Ashiyana Estates (one listing says Kata Heights Co., Ltd.). CAM fee 60 vs 70 per sqm on different portal pages. Freehold premium 10% (portal). Floor-plan images on developer site not identified per unit, so not published. All figures are advertised/third-party and not confirmed by the developer unless noted. Nearby places refreshed 2026-11-23: beaches, hospitals, big stores (Tesco Lotus, Big C, Makro), markets, schools and kindergartens added from OpenStreetMap as straight-line distances from the FazWaz project coordinates (not road distance). Where a category already had a distance from the developer or a portal, it was kept and not replaced. Floor/site plan images added 2026-12-20 from: www.ashiyanaestates.com.",
+  "floorPlanCaptions": [
+    "Floor plan 1",
+    "Floor plan 2",
+    "Floor plan 3",
+    "Floor plan 4",
+    "Floor plan 5",
+    "Floor plan 6",
+    "Floor plan 7",
+    "Floor plan 8"
+  ]
 }

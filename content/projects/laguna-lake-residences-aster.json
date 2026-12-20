@@ -18,7 +18,7 @@
   "description": "Laguna Lake Residences Aster is a lakeside condominium by Laguna Property, the development arm of Banyan Group, inside the Laguna Phuket resort community. It offers 1- to 3-bedroom units of about 56 to 113 sqm, with a rooftop infinity pool overlooking the lake. The project is a short walk from the Boat Avenue and Porto de Phuket dining and retail area.",
   "startingPrice": 10500000,
   "priceStatus": "advertised",
-  "lastVerified": "2026-12-12",
+  "lastVerified": "2026-12-20",
   "bedroomsMin": 1,
   "bedroomsMax": 3,
   "bathroomsMin": 1,
@@ -132,7 +132,11 @@
     "/assets/images/projects/laguna-lake-residences-aster/photo-8.jpg",
     "/assets/images/projects/laguna-lake-residences-aster/photo-9.jpg"
   ],
-  "floorPlans": [],
+  "floorPlans": [
+    "/assets/images/floorplans/laguna-lake-residences-aster/unit-plan-type-2a.jpg",
+    "/assets/images/floorplans/laguna-lake-residences-aster/unit-plan-type-1a.jpg",
+    "/assets/images/floorplans/laguna-lake-residences-aster/unit-plan-type-3a.jpg"
+  ],
   "sources": [
     {
       "label": "Banyan Group Residences - Aster",
@@ -155,7 +159,7 @@
       "url": "https://www.fazwaz.com/projects/thailand/phuket/thalang/choeng-thale/laguna-lake-residences-aster"
     }
   ],
-  "researchNotes": "Relationship: Banyan's official URL slug is 'laguna-lakeside-residences' and Keller Henson calls it 'Laguna Lakeside Residences 2'; a July 2025 Banyan release (search summary) calls Aster an extension of the sell-out Laguna Lakeside Residences. It is a separate, newer building, not the earlier Lakeside phase. 'Laguna Lakelands' is a different Banyan listing; no link to Aster found. Official page gives no units, price, completion or ownership; those come from sources and conflict (completion Q3 2026 vs Q4 2027; floors 7 vs 8; prices differ). Brochure PDFs exist (r2.dev, Jul/Dec 2025) but exceeded fetch size, not read. Distances unspecified mode; Banyan nearby labels have no distances. | Papaya: 1BR 11.63M, 2BR 16.81M, 3BR 33.18M (1st-floor units). Keller Henson: 1BR 12.0M, 2BR 18.7M, 3BR 29.1M (FAQ 11.99M-27.67M). Sources differ; lowest from Papaya (read today) used. | Phase 4 (2026-11-19) a property portal fields filled where empty: floors, completionDate. a property portal is a portal; values not confirmed by the developer. Property portal audit 2026-11-21: starting price, units advertised, completion, floors/buildings and unit table taken from the portal project and listing pages (unit table replaced). Nearby places refreshed 2026-11-23: beaches, hospitals, big stores (Tesco Lotus, Big C, Makro), markets, schools and kindergartens added from OpenStreetMap as straight-line distances from the FazWaz project coordinates (not road distance). Where a category already had a distance from the developer or a portal, it was kept and not replaced.",
+  "researchNotes": "Relationship: Banyan's official URL slug is 'laguna-lakeside-residences' and Keller Henson calls it 'Laguna Lakeside Residences 2'; a July 2025 Banyan release (search summary) calls Aster an extension of the sell-out Laguna Lakeside Residences. It is a separate, newer building, not the earlier Lakeside phase. 'Laguna Lakelands' is a different Banyan listing; no link to Aster found. Official page gives no units, price, completion or ownership; those come from sources and conflict (completion Q3 2026 vs Q4 2027; floors 7 vs 8; prices differ). Brochure PDFs exist (r2.dev, Jul/Dec 2025) but exceeded fetch size, not read. Distances unspecified mode; Banyan nearby labels have no distances. | Papaya: 1BR 11.63M, 2BR 16.81M, 3BR 33.18M (1st-floor units). Keller Henson: 1BR 12.0M, 2BR 18.7M, 3BR 29.1M (FAQ 11.99M-27.67M). Sources differ; lowest from Papaya (read today) used. | Phase 4 (2026-11-19) a property portal fields filled where empty: floors, completionDate. a property portal is a portal; values not confirmed by the developer. Property portal audit 2026-11-21: starting price, units advertised, completion, floors/buildings and unit table taken from the portal project and listing pages (unit table replaced). Nearby places refreshed 2026-11-23: beaches, hospitals, big stores (Tesco Lotus, Big C, Makro), markets, schools and kindergartens added from OpenStreetMap as straight-line distances from the FazWaz project coordinates (not road distance). Where a category already had a distance from the developer or a portal, it was kept and not replaced. Floor/site plan images added 2026-12-20 from: cdn.kellerhenson.com.",
   "cover": "/assets/images/projects/laguna-lake-residences-aster/photo-1.jpg",
   "imageCaptions": [
     "Rooftop pool",
@@ -178,5 +182,10 @@
   "relatedProjects": [
     "laguna-lakeside-residences",
     "skypark-elara-lakelands"
+  ],
+  "floorPlanCaptions": [
+    "Layout: Type 2A",
+    "Layout: Type 1A",
+    "Layout: Type 3A"
   ]
 }

@@ -124,12 +124,12 @@
       "url": "https://www.hipflat.co.th/en/projects/-ll73l84c18cnl30eu28c2huc3291e2u9"
     }
   ],
-  "researchNotes": "No official developer site verified. Units: FazWaz 101 / 2 buildings / 6 floors; other sources 22, 77, 125 units and 4-5 floors. Completion Aug 2026 (FazWaz; some listings still say scheduled). Price start ~THB 10.6M from portal summary; FazWaz max 48.75M, other sources up to 55.9M. Freehold under the 49% foreign quota per portal text. Bathroom counts per type vary between listings. | Images 2026-11-25: 15 developer renders taken from the-petittycoon.com on the site owner's instruction. That site states it is an independent marketing platform (TOPS.ME Guide / Exima Global Limited), not the developer's official site; reuse permission from The Chardonnay Co., Ltd. is not documented. | 2026-12-12 price update: from price 10,600,000 to 9,000,000 (FazWaz project page \"units from\" price).",
+  "researchNotes": "No official developer site verified. Units: FazWaz 101 / 2 buildings / 6 floors; other sources 22, 77, 125 units and 4-5 floors. Completion Aug 2026 (FazWaz; some listings still say scheduled). Price start ~THB 10.6M from portal summary; FazWaz max 48.75M, other sources up to 55.9M. Freehold under the 49% foreign quota per portal text. Bathroom counts per type vary between listings. | Images 2026-11-25: 15 developer renders taken from the-petittycoon.com on the site owner's instruction. That site states it is an independent marketing platform (TOPS.ME Guide / Exima Global Limited), not the developer's official site; reuse permission from The Chardonnay Co., Ltd. is not documented. | 2026-12-12 price update: from price 10,600,000 to 9,000,000 (FazWaz project page \"units from\" price). Floor/site plan images added 2026-12-20 from: cdn.kellerhenson.com.",
   "currency": "THB",
   "published": true,
   "featured": false,
   "publishedAt": "2026-11-25",
-  "lastVerified": "2026-12-12",
+  "lastVerified": "2026-12-20",
   "imagesStatus": "available",
   "cover": "/assets/images/projects/the-petit-tycoon/the-petit-tycoon-building-exterior-street-view.jpg",
   "images": [
@@ -165,5 +165,19 @@
     "The Petit Tycoon large residence living and dining area, render",
     "The Petit Tycoon bathroom, render"
   ],
-  "imageCredit": "Developer marketing renders (artist impressions). Layouts, finishes and landscaping may differ from the completed project."
+  "imageCredit": "Developer marketing renders (artist impressions). Layouts, finishes and landscaping may differ from the completed project.",
+  "floorPlans": [
+    "/assets/images/floorplans/the-petit-tycoon/unit-plan-type-a-07.jpg",
+    "/assets/images/floorplans/the-petit-tycoon/unit-plan-type-duplex-level-b01-1.jpg",
+    "/assets/images/floorplans/the-petit-tycoon/unit-plan-type-ac-02.jpg",
+    "/assets/images/floorplans/the-petit-tycoon/unit-plan-type-b02-1.jpg",
+    "/assets/images/floorplans/the-petit-tycoon/unit-plan-type-duplex-level-1.jpg"
+  ],
+  "floorPlanCaptions": [
+    "Layout: Type A 07",
+    "Layout: Type Duplex Level B01.1",
+    "Layout: Type AC 02",
+    "Layout: Type B02.1",
+    "Layout: Type Duplex Level 1"
+  ]
 }
