@@ -23,76 +23,84 @@
   ],
   "unitTypes": [
     {
-      "name": "Studio",
-      "bedrooms": 0,
+      "name": "1 Bedroom",
+      "bedrooms": 1,
       "bathrooms": 1,
-      "size": "33",
-      "price": 5800000,
-      "priceType": "Lowest advertised price",
-      "availability": "1 units advertised"
-    },
-    {
-      "name": "Studio Apartment",
-      "bedrooms": 0,
-      "bathrooms": 1,
-      "size": "33",
-      "price": 5050000,
-      "priceType": "Lowest advertised price",
-      "availability": "1 units advertised"
+      "size": "29",
+      "price": 4750200,
+      "priceType": "Lowest advertised price"
     },
     {
       "name": "1 Bedroom",
       "bedrooms": 1,
       "bathrooms": 1,
-      "size": "29-55",
-      "price": 4650000,
-      "priceType": "Lowest advertised price",
-      "availability": "247 units advertised"
+      "size": "33",
+      "price": 5336100,
+      "priceType": "Lowest advertised price"
     },
     {
-      "name": "2 Bedroom",
-      "bedrooms": 2,
+      "name": "1 Bedroom",
+      "bedrooms": 1,
       "bathrooms": 1,
-      "size": "55-58",
-      "price": 8695000,
-      "priceType": "Lowest advertised price",
-      "availability": "2 units advertised"
+      "size": "37",
+      "price": 6475000,
+      "priceType": "Lowest advertised price"
     },
     {
-      "name": "2 Bedroom",
+      "name": "1 Bedroom",
+      "bedrooms": 1,
+      "bathrooms": 1,
+      "size": "41",
+      "price": 6629700,
+      "priceType": "Lowest advertised price"
+    },
+    {
+      "name": "1 Bedroom",
+      "bedrooms": 1,
+      "bathrooms": 1,
+      "size": "43",
+      "price": 7525000,
+      "priceType": "Lowest advertised price"
+    },
+    {
+      "name": "1 Bedroom Plus",
+      "bedrooms": 1,
+      "bathrooms": 1,
+      "size": "55",
+      "price": 8893500,
+      "priceType": "Lowest advertised price"
+    },
+    {
+      "name": "2 Bedroom Duplex",
       "bedrooms": 2,
       "bathrooms": 2,
-      "size": "65-113",
-      "price": 10100000,
-      "priceType": "Lowest advertised price",
-      "availability": "9 units advertised"
+      "size": "113",
+      "price": 19248420,
+      "priceType": "Lowest advertised price"
     },
     {
-      "name": "3 Bedroom",
-      "bedrooms": 3,
-      "bathrooms": 2,
-      "size": "93",
-      "price": 14490000,
-      "priceType": "Lowest advertised price",
-      "availability": "1 units advertised"
-    },
-    {
-      "name": "3 Bedroom",
+      "name": "3 Bedroom Duplex",
       "bedrooms": 3,
       "bathrooms": 3,
-      "size": "146-148",
+      "size": "146",
       "price": 22192000,
-      "priceType": "Lowest advertised price",
-      "availability": "3 units advertised"
+      "priceType": "Lowest advertised price"
+    },
+    {
+      "name": "3 Bedroom Duplex",
+      "bedrooms": 3,
+      "bathrooms": 3,
+      "size": "148",
+      "price": 24568000,
+      "priceType": "Lowest advertised price"
     }
   ],
   "featured": false,
   "published": true,
   "publishedAt": "2026-11-12",
-  "startingPrice": 4650000,
+  "startingPrice": 4750200,
   "priceStatus": "advertised",
-  "priceSourceUrl": "https://www.fazwaz.com/projects/thailand/phuket/thalang/choeng-thale/the-modeva",
-  "lastVerified": "2026-12-12",
+  "lastVerified": "2026-12-20",
   "priceNote": "Lowest advertised price.",
   "ownership": [
     "Freehold"
@@ -109,7 +117,7 @@
       "url": "https://www.fazwaz.com/projects/thailand/phuket/thalang/choeng-thale/the-modeva"
     }
   ],
-  "researchNotes": "Phase 3 (2026-11-19): a property portal (browser read 2026-11-19): Rhom Bho Property PLC; 859 units, 7 buildings, 7 floors, 25,329 sqm; pool on 7th floor, lobby on 1st floor; unit types 1BR, 1BR Plus, 2BR Duplex, 3BR Duplex, studio. Completion conflict: Dec 2026 (a property portal), Q4 2027, 03/2027 (other listings): not published. No official site found. | Phase 4 (2026-11-19) a property portal fields filled where empty: furniture. a property portal is a portal; values not confirmed by the developer. | Phase 4 (2026-11-19) portal unit listings (a sample, may not cover every unit type) used for: bathrooms. Property portal audit 2026-11-21: starting price, units advertised, completion, floors/buildings and unit table taken from the portal project and listing pages (unit table replaced). Nearby places refreshed 2026-11-23 from the FazWaz project page (drive distances). Nearby places refreshed 2026-11-23: beaches, hospitals, big stores (Tesco Lotus, Big C, Makro), markets, schools and kindergartens added from OpenStreetMap as straight-line distances from the FazWaz project coordinates (not road distance). Where a category already had a distance from the developer or a portal, it was kept and not replaced.",
+  "researchNotes": "Phase 3 (2026-11-19): a property portal (browser read 2026-11-19): Rhom Bho Property PLC; 859 units, 7 buildings, 7 floors, 25,329 sqm; pool on 7th floor, lobby on 1st floor; unit types 1BR, 1BR Plus, 2BR Duplex, 3BR Duplex, studio. Completion conflict: Dec 2026 (a property portal), Q4 2027, 03/2027 (other listings): not published. No official site found. | Phase 4 (2026-11-19) a property portal fields filled where empty: furniture. a property portal is a portal; values not confirmed by the developer. | Phase 4 (2026-11-19) portal unit listings (a sample, may not cover every unit type) used for: bathrooms. Property portal audit 2026-11-21: starting price, units advertised, completion, floors/buildings and unit table taken from the portal project and listing pages (unit table replaced). Nearby places refreshed 2026-11-23 from the FazWaz project page (drive distances). Nearby places refreshed 2026-11-23: beaches, hospitals, big stores (Tesco Lotus, Big C, Makro), markets, schools and kindergartens added from OpenStreetMap as straight-line distances from the FazWaz project coordinates (not road distance). Where a category already had a distance from the developer or a portal, it was kept and not replaced. | 2026-12-20: unit table and starting price replaced with lowest available price per unit type from the developer price list dated 4 December 2026.",
   "furniture": "Fully furnished",
   "bathroomsMin": 1,
   "bathroomsMax": 3,
