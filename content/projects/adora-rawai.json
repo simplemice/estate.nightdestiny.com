@@ -109,8 +109,17 @@
     "/assets/images/projects/adora-rawai/adora-interior-4.jpg"
   ],
   "floorPlans": [
-    "/assets/images/floorplans/adora-rawai/adora-1st-floor.jpg",
-    "/assets/images/floorplans/adora-rawai/1bs-1.jpg"
+    "/assets/images/floorplans/adora-rawai/site-plan-floor-1.jpg",
+    "/assets/images/floorplans/adora-rawai/site-plan-floor-2.jpg",
+    "/assets/images/floorplans/adora-rawai/site-plan-floor-3.jpg",
+    "/assets/images/floorplans/adora-rawai/site-plan-floor-4.jpg",
+    "/assets/images/floorplans/adora-rawai/unit-plan-1-bedroom-s.jpg",
+    "/assets/images/floorplans/adora-rawai/unit-plan-1-bedroom-m.jpg",
+    "/assets/images/floorplans/adora-rawai/unit-plan-1-bedroom-l.jpg",
+    "/assets/images/floorplans/adora-rawai/unit-plan-1-bedroom-plus-m.jpg",
+    "/assets/images/floorplans/adora-rawai/unit-plan-1-bedroom-plus-l.jpg",
+    "/assets/images/floorplans/adora-rawai/unit-plan-2-bedroom-m.jpg",
+    "/assets/images/floorplans/adora-rawai/unit-plan-2-bedroom-l.jpg"
   ],
   "currency": "THB",
   "featured": true,
@@ -133,7 +142,20 @@
       "url": "https://www.fazwaz.com/projects/thailand/phuket/phuket-town/rawai/the-title-adora-rawai"
     }
   ],
-  "researchNotes": "Phase 4 (2026-11-19) a property portal fields filled where empty: totalUnits, floors, furniture. a property portal is a portal; values not confirmed by the developer. | Phase 4 (2026-11-19) portal unit listings (a sample, may not cover every unit type) used for: bathrooms. Property portal audit 2026-11-21: starting price, units advertised, completion, floors/buildings and unit table taken from the portal project and listing pages (unit table replaced). Nearby places refreshed 2026-11-23 from the FazWaz project page (drive distances). Nearby places refreshed 2026-11-23: beaches, hospitals, big stores (Tesco Lotus, Big C, Makro), markets, schools and kindergartens added from OpenStreetMap as straight-line distances from the FazWaz project coordinates (not road distance). Where a category already had a distance from the developer or a portal, it was kept and not replaced. | 2026-12-20: starting price and unit table replaced with lowest available price per unit type from the developer price list updated 04.12.26.",
+  "researchNotes": "Phase 4 (2026-11-19) a property portal fields filled where empty: totalUnits, floors, furniture. a property portal is a portal; values not confirmed by the developer. | Phase 4 (2026-11-19) portal unit listings (a sample, may not cover every unit type) used for: bathrooms. Property portal audit 2026-11-21: starting price, units advertised, completion, floors/buildings and unit table taken from the portal project and listing pages (unit table replaced). Nearby places refreshed 2026-11-23 from the FazWaz project page (drive distances). Nearby places refreshed 2026-11-23: beaches, hospitals, big stores (Tesco Lotus, Big C, Makro), markets, schools and kindergartens added from OpenStreetMap as straight-line distances from the FazWaz project coordinates (not road distance). Where a category already had a distance from the developer or a portal, it was kept and not replaced. | 2026-12-20: starting price and unit table replaced with lowest available price per unit type from the developer price list updated 04.12.26. Floor plans and site plan taken from the developer project page, 2026-12-20.",
   "bathroomsMin": 1,
-  "bathroomsMax": 2
+  "bathroomsMax": 2,
+  "floorPlanCaptions": [
+    "Site plan, floor 1",
+    "Site plan, floor 2",
+    "Site plan, floor 3",
+    "Site plan, floor 4",
+    "Layout: 1 Bedroom S",
+    "Layout: 1 Bedroom M",
+    "Layout: 1 Bedroom L",
+    "Layout: 1 Bedroom Plus M",
+    "Layout: 1 Bedroom Plus L",
+    "Layout: 2 Bedroom M",
+    "Layout: 2 Bedroom L"
+  ]
 }

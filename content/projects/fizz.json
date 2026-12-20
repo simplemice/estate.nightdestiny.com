@@ -25,10 +25,14 @@
     "/assets/images/projects/fizz/the-fizz-banner-d.jpg"
   ],
   "floorPlans": [
+    "/assets/images/floorplans/fizz/site-plan-floors-2-6.jpg",
+    "/assets/images/floorplans/fizz/site-plan-floor-7.jpg",
+    "/assets/images/floorplans/fizz/site-plan-rooftop.jpg",
     "/assets/images/floorplans/fizz/unit-plan-1-bedroom.jpg",
-    "/assets/images/floorplans/fizz/master-plan-floors-2-6.jpg",
-    "/assets/images/floorplans/fizz/master-plan-floor-7.jpg",
-    "/assets/images/floorplans/fizz/master-plan-rooftop.jpg"
+    "/assets/images/floorplans/fizz/unit-plan-1-bedroom-plus.jpg",
+    "/assets/images/floorplans/fizz/unit-plan-2-bedroom.jpg",
+    "/assets/images/floorplans/fizz/unit-plan-2-bedroom-penthouse.jpg",
+    "/assets/images/floorplans/fizz/unit-plan-3-bedroom-penthouse.jpg"
   ],
   "currency": "THB",
   "featured": true,
@@ -97,7 +101,7 @@
       "url": "https://www.fazwaz.com/projects/thailand/phuket/phuket-town/karon/the-title-fizz"
     }
   ],
-  "researchNotes": "Phase 3 (2026-11-19): a property portal (browser read 2026-11-19): Rhom Bho Property PLC; 135 units, 1 building, 7 floors, 3,801 sqm project area; design concept Wave/Pop/Bubble; pet-friendly; private clubhouse; communal pool; shuttle to beach; unit types 1BR, 1BR Plus, 2BR, 2BR Penthouse, 3BR Penthouse; units tagged Foreign Quota. a property portal places it in Karon; other listings say Kata area (about 700 m from Kata Beach); location left as Kata. Completion: Q4 2029 on one listing, none on others: not published. No official project website found. | Phase 4 (2026-11-19) portal unit listings (a sample, may not cover every unit type) used for: bathrooms. Property portal audit 2026-11-21: starting price, units advertised, completion, floors/buildings and unit table taken from the portal project and listing pages (unit table replaced). Nearby places refreshed 2026-11-23 from the FazWaz project page (drive distances). Nearby places refreshed 2026-11-23: beaches, hospitals, big stores (Tesco Lotus, Big C, Makro), markets, schools and kindergartens added from OpenStreetMap as straight-line distances from the FazWaz project coordinates (not road distance). Where a category already had a distance from the developer or a portal, it was kept and not replaced. 2026-11-27 SEO audit: title/meta description updated. | 2026-12-20: starting price and unit table replaced with lowest available price per unit type from the developer price list updated 11.12.26.",
+  "researchNotes": "Phase 3 (2026-11-19): a property portal (browser read 2026-11-19): Rhom Bho Property PLC; 135 units, 1 building, 7 floors, 3,801 sqm project area; design concept Wave/Pop/Bubble; pet-friendly; private clubhouse; communal pool; shuttle to beach; unit types 1BR, 1BR Plus, 2BR, 2BR Penthouse, 3BR Penthouse; units tagged Foreign Quota. a property portal places it in Karon; other listings say Kata area (about 700 m from Kata Beach); location left as Kata. Completion: Q4 2029 on one listing, none on others: not published. No official project website found. | Phase 4 (2026-11-19) portal unit listings (a sample, may not cover every unit type) used for: bathrooms. Property portal audit 2026-11-21: starting price, units advertised, completion, floors/buildings and unit table taken from the portal project and listing pages (unit table replaced). Nearby places refreshed 2026-11-23 from the FazWaz project page (drive distances). Nearby places refreshed 2026-11-23: beaches, hospitals, big stores (Tesco Lotus, Big C, Makro), markets, schools and kindergartens added from OpenStreetMap as straight-line distances from the FazWaz project coordinates (not road distance). Where a category already had a distance from the developer or a portal, it was kept and not replaced. 2026-11-27 SEO audit: title/meta description updated. | 2026-12-20: starting price and unit table replaced with lowest available price per unit type from the developer price list updated 11.12.26. Floor plans and site plan taken from the developer project page, 2026-12-20.",
   "bathroomsMin": 1,
   "bathroomsMax": 2,
   "nearby": [
@@ -163,5 +167,15 @@
     }
   ],
   "seoTitle": "The Title Fizz Kata | Pet-Friendly Condos near Kata Beach",
-  "seoDescription": "The Title Fizz, Kata: pet-friendly 7-storey condominium of 135 one- to three-bedroom units and penthouses, 32-105 sqm, by Rhom Bho Property. From THB 5.15M."
+  "seoDescription": "The Title Fizz, Kata: pet-friendly 7-storey condominium of 135 one- to three-bedroom units and penthouses, 32-105 sqm, by Rhom Bho Property. From THB 5.15M.",
+  "floorPlanCaptions": [
+    "Site plan, floors 2-6",
+    "Site plan, floor 7",
+    "Site plan, rooftop",
+    "Layout: 1 Bedroom",
+    "Layout: 1 Bedroom Plus",
+    "Layout: 2 Bedroom",
+    "Layout: 2 Bedroom Penthouse",
+    "Layout: 3 Bedroom Penthouse"
+  ]
 }

@@ -19,8 +19,26 @@
     "/assets/images/projects/the-title-vivana/g6.jpg"
   ],
   "floorPlans": [
-    "/assets/images/floorplans/the-title-vivana/plan1.jpg",
-    "/assets/images/floorplans/the-title-vivana/plan2.jpg"
+    "/assets/images/floorplans/the-title-vivana/site-plan-floor-1.jpg",
+    "/assets/images/floorplans/the-title-vivana/site-plan-floor-2.jpg",
+    "/assets/images/floorplans/the-title-vivana/site-plan-floor-3.jpg",
+    "/assets/images/floorplans/the-title-vivana/site-plan-floor-4.jpg",
+    "/assets/images/floorplans/the-title-vivana/site-plan-floor-5.jpg",
+    "/assets/images/floorplans/the-title-vivana/site-plan-floor-6.jpg",
+    "/assets/images/floorplans/the-title-vivana/site-plan-floor-7.jpg",
+    "/assets/images/floorplans/the-title-vivana/site-plan-rooftop.jpg",
+    "/assets/images/floorplans/the-title-vivana/floor-plan-building-a-floor-2.jpg",
+    "/assets/images/floorplans/the-title-vivana/floor-plan-building-b-floor-2.jpg",
+    "/assets/images/floorplans/the-title-vivana/floor-plan-building-c-floor-2.jpg",
+    "/assets/images/floorplans/the-title-vivana/floor-plan-building-d-floor-2.jpg",
+    "/assets/images/floorplans/the-title-vivana/unit-plan-1-bedroom-s.jpg",
+    "/assets/images/floorplans/the-title-vivana/unit-plan-1-bedroom-m.jpg",
+    "/assets/images/floorplans/the-title-vivana/unit-plan-1-bedroom-l.jpg",
+    "/assets/images/floorplans/the-title-vivana/unit-plan-1-bedroom-p.jpg",
+    "/assets/images/floorplans/the-title-vivana/unit-plan-2-bedroom-m.jpg",
+    "/assets/images/floorplans/the-title-vivana/unit-plan-2-bedroom-l.jpg",
+    "/assets/images/floorplans/the-title-vivana/unit-plan-2-bedroom-xl.jpg",
+    "/assets/images/floorplans/the-title-vivana/unit-plan-penthouse-2-bedroom.jpg"
   ],
   "unitTypes": [
     {
@@ -114,7 +132,7 @@
       "url": "https://www.fazwaz.com/projects/thailand/phuket/kathu/kamala/the-title-vivana-kamala"
     }
   ],
-  "researchNotes": "Phase 4 (2026-11-19) a property portal fields filled where empty: floors, completionDate, furniture. a property portal is a portal; values not confirmed by the developer. Property portal audit 2026-11-21: starting price, units advertised, completion, floors/buildings and unit table taken from the portal project and listing pages (unit table replaced). Nearby places refreshed 2026-11-23 from the FazWaz project page (drive distances). Nearby places refreshed 2026-11-23: beaches, hospitals, big stores (Tesco Lotus, Big C, Makro), markets, schools and kindergartens added from OpenStreetMap as straight-line distances from the FazWaz project coordinates (not road distance). Where a category already had a distance from the developer or a portal, it was kept and not replaced. | 2026-12-12 price update: from price 4,201,101 to 4,142,362 (FazWaz project page \"units from\" price). | 2026-12-20: starting price and unit table replaced with lowest available price per unit type from the developer price list updated 04.09.26.",
+  "researchNotes": "Phase 4 (2026-11-19) a property portal fields filled where empty: floors, completionDate, furniture. a property portal is a portal; values not confirmed by the developer. Property portal audit 2026-11-21: starting price, units advertised, completion, floors/buildings and unit table taken from the portal project and listing pages (unit table replaced). Nearby places refreshed 2026-11-23 from the FazWaz project page (drive distances). Nearby places refreshed 2026-11-23: beaches, hospitals, big stores (Tesco Lotus, Big C, Makro), markets, schools and kindergartens added from OpenStreetMap as straight-line distances from the FazWaz project coordinates (not road distance). Where a category already had a distance from the developer or a portal, it was kept and not replaced. | 2026-12-12 price update: from price 4,201,101 to 4,142,362 (FazWaz project page \"units from\" price). | 2026-12-20: starting price and unit table replaced with lowest available price per unit type from the developer price list updated 04.09.26. Floor plans and site plan taken from the developer project page, 2026-12-20.",
   "nearby": [
     {
       "place": "Kamala Beach",
@@ -176,5 +194,27 @@
       "distance": "8.4 km",
       "mode": "straight line"
     }
+  ],
+  "floorPlanCaptions": [
+    "Site plan, floor 1",
+    "Site plan, floor 2",
+    "Site plan, floor 3",
+    "Site plan, floor 4",
+    "Site plan, floor 5",
+    "Site plan, floor 6",
+    "Site plan, floor 7",
+    "Site plan, rooftop",
+    "Building A, floor 2",
+    "Building B, floor 2",
+    "Building C, floor 2",
+    "Building D, floor 2",
+    "Layout: 1 Bedroom S",
+    "Layout: 1 Bedroom M",
+    "Layout: 1 Bedroom L",
+    "Layout: 1 Bedroom P",
+    "Layout: 2 Bedroom M",
+    "Layout: 2 Bedroom L",
+    "Layout: 2 Bedroom XL",
+    "Layout: Penthouse 2 Bedroom"
   ]
 }

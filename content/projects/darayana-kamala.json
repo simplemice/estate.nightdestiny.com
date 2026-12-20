@@ -182,7 +182,7 @@
       "url": "https://thetitleresidence.com/condominium/darayana/"
     }
   ],
-  "researchNotes": "2026-11-23: renamed from \"The Nayabella Condominium\" at the owner's request; all Nayabella/Nai Yang details (six floors, one-bedroom units, facilities, airport/Bang Tao distances, broker listing) were dropped because they could not be tied to Darayana. Only source found: developer page thetitleresidence.com/condominium/darayana/ (published 2026-10-27): name, Kamala, \"New Project\", tagline \"Where the stars embrace the sea\", price shown as a placeholder (X.XX). No other portal or news page lists the project. Exact site/address, units, sizes, facilities, price, ownership, payment plan and completion are not published; standard payment text is NOT verified. Image: developer teaser banner only (no project renders published). | 2026-11-26 re-check: developer page still shows only the teaser banner and a register form (no units, sizes, prices, completion or facilities); no FazWaz, Papaya or other portal page for Darayana found. Nothing further to add until the developer publishes details. | 2026-11-26 update from InAsia Consulting (broker site, not the developer): 841 apartments, 9 low-rise buildings of 5 and 7 storeys, ~20 rai, 1-3 bedrooms 30.10-139.50 sqm, foreign freehold / leasehold, pre-sale, sales launch 28 Nov 2026, completion Q2 2029, pet-friendly buildings C and D, 7 commercial units; 14 renders and the unit plan board downloaded from that page. Unit-plan sizes read from the board image. No price, bathrooms or distances published. Developer page itself still shows only the teaser. The unit counts and dates are broker figures, not confirmed by Rhom Bho. | 2026-11-26 prices and distances from Jungle House (broker site) citing developer price list V.1 of 18.11.2026 for buildings C, H, J: from THB 5,459,681 (1BS 140 units), 5,855,946 (1BM 348), 7,211,258 (1BL 88), 8,368,437 (1BP 114), 15,224,089 (2BM 72), 19,698,124 (2BL 35), 24,130,308 (3BM 12), penthouse 23,525,904 (14), 3BL (18) and retail (7) on request; 848 units in total = 841 apartments + 7 retail. Building count conflict: 9 (InAsia, Jungle House table) vs 11 buildings A-K (Jungle House master plan). Distances are developer figures. Prices are broker-published, not seen on the developer page; verify at launch. | 2026-12-20: starting price and unit table replaced with lowest available price per unit type from the developer price list updated 18.12.2026.",
+  "researchNotes": "2026-11-23: renamed from \"The Nayabella Condominium\" at the owner's request; all Nayabella/Nai Yang details (six floors, one-bedroom units, facilities, airport/Bang Tao distances, broker listing) were dropped because they could not be tied to Darayana. Only source found: developer page thetitleresidence.com/condominium/darayana/ (published 2026-10-27): name, Kamala, \"New Project\", tagline \"Where the stars embrace the sea\", price shown as a placeholder (X.XX). No other portal or news page lists the project. Exact site/address, units, sizes, facilities, price, ownership, payment plan and completion are not published; standard payment text is NOT verified. Image: developer teaser banner only (no project renders published). | 2026-11-26 re-check: developer page still shows only the teaser banner and a register form (no units, sizes, prices, completion or facilities); no FazWaz, Papaya or other portal page for Darayana found. Nothing further to add until the developer publishes details. | 2026-11-26 update from InAsia Consulting (broker site, not the developer): 841 apartments, 9 low-rise buildings of 5 and 7 storeys, ~20 rai, 1-3 bedrooms 30.10-139.50 sqm, foreign freehold / leasehold, pre-sale, sales launch 28 Nov 2026, completion Q2 2029, pet-friendly buildings C and D, 7 commercial units; 14 renders and the unit plan board downloaded from that page. Unit-plan sizes read from the board image. No price, bathrooms or distances published. Developer page itself still shows only the teaser. The unit counts and dates are broker figures, not confirmed by Rhom Bho. | 2026-11-26 prices and distances from Jungle House (broker site) citing developer price list V.1 of 18.11.2026 for buildings C, H, J: from THB 5,459,681 (1BS 140 units), 5,855,946 (1BM 348), 7,211,258 (1BL 88), 8,368,437 (1BP 114), 15,224,089 (2BM 72), 19,698,124 (2BL 35), 24,130,308 (3BM 12), penthouse 23,525,904 (14), 3BL (18) and retail (7) on request; 848 units in total = 841 apartments + 7 retail. Building count conflict: 9 (InAsia, Jungle House table) vs 11 buildings A-K (Jungle House master plan). Distances are developer figures. Prices are broker-published, not seen on the developer page; verify at launch. | 2026-12-20: starting price and unit table replaced with lowest available price per unit type from the developer price list updated 18.12.2026. Floor plans and site plan taken from the developer project page, 2026-12-20.",
   "cover": "/assets/images/projects/darayana-kamala/darayana-kamala-entrance-neo-mediterranean-buildings.jpg",
   "images": [
     "/assets/images/projects/darayana-kamala/darayana-kamala-aerial-kamala-beach-site.jpg",
@@ -218,7 +218,25 @@
   "imageCredit": "Developer artist renders as published by InAsia Consulting. Layouts, finishes and landscaping may differ from the completed project.",
   "imagesStatus": "available",
   "floorPlans": [
-    "/assets/images/floorplans/darayana-kamala/darayana-kamala-unit-plan-types.jpg"
+    "/assets/images/floorplans/darayana-kamala/floor-plan-building-a-b-floor-2.jpg",
+    "/assets/images/floorplans/darayana-kamala/floor-plan-building-c-floor-2.jpg",
+    "/assets/images/floorplans/darayana-kamala/floor-plan-building-d-floor-2.jpg",
+    "/assets/images/floorplans/darayana-kamala/floor-plan-building-e-floor-2.jpg",
+    "/assets/images/floorplans/darayana-kamala/floor-plan-building-f-floor-2.jpg",
+    "/assets/images/floorplans/darayana-kamala/floor-plan-building-g-floor-2.jpg",
+    "/assets/images/floorplans/darayana-kamala/floor-plan-building-h-floor-2.jpg",
+    "/assets/images/floorplans/darayana-kamala/floor-plan-building-i-floor-2.jpg",
+    "/assets/images/floorplans/darayana-kamala/floor-plan-building-j-floor-2.jpg",
+    "/assets/images/floorplans/darayana-kamala/floor-plan-building-k-floor-2.jpg",
+    "/assets/images/floorplans/darayana-kamala/unit-plan-1-bedroom-s.jpg",
+    "/assets/images/floorplans/darayana-kamala/unit-plan-1-bedroom-m.jpg",
+    "/assets/images/floorplans/darayana-kamala/unit-plan-1-bedroom-l.jpg",
+    "/assets/images/floorplans/darayana-kamala/unit-plan-1-bedroom-plus.jpg",
+    "/assets/images/floorplans/darayana-kamala/unit-plan-2-bedroom-m.jpg",
+    "/assets/images/floorplans/darayana-kamala/unit-plan-2-bedroom-l.jpg",
+    "/assets/images/floorplans/darayana-kamala/unit-plan-3-bedroom-m.jpg",
+    "/assets/images/floorplans/darayana-kamala/unit-plan-3-bedroom-l.jpg",
+    "/assets/images/floorplans/darayana-kamala/unit-plan-penthouse.jpg"
   ],
   "completionDate": "Q2 2029",
   "totalUnits": "841 apartments plus 7 retail units",
@@ -233,5 +251,26 @@
   "builtUpMax": 139.5,
   "parking": "Dedicated parking buildings",
   "startingPrice": 5593881,
-  "priceNote": "Lowest advertised price."
+  "priceNote": "Lowest advertised price.",
+  "floorPlanCaptions": [
+    "Building A, B, floor 2",
+    "Building C, floor 2",
+    "Building D, floor 2",
+    "Building E, floor 2",
+    "Building F, floor 2",
+    "Building G, floor 2",
+    "Building H, floor 2",
+    "Building I, floor 2",
+    "Building J, floor 2",
+    "Building K, floor 2",
+    "Layout: 1 Bedroom S",
+    "Layout: 1 Bedroom M",
+    "Layout: 1 Bedroom L",
+    "Layout: 1 Bedroom Plus",
+    "Layout: 2 Bedroom M",
+    "Layout: 2 Bedroom L",
+    "Layout: 3 Bedroom M",
+    "Layout: 3 Bedroom L",
+    "Layout: Penthouse"
+  ]
 }

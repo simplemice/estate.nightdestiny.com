@@ -16,7 +16,17 @@
     "/assets/images/projects/the-kuartz/interior-2.jpg",
     "/assets/images/projects/the-kuartz/interior-3.jpg"
   ],
-  "floorPlans": [],
+  "floorPlans": [
+    "/assets/images/floorplans/the-kuartz/site-plan-floor-2.jpg",
+    "/assets/images/floorplans/the-kuartz/site-plan-floor-5.jpg",
+    "/assets/images/floorplans/the-kuartz/site-plan-floor-7.jpg",
+    "/assets/images/floorplans/the-kuartz/site-plan-rooftop.jpg",
+    "/assets/images/floorplans/the-kuartz/unit-plan-1-bedroom.jpg",
+    "/assets/images/floorplans/the-kuartz/unit-plan-1-bedroom-plus.jpg",
+    "/assets/images/floorplans/the-kuartz/unit-plan-2-bedroom.jpg",
+    "/assets/images/floorplans/the-kuartz/unit-plan-2-bedroom-penthouse.jpg",
+    "/assets/images/floorplans/the-kuartz/unit-plan-2-bedroom-plus-penthouse.jpg"
+  ],
   "unitTypes": [
     {
       "name": "1 Bedroom",
@@ -68,7 +78,7 @@
       "url": "https://www.fazwaz.com/projects/thailand/phuket/phuket-town/karon/the-kuartz"
     }
   ],
-  "researchNotes": "Phase 4 (2026-11-19) a property portal fields filled where empty: floors. a property portal is a portal; values not confirmed by the developer. | Phase 4 (2026-11-19) portal unit listings (a sample, may not cover every unit type) used for: bedrooms, bathrooms, built-up area. FazWaz audit 2026-11-21: filled unitTypes (+6). Source https://www.fazwaz.com/projects/thailand/phuket/phuket-town/karon/the-kuartz. Images replaced 2026-11-21 at the owner request (previous gallery files were text banners): sources thetitlekuartz.com/images/hero.jpg, thetitleresidence.com (interior), phuket-realestate.com (2 interior renders). Old files g1-g4 kept on disk, no longer referenced. Property portal audit 2026-11-21: starting price, units advertised, completion, floors/buildings and unit table taken from the portal project and listing pages (unit table replaced). Nearby places refreshed 2026-11-23 from the FazWaz project page (drive distances). Nearby places refreshed 2026-11-23: beaches, hospitals, big stores (Tesco Lotus, Big C, Makro), markets, schools and kindergartens added from OpenStreetMap as straight-line distances from the FazWaz project coordinates (not road distance). Where a category already had a distance from the developer or a portal, it was kept and not replaced. 2026-11-27 SEO audit: title/meta description updated. | 2026-12-20: starting price and unit table replaced with lowest available price per unit type from the developer price list updated 11.12.26.",
+  "researchNotes": "Phase 4 (2026-11-19) a property portal fields filled where empty: floors. a property portal is a portal; values not confirmed by the developer. | Phase 4 (2026-11-19) portal unit listings (a sample, may not cover every unit type) used for: bedrooms, bathrooms, built-up area. FazWaz audit 2026-11-21: filled unitTypes (+6). Source https://www.fazwaz.com/projects/thailand/phuket/phuket-town/karon/the-kuartz. Images replaced 2026-11-21 at the owner request (previous gallery files were text banners): sources thetitlekuartz.com/images/hero.jpg, thetitleresidence.com (interior), phuket-realestate.com (2 interior renders). Old files g1-g4 kept on disk, no longer referenced. Property portal audit 2026-11-21: starting price, units advertised, completion, floors/buildings and unit table taken from the portal project and listing pages (unit table replaced). Nearby places refreshed 2026-11-23 from the FazWaz project page (drive distances). Nearby places refreshed 2026-11-23: beaches, hospitals, big stores (Tesco Lotus, Big C, Makro), markets, schools and kindergartens added from OpenStreetMap as straight-line distances from the FazWaz project coordinates (not road distance). Where a category already had a distance from the developer or a portal, it was kept and not replaced. 2026-11-27 SEO audit: title/meta description updated. | 2026-12-20: starting price and unit table replaced with lowest available price per unit type from the developer price list updated 11.12.26. Floor plans and site plan taken from the developer project page, 2026-12-20.",
   "bedroomsMin": 1,
   "bedroomsMax": 2,
   "bathroomsMin": 1,
@@ -145,5 +155,16 @@
     }
   ],
   "seoTitle": "The Title Kuartz Karon | 1-2 Bedroom Condos near the Beach",
-  "seoDescription": "The Kuartz by The Title (Rhom Bho Property): 198 one- and two-bedroom condos and penthouses of 32-97 sqm near Karon Beach, Phuket. Pre-sale from THB 5.9M."
+  "seoDescription": "The Kuartz by The Title (Rhom Bho Property): 198 one- and two-bedroom condos and penthouses of 32-97 sqm near Karon Beach, Phuket. Pre-sale from THB 5.9M.",
+  "floorPlanCaptions": [
+    "Site plan, floor 2",
+    "Site plan, floor 5",
+    "Site plan, floor 7",
+    "Site plan, rooftop",
+    "Layout: 1 Bedroom",
+    "Layout: 1 Bedroom Plus",
+    "Layout: 2 Bedroom",
+    "Layout: 2 Bedroom Penthouse",
+    "Layout: 2 Bedroom Plus Penthouse"
+  ]
 }

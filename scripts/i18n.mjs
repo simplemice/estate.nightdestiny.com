@@ -102,6 +102,13 @@ const FURN = { 'fully furnished': 'полностью с мебелью', 'partl
 const ruPl = (n, f) => { const a = n % 100, b = n % 10; return a > 10 && a < 20 ? f[2] : b === 1 ? f[0] : b > 1 && b < 5 ? f[1] : f[2]; };
 // Generic caption patterns ("<Project> photo 3", "Brochure page 14").
 const PATTERNS = [
+  // Floor and site plan captions.
+  [/^Site plan$/, () => 'Генеральный план'],
+  [/^Site plan, rooftop$/, () => 'Генеральный план, крыша'],
+  [/^Site plan, floor (\d+)$/, (m) => `Генеральный план, ${m[1]} этаж`],
+  [/^Site plan, floors (\d+)-(\d+)$/, (m) => `Генеральный план, этажи ${m[1]}–${m[2]}`],
+  [/^Building (.+), floor (\d+)$/, (m) => `Корпус ${m[1]}, ${m[2]} этаж`],
+  [/^Layout: (.+)$/, (m) => `Планировка: ${ruUnit(m[1])}`],
   // Nearby places taken from OpenStreetMap: generic place words are translated, the proper name is kept.
   [/^(.+?) (?:International )?Hospital(?: (.+))?$/, (m) => `Больница ${m[1]}${m[2] ? ' ' + m[2] : ''}`],
   [/^Hospital (.+)$/, (m) => `Больница ${m[1]}`],
@@ -200,6 +207,13 @@ const ZH_MONTH = { Jan: 1, Feb: 2, Mar: 3, Apr: 4, May: 5, Jun: 6, Jul: 7, Aug: 
 const ZH_FURN = { 'fully furnished': '全装修带家具', 'partly furnished': '部分家具', unfurnished: '不带家具' };
 // Nearby places from OpenStreetMap: the proper name stays in English, the generic word is translated.
 const ZH_PATTERNS = [
+  // Floor and site plan captions.
+  [/^Site plan$/, () => '总平面图'],
+  [/^Site plan, rooftop$/, () => '总平面图，屋顶'],
+  [/^Site plan, floor (\d+)$/, (m) => `总平面图，${m[1]} 层`],
+  [/^Site plan, floors (\d+)-(\d+)$/, (m) => `总平面图，${m[1]}-${m[2]} 层`],
+  [/^Building (.+), floor (\d+)$/, (m) => `${m[1]} 栋，${m[2]} 层`],
+  [/^Layout: (.+)$/, (m) => `户型图：${zhUnit(m[1])}`],
   // Fallback only (explicit names live in locales/zh/terms/places.json): keep the full proper name, add the place type in Chinese.
   [/^.*\b(?:International )?Hospital\b.*$/, (m) => `${m[0]}（医院）`],
   [/^.*\b(?:Kindergarten|Nursery)\b.*$/, (m) => `${m[0]}（幼儿园）`],

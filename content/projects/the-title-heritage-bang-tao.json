@@ -26,8 +26,24 @@
     "/assets/images/projects/the-title-heritage-bang-tao/g6.jpg"
   ],
   "floorPlans": [
-    "/assets/images/floorplans/the-title-heritage-bang-tao/plan1.jpg",
-    "/assets/images/floorplans/the-title-heritage-bang-tao/plan2.jpg"
+    "/assets/images/floorplans/the-title-heritage-bang-tao/site-plan.jpg",
+    "/assets/images/floorplans/the-title-heritage-bang-tao/floor-plan-building-b-floor-2.jpg",
+    "/assets/images/floorplans/the-title-heritage-bang-tao/floor-plan-building-c-floor-2.jpg",
+    "/assets/images/floorplans/the-title-heritage-bang-tao/floor-plan-building-d-floor-2.jpg",
+    "/assets/images/floorplans/the-title-heritage-bang-tao/floor-plan-building-e-floor-2.jpg",
+    "/assets/images/floorplans/the-title-heritage-bang-tao/floor-plan-building-f-floor-2.jpg",
+    "/assets/images/floorplans/the-title-heritage-bang-tao/floor-plan-building-g-floor-2.jpg",
+    "/assets/images/floorplans/the-title-heritage-bang-tao/floor-plan-building-h-floor-2.jpg",
+    "/assets/images/floorplans/the-title-heritage-bang-tao/unit-plan-1-bedroom-xs.jpg",
+    "/assets/images/floorplans/the-title-heritage-bang-tao/unit-plan-1-bedroom-s.jpg",
+    "/assets/images/floorplans/the-title-heritage-bang-tao/unit-plan-1-bedroom-m.jpg",
+    "/assets/images/floorplans/the-title-heritage-bang-tao/unit-plan-1-bedroom-l.jpg",
+    "/assets/images/floorplans/the-title-heritage-bang-tao/unit-plan-1-bedroom-plus.jpg",
+    "/assets/images/floorplans/the-title-heritage-bang-tao/unit-plan-2-bedroom.jpg",
+    "/assets/images/floorplans/the-title-heritage-bang-tao/unit-plan-3-bedroom.jpg",
+    "/assets/images/floorplans/the-title-heritage-bang-tao/unit-plan-super-luxury.jpg",
+    "/assets/images/floorplans/the-title-heritage-bang-tao/unit-plan-ultra-luxury.jpg",
+    "/assets/images/floorplans/the-title-heritage-bang-tao/unit-plan-ultimate-luxury.jpg"
   ],
   "unitTypes": [
     {
@@ -99,7 +115,7 @@
       "url": "https://www.fazwaz.com/projects/thailand/phuket/thalang/choeng-thale/the-title-heritage-bang-tao"
     }
   ],
-  "researchNotes": "Phase 4 (2026-11-19) a property portal fields filled where empty: totalUnits, floors, completionDate, furniture. a property portal is a portal; values not confirmed by the developer. | Phase 4 (2026-11-19) portal unit listings (a sample, may not cover every unit type) used for: bathrooms. Property portal audit 2026-11-21: starting price, units advertised, completion, floors/buildings and unit table taken from the portal project and listing pages (unit table replaced). Nearby places refreshed 2026-11-23 from the FazWaz project page (drive distances). Nearby places refreshed 2026-11-23: beaches, hospitals, big stores (Tesco Lotus, Big C, Makro), markets, schools and kindergartens added from OpenStreetMap as straight-line distances from the FazWaz project coordinates (not road distance). Where a category already had a distance from the developer or a portal, it was kept and not replaced. | 2026-12-20: unit table and starting price replaced with lowest available price per unit type from the developer price list updated 4 December 2026.",
+  "researchNotes": "Phase 4 (2026-11-19) a property portal fields filled where empty: totalUnits, floors, completionDate, furniture. a property portal is a portal; values not confirmed by the developer. | Phase 4 (2026-11-19) portal unit listings (a sample, may not cover every unit type) used for: bathrooms. Property portal audit 2026-11-21: starting price, units advertised, completion, floors/buildings and unit table taken from the portal project and listing pages (unit table replaced). Nearby places refreshed 2026-11-23 from the FazWaz project page (drive distances). Nearby places refreshed 2026-11-23: beaches, hospitals, big stores (Tesco Lotus, Big C, Makro), markets, schools and kindergartens added from OpenStreetMap as straight-line distances from the FazWaz project coordinates (not road distance). Where a category already had a distance from the developer or a portal, it was kept and not replaced. | 2026-12-20: unit table and starting price replaced with lowest available price per unit type from the developer price list updated 4 December 2026. Floor plans and site plan taken from the developer project page, 2026-12-20.",
   "bathroomsMin": 1,
   "bathroomsMax": 2,
   "nearby": [
@@ -148,5 +164,25 @@
       "distance": "8.2 km",
       "mode": "straight line"
     }
+  ],
+  "floorPlanCaptions": [
+    "Site plan",
+    "Building B, floor 2",
+    "Building C, floor 2",
+    "Building D, floor 2",
+    "Building E, floor 2",
+    "Building F, floor 2",
+    "Building G, floor 2",
+    "Building H, floor 2",
+    "Layout: 1 Bedroom XS",
+    "Layout: 1 Bedroom S",
+    "Layout: 1 Bedroom M",
+    "Layout: 1 Bedroom L",
+    "Layout: 1 Bedroom Plus",
+    "Layout: 2 Bedroom",
+    "Layout: 3 Bedroom",
+    "Layout: Super Luxury",
+    "Layout: Ultra Luxury",
+    "Layout: Ultimate Luxury"
   ]
 }
