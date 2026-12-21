@@ -915,5 +915,16 @@
   "yc.be_zero": "未填写成本",
   "yc.rec_btn": "使用普吉岛推荐值",
   "yc.rec_hint": "仅在空白栏填入根据公开区间得出的普吉岛常见数值（管理费、空置、公共区域费、泳池与花园、水电、保险、维修）。这些是估算，并非报价，请逐项核对修改。",
-  "yc.rec_done": "已在空白栏填入推荐值。请输入您自己的租金或每晚房价，并核对每项数据。"
+  "yc.rec_done": "已在空白栏填入推荐值。请输入您自己的租金或每晚房价，并核对每项数据。",
+  "loc.bytype.h": "{nm}各类房产价格",
+  "loc.bytype.type": "类型",
+  "loc.bytype.projects": "项目数",
+  "loc.bytype.from": "起价",
+  "loc.bytype.beds": "卧室",
+  "loc.bytype.offplan": "期房",
+  "loc.bytype.freehold": "标明永久产权",
+  "loc.bytype.Condominium": "在售公寓",
+  "loc.bytype.Villa": "在售别墅",
+  "loc.bytype.Townhouse": "在售联排别墅",
+  "loc.bytype.note": "各类型公布的最低起价。期房包括预售和在建项目。价格、房源和产权形式请按具体单位确认。"
 }

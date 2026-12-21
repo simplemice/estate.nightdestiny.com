@@ -931,5 +931,16 @@
   "yc.be_zero": "aucun frais saisi",
   "yc.rec_btn": "Utiliser les valeurs recommandées pour Phuket",
   "yc.rec_hint": "Remplit uniquement les champs vides avec des chiffres typiques de Phuket issus de fourchettes publiées (gestion, vacance, charges de copropriété, piscine et jardin, services publics, assurance, réparations). Ce sont des estimations et non des devis. Modifiez chacun d’eux.",
-  "yc.rec_done": "Valeurs recommandées ajoutées dans les champs vides. Saisissez votre loyer ou tarif par nuit et vérifiez chaque chiffre."
+  "yc.rec_done": "Valeurs recommandées ajoutées dans les champs vides. Saisissez votre loyer ou tarif par nuit et vérifiez chaque chiffre.",
+  "loc.bytype.h": "{nm} : prix de l’immobilier par type de bien",
+  "loc.bytype.type": "Type",
+  "loc.bytype.projects": "Programmes",
+  "loc.bytype.from": "Prix à partir de",
+  "loc.bytype.beds": "Chambres",
+  "loc.bytype.offplan": "Sur plan",
+  "loc.bytype.freehold": "Pleine propriété indiquée",
+  "loc.bytype.Condominium": "Condos à vendre",
+  "loc.bytype.Villa": "Villas à vendre",
+  "loc.bytype.Townhouse": "Maisons de ville à vendre",
+  "loc.bytype.note": "Prix de départ annoncé le plus bas par type. « Sur plan » regroupe les programmes en prévente et en construction. Vérifiez le prix, la disponibilité et le régime de propriété de chaque lot."
 }

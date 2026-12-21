@@ -7,8 +7,8 @@
   "propertyType": "Villa",
   "location": "Laguna",
   "currency": "THB",
-  "shortDescription": "A collection of lakeside four-bedroom pool villas set within the roughly one-square-kilometre Laguna Phuket estate.",
-  "description": "A collection of lakeside four-bedroom pool villas set within the roughly one-square-kilometre Laguna Phuket estate. The project is described as 14 exclusive units, with lagoon and hill views and access to the estate's trails and private beach club.",
+  "shortDescription": "Fourteen single-storey lakeside pool villas with three or four bedrooms by Banyan Group in Laguna Lakelands, Phuket.",
+  "description": "Fourteen single-storey pool villas by Banyan Group set along a lake in Laguna Lakelands, Choeng Thale: twelve four-bedroom villas of 556 sqm on plots of 675-705 sqm and two three-bedroom villas of 436 sqm on plots of about 537 sqm. Bang Tao Beach is about 2 km away, with access to the estate's trails and private beach club. Completion is expected in Q4 2027 (some sources state Q3 2027).",
   "facilities": [
     "Hillside, Orchard, Forest and Lakeside precincts",
     "15 km trail network",
@@ -21,6 +21,11 @@
     "Car park"
   ],
   "nearby": [
+    {
+      "place": "Bang Tao Beach",
+      "distance": "2 km",
+      "mode": "unspecified"
+    },
     {
       "place": "Layan Beach",
       "distance": "2 km",
@@ -35,7 +40,7 @@
     "/assets/images/projects/lakelands-waterfront-villas/photo-2.jpg"
   ],
   "availability": "Available",
-  "price": 8132000,
+  "price": 54800000,
   "bedrooms": 4,
   "ownership": "Leasehold",
   "cover": "/assets/images/projects/laguna-lakelands-waterfront-villas/photo-1.jpg"

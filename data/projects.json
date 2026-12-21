@@ -2791,26 +2791,26 @@
   "propertyType": "waterfront pool villa",
   "developer": null,
   "location": "Laguna",
-  "startingPrice": 8132000,
+  "startingPrice": 54800000,
   "currency": "THB",
   "priceStatus": "advertised",
   "bedrooms": [
-   4,
+   3,
    4
   ],
   "bathrooms": [
-   4,
+   3,
    4
   ],
   "builtUpArea": [
-   556,
-   558
+   436,
+   556
   ],
   "status": "Under construction",
-  "completionDate": null,
+  "completionDate": "2027 Q4",
   "cover": "/assets/images/projects/laguna-lakelands-waterfront-villas/photo-1.jpg",
   "imageCount": 6,
-  "lastVerified": "2026-12-12"
+  "lastVerified": "2026-12-21"
  },
  {
   "id": "manor",

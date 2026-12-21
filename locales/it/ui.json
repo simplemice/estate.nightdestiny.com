@@ -931,5 +931,16 @@
   "yc.be_zero": "nessun costo inserito",
   "yc.rec_btn": "Usa i valori consigliati per Phuket",
   "yc.rec_hint": "Compila solo i campi vuoti con valori tipici di Phuket tratti da intervalli pubblicati (gestione, periodi sfitti, spese condominiali, piscina e giardino, utenze, assicurazione, riparazioni). Sono stime, non preventivi. Modificali tutti.",
-  "yc.rec_done": "Valori consigliati inseriti nei campi vuoti. Inserisci il tuo canone o la tariffa a notte e controlla ogni cifra."
+  "yc.rec_done": "Valori consigliati inseriti nei campi vuoti. Inserisci il tuo canone o la tariffa a notte e controlla ogni cifra.",
+  "loc.bytype.h": "{nm}: prezzi degli immobili per tipologia",
+  "loc.bytype.type": "Tipologia",
+  "loc.bytype.projects": "Progetti",
+  "loc.bytype.from": "Prezzo da",
+  "loc.bytype.beds": "Camere",
+  "loc.bytype.offplan": "Su progetto",
+  "loc.bytype.freehold": "Piena proprietà indicata",
+  "loc.bytype.Condominium": "Condomini in vendita",
+  "loc.bytype.Villa": "Ville in vendita",
+  "loc.bytype.Townhouse": "Villette a schiera in vendita",
+  "loc.bytype.note": "Prezzo di partenza pubblicizzato più basso per tipologia. «Su progetto» include i progetti in prevendita e in costruzione. Verificate prezzo, disponibilità e forma di proprietà di ogni unità."
 }

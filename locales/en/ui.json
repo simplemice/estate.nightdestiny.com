@@ -888,5 +888,16 @@
   "yc.be_zero": "no costs entered",
   "yc.rec_btn": "Use recommended Phuket values",
   "yc.rec_hint": "Fills only the empty fields with typical Phuket figures from published ranges (management, vacancy, common area fee, pool and garden, utilities, insurance, repairs). They are estimates, not quotes. Edit every one.",
-  "yc.rec_done": "Recommended values filled into the empty fields. Enter your own rent or nightly rate and check each figure."
+  "yc.rec_done": "Recommended values filled into the empty fields. Enter your own rent or nightly rate and check each figure.",
+  "loc.bytype.h": "{nm} property prices by type",
+  "loc.bytype.type": "Type",
+  "loc.bytype.projects": "Projects",
+  "loc.bytype.from": "Price from",
+  "loc.bytype.beds": "Bedrooms",
+  "loc.bytype.offplan": "Off-plan",
+  "loc.bytype.freehold": "Freehold stated",
+  "loc.bytype.Condominium": "Condos for sale",
+  "loc.bytype.Villa": "Villas for sale",
+  "loc.bytype.Townhouse": "Townhouses for sale",
+  "loc.bytype.note": "Lowest advertised starting price per type. Off-plan counts pre-sale and under-construction projects. Confirm price, availability and ownership for each unit."
 }

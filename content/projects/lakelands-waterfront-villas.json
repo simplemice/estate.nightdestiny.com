@@ -9,19 +9,19 @@
   "published": true,
   "featured": false,
   "publishedAt": "2026-11-12",
-  "shortDescription": "A collection of lakeside four-bedroom pool villas set within the roughly one-square-kilometre Laguna Phuket estate.",
-  "description": "A collection of lakeside four-bedroom pool villas set within the roughly one-square-kilometre Laguna Phuket estate. The project is described as 14 exclusive units, with lagoon and hill views and access to the estate's trails and private beach club.",
-  "startingPrice": 8132000,
+  "shortDescription": "Fourteen single-storey lakeside pool villas with three or four bedrooms by Banyan Group in Laguna Lakelands, Phuket.",
+  "description": "Fourteen single-storey pool villas by Banyan Group set along a lake in Laguna Lakelands, Choeng Thale: twelve four-bedroom villas of 556 sqm on plots of 675-705 sqm and two three-bedroom villas of 436 sqm on plots of about 537 sqm. Bang Tao Beach is about 2 km away, with access to the estate's trails and private beach club. Completion is expected in Q4 2027 (some sources state Q3 2027).",
+  "startingPrice": 54800000,
   "priceStatus": "advertised",
-  "lastVerified": "2026-12-12",
-  "bedroomsMin": 4,
+  "lastVerified": "2026-12-21",
+  "bedroomsMin": 3,
   "bedroomsMax": 4,
-  "bathroomsMin": 4,
+  "bathroomsMin": 3,
   "bathroomsMax": 4,
-  "builtUpMin": 556,
-  "builtUpMax": 558,
-  "landMin": 700,
-  "landMax": 700,
+  "builtUpMin": 436,
+  "builtUpMax": 556,
+  "landMin": 537,
+  "landMax": 705,
   "totalUnits": 14,
   "parking": "Parking listed",
   "privatePool": "yes",
@@ -42,6 +42,11 @@
   ],
   "nearby": [
     {
+      "place": "Bang Tao Beach",
+      "distance": "2 km",
+      "mode": "unspecified"
+    },
+    {
       "place": "Layan Beach",
       "distance": "2 km",
       "mode": "unspecified"
@@ -49,31 +54,21 @@
   ],
   "unitTypes": [
     {
-      "name": "1 Bedroom Apartment",
-      "bedrooms": 1,
-      "bathrooms": 1,
-      "size": "48",
-      "price": 8132000,
-      "priceType": "Lowest advertised price",
-      "availability": "1 units advertised"
-    },
-    {
       "name": "3 Bedroom Villa",
       "bedrooms": 3,
       "bathrooms": 3,
       "size": "436",
       "price": 54800000,
-      "priceType": "Lowest advertised price",
-      "availability": "1 units advertised"
+      "priceType": "Lowest advertised price"
     },
     {
       "name": "4 Bedroom Villa",
       "bedrooms": 4,
       "bathrooms": 4,
       "size": "556",
-      "price": 67800000,
+      "price": 74200000,
       "priceType": "Lowest advertised price",
-      "availability": "5 units advertised"
+      "availability": "6 units advertised"
     }
   ],
   "images": [
@@ -97,7 +92,7 @@
       "url": "https://www.thailand-property.com/house/25460/laguna-lakelands-waterfront-villas"
     }
   ],
-  "researchNotes": "Gallery captions unknown (images may be renders). Official Banyan Group Residences page not fetched. Ownership leasehold per one Papaya page; another Papaya page reportedly says freehold. | Differs strongly from claimed 54.8M. Papaya: 4BR 556 sqm at 72,100,000. Lazudi snippet: 4BR 558 sqm 60,600,000. Thailand-Property/a property portal range 8.1M-67.8M (likely erroneous low end). 54.8M not found. | claimed price 54800000 Property portal audit 2026-11-21: starting price, units advertised, completion, floors/buildings and unit table taken from the portal project and listing pages (unit table replaced).",
+  "researchNotes": "2026-12-21: prices and unit mix from price list supplied by site owner (developer term sheet of 28 August 2026). Replaces portal data, including a 1-bedroom apartment at 8,132,000 that does not belong to this villa project.",
   "imagesStatus": "available",
   "cover": "/assets/images/projects/laguna-lakelands-waterfront-villas/photo-1.jpg",
   "imageCaptions": [
@@ -109,5 +104,5 @@
   ],
   "imageCredit": "Marketing images, mostly artist renders. Layouts and finishes may differ from the final product.",
   "priceNote": "Lowest advertised price.",
-  "priceSourceUrl": "https://www.fazwaz.com/projects/thailand/phuket/thalang/choeng-thale/laguna-lakelands-waterfront-villas"
+  "completionDate": "2027 Q4"
 }

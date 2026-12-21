@@ -1274,6 +1274,15 @@ function locationPage(g) {
     [T('loc.faq.q_status', { nm, in: inn }), T('loc.faq.a_status', { early: stc('Pre-sale') + stc('Under construction'), done: stc('Completed'), N })],
   ].filter(Boolean);
   const faq = (faqEd.length ? [...faqEd, N ? faqData[0] : null] : N ? faqData : []).filter(Boolean).slice(0, 8);
+  const byType = ['Condominium', 'Villa', 'Townhouse'].map((k) => {
+    const of = ps.filter((p) => p.category === k);
+    if (!of.length) return '';
+    const fs_ = of.map((p) => facts(p)), from = Math.min(...fs_.map((x) => x.price || Infinity));
+    const lo = Math.min(...fs_.map((x) => x.bedMin ?? Infinity)), hi = Math.max(...fs_.map((x) => x.bedMax ?? -Infinity));
+    const bed = (n) => (n === 0 ? T('loc.faq.studio') : n);
+    return `<tr><th scope="row">${T(`loc.bytype.${k}`)}</th><td>${of.length}</td><td>${isFinite(from) ? `${money(from)} ${usd(from)}` : '–'}</td><td>${isFinite(lo) && isFinite(hi) ? (lo === hi ? bed(lo) : `${bed(lo)}–${hi}`) : '–'}</td><td>${of.filter((p) => ['Pre-sale', 'Under construction'].includes(p.constructionStatus)).length}</td><td>${of.filter((p) => p.ownership.includes('Freehold')).length}</td></tr>`;
+  }).join('');
+  const byTypeHtml = byType ? `<h2 class="sec-h">${T('loc.bytype.h', { nm: esc(nm) })}</h2><div class="table-responsive"><table class="table unit-table"><thead><tr>${['type', 'projects', 'from', 'beds', 'offplan', 'freehold'].map((c) => `<th>${T(`loc.bytype.${c}`)}</th>`).join('')}</tr></thead><tbody>${byType}</tbody></table></div><p class="ds-note">${T('loc.bytype.note')}</p>` : '';
   const faqHtml = `<h2 class="sec-h" id="faq">${T('area.faq_h', { nm: esc(nm) })}</h2><div class="faq-list">${faq.map(([q, a]) => `<details><summary>${esc(q)}</summary><p>${esc(a)}</p></details>`).join('')}</div>`;
   const catLinks = cnt.map(([k]) => { const c = CATALOGS.find((x) => x.lock === k); return `<a href="${lp(c.path)}">${esc(T(`cat.${c.key}.h1`))}</a>`; }).join(' &middot; ');
   const SHOW = 9;
@@ -1289,6 +1298,7 @@ function locationPage(g) {
 		${areaPhotos(ed.photos, nm)}
 		${(() => { const st = locStats(N >= 3 || !alsoNear.length ? g : { ...g, projects: [...ps, ...alsoNear], nearby: N ? 'inNear' : 'near', nm }, ed); return st.length ? `<h2 class="sec-h">${T('area.stats_h', { nm: esc(nm) })}</h2>${statGrid(st)}` : ''; })()}
 		${ed.intro ? `<p class="ds-note">${esc(dataIntro)}</p>` : ''}
+		${byTypeHtml}
 		<div class="row mt-4"><div class="col-12">
 			${ed.overview ? `<h2 class="sec-h">${T('loc.about', { nm: esc(nm) })}</h2><div class="desc">${paras(ed.overview)}</div>` : ''}
 			${(ed.highlights || []).length ? `<h3 class="sec-h h5">${T('area.highlights', { nm: esc(nm) })}</h3>${list(ed.highlights)}` : ''}
