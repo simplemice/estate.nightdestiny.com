@@ -263,7 +263,7 @@ const price = (p) => money(p.price, p.currency || 'THB') + (p.category === 'rent
 const priceBlockOf = (p, fromCls = '') => (p.category === 'rent' && !(num(p.price) > 0) ? `<small>${T('price_on_request')}</small>`
   : `${p.category === 'rent' ? `<small${fromCls}>${T('from')}</small> ` : ''}${price(p)}${usd(p.price, p.currency || 'THB', p.category === 'rent', p.category === 'rent' ? p.pricePeriod || 'month' : '')}`);
 const priceText = (p) => money(p.price, p.currency || 'THB') + (p.category === 'rent' ? ' ' + PERIOD()[p.pricePeriod || 'month'] : '');
-const urlN = (p) => (p._kind === 'project' ? `/projects/${p.slug}/` : `/${p.category}/${p.slug}/`); // language-neutral path
+const urlN = (p) => (p._kind === 'project' ? `/${p.section === 'sale' ? 'sale' : 'projects'}/${p.slug}/` : `/${p.category}/${p.slug}/`); // language-neutral path; a project may set "section": "sale"
 const url = (p) => lp(urlN(p));
 const title = (p) => p.title || p.name;
 
