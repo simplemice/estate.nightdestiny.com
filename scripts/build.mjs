@@ -763,7 +763,7 @@ function projCard(p, { filterable = false } = {}) {
 			<div class="ec-price">${f.price ? `<small>${T('from')}</small> ${money(f.price, p.currency || 'THB')}${usd(f.price, p.currency || 'THB', true)}` : `<small>${T('price_on_request')}</small>`}</div>
 			<ul class="ec-specs">
 				${beds ? `<li title="${T('spec.bedrooms')}"><i class="fa fa-bed"></i> ${beds}</li>` : ''}
-				${size ? `<li title="${T('spec.built_up')}"><i class="fa fa-arrows-alt"></i> ${size} ${I.sqm('').trim()}</li>` : ''}
+				${size ? `<li title="${T('spec.built_up')}"><i class="fa fa-arrows-alt"></i> ${I.sqm(size)}</li>` : ''}
 				${p.developer ? `<li>${esc(p.developer)}</li>` : ''}
 			</ul>
 			${cd ? `<p class="ec-desc">${esc(cd)}</p>` : ''}
@@ -1051,7 +1051,7 @@ function projGlance(p) {
   const size = rng(f.sizeMin, f.sizeMax);
   const items = [
     T('pg.what', { t: esc(p.name), type: esc(tx(p.projectType, 'type').toLowerCase()), where, dev }),
-    (bedsText(f) || size) && T('pg.units', { x: [bedsText(f), size && `${size} ${I.sqm('').trim()}`].filter(Boolean).join(', ') }),
+    (bedsText(f) || size) && T('pg.units', { x: [bedsText(f), size && I.sqm(size)].filter(Boolean).join(', ') }),
     T('pg.status', { status: esc(status.toLowerCase()), done: p.completionDate ? T('pg.done', { d: esc(tx(p.completionDate, 'completionDate')) }) : '' }),
     p.ownership.length && T('pg.own', { x: esc(p.ownership.map((o) => ownName(o)).join(' / ')) }),
     f.price && T('pg.price', { price: money(f.price, cur), type: p.priceType ? ` (${esc(tx(p.priceType, 'priceType').toLowerCase())})` : '' }),
@@ -1591,7 +1591,7 @@ function projectPage(p) {
 						<table class="spec-table"><tbody>
 							${spec('spec.category', cat)}${spec('spec.type', ptype)}${spec('spec.developer', p.developer)}${spec('spec.location', loc)}
 							${(() => { const b = nearestBeach(p); return b ? spec('spec.beach', `${tx(b.place, 'nearby.place')}, ${I.dist(b.distance)}`) : ''; })()}${spec('spec.bedrooms', bedRng(f.bedMin, f.bedMax))}${spec('spec.bathrooms', rng(f.bathMin, f.bathMax))}
-							${spec('spec.built_up', rng(f.sizeMin, f.sizeMax, ' ' + I.sqm('').trim()))}${spec('spec.land_area', rng(p.landMin, p.landMax, ' ' + I.sqm('').trim()))}
+							${spec('spec.built_up', rng(f.sizeMin, f.sizeMax) && I.sqm(rng(f.sizeMin, f.sizeMax)))}${spec('spec.land_area', rng(p.landMin, p.landMax) && I.sqm(rng(p.landMin, p.landMax)))}
 							${spec('spec.floors', tx(p.floors, 'floors'))}${spec('spec.total_units', typeof p.totalUnits === 'string' ? tx(p.totalUnits, 'totalUnits') : p.totalUnits)}
 							${spec('spec.private_pool', p.privatePool === 'yes' ? T('yes') : p.privatePool === 'some' ? T('some_units') : p.privatePool === 'no' ? T('no') : '')}
 							${spec('spec.parking', tx(p.parking, 'parking'))}${spec('spec.furniture', tx(p.furniture, 'furniture'))}${spec('spec.ownership', p.ownership.map((o) => ownName(o)).join(' / '))}
@@ -1733,7 +1733,7 @@ function guideList(l) {
   const oneBed = (p) => p.unitTypes.filter((u) => num(u.bedrooms) !== null && num(u.bedrooms) <= 1);
   let rows = projL.filter((p) => oneBed(p).length).map((p) => { const us = oneBed(p), pr = us.map((u) => num(u.price)).filter((n) => n); return { p, us, price: pr.length ? Math.min(...pr) : null, sizes: us.map((u) => u.size).filter(Boolean) }; });
   rows = rows.filter((r) => r.price).sort((a, b) => a.price - b.price).slice(0, l.limit || 15);
-  return `<div class="table-responsive"><table class="comp-table"><thead><tr><th>${T('gl.project')}</th><th>${T('gl.area')}</th><th>${T('gl.status')}</th><th>${T('gl.size')}</th><th>${T('gl.from')}</th></tr></thead><tbody>${rows.map((r) => `<tr><td><a href="${url(r.p)}">${esc(title(r.p))}</a></td><td>${esc(areaName(canonArea(r.p.location)))}</td><td>${esc(tx(r.p.constructionStatus, 'status'))}</td><td>${r.sizes.length ? esc([...new Set(r.sizes)].join(', ')) + ' sqm' : '-'}</td><td>${esc(money(r.price, r.p.currency || 'THB'))}</td></tr>`).join('')}</tbody></table></div><p class="ds-note">${T('gl.note')}</p>`;
+  return `<div class="table-responsive"><table class="comp-table"><thead><tr><th>${T('gl.project')}</th><th>${T('gl.area')}</th><th>${T('gl.status')}</th><th>${T('gl.size')}</th><th>${T('gl.from')}</th></tr></thead><tbody>${rows.map((r) => `<tr><td><a href="${url(r.p)}">${esc(title(r.p))}</a></td><td>${esc(areaName(canonArea(r.p.location)))}</td><td>${esc(tx(r.p.constructionStatus, 'status'))}</td><td>${r.sizes.length ? esc(I.sqm([...new Set(r.sizes)].join(', '))) : '-'}</td><td>${esc(money(r.price, r.p.currency || 'THB'))}</td></tr>`).join('')}</tbody></table></div><p class="ds-note">${T('gl.note')}</p>`;
 }
 function guideFees() {
   const rows = projL.filter((p) => p.commonAreaFee || p.sinkingFund).sort((a, b) => title(a).localeCompare(title(b)));
@@ -1803,6 +1803,26 @@ function buildCss() {
 
 /* ---------- write ---------- */
 const written = new Set();
+// French and Italian pages use metric wording only. Source data keeps "sqm"; numbers are never converted.
+// Only visible text, alt/title/aria-label/content attributes and JSON-LD are touched (not scripts, URLs or data-* search text).
+const METRIC = {
+  fr: [[/\bper (?:sqm|sq\.? ?m\b\.?)(?! of)(?: per month)/gi, 'par m² et par mois'], [/\bper (?:sqm|sq\.? ?m\b\.?)/gi, 'par m²'], [/(\d)\s*(?:sqm|sq\.m\.?|sq m|m2)(?![\w²])/gi, '$1 m²'], [/\bsqm\b/gi, 'm²']],
+  it: [[/\bper (?:sqm|sq\.? ?m\b\.?)(?: per month)/gi, 'al m² al mese'], [/\bper (?:sqm|sq\.? ?m\b\.?)/gi, 'al m²'], [/(\d)\s*(?:sqm|sq\.m\.?|sq m|m2|mq)(?![\w²])/gi, '$1 m²'], [/\b(?:sqm|mq)\b/gi, 'm²']],
+};
+function metricUnits(html, lang) {
+  const rules = METRIC[lang];
+  if (!rules) return html;
+  // Number style next to m² follows the language ("2 700 m²" / "2.700 m²", "31,7 m²"); the value itself is unchanged.
+  const thousands = lang === 'fr' ? '\u202f' : '.';
+  const numbers = (s) => s.replace(/\d[\d,.]*(?:\s?[-–]\s?\d[\d,.]*)?(?= m²)/g, (n) => n.replace(/\d[\d,.]*\d|\d/g, (v) => (/^\d{1,3}(,\d{3})+(\.\d+)?$|^\d+\.\d{1,2}$/.test(v) ? v.replace('.', '#').replace(/,/g, thousands).replace('#', ',') : v)));
+  const fix = (s) => numbers(rules.reduce((x, [re, to]) => x.replace(re, to), s));
+  return html.split(/(<script\b[\s\S]*?<\/script>|<style\b[\s\S]*?<\/style>|<[^>]+>)/).map((part, i) => {
+    if (!(i % 2)) return fix(part);
+    if (part.startsWith('<script')) return part.includes('application/ld+json') ? fix(part) : part;
+    return part.replace(/ (alt|title|aria-label|content)="([^"]*)"/g, (m, k, v) => (/^(https?:|\/)/.test(v) ? m : ` ${k}="${fix(v)}"`));
+  }).join('');
+}
+
 function write(rel, content) {
   written.add(rel);
   if (CHECK) return; // --check renders everything in memory and validates, but writes nothing
@@ -1832,7 +1852,7 @@ const CATALOGS = [
 // Render the whole site in one language. English has no URL prefix; every other language lives under /<lang>/ with identical relative paths.
 function buildLanguage(lang) {
   setLang(lang);
-  const out = (rel, html) => write(`${LANG_META[lang].prefix.replace(/^\//, '')}${LANG_META[lang].prefix ? '/' : ''}${rel}`, html);
+  const out = (rel, html) => write(`${LANG_META[lang].prefix.replace(/^\//, '')}${LANG_META[lang].prefix ? '/' : ''}${rel}`, metricUnits(html, lang));
   out('index.html', homePage());
   out('data/calc-projects.json', JSON.stringify(calcProjects()));
   out('rent/index.html', listingPage('rent', rentL));

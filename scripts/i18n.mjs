@@ -366,7 +366,12 @@ export function loadLanguage(ROOT, lang) {
     },
     dist(s) { if (isEn || !s) return s; return terms[s] !== undefined ? terms[s] : F.dist(String(s)); },
     unit(s) { if (isEn || !s) return s; return terms[s] !== undefined ? terms[s] : F.unit(String(s)); },
-    sqm: (v) => `${v} ${isEn ? 'sqm' : F.sqm}`,
+    // English pages add square feet: "88 sqm (947 sq ft)", "32-105 sqm (344-1,130 sq ft)". Other languages use metric only.
+    sqm: (v) => {
+      if (!isEn) return `${v} ${F.sqm}`;
+      const s = String(v), ft = s.replace(/\d[\d,]*(\.\d+)?/g, (n) => fmtNum(Math.round(parseFloat(n.replace(/,/g, '')) * 10.7639)));
+      return /\d/.test(s) ? `${v} sqm (${ft} sq ft)` : `${v} sqm`;
+    },
     money(v, cur = 'THB') {
       const n = Number(v);
       if (isEn || lang === 'zh' || lang === 'fr' || lang === 'it') return cur === 'THB' ? `฿${fmtNum(n)}` : cur === 'USD' ? `$${fmtNum(n)}` : `${fmtNum(n)} ${cur}`;
