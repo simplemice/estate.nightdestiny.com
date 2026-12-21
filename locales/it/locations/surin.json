@@ -1,0 +1,104 @@
+{
+  "name": "Surin",
+  "intro": "Surin è una piccola spiaggia di alto livello tra Kamala e Bang Tao, nota per i resort di lusso e per il tratto di costa esclusivo spesso chiamato \"Millionaire's Mile\". Qui l'offerta immobiliare è limitata e generalmente di fascia alta.",
+  "overview": "Surin è una piccola zona balneare di alto livello tra Kamala e Bang Tao, sulla costa occidentale di Phuket. I progetti del nostro catalogo qui sono condomini vicino a Surin Beach, con Bang Tao e l'area di Laguna a pochi minuti a nord.",
+  "nearbyAreas": [
+    "bang-tao",
+    "kamala",
+    "laguna"
+  ],
+  "suitableFor": [
+    "Acquirenti di immobili di lusso",
+    "Proprietari di seconde case",
+    "Vacanzieri che vogliono una spiaggia più piccola ed esclusiva"
+  ],
+  "highlights": [
+    "Spiaggia raccolta e affascinante con promontori rocciosi",
+    "Resort e ville di lusso lungo la costa",
+    "Vicino a Bang Tao, Laguna e Kamala",
+    "Offerta limitata di nuovi progetti"
+  ],
+  "photos": [
+    {
+      "image": "/assets/images/areas/surin/surin-beach.jpg",
+      "alt": "Surin Beach e il suo promontorio roccioso",
+      "author": "Jpatokal",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Surin_Beach.JPG"
+    },
+    {
+      "image": "/assets/images/areas/surin/surin-beach-surfing.jpg",
+      "alt": "Surf a Surin Beach nella stagione dei monsoni",
+      "author": "Swdreaming",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Surfing-surin-beach.jpg"
+    }
+  ],
+  "stats": [],
+  "map": {
+    "lat": 7.976,
+    "lng": 98.2784,
+    "zoom": 15
+  },
+  "lifestyle": "Surin offre ristoranti sulla spiaggia, resort esclusivi e facile accesso ai negozi e ristoranti di Bang Tao e Laguna. Le serate sono tranquille.",
+  "beaches": "Surin Beach è una spiaggia corta e ripida, bellissima nella stagione secca ma con onde e correnti che possono essere forti da circa maggio a ottobre; nella stagione dei monsoni è frequentata dai surfisti.",
+  "rentalMarket": "Il mercato degli affitti di Surin è piccolo e di fascia alta, rivolto a ospiti che apprezzano una spiaggia più tranquilla ed esclusiva. La domanda è stagionale e dipende da qualità e gestione.",
+  "rentalDetails": [
+    {
+      "title": "Affitti turistici a breve termine",
+      "text": "Condomini e ville di alto livello affittati a coppie e famiglie che vogliono una spiaggia più piccola; la stagione secca è il periodo principale."
+    },
+    {
+      "title": "Affitti a lungo termine",
+      "text": "Limitati, soprattutto residenti di lungo periodo benestanti."
+    },
+    {
+      "title": "Tipologie adatte",
+      "text": "Appartamenti premium e ville di lusso."
+    },
+    {
+      "title": "Vantaggi e limiti",
+      "text": "Vantaggio: offerta scarsa e reputazione di alto livello. Limiti: prezzi elevati, mercato piccolo e stagionalità."
+    }
+  ],
+  "investment": "Surin è una località di lusso legata allo stile di vita. Gli acquirenti privilegiano di solito l'uso personale e il valore a lungo termine di una posizione rara rispetto a un reddito da affitto elevato.",
+  "investmentDetails": [
+    {
+      "title": "Profili tipici di investitori",
+      "text": "Proprietari di seconde case di lusso e acquirenti di appartamenti premium."
+    },
+    {
+      "title": "Rischi da considerare",
+      "text": "Bacino ridotto di acquirenti e inquilini nella fascia alta; la rivendita può richiedere tempo."
+    },
+    {
+      "title": "Costi di proprietà",
+      "text": "Spese condominiali più alte negli edifici premium, manutenzione della villa, gestione e assicurazione."
+    }
+  ],
+  "faq": [
+    {
+      "question": "Surin Beach è adatta per nuotare?",
+      "answer": "Da circa novembre ad aprile Surin è adatta per nuotare; nei mesi del monsone la spiaggia è ripida e le onde possono essere pericolose, quindi controlla le bandiere."
+    },
+    {
+      "question": "Che cos'è la \"Millionaire's Mile\" a Phuket?",
+      "answer": "È il tratto di costa tra Kamala e Surin noto per le ville private esclusive."
+    },
+    {
+      "question": "Quanto dista Surin dall'aeroporto?",
+      "answer": "I dati dei nostri progetti indicano circa 23 km dall'aeroporto internazionale di Phuket, in genere circa 30-40 minuti in auto."
+    },
+    {
+      "question": "Surin è vicina a Bang Tao e Laguna?",
+      "answer": "Sì, Bang Tao e l'area di Laguna Phuket si trovano subito a nord di Surin, a pochi minuti di auto."
+    },
+    {
+      "question": "Ci sono molti nuovi progetti a Surin?",
+      "answer": "L'offerta è limitata rispetto a Bang Tao o Cherng Talay; il nostro catalogo elenca qui solo pochi progetti."
+    }
+  ],
+  "seoDescription": "Surin, Phuket: appartamenti presso una spiaggia esclusiva tra Kamala e Bang Tao. Guida con prezzi indicati, affitti, FAQ e calcolo del rendimento."
+}

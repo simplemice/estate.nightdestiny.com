@@ -1,0 +1,281 @@
+{
+  "category": "legal",
+  "published": "2026-11-26",
+  "modified": "2026-12-10",
+  "title": "Gestion immobilière à Phuket : honoraires et location",
+  "description": "Gestion immobilière à Phuket pour condos et villas : rôle du gestionnaire, honoraires courants, commission de 30 %, charges et qui paie quoi.",
+  "h1": "Gestion immobilière à Phuket : frais locatifs et responsabilités du propriétaire",
+  "sub": "Ce que fait un gestionnaire, ce que cela coûte et qui paie quoi",
+  "intro": "Si vous ne vivez pas à Phuket toute l’année, une société de gestion peut s’occuper de votre condo ou de votre villa : trouver des voyageurs ou des locataires, assurer le ménage et les réparations et vous reverser les revenus. Les honoraires varient selon la société, le bien et l’étendue des services, et les chiffres ci-dessous sont indicatifs ; ce ne sont ni des tarifs fixes ni des prix Nightdestiny.",
+  "sections": [
+    {
+      "h2": "Ce que fait une société de gestion",
+      "ul": [
+        "Commercialisation et annonces sur Airbnb, Booking.com et d’autres plateformes.",
+        "Réservations, échanges avec les voyageurs, arrivées et départs.",
+        "Ménage, blanchisserie et coordination de l’entretien.",
+        "Compte rendu mensuel et versement de la part du propriétaire.",
+        "Visites de contrôle et interlocuteur sur place pendant que vous êtes à l’étranger."
+      ]
+    },
+    {
+      "h2": "Honoraires indicatifs et mode de facturation",
+      "p": [
+        "Il n’existe pas de tarif officiel en Thaïlande. Les guides publiés indiquent des fourchettes comme celles-ci, et une société donnée peut facturer plus ou moins :"
+      ],
+      "table": {
+        "head": [
+          "Type de location",
+          "Honoraires de gestion indicatifs"
+        ],
+        "rows": [
+          [
+            "Location saisonnière de courte durée",
+            "15–30 %"
+          ],
+          [
+            "Location de moyenne durée",
+            "15–20 %"
+          ],
+          [
+            "Location de longue durée",
+            "8–15 %"
+          ]
+        ]
+      },
+      "p2": [
+        "Les sociétés peuvent facturer un pourcentage du revenu brut, du revenu après frais de plateforme ou du revenu après frais d’exploitation, ou un forfait mensuel, parfois complété de frais uniques de recherche de locataire. La courte durée demande plus de service aux voyageurs et de ménage : les taux y sont généralement plus élevés qu’en longue durée."
+      ]
+    },
+    {
+      "h2": "Exemple : une commission de 30 % et les autres frais",
+      "p": [
+        "Simple illustration, en supposant que la commission porte sur le revenu mensuel brut :"
+      ],
+      "table": {
+        "head": [
+          "Poste",
+          "Montant"
+        ],
+        "rows": [
+          [
+            "Revenu locatif mensuel",
+            "100 000 THB"
+          ],
+          [
+            "Commission de gestion (30 %)",
+            "30 000 THB"
+          ],
+          [
+            "Reste avant dépenses et impôts (70 %)",
+            "70 000 THB"
+          ]
+        ]
+      },
+      "p2": [
+        "Les 70 000 THB restants ne sont pas votre bénéfice. La commission de gestion s’ajoute aux dépenses propres au bien et aux impôts : électricité, eau et internet ; ménage, blanchisserie et fournitures ; réparations, entretien de la climatisation et, pour les villas, entretien de la piscine et du jardin ; charges de parties communes et fonds de réserve du condominium ; assurance ; et impôts applicables, qui dépendent de votre situation. Certains sont payés sur les revenus locatifs, d’autres vous sont facturés, selon le contrat."
+      ]
+    },
+    {
+      "h2": "Combien coûte réellement l’exploitation d’un bien locatif à Phuket ?",
+      "p": [
+        "En bref : au-delà de la commission de gestion, une villa louée coûte généralement environ 8 000–25 000 ฿ par mois à faire fonctionner (services, internet, piscine et jardin), tandis qu’un condo ajoute des charges mensuelles de parties communes, généralement d’environ 40–80 ฿ par m². Les chiffres ci-dessous sont des fourchettes de marché indicatives pour Phuket, et non des prix Nightdestiny ou un devis ; votre bien, la saison et le prestataire les feront varier."
+      ],
+      "table": {
+        "head": [
+          "Poste",
+          "Fourchette courante à Phuket",
+          "À savoir"
+        ],
+        "rows": [
+          [
+            "Internet fibre",
+            "≈ 700 ฿ par mois",
+            "Peu coûteux, et voyageurs comme locataires s’attendent à ce qu’il fonctionne."
+          ],
+          [
+            "Électricité",
+            "3 000–10 000+ ฿ par mois en période d’occupation",
+            "La climatisation et les pompes de piscine pèsent le plus ; le tarif courant est d’environ 4–5 ฿ par kWh."
+          ],
+          [
+            "Eau",
+            "Quelques centaines de bahts par mois",
+            "L’eau du réseau est peu chère."
+          ],
+          [
+            "Entretien de la piscine (villas)",
+            "≈ 2 500–5 000 ฿ par mois",
+            "En général 2–3 passages par semaine ; réduire la fréquence coûte plus cher ensuite en réparations."
+          ],
+          [
+            "Entretien du jardin (villas)",
+            "≈ 1 000–4 000 ฿ par mois",
+            "Proportionnel à la taille du terrain ; les plantes tropicales poussent toute l’année."
+          ],
+          [
+            "Ménage entre deux séjours",
+            "Facturé à chaque départ, selon la taille du bien",
+            "Souvent couvert par les frais de ménage payés par les voyageurs de courte durée."
+          ],
+          [
+            "Linge et blanchisserie",
+            "Facturés par séjour",
+            "Lavé à chaque rotation ; les articles usés ou abîmés sont remplacés."
+          ],
+          [
+            "Charges de parties communes du condo (CAM)",
+            "≈ 40–80 ฿ par m² et par mois",
+            "Fixées par l’immeuble ; condos uniquement. Vérifiez le montant réel sur la page du projet."
+          ],
+          [
+            "Assurance et taxe annuelle",
+            "Une fois par an",
+            "Assurance propriétaire bailleur et taxe annuelle sur les terrains et bâtiments."
+          ]
+        ]
+      },
+      "p2": [
+        "Le ménage et le linge augmentent avec le nombre de séjours : ils pèsent surtout en courte durée. Demandez toujours comment les réparations sont facturées : au coût réel avec justificatifs, ou avec une marge. Une commission faible peut être compensée par des factures de réparation gonflées : exigez des relevés mensuels détaillés."
+      ]
+    },
+    {
+      "h2": "Qui paie quoi en location de courte ou de longue durée ?",
+      "p": [
+        "En bref : en courte durée, le propriétaire paie presque toutes les charges ; avec un bail de longue durée, le locataire paie normalement les services et internet et le propriétaire garde les frais liés au bien. C’est pourquoi un loyer longue durée peut rapporter en net presque autant qu’une location de courte durée, plus que les tarifs affichés ne le laissent penser."
+      ],
+      "table": {
+        "head": [
+          "Poste",
+          "Location de courte durée (saisonnière)",
+          "Bail de longue durée"
+        ],
+        "rows": [
+          [
+            "Électricité et eau",
+            "Propriétaire, car les voyageurs les utilisent librement",
+            "Locataire"
+          ],
+          [
+            "Internet",
+            "Propriétaire, ≈ 700 ฿ par mois",
+            "Généralement le locataire"
+          ],
+          [
+            "Piscine et jardin",
+            "Propriétaire",
+            "Souvent le propriétaire, pour protéger le bien"
+          ],
+          [
+            "Ménage",
+            "Propriétaire après chaque départ, souvent compensé par les frais de ménage des voyageurs",
+            "Locataire pendant le séjour ; ménage de départ prélevé sur le dépôt"
+          ],
+          [
+            "Linge et consommables",
+            "Propriétaire ; les dégâts peuvent être réclamés sur le dépôt du voyageur ou auprès de la plateforme",
+            "Le locataire apporte le sien"
+          ],
+          [
+            "Charges communes, assurance, taxe",
+            "Propriétaire",
+            "Propriétaire"
+          ]
+        ]
+      },
+      "p2": [
+        "Les baux longue durée entraînent aussi moins de vacance et aucun ménage de rotation. La courte durée génère généralement un revenu brut plus élevé, mais supporte ces frais et des honoraires de gestion plus élevés. Utilisez le calculateur de rendement ci-dessous avec vos propres chiffres pour comparer les résultats nets."
+      ]
+    },
+    {
+      "h2": "Calculez vos revenus locatifs potentiels à Phuket",
+      "p": [
+        "Vous comptez investir dans un bien à Phuket ? Estimez les revenus locatifs potentiels, les frais d’exploitation, la trésorerie annuelle et le rendement avec notre calculateur d’investissement interactif."
+      ],
+      "block": "calc-link"
+    },
+    {
+      "h2": "Avant de signer",
+      "ul": [
+        "Quel est le pourcentage, et sur quelle base est-il calculé ?",
+        "Quels services sont inclus, et lesquels sont en supplément ?",
+        "À quelle fréquence êtes-vous payé et recevez-vous un relevé mensuel ?",
+        "Existe-t-il un plafond de dépenses de réparation au-delà duquel votre accord est requis ?",
+        "Quelles sont les conditions d’usage par le propriétaire, la durée du contrat et les modalités de résiliation ?"
+      ]
+    },
+    {
+      "h2": "Location de courte durée : les points juridiques",
+      "p": [
+        "En Thaïlande, la location de courte durée peut relever de l’Hotel Act, qui impose une licence, et les séjours de moins de 30 jours sont généralement considérés comme une activité hôtelière. Le règlement du condominium peut aussi restreindre les courts séjours. Les exigences évoluent : confirmez-les pour votre immeuble auprès d’un avocat thaïlandais qualifié et de votre gestionnaire."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "Combien coûte la gestion immobilière à Phuket ?",
+      "a": "Les taux varient selon la société, le bien et l’étendue des services. Les fourchettes indicatives publiées sont d’environ 15–30 % en courte durée et 8–15 % en longue durée. Demandez par écrit le pourcentage, la base de calcul et les services inclus."
+    },
+    {
+      "q": "Les revenus locatifs sont-ils garantis ?",
+      "a": "Non. Les revenus dépendent du bien, de la saison, des tarifs, de la gestion et des règles applicables."
+    },
+    {
+      "q": "Quelles charges un bailleur à Phuket paie-t-il en plus des frais de gestion ?",
+      "a": "Généralement les services et internet en courte durée, l’entretien de la piscine et du jardin pour les villas, le ménage et le linge après chaque séjour, les charges de parties communes d’un condo (environ 40–80 ฿ par m² et par mois), l’assurance et la taxe annuelle sur les terrains et bâtiments. Les montants sont indicatifs et dépendent du bien."
+    },
+    {
+      "q": "Qui paie l’électricité et l’eau dans une location à Phuket ?",
+      "a": "En courte durée, c’est normalement le propriétaire, car les voyageurs utilisent librement les services. Avec un bail longue durée, le locataire paie généralement l’électricité, l’eau et souvent internet."
+    },
+    {
+      "q": "Où puis-je estimer mes revenus locatifs et mon rendement ?",
+      "a": "Utilisez notre calculateur de rendement locatif à Phuket. Il estime revenus, frais, rendement net, trésorerie mensuelle et délai de récupération en location longue durée, courte durée ou hybride à partir de vos chiffres, et ne promet aucun rendement."
+    }
+  ],
+  "relatedGuides": [
+    "phuket-rental-yield-calculator",
+    "condo-sinking-fund-common-area-fees-phuket",
+    "freehold-leasehold",
+    "buying-villa-vs-condominium"
+  ],
+  "related": [
+    {
+      "href": "/sale/",
+      "label": "Biens à vendre à Phuket"
+    },
+    {
+      "href": "/contact/",
+      "label": "Contacter Nightdestiny"
+    }
+  ],
+  "projects": [
+    "the-one-naiharn",
+    "botanica-montazure"
+  ],
+  "locations": [
+    "rawai",
+    "kamala"
+  ],
+  "waMsg": "Bonjour ! Je suis intéressé par un bien à Phuket à mettre en location. Pourriez-vous m’indiquer les options de gestion locative et leurs coûts ?",
+  "sources": [
+    {
+      "name": "Phuket101 : sociétés de gestion de villas",
+      "url": "https://www.phuket101.net/villa-management-companies-in-phuket/"
+    },
+    {
+      "name": "OneFineBnB : avis sur les gestionnaires à Phuket",
+      "url": "https://onefinebnb.com/phuket"
+    },
+    {
+      "name": "Nishimura & Asahi : point juridique sur la location de courte durée (janv. 2026)",
+      "url": "https://www.nishimura.com/en/knowledge/publications/20260115-118456"
+    },
+    {
+      "name": "Tilleke & Gibbins : réglementation de l’activité hôtelière",
+      "url": "https://www.tilleke.com/insights/operating-hotel-business-new-regulations-using-certain-types-building/9/"
+    }
+  ],
+  "status": "needs-legal-review",
+  "disclaimer": "Informations générales uniquement, sans valeur de conseil juridique, fiscal ou financier. Les fourchettes d’honoraires sont des chiffres de marché indicatifs issus de sources publiées, et non des prix ou devis Nightdestiny. Confirmez chaque point auprès d’un avocat thaïlandais agréé, d’un conseiller fiscal et de votre société de gestion."
+}

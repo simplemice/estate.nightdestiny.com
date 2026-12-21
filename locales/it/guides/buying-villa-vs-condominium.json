@@ -1,0 +1,113 @@
+{
+  "category": "legal",
+  "published": "2026-11-26",
+  "modified": "2026-11-26",
+  "title": "Comprare una villa privata o un appartamento a Phuket",
+  "description": "Villa o condo a Phuket? Confronto tra proprietà per stranieri, costi di gestione, uso per affitto e zone adatte, con progetti dal nostro catalogo.",
+  "h1": "Comprare una villa privata o un appartamento in condominio a Phuket",
+  "sub": "Le differenze principali prima di scegliere",
+  "intro": "A Phuket gli acquirenti scelgono di solito tra una villa privata con piscina e un appartamento in condominio. Differiscono per il modo in cui uno straniero può possederli, per i costi di gestione e per la facilità con cui si possono lasciare vuoti o affittare. Questa guida mette a confronto i punti principali.",
+  "sections": [
+    {
+      "h2": "Differenze principali",
+      "ul": [
+        "Spazio e privacy: una villa ha il proprio lotto, il giardino e di solito una piscina privata; un condo condivide edificio, piscina e palestra.",
+        "Manutenzione: il proprietario di una villa organizza piscina, giardino e riparazioni; in un condo la persona giuridica si occupa delle parti comuni.",
+        "Sicurezza e «chiudi e parti»: un condo con reception e sorveglianza è più semplice da lasciare incustodito.",
+        "Prezzo: le ville sono di solito più grandi e costano di più in totale; i condomini offrono prezzi d’ingresso più bassi."
+      ]
+    },
+    {
+      "h2": "Il nostro catalogo a confronto",
+      "p": [
+        "La tabella è costruita a partire dai progetti del nostro catalogo. Aprite un progetto per vedere tipologie, superfici e prezzi."
+      ],
+      "block": "compare",
+      "p2": []
+    },
+    {
+      "h2": "Proprietà per stranieri e costi di gestione",
+      "p": [
+        "Gli stranieri possono generalmente detenere un appartamento in condominio in piena proprietà entro la quota straniera del 49% di un edificio. Di norma uno straniero non può possedere terreni in piena proprietà, perciò le ville sono spesso offerte in leasehold o tramite altre strutture: chiedete una consulenza legale sul titolo esatto. Consultate la nostra guida su freehold e leasehold.",
+        "I proprietari di un condo pagano le spese per le aree comuni e un sinking fund (fondo di riserva); i proprietari di villa pagano la propria piscina, il giardino e le riparazioni, e alcuni complessi di ville prevedono anche una quota comunitaria. Confrontate le cifre mensili reali, non solo il prezzo."
+      ]
+    },
+    {
+      "h2": "Affitto e zone",
+      "p": [
+        "Le ville sono adatte a famiglie e gruppi e si possono affittare a tariffe per notte più alte, con più lavoro e costi per ogni prenotazione. I condo sono più facili da gestire e l’offerta con cui confrontarsi è maggiore. Gli affitti brevi sono regolamentati e molti condomini li limitano: verificate prima di acquistare. In generale, i progetti di ville si concentrano in zone come Si Sunthon, Thalang e Layan, e i progetti di condomini a Rawai, Karon, Kata e Kamala; consultate le pagine delle zone per l’offerta attuale."
+      ]
+    },
+    {
+      "h2": "A chi si adatta ciascuna soluzione",
+      "ul": [
+        "Un condo può essere adatto a chi desidera un prezzo d’ingresso più basso, servizi condivisi e la comodità di chiudere e partire.",
+        "Una villa può essere adatta a chi desidera spazio, privacy e piscina privata e accetta una maggiore manutenzione.",
+        "Chi intende affittare dovrebbe chiedere in che modo è consentito affittare il tipo di immobile scelto."
+      ],
+      "p2": [
+        "Visitate entrambe le tipologie, chiedete l’elenco completo dei costi e richiedete una consulenza legale indipendente prima di prenotare."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "Uno straniero può comprare una villa a Phuket?",
+      "a": "Uno straniero può di solito possedere l’edificio ma non il terreno in piena proprietà, perciò le ville sono spesso in leasehold o detenute tramite un’altra struttura. Chiedete una consulenza legale sulla struttura prima di versare una caparra."
+    },
+    {
+      "q": "Quale ha costi di gestione inferiori?",
+      "a": "Dipende dal progetto. Confrontate le spese per le aree comuni e il sinking fund di un condo con i costi di piscina, giardino e riparazioni di una villa."
+    }
+  ],
+  "compare": {
+    "a": {
+      "label": "Ville",
+      "category": "Villa",
+      "link": "/sale/"
+    },
+    "b": {
+      "label": "Condomini",
+      "category": "Condominium"
+    },
+    "countOnly": true
+  },
+  "relatedGuides": [
+    "freehold-leasehold",
+    "condo-sinking-fund-common-area-fees-phuket",
+    "property-management-phuket",
+    "phuket-rental-yield-calculator"
+  ],
+  "related": [
+    {
+      "href": "/sale/",
+      "label": "Immobili in vendita a Phuket"
+    },
+    {
+      "href": "/projects/",
+      "label": "Nuovi progetti immobiliari a Phuket"
+    }
+  ],
+  "projects": [
+    "botanica-montazure",
+    "the-one-naiharn"
+  ],
+  "locations": [
+    "rawai",
+    "kamala",
+    "layan"
+  ],
+  "waMsg": "Buongiorno! Sto decidendo tra una villa e un appartamento in condominio a Phuket. Potete suggerirmi dei progetti?",
+  "sources": [
+    {
+      "name": "Land Department thailandese",
+      "url": "https://www.dol.go.th/"
+    },
+    {
+      "name": "Office of the Council of State (leggi thailandesi)",
+      "url": "https://www.krisdika.go.th/"
+    }
+  ],
+  "status": "needs-legal-review",
+  "disclaimer": "Informazioni di carattere generale, non costituiscono consulenza legale o fiscale, e norme e prassi possono cambiare. Verificate ogni punto con un avvocato thailandese abilitato e con il Land Department (ufficio del catasto) prima di versare una caparra."
+}

@@ -1,0 +1,115 @@
+{
+  "name": "Phuket Town",
+  "updated": "2026-11-28",
+  "seoTitle": "Phuket Town: guida alla zona, affitti e immobili",
+  "seoDescription": "Phuket Town: centro commerciale e culturale dell'isola con Old Town, ospedali, scuole e gli affitti più bassi. Guida, canoni, mercato e domande frequenti.",
+  "intro": "Phuket Town è il capoluogo e il centro commerciale dell'isola, nota per la colorata Old Town sino-portoghese, i mercati e la cucina. Ospita i principali ospedali, scuole e uffici pubblici e ha in genere gli affitti più bassi dell'isola.",
+  "overview": "Phuket Town si trova sul lato est dell'isola, a circa 20–30 minuti di auto dalle spiagge della costa occidentale. La Old Town intorno a Thalang, Dibuk e Krabi Road ha shophouse restaurate, caffè e gallerie, mentre le parti più nuove della città hanno centri commerciali, ospedali e complessi residenziali.\nIl nostro catalogo elenca progetti in città e nei dintorni, oltre che nelle vicine zone di Ko Kaeo e Kathu.",
+  "nearbyAreas": [
+    "ko-kaeo",
+    "kathu",
+    "chalong"
+  ],
+  "suitableFor": [
+    "Chi lavora in città",
+    "Famiglie che vogliono scuole e ospedali vicini",
+    "Inquilini a lungo termine attenti al budget",
+    "Amanti della cucina e della cultura locale"
+  ],
+  "highlights": [
+    "Storica Old Town con shophouse sino-portoghesi",
+    "Principali ospedali, scuole e uffici pubblici",
+    "Mercato domenicale della walking street su Thalang Road",
+    "Gli affitti medi più bassi dell'isola"
+  ],
+  "photos": [
+    {
+      "image": "/assets/images/rent/phuket-old-town.jpg",
+      "alt": "Shophouse sino-portoghesi nella Phuket Old Town",
+      "author": "Ryomaandres",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Phuket_Old_Town_3.jpg"
+    },
+    {
+      "image": "/assets/images/areas/phuket-town/phuket-town-clock-tower.jpg",
+      "alt": "Torre dell'orologio e shophouse nella Phuket Old Town",
+      "author": "Mussi Katz from Israel",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Phuket_old_town_(52549766215).jpg"
+    },
+    {
+      "image": "/assets/images/areas/phuket-town/phuket-town-shophouses.jpg",
+      "alt": "Colorate shophouse sino-portoghesi a Phuket Town",
+      "author": "Christophe95",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Buildings_in_Old_Phuket_Town.jpg"
+    }
+  ],
+  "stats": [],
+  "map": {
+    "lat": 7.8846,
+    "lng": 98.3921,
+    "zoom": 15
+  },
+  "lifestyle": "Phuket Town è una vera città thailandese: mercati freschi, street food e ristoranti, caffè, la walking street della domenica, il belvedere di Khao Rang e il parco di Saphan Hin. La vita quotidiana costa meno che nelle zone balneari e ospedali, scuole e centri commerciali sono vicini.",
+  "beaches": "Phuket Town non ha spiagge balneabili; qui la costa è fatta di mangrovie e porto. Le spiagge più vicine delle coste occidentale e meridionale sono a circa 20–30 minuti di auto.",
+  "rentalMarket": "Phuket Town è soprattutto un mercato di affitti a lungo termine, con i canoni tipici più bassi dell'isola. Gli inquilini includono professionisti thailandesi e stranieri, insegnanti, personale sanitario, studenti e famiglie; la domanda turistica è ridotta.",
+  "rentalDetails": [
+    {
+      "title": "Affitti a lungo termine",
+      "text": "Domanda costante di condomini funzionali, townhouse e case vicino a lavoro, scuole e ospedali."
+    },
+    {
+      "title": "Affitti a breve termine",
+      "text": "Limitati; soprattutto viaggiatori d'affari e visitatori della Old Town."
+    },
+    {
+      "title": "Tipologie adatte",
+      "text": "Monolocali e appartamenti con 1 camera, townhouse e case unifamiliari."
+    },
+    {
+      "title": "Vantaggi e limiti",
+      "text": "Vantaggio: affitti accessibili e domanda locale tutto l'anno. Limiti: nessuna spiaggia e canoni più bassi rispetto alle zone turistiche."
+    }
+  ],
+  "investment": "Phuket Town è adatta a chi cerca immobili accessibili e inquilini a lungo termine più che redditi da affitti turistici. I canoni sono più bassi che nelle zone balneari, ma la domanda di chi vive e lavora in città è costante.",
+  "investmentDetails": [
+    {
+      "title": "Profili tipici di investitori",
+      "text": "Investitori in affitti a lungo termine e acquirenti che vi abitano."
+    },
+    {
+      "title": "Rischi da considerare",
+      "text": "Canoni più bassi rispetto alle zone turistiche; gli edifici più vecchi possono richiedere ristrutturazioni."
+    },
+    {
+      "title": "Costi di proprietà",
+      "text": "Spese condominiali, manutenzione e periodi senza inquilini."
+    }
+  ],
+  "faq": [
+    {
+      "question": "Phuket Town è un buon posto dove vivere?",
+      "answer": "Phuket Town è adatta a chi vuole la vita di città, la cucina locale, ospedali e scuole vicini e un costo della vita inferiore rispetto alle zone balneari."
+    },
+    {
+      "question": "Ci sono spiagge a Phuket Town?",
+      "answer": "No. Le spiagge più vicine delle coste occidentale e meridionale sono a circa 20–30 minuti di auto."
+    },
+    {
+      "question": "Gli stranieri possono comprare casa a Phuket Town?",
+      "answer": "Sì, secondo le norme thailandesi: le unità in condominio possono essere in piena proprietà entro la quota estera del 49% dell'edificio, mentre townhouse, case e terreni si acquistano di solito con un leasing registrato o tramite altre strutture legali. Fai verificare il titolo da un avvocato."
+    },
+    {
+      "question": "Che cos'è la Phuket Old Town?",
+      "answer": "Il centro storico intorno a Thalang, Dibuk e Krabi Road, con colorate shophouse sino-portoghesi, caffè, gallerie e il mercato domenicale della walking street."
+    },
+    {
+      "question": "Quali ospedali ci sono a Phuket Town?",
+      "answer": "A Phuket Town si trovano i principali ospedali dell'isola, tra cui l'ospedale pubblico Vachira Phuket Hospital e ospedali privati come il Bangkok Hospital Phuket."
+    }
+  ]
+}

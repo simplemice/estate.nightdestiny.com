@@ -1,0 +1,115 @@
+{
+  "name": "Phuket Town",
+  "updated": "2026-11-28",
+  "seoTitle": "Phuket Town : guide du quartier, loyers et immobilier",
+  "seoDescription": "Phuket Town : centre économique et culturel de l’île, vieille ville, hôpitaux, écoles et loyers les plus bas. Guide du quartier, marché locatif et FAQ.",
+  "intro": "Phuket Town est la capitale et le centre commercial de l’île, réputée pour sa vieille ville sino-portugaise colorée, ses marchés et sa cuisine. On y trouve les principaux hôpitaux, les écoles et les administrations, et généralement les loyers les plus bas de l’île.",
+  "overview": "Phuket Town se situe sur le côté est de l’île, à environ 20 à 30 minutes en voiture des plages de la côte ouest. La vieille ville, autour des rues Thalang, Dibuk et Krabi, compte des maisons-boutiques restaurées, des cafés et des galeries, tandis que les quartiers plus récents abritent centres commerciaux, hôpitaux et lotissements.\nNotre catalogue répertorie des projets en ville et autour, ainsi que dans les secteurs voisins de Ko Kaeo et Kathu.",
+  "nearbyAreas": [
+    "ko-kaeo",
+    "kathu",
+    "chalong"
+  ],
+  "suitableFor": [
+    "Personnes travaillant en ville",
+    "Familles souhaitant des écoles et des hôpitaux à proximité",
+    "Locataires à l’année soucieux de leur budget",
+    "Amateurs de cuisine et de culture locales"
+  ],
+  "highlights": [
+    "Vieille ville historique aux maisons-boutiques sino-portugaises",
+    "Principaux hôpitaux, écoles et administrations",
+    "Marché piétonnier du dimanche sur Thalang Road",
+    "Loyers moyens les plus bas de l’île"
+  ],
+  "photos": [
+    {
+      "image": "/assets/images/rent/phuket-old-town.jpg",
+      "alt": "Maisons-boutiques sino-portugaises dans la vieille ville de Phuket",
+      "author": "Ryomaandres",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Phuket_Old_Town_3.jpg"
+    },
+    {
+      "image": "/assets/images/areas/phuket-town/phuket-town-clock-tower.jpg",
+      "alt": "Tour de l’horloge et maisons-boutiques dans la vieille ville de Phuket",
+      "author": "Mussi Katz from Israel",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Phuket_old_town_(52549766215).jpg"
+    },
+    {
+      "image": "/assets/images/areas/phuket-town/phuket-town-shophouses.jpg",
+      "alt": "Maisons-boutiques sino-portugaises colorées à Phuket Town",
+      "author": "Christophe95",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Buildings_in_Old_Phuket_Town.jpg"
+    }
+  ],
+  "stats": [],
+  "map": {
+    "lat": 7.8846,
+    "lng": 98.3921,
+    "zoom": 15
+  },
+  "lifestyle": "Phuket Town est une véritable ville thaïlandaise : marchés de produits frais, cuisine de rue et restaurants, cafés, rue piétonne du dimanche, point de vue de Khao Rang et parc de Saphan Hin. La vie quotidienne y est moins chère que dans les secteurs de plage, et les hôpitaux, écoles et centres commerciaux sont tout proches.",
+  "beaches": "Phuket Town n’a pas de plage de baignade ; la côte y est faite de mangroves et d’un port. Les plages les plus proches, sur les côtes ouest et sud, sont à environ 20 à 30 minutes en voiture.",
+  "rentalMarket": "Phuket Town est principalement un marché de location longue durée, avec les loyers habituels les plus bas de l’île. Les locataires comprennent des cadres thaïlandais et étrangers, des enseignants, du personnel médical, des étudiants et des familles ; la demande de vacances est faible.",
+  "rentalDetails": [
+    {
+      "title": "Location longue durée",
+      "text": "Demande régulière d’appartements fonctionnels, de maisons de ville et de maisons près du travail, des écoles et des hôpitaux."
+    },
+    {
+      "title": "Location de courte durée",
+      "text": "Limitée ; surtout des voyageurs d’affaires et des visiteurs de la vieille ville."
+    },
+    {
+      "title": "Types de biens adaptés",
+      "text": "Studios et appartements d’une chambre, maisons de ville et maisons familiales."
+    },
+    {
+      "title": "Atouts et limites",
+      "text": "Atout : loyers abordables et demande locale toute l’année. Limites : pas de plage et loyers inférieurs à ceux des zones touristiques."
+    }
+  ],
+  "investment": "Phuket Town convient aux acheteurs qui recherchent un bien abordable et des locataires à l’année plutôt que des revenus saisonniers. Les loyers sont inférieurs à ceux des secteurs de plage, mais la demande des personnes vivant et travaillant en ville est stable.",
+  "investmentDetails": [
+    {
+      "title": "Profils d’investisseurs types",
+      "text": "Investisseurs en location longue durée et propriétaires occupants."
+    },
+    {
+      "title": "Risques à considérer",
+      "text": "Loyers inférieurs à ceux des zones touristiques ; les immeubles anciens peuvent nécessiter des travaux."
+    },
+    {
+      "title": "Coûts de détention",
+      "text": "Charges de copropriété, entretien et périodes sans locataire."
+    }
+  ],
+  "faq": [
+    {
+      "question": "Phuket Town est-elle agréable à vivre ?",
+      "answer": "Phuket Town convient à ceux qui veulent la vie citadine, la cuisine locale, des hôpitaux et des écoles à proximité et un coût de la vie inférieur à celui des secteurs de plage."
+    },
+    {
+      "question": "Y a-t-il des plages à Phuket Town ?",
+      "answer": "Non. Les plages les plus proches, sur les côtes ouest et sud, sont à environ 20 à 30 minutes en voiture."
+    },
+    {
+      "question": "Les étrangers peuvent-ils acheter un bien à Phuket Town ?",
+      "answer": "Oui, dans le cadre de la loi thaïlandaise : les appartements peuvent être détenus en pleine propriété dans la limite du quota étranger de 49 % d’une résidence, tandis que les maisons de ville, maisons et terrains s’acquièrent généralement avec un bail enregistré ou via d’autres montages juridiques. Faites vérifier le titre par un avocat."
+    },
+    {
+      "question": "Qu’est-ce que la vieille ville de Phuket ?",
+      "answer": "Le centre historique autour des rues Thalang, Dibuk et Krabi, avec ses maisons-boutiques sino-portugaises colorées, ses cafés, ses galeries et son marché piétonnier du dimanche."
+    },
+    {
+      "question": "Quels hôpitaux se trouvent à Phuket Town ?",
+      "answer": "Phuket Town abrite les principaux hôpitaux de l’île, dont l’hôpital public Vachira Phuket Hospital et des hôpitaux privés tels que Bangkok Hospital Phuket."
+    }
+  ]
+}

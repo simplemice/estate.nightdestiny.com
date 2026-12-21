@@ -1,0 +1,94 @@
+{
+  "category": "locations",
+  "title": "Rawai ou Nai Harn : où acheter un condo à Phuket ?",
+  "description": "Rawai et Nai Harn comparés : cadre, plages, types de projets, prix annoncés et avancement selon notre catalogue, et à qui convient chaque secteur.",
+  "h1": "Rawai ou Nai Harn",
+  "sub": "Deux secteurs voisins à la pointe sud de Phuket",
+  "intro": "Rawai et Nai Harn sont voisins dans le sud de Phuket et ont beaucoup en commun : une ambiance résidentielle, une communauté à l’année plus importante que dans les grandes stations touristiques et un long trajet depuis l’aéroport. Ils gardent pourtant des caractères différents. Ce comparatif associe le contexte des secteurs aux chiffres de notre propre catalogue.",
+  "sections": [
+    {
+      "h2": "Cadre et ambiance",
+      "p": [
+        "Rawai se trouve sur la côte sud, entre Nai Harn et Chalong. On y trouve un front de mer vivant avec la plage de Rawai et sa jetée, des restaurants locaux et le choix le plus large de notre catalogue : condominiums, villas avec piscine et maisons de ville.",
+        "Nai Harn s’organise autour de la plage de Nai Harn et du lac situé derrière, avec la plage de Ya Nui et le point de vue du cap Promthep tout proches. Il est plus petit et plus calme que la plupart des stations de la côte ouest, et le catalogue y compte moins de projets."
+      ]
+    },
+    {
+      "h2": "Notre catalogue en parallèle",
+      "p": [
+        "Le tableau est établi à partir de nos données de projets. Lorsque l’adresse d’un projet mentionne Nai Harn, nous le comptons sous Nai Harn ; le reste du secteur de Rawai est compté sous Rawai."
+      ],
+      "block": "compare"
+    },
+    {
+      "h2": "À qui convient généralement chaque secteur",
+      "ul": [
+        "Rawai : les acheteurs qui veulent du choix en projets et en types de biens, une scène culinaire locale et un point d’ancrage pour vivre à Phuket.",
+        "Nai Harn : les acheteurs qui veulent être près de la plage et du lac et acceptent un choix de projets plus restreint.",
+        "Les deux : les acheteurs qui comptent vivre à Phuket et n’ont pas besoin d’être près de l’aéroport."
+      ],
+      "p": []
+    },
+    {
+      "h2": "Points pratiques",
+      "ul": [
+        "Aéroport : d’après nos données, le sud représente le plus long trajet depuis l’aéroport de Phuket, environ une heure en voiture pour Rawai.",
+        "Plage : consultez la section « À proximité » de chaque page de projet, qui indique la distance à la plage la plus proche (souvent à vol d’oiseau et non par la route).",
+        "Écoles et hôpitaux : le secteur de Rawai compte des écoles internationales et des hôpitaux cités dans les données des projets ; confirmez les temps de trajet pour le projet précis."
+      ],
+      "p": []
+    }
+  ],
+  "faq": [
+    {
+      "q": "Quel secteur est le moins cher ?",
+      "a": "Consultez le tableau ci-dessus : il indique le prix annoncé le plus bas par secteur dans notre catalogue. C’est un prix d’entrée, pas une moyenne, et il évolue."
+    },
+    {
+      "q": "Nai Harn a-t-il sa propre page de quartier ?",
+      "a": "Oui. Nai Harn a sa propre page pour les projets proches de la plage de Nai Harn ; la page Rawai couvre le reste du secteur de Rawai, et les deux pages renvoient l’une à l’autre."
+    }
+  ],
+  "relatedGuides": [
+    "best-areas-to-buy-property-phuket"
+  ],
+  "related": [
+    {
+      "href": "/locations/rawai/",
+      "label": "Immobilier à vendre à Rawai"
+    }
+  ],
+  "projects": [
+    "the-one-naiharn",
+    "babylon-sky-garden-2",
+    "the-title-cielo-rawai",
+    "next-point-rawai",
+    "sunny-moon-village"
+  ],
+  "locations": [
+    "rawai"
+  ],
+  "waMsg": "Bonjour ! Je compare Rawai et Nai Harn. Pouvez-vous me proposer des projets adaptés à mon budget ?",
+  "sources": [
+    {
+      "name": "Office du tourisme de Thaïlande",
+      "url": "https://www.tourismthailand.org/"
+    }
+  ],
+  "status": "reviewed-by-nightdestiny",
+  "disclaimer": "Informations générales uniquement. Les prix, la disponibilité et les caractéristiques des projets évoluent : confirmez-les auprès de nous et du promoteur avant de décider.",
+  "published": "2026-11-23",
+  "modified": "2026-11-23",
+  "compare": {
+    "a": {
+      "label": "Rawai",
+      "slug": "rawai",
+      "exclude": "nai\\s*harn",
+      "link": "/locations/rawai/"
+    },
+    "b": {
+      "label": "Nai Harn",
+      "match": "nai\\s*harn"
+    }
+  }
+}

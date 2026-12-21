@@ -1,0 +1,110 @@
+{
+  "name": "Mai Khao",
+  "intro": "Mai Khao è la spiaggia più lunga e più naturale di Phuket e si estende lungo la costa nord-occidentale all'interno del Parco Nazionale di Sirinat. Ospita grandi resort e pochi progetti residenziali, con l'aeroporto all'estremità meridionale.",
+  "overview": "Mai Khao è la più settentrionale delle aree del nostro catalogo, sulla costa nord-occidentale di Phuket nel distretto di Thalang, oltre Nai Yang. Elenchiamo qui due progetti: un condominio (Maviston Mai Khao) e un complesso di ville con piscina privata vicino a Mai Khao Beach.\nI dati dei nostri progetti non riportano ancora distanze per quest'area, quindi chiedici i tempi di percorrenza per la spiaggia e l'aeroporto.",
+  "nearbyAreas": [
+    "naiyang"
+  ],
+  "suitableFor": [
+    "Acquirenti che cercano privacy e natura",
+    "Case vacanza gestite dal resort",
+    "Viaggiatori che apprezzano la vicinanza all'aeroporto"
+  ],
+  "highlights": [
+    "La spiaggia più lunga di Phuket",
+    "Area protetta di nidificazione delle tartarughe marine",
+    "Vicina all'aeroporto",
+    "Ambiente molto tranquillo in stile resort"
+  ],
+  "photos": [
+    {
+      "image": "/assets/images/areas/mai-khao/mai-khao-beach.jpg",
+      "alt": "La lunga e tranquilla spiaggia di Mai Khao",
+      "author": "Xatab86",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mai_Khao.jpg"
+    },
+    {
+      "image": "/assets/images/areas/mai-khao/mai-khao-plane.jpg",
+      "alt": "Un aereo in atterraggio sopra Mai Khao Beach",
+      "author": "Ben Reeves from Phuket, Thailand",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mai_Khao_Banner.jpg"
+    },
+    {
+      "image": "/assets/images/areas/mai-khao/mai-khao-coast.jpg",
+      "alt": "La costa di Mai Khao",
+      "author": "::::=UT=::::",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Unnamed_Road,_Tambon_Mai_Khao,_Amphoe_Thalang,_Chang_Wat_Phuket_83110,_Thailand_-_panoramio.jpg"
+    }
+  ],
+  "stats": [],
+  "map": {
+    "lat": 8.1456,
+    "lng": 98.2972,
+    "zoom": 13
+  },
+  "lifestyle": "Mai Khao è molto tranquilla, con ristoranti dei resort, un piccolo villaggio locale e la zona commerciale Turtle Village. Per la maggior parte delle necessità quotidiane bisogna spostarsi in auto.",
+  "beaches": "Mai Khao Beach si estende per molti chilometri con pochi edifici. La sua estremità meridionale è famosa per gli aerei che atterrano proprio sopra le teste. La spiaggia è un sito di nidificazione delle tartarughe marine e le onde possono essere forti durante il monsone.",
+  "rentalMarket": "A Mai Khao gli affitti sono soprattutto soggiorni turistici gestiti dai resort. Il mercato è piccolo e rivolto a ospiti che cercano una spiaggia tranquilla e naturale.",
+  "rentalDetails": [
+    {
+      "title": "Affitti turistici a breve termine",
+      "text": "Unità in resort e condotel affittate ai turisti, soprattutto nella stagione secca."
+    },
+    {
+      "title": "Affitti a lungo termine",
+      "text": "Limitati, perché i servizi quotidiani sono lontani."
+    },
+    {
+      "title": "Tipologie adatte",
+      "text": "Condomini e ville gestiti dal resort."
+    },
+    {
+      "title": "Vantaggi e limiti",
+      "text": "Vantaggio: spiaggia unica e poco affollata. Limiti: pochi servizi, distanza dal resto dell'isola e bacino di inquilini ridotto."
+    }
+  ],
+  "investment": "Mai Khao è adatta a chi mette al primo posto natura e privacy, spesso con gestione del resort. Il reddito da affitto è in genere stagionale e dipende dall'operatore.",
+  "investmentDetails": [
+    {
+      "title": "Profili tipici di investitori",
+      "text": "Proprietari di case vacanza che si affidano alla gestione del resort."
+    },
+    {
+      "title": "Rischi da considerare",
+      "text": "Mercato piccolo, dipendenza dall'operatore del resort e vincoli del parco nazionale."
+    },
+    {
+      "title": "Costi di proprietà",
+      "text": "Oneri del resort, commissione di gestione e manutenzione."
+    }
+  ],
+  "faq": [
+    {
+      "question": "Mai Khao è la spiaggia più lunga di Phuket?",
+      "answer": "Sì, Mai Khao è generalmente descritta come la spiaggia più lunga di Phuket e corre lungo la costa nord-occidentale all'interno del Parco Nazionale di Sirinat."
+    },
+    {
+      "question": "Si possono vedere gli aerei a Mai Khao Beach?",
+      "answer": "Sì, l'estremità meridionale della spiaggia è vicina alla pista e gli aerei atterrano proprio sopra le teste."
+    },
+    {
+      "question": "Mai Khao è adatta per nuotare?",
+      "answer": "Nella stagione secca sì; da circa maggio a ottobre onde e correnti possono essere forti."
+    },
+    {
+      "question": "Quanto dista Mai Khao dall'aeroporto?",
+      "answer": "I dati dei nostri progetti indicano circa 10–17 km dall'aeroporto internazionale di Phuket."
+    },
+    {
+      "question": "Ci sono negozi e ristoranti a Mai Khao?",
+      "answer": "Ci sono i ristoranti dei resort e la zona commerciale Turtle Village, ma per i servizi più grandi bisogna spostarsi in auto."
+    }
+  ],
+  "seoDescription": "Mai Khao, Phuket: immobili resort sulla spiaggia più lunga dell'isola, vicino all'aeroporto. Guida alla zona, prezzi indicati, mercato degli affitti e FAQ."
+}

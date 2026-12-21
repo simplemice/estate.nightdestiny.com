@@ -1,0 +1,115 @@
+{
+  "name": "Karon",
+  "intro": "Karon se distingue par sa longue plage ouverte, l’une des plus étendues de la côte ouest de Phuket, entre Patong et Kata. C’est un secteur balnéaire avec de grands hôtels le long de la route de la plage et des ruelles résidentielles plus calmes sur les collines à l’arrière.",
+  "overview": "Karon est un secteur balnéaire de la côte ouest, dans le district de Mueang Phuket, entre Patong au nord et Kata au sud. Les résidences répertoriées ici sont Vibe Residence Karon, The Kuartz, Ever Prime Residences et Ashiyana Heights, ainsi qu’un projet de villas avec piscine, Mali Thai Kata ; la plupart sont en prévente ou en construction, avec des livraisons annoncées à partir de 2028.\nAshiyana Heights et Mali Thai Kata sont décrits comme situés entre Karon et Kata, et les données des projets indiquent environ 1,1 à 1,4 km jusqu’à la plage de Kata ; Vibe Residence Karon est annoncé à environ 1 km de la plage de Karon (son promoteur met en avant 180 m, à vérifier sur place). Les distances manquent encore pour certains projets : demandez-nous les temps de trajet jusqu’à la plage, aux commerces et à l’aéroport.",
+  "nearbyAreas": [
+    "patong",
+    "kata"
+  ],
+  "suitableFor": [
+    "Vacanciers et propriétaires de résidence secondaire",
+    "Investisseurs en location de courte durée",
+    "Acheteurs voulant la vue mer à des prix inférieurs à Kata ou Surin"
+  ],
+  "highlights": [
+    "Longue plage de sable, spacieuse même en haute saison",
+    "Entre Kata et Patong",
+    "Appartements et villas sur les collines avec vue mer",
+    "Point de vue de Karon et Big Buddha à proximité"
+  ],
+  "photos": [
+    {
+      "image": "/assets/images/areas/karon/karon-beach.jpg",
+      "alt": "La longue courbe de sable de la plage de Karon",
+      "author": "กสิณธร ราชโอรส",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Karon_Beach,Phuket_(2).jpg"
+    },
+    {
+      "image": "/assets/images/areas/karon/karon-beach-south.jpg",
+      "alt": "La plage de Karon en regardant vers le sud, en direction de Kata",
+      "author": "กสิณธร ราชโอรส",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Karon_Beach,Phuket_(30).jpg"
+    },
+    {
+      "image": "/assets/images/areas/karon/karon-beach-sunset.jpg",
+      "alt": "Coucher de soleil sur la plage de Karon",
+      "author": "Pather alexiy",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sunset_at_Karon_Beach,_Phuket,_Thailand.JPG"
+    }
+  ],
+  "stats": [],
+  "map": {
+    "lat": 7.844,
+    "lng": 98.2934,
+    "zoom": 14
+  },
+  "lifestyle": "Karon offre une ambiance balnéaire détendue, avec restaurants, marchés et boutiques le long de la route de la plage et autour du rond-point de Karon. Les soirées y sont plus calmes qu’à Patong, mais plus animées qu’à Kata Noi ou Nai Harn.",
+  "beaches": "La plage de Karon est une longue bande de sable rectiligne, idéale pour la marche et la baignade en saison sèche. Comme le reste de la côte ouest, elle connaît de fortes vagues et des courants pendant la mousson. La plage de Kata se trouve juste après le cap sud.",
+  "rentalMarket": "Le marché locatif de Karon repose sur le tourisme, avec une demande concentrée en haute saison. La demande longue durée est modeste et vient surtout des personnes travaillant dans les hôtels et restaurants locaux.",
+  "rentalDetails": [
+    {
+      "title": "Location saisonnière de courte durée",
+      "text": "Les biens accessibles à pied depuis la plage, ou avec vue mer sur les collines, se louent le mieux. La présence de grands hôtels rend la concurrence vive."
+    },
+    {
+      "title": "Location longue durée",
+      "text": "Marché plus restreint que dans le sud de l’île ; les locataires sont surtout des employés du tourisme et des longs séjours."
+    },
+    {
+      "title": "Saisonnalité",
+      "text": "Forte demande d’environ novembre à avril, plus lente pendant la mousson."
+    },
+    {
+      "title": "Types de biens adaptés",
+      "text": "Appartements de style resort près de la plage ; villas avec vue mer pour les familles et les groupes."
+    },
+    {
+      "title": "Atouts et limites",
+      "text": "Atout : une destination balnéaire reconnue, avec de l’espace et des vues. Limites : saisonnalité, concurrence hôtelière, accès escarpé à certains projets et environ 46 à 49 km jusqu’à l’aéroport."
+    }
+  ],
+  "investment": "Karon intéresse les acheteurs qui souhaitent une résidence de vacances avec vue mer entre Patong et Kata. À vue comparable, les prix peuvent être inférieurs à ceux des baies les plus recherchées de la côte ouest, mais les revenus locatifs sont plus saisonniers.",
+  "investmentDetails": [
+    {
+      "title": "Profils d’investisseurs types",
+      "text": "Propriétaires de résidence de vacances et acheteurs de petits appartements destinés à la location saisonnière."
+    },
+    {
+      "title": "Risques à considérer",
+      "text": "Saisonnalité, concurrence des hôtels et routes d’accès raides vers certains sites à flanc de colline."
+    },
+    {
+      "title": "Coûts de détention",
+      "text": "Charges de copropriété, fonds d’amortissement (sinking fund), commission de gestion, ménage entre deux séjours et entretien."
+    }
+  ],
+  "faq": [
+    {
+      "question": "La plage de Karon est-elle propice à la baignade ?",
+      "answer": "En saison sèche (d’environ novembre à avril), la plage de Karon est agréable pour se baigner. D’environ mai à octobre, les vagues et les courants peuvent être forts : vérifiez toujours les drapeaux."
+    },
+    {
+      "question": "Karon est-il plus calme que Patong ?",
+      "answer": "Oui. Karon compte des restaurants et quelques lieux nocturnes, mais l’ambiance y est bien plus tranquille que dans le secteur de Bangla Road à Patong."
+    },
+    {
+      "question": "À quelle distance Karon se trouve-t-il de l’aéroport de Phuket ?",
+      "answer": "Nos données indiquent environ 46 à 49 km jusqu’à l’aéroport international de Phuket, soit généralement près d’une heure en voiture."
+    },
+    {
+      "question": "Les biens de Karon ont-ils vue sur la mer ?",
+      "answer": "De nombreux programmes sur les collines derrière Karon offrent une vue mer ; les hôtels en front de mer occupent une grande partie du terrain plat le long de la route de la plage."
+    },
+    {
+      "question": "Faut-il choisir Kata ou Karon ?",
+      "answer": "Kata possède un bourg plus petit et plus animé et deux baies ; Karon offre une plage plus longue et plus d’espace. Notre guide « Kata ou Karon » détaille les différences."
+    }
+  ],
+  "seoDescription": "Karon, Phuket : appartements et villas vue mer près de l’une des plus longues plages de l’île. Guide avec prix, marché locatif, FAQ et calcul du rendement."
+}

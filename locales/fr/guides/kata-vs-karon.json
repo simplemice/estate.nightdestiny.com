@@ -1,0 +1,96 @@
+{
+  "category": "locations",
+  "title": "Kata ou Karon : quelle plage pour acheter un condo ?",
+  "description": "Kata et Karon comparés pour les acheteurs : cadre, types de projets, prix annoncés et avancement selon notre catalogue, et comment vérifier l’adresse.",
+  "h1": "Kata ou Karon",
+  "sub": "Deux stations balnéaires voisines de la côte ouest de Phuket",
+  "intro": "Kata et Karon sont des stations balnéaires voisines qui partagent un même sous-district. Les acheteurs les comparent souvent pour leur ambiance touristique similaire. Ce guide montre ce que nous répertorions dans chacune et les points à vérifier, en particulier l’adresse exacte.",
+  "sections": [
+    {
+      "h2": "Le cadre",
+      "p": [
+        "Karon se situe entre Patong au nord et Kata au sud. Kata est au sud de Karon et au nord de Nai Harn. Toutes deux ont un front de plage bordé de restaurants et de commerces, et toutes deux sont très fréquentées en haute saison."
+      ]
+    },
+    {
+      "h2": "Notre catalogue en parallèle",
+      "p": [
+        "Les projets sont comptés selon le secteur indiqué dans leur adresse annoncée."
+      ],
+      "block": "compare"
+    },
+    {
+      "h2": "Attention aux adresses",
+      "p": [
+        "Les portails immobiliers divergent souvent sur le rattachement d’un projet à Kata ou à Karon, car les secteurs se touchent et partagent un sous-district. Plusieurs projets sont décrits comme situés entre les deux. Confirmez toujours l’adresse exacte et la distance à pied ou en voiture jusqu’à la plage qui vous intéresse ; la section « À proximité » de chaque page de projet indique les distances, souvent à vol d’oiseau."
+      ]
+    },
+    {
+      "h2": "À qui convient chaque secteur",
+      "ul": [
+        "Les acheteurs qui veulent une station animée avec restaurants et services à proximité peuvent apprécier l’une comme l’autre.",
+        "Les acheteurs qui envisagent la location de courte durée devraient d’abord vérifier le règlement de l’immeuble, car tous n’autorisent pas les courts séjours.",
+        "Les acheteurs qui comptent y vivre toute l’année devraient aussi visiter en basse saison."
+      ],
+      "p": []
+    }
+  ],
+  "faq": [
+    {
+      "q": "Laquelle est la plus calme ?",
+      "a": "Les deux sont animées en haute saison. Visitez à différents moments et examinez la rue et les environs du projet."
+    },
+    {
+      "q": "Les prix sont-ils plus bas dans l’une d’elles ?",
+      "a": "Voir le tableau : il indique le prix annoncé le plus bas par secteur dans notre catalogue. C’est un prix d’entrée, pas une moyenne."
+    }
+  ],
+  "relatedGuides": [
+    "best-areas-to-buy-property-phuket"
+  ],
+  "related": [
+    {
+      "href": "/locations/kata/",
+      "label": "Immobilier à vendre à Kata"
+    },
+    {
+      "href": "/locations/karon/",
+      "label": "Immobilier à vendre à Karon"
+    }
+  ],
+  "projects": [
+    "so-origin-kata-phuket",
+    "the-katabello",
+    "fizz",
+    "the-kuartz",
+    "vibe-karon",
+    "ashiyana-heights"
+  ],
+  "locations": [
+    "kata",
+    "karon"
+  ],
+  "waMsg": "Bonjour ! Je compare Kata et Karon. Pouvez-vous me proposer des projets adaptés à mon budget ?",
+  "sources": [
+    {
+      "name": "Office du tourisme de Thaïlande",
+      "url": "https://www.tourismthailand.org/"
+    }
+  ],
+  "status": "reviewed-by-nightdestiny",
+  "disclaimer": "Informations générales uniquement. Les prix, la disponibilité et les caractéristiques des projets évoluent : confirmez-les auprès de nous et du promoteur avant de décider.",
+  "published": "2026-11-23",
+  "modified": "2026-11-23",
+  "compare": {
+    "a": {
+      "label": "Kata",
+      "slug": "kata",
+      "link": "/locations/kata/"
+    },
+    "b": {
+      "label": "Karon",
+      "slug": "karon",
+      "link": "/locations/karon/"
+    }
+  }
+}

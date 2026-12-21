@@ -1,0 +1,154 @@
+{
+  "category": "rental",
+  "published": "2026-12-10",
+  "modified": "2026-12-10",
+  "title": "Calcolatore del rendimento da affitto a Phuket",
+  "description": "Calcolatore gratuito del rendimento da affitto a Phuket: resa netta, pareggio, alta e bassa stagione e vista a 5 o 10 anni con i vostri numeri.",
+  "h1": "Calcolatore del rendimento da affitto a Phuket: calcolate i ritorni del vostro investimento immobiliare",
+  "sub": "Stimate reddito, rendimento netto, flusso di cassa e tempo di recupero con i vostri numeri",
+  "intro": "Prima di comprare un condo o una villa a Phuket è utile stimare quanto potrebbe rendere al netto dei costi. Questo calcolatore usa il prezzo, il canone o la tariffa per notte, i periodi senza affitto, la commissione di gestione e i costi di esercizio che inserite voi, e mostra rendimento lordo, rendimento netto, flusso di cassa netto mensile e tempo di recupero. Non contiene medie di mercato e i risultati sono stime, non un rendimento garantito.",
+  "sections": [
+    {
+      "h2": "Perché calcolare la redditività dell’affitto prima di comprare a Phuket?",
+      "p": [
+        "Un prezzo di listino e un canone pubblicizzato dicono poco su quanto resta al proprietario. Commissioni di gestione, riparazioni, assicurazione, spese per le aree comuni e mesi senza inquilini o ospiti riducono il reddito.",
+        "Il rendimento lordo è il reddito annuo da affitto diviso per il prezzo di acquisto. Il rendimento netto è ciò che resta dopo le commissioni di gestione e i costi operativi, diviso per l’investimento iniziale totale. Il rendimento netto è il dato migliore per confrontare gli immobili.",
+        "I risultati reali dipendono dalla posizione, dall’edificio, da come è gestito l’immobile, dalla strategia di affitto (lungo termine, breve termine o un mix) e da condizioni di mercato che cambiano nel tempo. Nessun calcolatore può promettere un rendimento."
+      ]
+    },
+    {
+      "h2": "Calcolatore del rendimento: reddito, resa netta e recupero",
+      "p": [
+        "Scegliete Condo o Villa e l’affitto a lungo termine, a breve termine o ibrido (breve nei mesi di alta stagione, lungo per il resto dell’anno), quindi inserite il vostro prezzo, il canone o le tariffe per notte e i costi. I costi facoltativi lasciati vuoti non sono inclusi, e nulla di quanto mostrato è un rendimento garantito."
+      ],
+      "block": "calculator"
+    },
+    {
+      "h2": "Come funziona il calcolo",
+      "p": [
+        "Aprite un argomento qui sotto. Ogni cifra deriva dai numeri che inserite; il calcolatore non aggiunge dati di mercato."
+      ],
+      "acc": [
+        {
+          "q": "Come si calcola il rendimento da affitto?",
+          "a": "Investimento iniziale totale = prezzo di acquisto + spese legali e di trasferimento + costi di arredo o allestimento. Reddito lordo = canone a lungo termine × mesi affittati, oppure tariffa media per notte × notti prenotate. Reddito netto = reddito lordo − commissione di gestione − costi operativi. Rendimento lordo = reddito lordo ÷ prezzo di acquisto. Rendimento netto = reddito netto ÷ investimento iniziale totale. Tempo di recupero = investimento iniziale totale ÷ reddito netto annuo, mostrato solo quando il reddito netto è positivo."
+        },
+        {
+          "q": "Rendimento lordo o rendimento netto",
+          "a": "Il rendimento lordo ignora tutti i costi e le spese aggiuntive di acquisto, perciò appare sempre più alto. Il rendimento netto sottrae i costi di gestione e operativi e divide per tutto ciò che si paga all’inizio. Confrontate gli immobili sul rendimento netto e controllate sempre quali costi sono stati esclusi."
+        },
+        {
+          "q": "Reddito da affitto breve o a lungo termine",
+          "a": "Il canone a lungo termine è di solito un importo mensile fisso con un contratto di 12 mesi o più. Il reddito da affitto breve dipende dalla tariffa per notte e dalle notti prenotate, e comporta pulizie, commissioni delle piattaforme e spesso una commissione di gestione più alta. Gli affitti brevi sono inoltre soggetti a norme di legge e regolamenti dell’edificio, da verificare prima. L’opzione ibrida combina entrambi: breve nei mesi di alta stagione e lungo per il resto dell’anno."
+        },
+        {
+          "q": "Perché conta il tasso di occupazione",
+          "a": "Un mese vuoto non rende nulla, mentre la maggior parte dei costi continua. Per l’affitto a lungo termine inserite i mesi sfitti all’anno; per quello a breve termine inserite le notti che prevedete prenotate. I periodi vuoti si contano una sola volta: inserite il canone che applicate quando l’immobile è affittato e non riducetelo di nuovo per i mesi vuoti."
+        },
+        {
+          "q": "Spese di gestione dell’immobile",
+          "a": "I gestori applicano di solito una commissione fissata dal contratto. Nel calcolatore è una percentuale del reddito lordo da affitto, e il campo lo indica. Pulizie, lavanderia, commissioni delle piattaforme e altri addebiti possono essere extra: inseriteli tra i costi operativi se previsti dal vostro contratto."
+        },
+        {
+          "q": "Costi di manutenzione e di proprietà",
+          "a": "Riparazioni, manutenzione, assicurazione, spese per le aree comuni e sinking fund, utenze e altri costi sono campi facoltativi senza valori precompilati: dipendono dall’edificio e dall’immobile, e un campo vuoto significa «non incluso». Ville e townhouse usano gli stessi dati, perché le townhouse sono trattate come ville."
+        },
+        {
+          "q": "Investimento iniziale e costi aggiuntivi di acquisto",
+          "a": "Oltre al prezzo, inserite le spese legali e di trasferimento (un importo in THB o una percentuale del prezzo) ed eventuali arredi o allestimenti a vostro carico. Un condo può essere venduto arredato, quindi nulla viene aggiunto automaticamente."
+        },
+        {
+          "q": "Come interpretare i risultati",
+          "a": "Confrontate rendimento netto e tempo di recupero tra immobili usando le stesse ipotesi. Un rendimento alto che dipende da pochissimi mesi sfitti o da un’unica stagione forte è meno affidabile. Modificate canone, periodi vuoti e costi per vedere quanto è sensibile il risultato, e usate il rendimento obiettivo per capire quale canone servirebbe."
+        },
+        {
+          "q": "Limiti delle stime",
+          "a": "I risultati derivano solo dai dati che inserite. Non comprendono dati di mercato, variazioni di prezzo, costi di finanziamento o variazioni del cambio, e le imposte o altre detrazioni compaiono solo se le inserite. Si tratta di informazioni generali, non di consulenza finanziaria, fiscale o legale."
+        }
+      ]
+    },
+    {
+      "h2": "Serve un gestore dell’immobile?",
+      "p": [
+        "I proprietari che non vivono a Phuket si affidano spesso a una società di gestione per prenotazioni, ospiti, pulizie, manutenzione e rendicontazione. La gestione è un costo reale nel calcolo, quindi inserite la commissione prevista dal vostro contratto. La nostra guida alla gestione immobiliare spiega cosa fa un gestore, come vengono addebitate le commissioni e chi paga cosa."
+      ],
+      "block": "mgmt-link"
+    },
+    {
+      "h2": "Partite da un progetto Nightdestiny",
+      "p": [
+        "Ogni pagina di progetto ha il link «Calcola il rendimento da affitto». Apre questo calcolatore con progetto, tipo di immobile, località, camere da letto e prezzo dell’unità già compilati, quando i nostri dati di progetto li contengono. Canone, periodi vuoti e costi non vengono mai ipotizzati, e ogni valore resta modificabile."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "Il calcolatore del rendimento da affitto di Phuket è gratuito?",
+      "a": "Sì. Funziona nel vostro browser e non richiede registrazione. Nulla di ciò che inserite ci viene inviato, a meno che non scegliate di mandare un riepilogo su WhatsApp."
+    },
+    {
+      "q": "Come si calcola il rendimento da affitto a Phuket?",
+      "a": "Il rendimento lordo è il reddito annuo da affitto diviso per il prezzo di acquisto. Il rendimento netto è il reddito annuo al netto delle commissioni di gestione e dei costi operativi, diviso per l’investimento totale (prezzo più costi di acquisto e allestimento). La rivalutazione del capitale non fa parte del rendimento da affitto."
+    },
+    {
+      "q": "Qual è la differenza tra rendimento lordo e netto?",
+      "a": "Il rendimento lordo ignora i costi e usa solo il reddito da affitto e il prezzo di acquisto. Il rendimento netto sottrae le commissioni di gestione e le spese operative che inserite e usa l’investimento totale, perciò è il dato più realistico."
+    },
+    {
+      "q": "Il calcolatore include tutti i costi?",
+      "a": "Solo le cifre che inserite. I costi facoltativi come riparazioni, assicurazione, manutenzione, spese per le aree comuni e imposte restano esclusi se i campi sono vuoti, e i risultati elencano cosa è incluso e cosa no. I risultati sono stime, non rendimenti garantiti."
+    },
+    {
+      "q": "Il calcolatore usa canoni o tassi di occupazione medi di Phuket?",
+      "a": "No. Non contiene medie di mercato. Solo il prezzo e il canone mensile mostrano un valore di esempio, per non lasciare la pagina vuota, e i risultati lo segnalano finché non li sostituite con i vostri numeri."
+    },
+    {
+      "q": "Devo aggiungere i costi di arredo per un condo?",
+      "a": "Solo se pagherete voi arredi o allestimento. Molti condo sono venduti arredati, quindi il campo arredi resta vuoto finché non inserite un importo."
+    },
+    {
+      "q": "Posso calcolare un affitto ibrido: breve in alta stagione e lungo il resto dell’anno?",
+      "a": "Sì. Scegliete Ibrido, poi indicate per quanti mesi affittate a breve termine, la tariffa media per notte e le notti prenotate in quei mesi, e il canone mensile per i mesi restanti. Potete aggiungere mesi vuoti tra i due e una commissione di gestione per ciascuna parte. I costi comuni si contano una volta all’anno; pulizie e commissioni delle piattaforme si contano solo sul reddito da affitto breve. Verificate prima le norme di legge sugli affitti brevi: non tutti i condomini consentono l’affitto a notte."
+    },
+    {
+      "q": "Posso calcolare il rendimento di un progetto Nightdestiny specifico?",
+      "a": "Sì. Usate il link «Calcola il rendimento da affitto» in una pagina di progetto: apre questo calcolatore con progetto, tipo di immobile, località, camere da letto e prezzo dell’unità compilati, e ogni valore resta modificabile."
+    },
+    {
+      "q": "Le townhouse sono un tipo di immobile a parte?",
+      "a": "No. Il calcolatore prevede due tipi, Condo e Villa. Le townhouse sono trattate come ville e usano gli stessi dati."
+    },
+    {
+      "q": "Posso inserire tariffe per notte diverse per alta e bassa stagione?",
+      "a": "Sì. Nella strategia a breve termine attivate le tariffe di alta e bassa stagione e inserite tariffa e notti prenotate per ciascuna. Le due insieme non possono superare 365 notti."
+    },
+    {
+      "q": "Posso vedere il punto di pareggio e una proiezione a 5 o 10 anni?",
+      "a": "Sì. I risultati mostrano quanti mesi affittati o notti prenotate coprono i costi inseriti. La vista pluriennale facoltativa usa la crescita dei canoni, la crescita dei costi e il prezzo di rivendita indicati da voi. È una stima, non una previsione."
+    }
+  ],
+  "relatedGuides": [
+    "property-management-phuket",
+    "condo-sinking-fund-common-area-fees-phuket",
+    "buying-villa-vs-condominium"
+  ],
+  "related": [
+    {
+      "href": "/sale/",
+      "label": "Immobili in vendita a Phuket"
+    },
+    {
+      "href": "/contact/",
+      "label": "Contatta Nightdestiny"
+    }
+  ],
+  "projects": [],
+  "locations": [
+    "bang-tao",
+    "kamala",
+    "rawai"
+  ],
+  "waMsg": "Buongiorno! Ho usato il calcolatore del rendimento da affitto a Phuket e vorrei parlare di un immobile da mettere a reddito.",
+  "status": "needs-legal-review",
+  "disclaimer": "Informazioni di carattere generale, non costituiscono consulenza legale, fiscale o finanziaria. Il calcolatore mostra stime basate sui numeri che inserite, non medie di mercato né rendimenti garantiti. Verificate ogni punto con un avvocato thailandese abilitato, un consulente fiscale e la vostra società di gestione."
+}

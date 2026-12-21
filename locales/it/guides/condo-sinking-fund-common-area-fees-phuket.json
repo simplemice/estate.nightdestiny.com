@@ -1,0 +1,93 @@
+{
+  "category": "legal",
+  "title": "Sinking fund e spese condominiali dei condo a Phuket",
+  "description": "Cosa coprono le spese per le aree comuni e il sinking fund, come si pagano nei condo di Phuket e gli importi pubblicati per i progetti a catalogo.",
+  "h1": "Sinking fund e spese per le aree comuni nei condomini",
+  "sub": "I costi di proprietà dopo l’acquisto",
+  "intro": "Dopo aver comprato un appartamento in condominio si sostengono costi ricorrenti per mantenere le parti comuni dell’edificio. Le voci più frequenti sono due: le spese periodiche per le aree comuni e il sinking fund (fondo di riserva). Gli importi variano da progetto a progetto, perciò questa guida mostra ciò che abbiamo registrato dai materiali dei costruttori e come confrontarli.",
+  "sections": [
+    {
+      "h2": "La persona giuridica e i suoi compiti",
+      "p": [
+        "Un condominio registrato ha una persona giuridica che gestisce le parti comuni: ascensori, piscina, giardini, sicurezza, pulizie e assicurazione. I proprietari la finanziano con quote stabilite secondo il regolamento dell’edificio."
+      ]
+    },
+    {
+      "h2": "Spese per le aree comuni",
+      "p": [
+        "Le spese per le aree comuni, spesso chiamate CAM, vengono addebitate mensilmente o annualmente. Molti condomini di Phuket le calcolano al metro quadrato dell’appartamento, altri applicano un importo fisso. Chiedete che cosa coprono (acqua, pulizie, sicurezza, piscina) e che cosa è addebitato a parte (elettricità, internet, parcheggio)."
+      ]
+    },
+    {
+      "h2": "Sinking fund",
+      "p": [
+        "Il sinking fund è una riserva per grandi riparazioni e sostituzioni future. Di norma è un versamento una tantum al momento del trasferimento di proprietà, anche se alcuni edifici lo raccolgono nel tempo. Chiedete come viene custodito e chi può spenderlo."
+      ]
+    },
+    {
+      "h2": "Importi pubblicati nel nostro catalogo",
+      "p": [
+        "La tabella elenca tutti i progetti per i quali abbiamo registrato una cifra pubblicata. Le unità di misura sono diverse, quindi controllate la formulazione originale."
+      ],
+      "block": "fees",
+      "p2": [
+        "Esempio solo orientativo: un progetto che addebita 70 THB al metro quadrato al mese, per un appartamento di 50 metri quadrati, fatturerebbe 3.500 THB al mese. Per il vostro caso usate la cifra reale e la superficie reale dell’appartamento."
+      ]
+    },
+    {
+      "h2": "Come confrontare i progetti",
+      "ul": [
+        "Convertite ogni quota in un importo mensile per la superficie del vostro appartamento.",
+        "Chiedete quali servizi comprende la quota e quante volte è cambiata.",
+        "Chiedete se l’edificio ha un saldo nel sinking fund e come viene verificato.",
+        "Confrontate la quota con i servizi offerti: una grande piscina e una palestra costano di più da gestire."
+      ],
+      "p": []
+    }
+  ],
+  "faq": [
+    {
+      "q": "Il sinking fund è rimborsabile?",
+      "a": "Di norma no, quando si vende: fa parte della riserva dell’edificio. Verificate la regola per l’edificio in questione."
+    },
+    {
+      "q": "La quota può aumentare?",
+      "a": "Sì. Le quote sono decise dalla persona giuridica e dai proprietari secondo il regolamento dell’edificio. Chiedete lo storico."
+    }
+  ],
+  "relatedGuides": [
+    "property-management-phuket",
+    "buying-villa-vs-condominium",
+    "phuket-rental-yield-calculator"
+  ],
+  "related": [
+    {
+      "href": "/sale/",
+      "label": "Immobili in vendita a Phuket"
+    }
+  ],
+  "projects": [
+    "babylon-sky-garden-2",
+    "the-one-naiharn",
+    "the-zero-bang-tao"
+  ],
+  "locations": [
+    "rawai",
+    "bang-tao"
+  ],
+  "waMsg": "Buongiorno! Potete indicarmi le spese per le aree comuni e il sinking fund di un progetto che sto valutando?",
+  "sources": [
+    {
+      "name": "Office of the Council of State (leggi thailandesi)",
+      "url": "https://www.krisdika.go.th/"
+    },
+    {
+      "name": "Land Department thailandese",
+      "url": "https://www.dol.go.th/"
+    }
+  ],
+  "status": "needs-legal-review",
+  "disclaimer": "Informazioni di carattere generale, non costituiscono consulenza legale o fiscale, e norme e prassi possono cambiare. Verificate ogni punto con un avvocato thailandese abilitato e con il Land Department (ufficio del catasto) prima di versare una caparra.",
+  "published": "2026-11-23",
+  "modified": "2026-11-23"
+}

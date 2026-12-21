@@ -8,12 +8,14 @@
 import fs from 'node:fs';
 import path from 'node:path';
 
-export const LANGS = ['en', 'ru', 'zh'];
+export const LANGS = ['en', 'ru', 'zh', 'fr', 'it'];
 export const DEFAULT_LANG = 'en';
 export const LANG_META = {
   en: { code: 'EN', name: 'English', htmlLang: 'en', hreflang: 'en', ogLocale: 'en_US', prefix: '', intl: 'en-US', flag: 'gb' },
   ru: { code: 'RU', name: 'Русский', htmlLang: 'ru', hreflang: 'ru', ogLocale: 'ru_RU', prefix: '/ru', intl: 'ru-RU', flag: 'ru' },
   zh: { code: '中文', name: '简体中文', htmlLang: 'zh-Hans', hreflang: 'zh-Hans', ogLocale: 'zh_CN', prefix: '/zh', intl: 'zh-CN', flag: 'cn' },
+  fr: { code: 'FR', name: 'Français', htmlLang: 'fr', hreflang: 'fr', ogLocale: 'fr_FR', prefix: '/fr', intl: 'fr-FR', flag: 'fr' },
+  it: { code: 'IT', name: 'Italiano', htmlLang: 'it', hreflang: 'it', ogLocale: 'it_IT', prefix: '/it', intl: 'it-IT', flag: 'it' },
 };
 
 const readJson = (p) => JSON.parse(fs.readFileSync(p, 'utf8'));
@@ -29,6 +31,8 @@ const pluralIdx = {
   en: (n) => (n === 1 ? 0 : 1),
   ru: (n) => { const a = Math.abs(n) % 100, b = a % 10; if (a > 10 && a < 20) return 2; if (b > 1 && b < 5) return 1; return b === 1 ? 0 : 2; },
   zh: () => 0,
+  fr: (n) => (Math.abs(n) < 2 ? 0 : 1),
+  it: (n) => (n === 1 ? 0 : 1),
 };
 
 /* ---------- Russian pattern translators (for repeated structured strings) ---------- */
@@ -245,7 +249,79 @@ function zhQuarter(s) {
   if (!m) return null;
   return `${m[2]}年第${m[1]}季度${m[3].replace('(advertised, not confirmed by developer)', '（广告信息，开发商未确认）').replace(/\s*\(agent figure\)/, '（中介数据）').replace(/\s*\(portal\)/, '（门户网站数据）').replace(/\s*\(sources differ\)/, '（各来源不一）')}`;
 }
+/* ---------- French and Italian pattern translators ---------- */
+const applyRules = (rules, s) => rules.reduce((r, [re, to]) => r.replace(re, to), s);
+const distRules = (w) => [
+  [/\(sources differ\)/g, w.differ], [/\(description\) \/ \(FAQ\)/g, '(description) / (FAQ)'], [/\bper one portal\b/g, w.portal], [/\bper developer presentation\b/g, w.devPres],
+  [/\(Aster of Asia listing\)/g, w.aoaList], [/\(Aster of Asia text\)/g, w.aoaText], [/\s*\(agent figure\)/g, w.agent],
+  [/\bNearby \(no distance published\)/g, w.noDist], [/\bNear, within Laguna Phuket\b/g, w.nearLaguna], [/\bBeachfront \(Laguna Phuket\)/g, w.frontLaguna],
+  [/\bshort walk\b/g, w.shortWalk], [/\bwalking distance\b/g, w.walkDist], [/\bnext door\b/g, w.nextDoor], [/\bBeachfront\b/g, w.beachfront], [/\bNear\b/g, w.near],
+  [/\bwithin\b/g, w.within], [/\bstraight-line\b/g, w.straight], [/\bby car\b/g, w.byCar], [/\b(\d+(?:[.,]\d+)?) ?(?:min|minutes?) walk\b/g, w.minWalk], [/\bwalk\b/g, w.walk],
+  [/\bnorth\b/g, w.north], [/\bsouth\b/g, w.south], [/\babout\b/g, w.about], [/\bvs\b/g, 'vs'], [/\bhours?\b/g, 'h'], [/\bminutes?\b/g, 'min'],
+  [/(\d)\.(\d)/g, '$1,$2'], [/(\d)-(\d)/g, '$1–$2'],
+];
+const FR_DIST = distRules({ differ: '(les sources divergent)', portal: 'selon un portail immobilier', devPres: 'selon la présentation du promoteur', aoaList: '(annonce Aster of Asia)', aoaText: '(texte Aster of Asia)', agent: ' (chiffre d’agence)', noDist: 'À proximité (distance non publiée)', nearLaguna: 'À proximité, dans Laguna Phuket', frontLaguna: 'En front de mer (Laguna Phuket)', shortWalk: 'à quelques pas', walkDist: 'accessible à pied', nextDoor: 'juste à côté', beachfront: 'En front de mer', near: 'Près de', within: 'dans un rayon de', straight: 'à vol d’oiseau', byCar: 'en voiture', minWalk: '$1 min à pied', walk: 'à pied', north: 'au nord', south: 'au sud', about: 'environ' });
+const IT_DIST = distRules({ differ: '(le fonti non concordano)', portal: 'secondo un portale immobiliare', devPres: 'secondo la presentazione del costruttore', aoaList: '(annuncio Aster of Asia)', aoaText: '(testo Aster of Asia)', agent: ' (dato di agenzia)', noDist: 'Nelle vicinanze (distanza non pubblicata)', nearLaguna: 'Nelle vicinanze, all’interno di Laguna Phuket', frontLaguna: 'Fronte mare (Laguna Phuket)', shortWalk: 'a pochi passi', walkDist: 'raggiungibile a piedi', nextDoor: 'accanto', beachfront: 'Fronte mare', near: 'Vicino a', within: 'entro', straight: 'in linea d’aria', byCar: 'in auto', minWalk: '$1 min a piedi', walk: 'a piedi', north: 'a nord', south: 'a sud', about: 'circa' });
+
+const unitRules = (w) => [
+  [/\bExtra Large\b/g, w.xl], [/\bSmall\b/g, w.s], [/\bMedium\b/g, w.m], [/\bLarge\b/g, w.l], [/\bShop\b/g, w.shop],
+  [/\bPool Villa\b/gi, w.poolVilla], [/\bVilla\b/gi, w.villa], [/\bTownhouse\b/gi, w.town], [/\bPenthouse\b/gi, w.pent], [/\bStudio\b/gi, w.studio],
+  [/\bMulti-Flex House\b/gi, w.multi], [/\bpool access\b/gi, w.poolAccess], [/\bgarden\/pool view\b/gi, w.gpView], [/\bmountain view\b/gi, w.mView], [/\bgarden view\b/gi, w.gView], [/\bpool view\b/gi, w.pView], [/\bsea view\b/gi, w.sView],
+  [/\bprivate pool\b/gi, w.privPool], [/\bcourtyard-facing\b/gi, w.court], [/\bwith garden access\b/gi, w.gardenAccess], [/\bground floor\b/gi, w.ground], [/\bfloor (\d+)\b/gi, w.floor],
+  [/\blarge plot\b/gi, w.plot], [/\bWaterfront\b/gi, w.water], [/\bSuper Luxury\b/gi, w.superLux], [/\bLuxury\b/gi, w.lux], [/\bStandard\b/gi, 'standard'], [/\bDeluxe\b/gi, 'deluxe'], [/\bTypical\b/gi, w.typical],
+  [/\blisted as 4 beds\b/gi, w.listed4], [/\bportal listing\b/gi, w.portalListing], [/\blisting\b/gi, w.listing], [/\boffice space\b/gi, w.office], [/\bBuilding\b/gi, w.building], [/\bZone\b/gi, w.zone],
+  [/\b2-storey townhouse\b/gi, w.town2], [/\blikely a larger\/penthouse unit\b/gi, w.likely], [/\bunit (\d+)\b/gi, w.unitNo], [/\bType ([A-Z]\d?)\b/g, 'type $1'],
+];
+const FR_UNIT = unitRules({ xl: 'très grand', s: 'petit', m: 'moyen', l: 'grand', shop: 'local commercial', poolVilla: 'villa avec piscine', villa: 'villa', town: 'maison de ville', pent: 'penthouse', studio: 'studio', multi: 'maison Multi-Flex', poolAccess: 'accès direct à la piscine', gpView: 'vue jardin et piscine', mView: 'vue montagne', gView: 'vue jardin', pView: 'vue piscine', sView: 'vue mer', privPool: 'piscine privée', court: 'côté cour', gardenAccess: 'avec accès au jardin', ground: 'rez-de-chaussée', floor: 'étage $1', plot: 'grand terrain', water: 'au bord de l’eau', superLux: 'super luxe', lux: 'luxe', typical: 'type', listed4: 'annoncé avec 4 chambres', portalListing: 'annonce de portail', listing: 'annonce', office: 'avec bureau', building: 'bâtiment', zone: 'zone', town2: 'maison de ville à 2 niveaux', likely: 'probablement un lot plus grand ou un penthouse', unitNo: 'lot $1' });
+const IT_UNIT = unitRules({ xl: 'extra large', s: 'piccolo', m: 'medio', l: 'grande', shop: 'locale commerciale', poolVilla: 'villa con piscina', villa: 'villa', town: 'villetta a schiera', pent: 'attico', studio: 'monolocale', multi: 'casa Multi-Flex', poolAccess: 'accesso diretto alla piscina', gpView: 'vista giardino e piscina', mView: 'vista montagna', gView: 'vista giardino', pView: 'vista piscina', sView: 'vista mare', privPool: 'piscina privata', court: 'lato cortile', gardenAccess: 'con accesso al giardino', ground: 'piano terra', floor: 'piano $1', plot: 'ampio lotto', water: 'sull’acqua', superLux: 'super lusso', lux: 'lusso', typical: 'tipo', listed4: 'annunciato con 4 camere', portalListing: 'annuncio su portale', listing: 'annuncio', office: 'con studio', building: 'edificio', zone: 'zona', town2: 'villetta a schiera su 2 piani', likely: 'probabilmente un’unità più grande o un attico', unitNo: 'unità $1' });
+const latinUnit = (rules, beds1, bedsN) => (s) => {
+  let r = s, beds = '';
+  r = r.replace(/\b(\d)\s?(?:BR|bedrooms?)\b/i, (_, n) => { beds = `${n} ${+n === 1 ? beds1 : bedsN}`; return ''; });
+  if (!beds && /^(\d)B$/.test(s)) return s;
+  r = applyRules(rules, r).replace(/\s+/g, ' ').replace(/\s+,/g, ',').trim().replace(/^[,/ ]+|[,/ ]+$/g, '').replace(/\(\s*\)/g, '').trim();
+  const out = (beds ? (r ? (r.startsWith('(') ? `${beds} ${r}` : `${beds}, ${r}`) : beds) : r) || s;
+  return out.charAt(0).toUpperCase() + out.slice(1);
+};
+const frUnit = latinUnit(FR_UNIT, 'chambre', 'chambres');
+const itUnit = latinUnit(IT_UNIT, 'camera', 'camere');
+
+const latinQuarter = (word, note, agent) => (s) => {
+  const m = s.match(QUARTER);
+  return m ? `${word}${m[1]} ${m[2]}${m[3].replace('(advertised, not confirmed by developer)', note).replace(/\s*\(agent figure\)/, agent)}` : null;
+};
+const latinPatterns = (w) => [
+  [/^Floor plan(?: (\d+))?$/, (m) => `${w.floorPlan}${m[1] ? ` ${m[1]}` : ''}`],
+  [/^Site plan$/, () => w.site],
+  [/^Site plan, rooftop$/, () => `${w.site}, ${w.roof}`],
+  [/^Site plan, floor (\d+)$/, (m) => `${w.site}, ${w.floor(+m[1])}`],
+  [/^Site plan, floors (\d+)-(\d+)$/, (m) => `${w.site}, ${w.floors(+m[1], +m[2])}`],
+  [/^Building (.+), floor (\d+)$/, (m) => `${w.building} ${m[1]}, ${w.floor(+m[2])}`],
+  [/^Layout: (.+)$/, (m) => `${w.layout} : ${w.unit(m[1])}`.replace(' : ', w.colon)],
+  // Hospital, school and market names are proper names: keep them as written.
+  [/^.*\b(?:Hospital|Kindergarten|Nursery|School|College|Academy|Market)\b.*$/, (m) => m[0]],
+  [/^(?!Shuttle)([A-Z][A-Za-z']*(?: (?!and\b)[A-Z][A-Za-z']*){0,2}) Beach$/, (m) => `${w.beach} ${m[1]}`],
+  [/^(Tesco Lotus|Lotus'?s|Big C|Makro|Central|Robinson|Tops|Villa Market|Home Pro|Boat Avenue|Porto de Phuket|Jungceylon|7-Eleven|Super Cheap|Familymart)\b.*$/i, (m) => m[0]],
+  [/^(.+?) (?:photo|gallery(?: image)?) (\d+)$/, (m) => `${m[1]}, photo ${m[2]}`.replace('photo', w.photo)],
+  [/^(.+?) gallery (\d+)$/, (m) => `${m[1]}, ${w.photo} ${m[2]}`],
+  [/^Brochure page (\d+)(?: \(unverified content; may include text\))?$/, (m) => `${w.brochure} ${m[1]}${/unverified/.test(m.input) ? w.unverified : ''}`],
+  [/^Exterior (\d+)$/, (m) => `${w.exterior} ${m[1]}`],
+  [/^([A-Z][a-z]{2}) (\d{4})$/, (m) => `${w.months[m[1]] || m[1]} ${m[2]}`],
+  [/^(\d+) units advertised$/, (m) => `${m[1]} ${w.unitsAdv}`],
+  [/^(\d+) units$/, (m) => `${m[1]} ${w.units}`],
+  [/^Parking ratio (\d+)% of units$/, (m) => `${w.parking} ${m[1]}${w.pct}`],
+  [/^Varies by unit: (.+)$/, (m) => `${w.varies}${m[1].split(', ').map((x) => w.furn[x] || x).join(', ')}`],
+  [/^(\d+) buildings, (\d+) storeys each$/, (m) => `${m[1]} ${w.buildings}, ${m[2]} ${w.storeys}`],
+  [/^Bedroom (\d+)$/, (m) => `${w.bedroom} ${m[1]}`],
+  [/^Living (\d+)$/, (m) => `${w.living} ${m[1]}`],
+  [/^Aerial view (\d+)$/, (m) => `${w.aerial} ${m[1]}`],
+];
+const frOrd = (n) => (n === 1 ? '1er' : `${n}e`);
+const FR_PATTERNS = latinPatterns({ floorPlan: 'Plan d’étage', site: 'Plan de masse', roof: 'toit-terrasse', floor: (n) => `${frOrd(n)} étage`, floors: (a, b) => `étages ${a} à ${b}`, building: 'Bâtiment', layout: 'Plan du lot', colon: ' : ', unit: frUnit, beach: 'Plage de', photo: 'photo', brochure: 'Brochure, page', unverified: ' (contenu non vérifié, peut contenir du texte)', exterior: 'Extérieur', months: { Jan: 'janvier', Feb: 'février', Mar: 'mars', Apr: 'avril', May: 'mai', Jun: 'juin', Jul: 'juillet', Aug: 'août', Sep: 'septembre', Oct: 'octobre', Nov: 'novembre', Dec: 'décembre' }, unitsAdv: 'lots annoncés', units: 'lots', parking: 'Parking :', pct: ' % du nombre de lots', varies: 'Variable selon le lot : ', furn: { 'fully furnished': 'entièrement meublé', 'partly furnished': 'partiellement meublé', unfurnished: 'non meublé' }, buildings: 'bâtiments', storeys: 'étages chacun', bedroom: 'Chambre', living: 'Séjour', aerial: 'Vue aérienne' });
+const IT_PATTERNS = latinPatterns({ floorPlan: 'Pianta del piano', site: 'Planimetria generale', roof: 'terrazza sul tetto', floor: (n) => `piano ${n}`, floors: (a, b) => `piani ${a}-${b}`, building: 'Edificio', layout: 'Planimetria', colon: ': ', unit: itUnit, beach: 'Spiaggia di', photo: 'foto', brochure: 'Brochure, pagina', unverified: ' (contenuto non verificato, può includere testo)', exterior: 'Esterno', months: { Jan: 'gennaio', Feb: 'febbraio', Mar: 'marzo', Apr: 'aprile', May: 'maggio', Jun: 'giugno', Jul: 'luglio', Aug: 'agosto', Sep: 'settembre', Oct: 'ottobre', Nov: 'novembre', Dec: 'dicembre' }, unitsAdv: 'unità annunciate', units: 'unità', parking: 'Parcheggio:', pct: '% del numero di unità', varies: 'Variabile in base all’unità: ', furn: { 'fully furnished': 'completamente arredato', 'partly furnished': 'parzialmente arredato', unfurnished: 'non arredato' }, buildings: 'edifici', storeys: 'piani ciascuno', bedroom: 'Camera', living: 'Soggiorno', aerial: 'Vista aerea' });
+
 const LANG_FN = {
+  fr: { dist: (s) => applyRules(FR_DIST, s), unit: frUnit, quarter: latinQuarter('T', '(selon les annonces, non confirmé par le promoteur)', ' (chiffre d’agence)'), patterns: FR_PATTERNS, sqm: 'm²' },
+  it: { dist: (s) => applyRules(IT_DIST, s), unit: itUnit, quarter: latinQuarter('T', '(dato pubblicitario, non confermato dal costruttore)', ' (dato di agenzia)'), patterns: IT_PATTERNS, sqm: 'm²' },
   ru: { dist: (s) => ruDist(s), unit: (s) => ruUnit(s), quarter: (s) => ruQuarter(s), patterns: PATTERNS, sqm: 'м²' },
   zh: { dist: zhDist, unit: zhUnit, quarter: zhQuarter, patterns: ZH_PATTERNS, sqm: '平方米' },
 };
@@ -293,7 +369,7 @@ export function loadLanguage(ROOT, lang) {
     sqm: (v) => `${v} ${isEn ? 'sqm' : F.sqm}`,
     money(v, cur = 'THB') {
       const n = Number(v);
-      if (isEn || lang === 'zh') return cur === 'THB' ? `฿${fmtNum(n)}` : cur === 'USD' ? `$${fmtNum(n)}` : `${fmtNum(n)} ${cur}`;
+      if (isEn || lang === 'zh' || lang === 'fr' || lang === 'it') return cur === 'THB' ? `฿${fmtNum(n)}` : cur === 'USD' ? `$${fmtNum(n)}` : `${fmtNum(n)} ${cur}`;
       return `${fmtNum(n)} ${cur === 'THB' ? '฿' : cur === 'USD' ? '$' : cur}`;
     },
     date(d) {

@@ -1,0 +1,106 @@
+{
+  "category": "locations",
+  "title": "Bang Tao ou Laguna Phuket : comparatif pour acheteurs",
+  "description": "Bang Tao et Laguna Phuket comparés : quartier de plage ou domaine balnéaire, types de projets, prix annoncés et avancement selon notre catalogue.",
+  "h1": "Bang Tao ou Laguna Phuket",
+  "sub": "Quartier de plage ouvert ou domaine balnéaire intégré",
+  "intro": "Laguna Phuket se trouve sur la baie de Bang Tao : les deux sont donc voisins, mais proposent des modes de vie différents. Bang Tao désigne le secteur de plage lui-même. Laguna est un vaste domaine balnéaire géré, avec ses propres lagons, son golf et ses hôtels. Ce guide compare ce que notre catalogue répertorie dans chacun.",
+  "sections": [
+    {
+      "h2": "Ce qu’est chaque secteur",
+      "p": [
+        "Bang Tao est une longue plage de la côte ouest de Phuket, dans le sous-district de Choeng Thale (Cherng Talay). Les projets vont des condominiums aux ensembles de villas.",
+        "Laguna Phuket est un domaine balnéaire intégré sur la baie de Bang Tao. Selon son exploitant, il couvre plus de 1 000 acres avec des lagons, un golf et un beach club, et comprend des hôtels et des ensembles résidentiels comme Laguna Lakelands et Laguna Park."
+      ]
+    },
+    {
+      "h2": "Notre catalogue en parallèle",
+      "p": [
+        "Chaque projet est compté dans un seul secteur : ceux situés dans Laguna et ses ensembles résidentiels sous Laguna, les autres sous Bang Tao."
+      ],
+      "block": "compare"
+    },
+    {
+      "h2": "Les différences au quotidien",
+      "ul": [
+        "Bang Tao : un mélange de commerces locaux, de restaurants et de beach clubs, avec plus de variété de prix et de styles de projets.",
+        "Laguna : un environnement géré avec des équipements balnéaires partagés, ce qui implique aussi des règles et des frais propres au domaine. Demandez ce qui est inclus.",
+        "Les deux sont au nord-ouest, plus loin de l’aéroport que Nai Yang et Mai Khao, mais plus près que le sud."
+      ],
+      "p": []
+    },
+    {
+      "h2": "Les questions à poser",
+      "ul": [
+        "Pour Laguna : quels équipements du domaine les résidents peuvent utiliser, et à quel coût.",
+        "Pour les deux : la distance jusqu’à la plage la plus proche depuis le projet précis, car les projets situés dans Laguna ne sont pas tous en bord de plage.",
+        "Le type de propriété et le quota étranger de chaque projet."
+      ],
+      "p": []
+    }
+  ],
+  "faq": [
+    {
+      "q": "Laguna fait-il partie de Bang Tao ?",
+      "a": "Laguna se trouve sur la baie de Bang Tao. Dans notre catalogue, il a sa propre page et chaque projet n’apparaît que sur l’une des deux pages."
+    },
+    {
+      "q": "Lequel convient le mieux à une famille ?",
+      "a": "Cela dépend du budget et du mode de vie. Les deux disposent d’écoles et de services à proximité ; consultez la section « À proximité » de chaque projet."
+    }
+  ],
+  "relatedGuides": [
+    "best-areas-to-buy-property-phuket",
+    "freehold-leasehold"
+  ],
+  "related": [
+    {
+      "href": "/locations/bang-tao/",
+      "label": "Immobilier à vendre à Bang Tao"
+    },
+    {
+      "href": "/locations/laguna/",
+      "label": "Immobilier à vendre à Laguna"
+    }
+  ],
+  "projects": [
+    "millennium-condominium",
+    "the-title-legendary-bang-tao",
+    "the-title-sierra",
+    "laguna-park-2",
+    "skypark-elara-lakelands",
+    "bellaguna-golf-residences-hibiscus"
+  ],
+  "locations": [
+    "bang-tao",
+    "laguna",
+    "cherng-talay"
+  ],
+  "waMsg": "Bonjour ! Je compare Bang Tao et Laguna Phuket. Pouvez-vous me proposer des projets adaptés à mon budget ?",
+  "sources": [
+    {
+      "name": "Laguna Phuket (domaine balnéaire)",
+      "url": "https://www.lagunaphuket.com/"
+    },
+    {
+      "name": "Office du tourisme de Thaïlande",
+      "url": "https://www.tourismthailand.org/"
+    }
+  ],
+  "status": "reviewed-by-nightdestiny",
+  "disclaimer": "Informations générales uniquement. Les prix, la disponibilité et les caractéristiques des projets évoluent : confirmez-les auprès de nous et du promoteur avant de décider.",
+  "published": "2026-11-23",
+  "modified": "2026-11-23",
+  "compare": {
+    "a": {
+      "label": "Bang Tao",
+      "slug": "bang-tao",
+      "link": "/locations/bang-tao/"
+    },
+    "b": {
+      "label": "Laguna Phuket",
+      "slug": "laguna",
+      "link": "/locations/laguna/"
+    }
+  }
+}

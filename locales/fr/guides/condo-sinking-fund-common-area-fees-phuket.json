@@ -1,0 +1,93 @@
+{
+  "category": "legal",
+  "title": "Condo à Phuket : charges communes et fonds de réserve",
+  "description": "Charges de parties communes et fonds de réserve à Phuket : ce qu’ils financent, leur facturation et les montants publiés pour des projets du catalogue.",
+  "h1": "Fonds de réserve et charges communes d’un condo",
+  "sub": "Les coûts de propriété après l’achat",
+  "intro": "Après l’achat d’un condo, vous payez des frais récurrents pour entretenir les parties communes de l’immeuble. Deux postes reviennent le plus souvent : des charges périodiques de parties communes et un fonds de réserve (sinking fund). Les montants varient selon le projet ; ce guide présente ce que nous avons relevé dans les documents des promoteurs et la façon de les comparer.",
+  "sections": [
+    {
+      "h2": "La personne morale de la copropriété et son rôle",
+      "p": [
+        "Un condominium enregistré dispose d’une personne morale qui gère les parties communes : ascenseurs, piscine, jardins, sécurité, nettoyage et assurance. Les propriétaires la financent au moyen de charges fixées selon le règlement de l’immeuble."
+      ]
+    },
+    {
+      "h2": "Charges de parties communes",
+      "p": [
+        "Les charges de parties communes, souvent appelées CAM, sont facturées au mois ou à l’année. De nombreux condos de Phuket les calculent au mètre carré du logement, d’autres appliquent un montant fixe. Demandez ce qu’elles couvrent (eau, nettoyage, sécurité, piscine) et ce qui est facturé à part (électricité, internet, stationnement)."
+      ]
+    },
+    {
+      "h2": "Fonds de réserve (sinking fund)",
+      "p": [
+        "Le fonds de réserve sert à financer les grosses réparations et les remplacements futurs. Il s’agit couramment d’un paiement unique au transfert de propriété, bien que certains immeubles le collectent dans le temps. Demandez comment il est conservé et qui peut le dépenser."
+      ]
+    },
+    {
+      "h2": "Montants publiés dans notre catalogue",
+      "p": [
+        "Le tableau recense tous les projets pour lesquels nous avons relevé un montant publié. Les unités diffèrent : vérifiez la formulation d’origine."
+      ],
+      "block": "fees",
+      "p2": [
+        "Exemple purement indicatif : un projet facturant 70 THB par mètre carré et par mois, pour un logement de 50 mètres carrés, représenterait 3 500 THB par mois. Utilisez le montant réel et la surface réelle dans votre cas."
+      ]
+    },
+    {
+      "h2": "Comment comparer les projets",
+      "ul": [
+        "Convertissez chaque charge en montant mensuel pour la surface de votre logement.",
+        "Demandez quels services sont inclus et à quelle fréquence le montant a changé.",
+        "Demandez si l’immeuble dispose d’un solde de fonds de réserve et comment il est audité.",
+        "Comparez les charges avec les équipements : une grande piscine et une salle de sport coûtent plus cher à exploiter."
+      ],
+      "p": []
+    }
+  ],
+  "faq": [
+    {
+      "q": "Le fonds de réserve est-il remboursable ?",
+      "a": "Généralement pas à la revente : il fait partie de la réserve de l’immeuble. Confirmez la règle pour l’immeuble concerné."
+    },
+    {
+      "q": "Les charges peuvent-elles augmenter ?",
+      "a": "Oui. Elles sont fixées par la personne morale et les copropriétaires selon le règlement de l’immeuble. Demandez l’historique."
+    }
+  ],
+  "relatedGuides": [
+    "property-management-phuket",
+    "buying-villa-vs-condominium",
+    "phuket-rental-yield-calculator"
+  ],
+  "related": [
+    {
+      "href": "/sale/",
+      "label": "Immobilier à vendre à Phuket"
+    }
+  ],
+  "projects": [
+    "babylon-sky-garden-2",
+    "the-one-naiharn",
+    "the-zero-bang-tao"
+  ],
+  "locations": [
+    "rawai",
+    "bang-tao"
+  ],
+  "waMsg": "Bonjour ! Pourriez-vous m’indiquer les charges de parties communes et le fonds de réserve d’un projet que j’envisage ?",
+  "sources": [
+    {
+      "name": "Bureau du Conseil d’État (lois thaïlandaises)",
+      "url": "https://www.krisdika.go.th/"
+    },
+    {
+      "name": "Land Department de Thaïlande",
+      "url": "https://www.dol.go.th/"
+    }
+  ],
+  "status": "needs-legal-review",
+  "disclaimer": "Informations générales uniquement, sans valeur de conseil juridique ou fiscal ; les règles et les pratiques peuvent changer. Confirmez chaque point auprès d’un avocat thaïlandais agréé et du Land Department avant de verser un acompte.",
+  "published": "2026-11-23",
+  "modified": "2026-11-23"
+}

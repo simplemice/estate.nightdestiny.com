@@ -1,0 +1,116 @@
+{
+  "name": "Chalong",
+  "updated": "2026-11-28",
+  "seoTitle": "Appartements et villas à vendre à Chalong, Phuket | Guide",
+  "seoDescription": "Chalong, Phuket : appartements et villas avec piscine à vendre près de Wat Chalong, de la jetée et de Robinson Lifestyle. Guide, prix, projets et FAQ.",
+  "intro": "Chalong est un quartier résidentiel central du sud de Phuket, qui abrite Wat Chalong, le temple le plus important de l’île, et la jetée de Chalong, point de départ de nombreuses excursions vers les îles. On y trouve des maisons et des appartements au bon rapport qualité-prix, avec un accès facile à Rawai, Kata et Phuket Town.",
+  "overview": "Chalong se situe en retrait de la baie de Chalong, entre Rawai, Kata et Phuket Town, autour du rond-point de Chalong. C’est un secteur essentiellement résidentiel, avec des lotissements, des villas avec jardin, des résidences et des commerces locaux.\nLa baie elle-même est un port actif avec la jetée de Chalong plutôt qu’une plage de baignade ; les habitants rejoignent Rawai, Nai Harn ou Kata en voiture pour se baigner.\nNotre catalogue propose à la fois des appartements près du rond-point de Chalong et de Wat Chalong et de nouveaux ensembles de villas avec piscine du côté plus calme de Palai, vers la baie de Chalong.",
+  "nearbyAreas": [
+    "rawai",
+    "nai-harn",
+    "kata",
+    "phuket-town"
+  ],
+  "suitableFor": [
+    "Familles recherchant de l’espace à prix raisonnable",
+    "Résidents à l’année",
+    "Propriétaires de bateau et plongeurs",
+    "Adeptes des camps de muay-thaï et de fitness"
+  ],
+  "highlights": [
+    "Wat Chalong et le point de vue du Big Buddha à proximité",
+    "Jetée de Chalong pour les sorties en bateau et en plongée",
+    "Grands supermarchés, salles de sport et camps de muay-thaï",
+    "Position centrale pour Rawai, Kata et Phuket Town"
+  ],
+  "photos": [
+    {
+      "image": "/assets/images/rent/wat-chalong.jpg",
+      "alt": "Le temple Wat Chalong à Chalong",
+      "author": "CEphoto, Uwe Aranas",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Phuket_Thailand_Wat-Chalong-02.jpg"
+    },
+    {
+      "image": "/assets/images/areas/chalong/wat-chalong-grounds.jpg",
+      "alt": "L’enceinte du temple Wat Chalong au pied des collines",
+      "author": "Valeria Bolotova",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Wat_Chalong_-_Phuket.jpg"
+    },
+    {
+      "image": "/assets/images/areas/chalong/chalong-temple-hills.jpg",
+      "alt": "Toits de temple et collines à Chalong",
+      "author": "Максим Улитин",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Chalong,_Mueang_Phuket_District,_Phuket,_Thailand_-_panoramio_(53).jpg"
+    }
+  ],
+  "stats": [],
+  "map": {
+    "lat": 7.848,
+    "lng": 98.3401,
+    "zoom": 14
+  },
+  "lifestyle": "Chalong dispose de grands supermarchés, de restaurants internationaux et locaux, de salles de sport et de certains des camps de muay-thaï les plus réputés de Phuket. Pratique au quotidien et moins touristique que les stations balnéaires, il offre un accès rapide aux plages de la côte sud et à Phuket Town.",
+  "beaches": "La baie de Chalong sert aux bateaux et à la jetée ; ce n’est donc pas une plage de baignade. Les plages de Rawai, Nai Harn et Kata sont généralement à 10 à 20 minutes en voiture.",
+  "rentalMarket": "Chalong est un marché de location longue durée. La demande vient des familles, des résidents en long séjour, des personnes travaillant dans le sud de l’île et de celles qui s’entraînent dans les camps de fitness et de muay-thaï. La demande touristique est limitée faute de plage de baignade.",
+  "rentalDetails": [
+    {
+      "title": "Location longue durée",
+      "text": "Les maisons et villas avec jardin séduisent les familles ; les appartements, les personnes qui s’entraînent ou travaillent sur place."
+    },
+    {
+      "title": "Location de courte durée",
+      "text": "Essentiellement des adeptes du fitness et du muay-thaï en séjour au mois ; peu de demande balnéaire classique."
+    },
+    {
+      "title": "Types de biens adaptés",
+      "text": "Maisons et villas avec piscine et jardin ; appartements fonctionnels."
+    },
+    {
+      "title": "Atouts et limites",
+      "text": "Atout : bon rapport qualité-prix et situation centrale. Limites : pas de plage de baignade et trafic autour du rond-point de Chalong."
+    }
+  ],
+  "investment": "Chalong attire les acheteurs à la recherche d’un bon prix et d’une demande locative longue durée plutôt que de la location de vacances en bord de mer. Les maisons et villas situées dans des rues calmes conviennent aux familles locataires.",
+  "investmentDetails": [
+    {
+      "title": "Profils d’investisseurs types",
+      "text": "Propriétaires occupants et investisseurs en location longue durée."
+    },
+    {
+      "title": "Risques à considérer",
+      "text": "Demande touristique plus faible ; de nombreux lotissements similaires se disputent les locataires."
+    },
+    {
+      "title": "Coûts de détention",
+      "text": "Entretien, jardin et piscine, assurance et périodes sans locataire."
+    }
+  ],
+  "faq": [
+    {
+      "question": "Y a-t-il une plage à Chalong ?",
+      "answer": "La baie de Chalong est utilisée par les bateaux et la jetée et n’est pas une plage de baignade. Les plages de Rawai, Nai Harn et Kata sont à environ 10 à 20 minutes en voiture."
+    },
+    {
+      "question": "Chalong est-il agréable à vivre à Phuket ?",
+      "answer": "Chalong convient à ceux qui veulent un point d’ancrage pratique et central, avec supermarchés, salles de sport et écoles à proximité, et un bon rapport qualité-prix par rapport aux secteurs de plage."
+    },
+    {
+      "question": "À quoi sert la jetée de Chalong ?",
+      "answer": "La jetée de Chalong est le principal point de départ des sorties en bateau et en plongée vers les îles situées au sud de Phuket."
+    },
+    {
+      "question": "Peut-on acheter un bien immobilier à Chalong ?",
+      "answer": "Oui. Notre catalogue propose des résidences neuves telles que Wyndham Fantasea Condo Chalong et Andaman Bay View Residences, ainsi que des ensembles de villas comme Botanica Chalong Bay, 9 Nile Residence, Unique Eco Viva et Your Space Private Pool Villas. Les étrangers peuvent acheter un appartement en pleine propriété dans la limite du quota étranger ; les villas s’acquièrent généralement avec un bail enregistré (leasehold)."
+    },
+    {
+      "question": "Chalong est-il adapté aux familles ?",
+      "answer": "Oui, de nombreuses familles choisissent Chalong pour ses maisons avec jardin à des prix inférieurs à ceux des secteurs de plage, avec écoles et commerces à proximité."
+    }
+  ]
+}

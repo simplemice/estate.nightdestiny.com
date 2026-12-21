@@ -1,0 +1,116 @@
+{
+  "name": "Patong",
+  "intro": "Patong è la località balneare più animata di Phuket e il suo principale centro di vita notturna e shopping, con Bangla Road, il centro commerciale Jungceylon e una lunga spiaggia in un'ampia baia. È il mercato immobiliare più legato al turismo dell'isola.",
+  "overview": "Patong è la principale località turistica della costa occidentale di Phuket, nel distretto di Kathu. I dati del progetto collocano BRISA Patong di Sansiri direttamente dietro il centro commerciale Jungceylon, con Walking Street a circa dieci minuti a piedi e Patong Beach a circa 900 m.\nI condomini completati nella vicina Kathu, Dcondo Reef Kathu e The Origin Kathu-Patong, sono elencati nella pagina di Kathu: il costruttore di The Origin lo colloca tra Patong Beach e la Old Town, e Dcondo Reef Kathu è a circa 7 km da Patong Beach.",
+  "nearbyAreas": [
+    "karon",
+    "kamala",
+    "kathu"
+  ],
+  "suitableFor": [
+    "Investitori in affitti a breve termine",
+    "Acquirenti che vogliono vita notturna, negozi e ristoranti a piedi",
+    "Chi lavora nel settore turistico di Patong"
+  ],
+  "highlights": [
+    "La spiaggia e il quartiere del divertimento più noti di Phuket",
+    "Centro commerciale Jungceylon e Patong Hospital",
+    "Tutto raggiungibile a piedi",
+    "Forte flusso turistico tutto l'anno"
+  ],
+  "photos": [
+    {
+      "image": "/assets/images/areas/patong/patong-bay.jpg",
+      "alt": "La baia di Patong e le colline dietro la città",
+      "author": "Arnaud-Victor Monteux",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Patong_Beach_Phuket_November_2012.jpg"
+    },
+    {
+      "image": "/assets/images/areas/patong/patong-beach.jpg",
+      "alt": "Bagnanti a Patong Beach",
+      "author": "Wolfgang Holzem",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Patong_Beach_(2).jpg"
+    },
+    {
+      "image": "/assets/images/areas/patong/patong-bay-rocks.jpg",
+      "alt": "Scogli all'estremità della baia di Patong",
+      "author": "Wolfgang Holzem",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Patong_Beach_(1).jpg"
+    }
+  ],
+  "stats": [],
+  "map": {
+    "lat": 7.8966,
+    "lng": 98.2954,
+    "zoom": 14
+  },
+  "lifestyle": "Patong è vivace giorno e notte: beach club, ristoranti, mercati, la via dei locali di Bangla Road e grandi centri commerciali. Traffico e rumore fanno parte della vita quotidiana, soprattutto vicino al centro.",
+  "beaches": "Patong Beach è lunga circa 3 km, affollata di bagnanti, moto d'acqua e parasailing. Baie più tranquille come Tri Trang e Kalim si trovano alle due estremità di Patong.",
+  "rentalMarket": "Patong ha il mercato di affitti brevi più ampio di Phuket, con visitatori in ogni stagione. La domanda a lungo termine proviene soprattutto da chi lavora negli hotel, nei bar e nei negozi di Patong.",
+  "rentalDetails": [
+    {
+      "title": "Affitti turistici a breve termine",
+      "text": "La domanda è alta e meno stagionale che altrove, ma lo è anche la concorrenza di hotel e altri condomini. Conta soprattutto la vicinanza alla spiaggia o a Jungceylon."
+    },
+    {
+      "title": "Affitti a lungo termine",
+      "text": "Gli inquilini sono soprattutto lavoratori del turismo e dei servizi, quindi si affittano meglio unità piccole e accessibili."
+    },
+    {
+      "title": "Inquilini tipici",
+      "text": "Vacanzieri, giovani viaggiatori, lavoratori delle attività locali."
+    },
+    {
+      "title": "Tipologie adatte",
+      "text": "Monolocali e appartamenti con una camera vicino al centro."
+    },
+    {
+      "title": "Vantaggi e limiti",
+      "text": "Vantaggio: flusso turistico costante. Limiti: rumore, traffico, forte concorrenza e regole sugli affitti brevi specifiche di ogni edificio."
+    }
+  ],
+  "investment": "Patong interessa a chi punta sulla domanda di affitti più che sulla tranquillità. I piccoli appartamenti vicino al centro sono il prodotto di investimento abituale; verifica come l'edificio gestisce affitti brevi e amministrazione.",
+  "investmentDetails": [
+    {
+      "title": "Profili tipici di investitori",
+      "text": "Investitori che affittano monolocali e bilocali; acquirenti di appartamenti con gestione alberghiera."
+    },
+    {
+      "title": "Rischi da considerare",
+      "text": "Forte concorrenza, usura dovuta agli ospiti frequenti e stato e gestione degli edifici più datati."
+    },
+    {
+      "title": "Costi di proprietà",
+      "text": "Spese condominiali, commissione di gestione, pulizie, sostituzione degli arredi e assicurazione."
+    }
+  ],
+  "faq": [
+    {
+      "question": "Patong è un buon posto per comprare un immobile da affittare?",
+      "answer": "Patong ha la domanda turistica più costante di Phuket, ma anche la concorrenza maggiore. Le unità piccole vicino alla spiaggia o a Jungceylon sono le più richieste dagli ospiti."
+    },
+    {
+      "question": "Patong è troppo rumorosa per viverci?",
+      "answer": "Il centro intorno a Bangla Road è rumoroso fino a tarda notte. Le strade in collina e le estremità nord e sud della baia sono più tranquille."
+    },
+    {
+      "question": "Quanto dista Patong dall'aeroporto?",
+      "answer": "Patong è a circa un'ora di auto dall'aeroporto internazionale di Phuket, a seconda del traffico sulle colline."
+    },
+    {
+      "question": "C'è un ospedale a Patong?",
+      "answer": "Sì, il Patong Hospital è in città, mentre ospedali privati più grandi si trovano a Phuket Town e Kathu."
+    },
+    {
+      "question": "Quali spiagge ci sono vicino a Patong?",
+      "answer": "La stessa Patong Beach, oltre alle più tranquille baie di Kalim e Tri Trang alle due estremità; Karon e Kamala sono a breve distanza in auto."
+    }
+  ],
+  "seoDescription": "Patong, Phuket: appartamenti nella località di mare più animata dell'isola. Guida alla zona con prezzi, affitti brevi, FAQ e calcolo del rendimento."
+}

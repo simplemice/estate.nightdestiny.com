@@ -1,0 +1,116 @@
+{
+  "name": "Laguna",
+  "intro": "Laguna Phuket est un complexe résidentiel et hôtelier intégré, aménagé autour de lagons derrière la plage de Bang Tao, avec plusieurs hôtels, un golf 18 trous, des boutiques et des restaurants. Les résidences y bénéficient d’une gestion et de services de type resort.",
+  "overview": "Laguna Phuket est un vaste complexe intégré sur la baie de Bang Tao, à Choeng Thale, district de Thalang. Selon les descriptifs de Banyan Group, il s’étend sur plus de 1 000 acres de parc, de lagons et environ cinq kilomètres de littoral, avec un golf, des spas, des restaurants et un beach club.\nCette page répertorie les programmes situés à l’intérieur de Laguna Phuket ou dans ses domaines résidentiels immédiats comme Laguna Lakelands et Laguna Park. Laguna faisant partie du grand secteur de Bang Tao, chaque projet n’apparaît que sur l’une des deux pages.",
+  "nearbyAreas": [
+    "bang-tao",
+    "cherng-talay"
+  ],
+  "suitableFor": [
+    "Propriétaires de résidence secondaire souhaitant un bien géré",
+    "Golfeurs",
+    "Familles recherchant un cadre paysager et sécurisé",
+    "Investisseurs préférant la location sous marque ou gérée par un resort"
+  ],
+  "highlights": [
+    "Lagons, jardins paysagers et ambiance de resort",
+    "Parcours 18 trous Laguna Golf Phuket",
+    "Résidences de marque et gestion hôtelière",
+    "Accès à la plage de Bang Tao à pied ou en navette"
+  ],
+  "photos": [
+    {
+      "image": "/assets/images/areas/laguna/laguna-golf.jpg",
+      "alt": "Le golf de Laguna Phuket avec les collines en arrière-plan",
+      "author": "Anton Zelenov",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Phuket_Laguna_Golf_club_01.jpg"
+    },
+    {
+      "image": "/assets/images/areas/laguna/laguna-golf-lagoon.jpg",
+      "alt": "Lagon sur le golf de Laguna Phuket",
+      "author": "Anton Zelenov",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Phuket_Laguna_Golf_club_02.jpg"
+    },
+    {
+      "image": "/assets/images/areas/laguna/laguna-lagoon-resort.jpg",
+      "alt": "Bâtiments hôteliers au bord d’un lagon de Laguna Phuket au crépuscule",
+      "author": "Banyantree2014",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Angsana_Laguna_Phuket.jpg"
+    }
+  ],
+  "stats": [],
+  "map": {
+    "lat": 8.0079,
+    "lng": 98.2996,
+    "zoom": 14
+  },
+  "lifestyle": "La vie à Laguna s’organise autour du resort : golf, spas, restaurants, navette autour des lagons et Boat Avenue juste après l’entrée principale. Le cadre est calme, verdoyant et bien entretenu.",
+  "beaches": "Laguna fait face à la plage de Bang Tao, avec des beach clubs et des restaurants d’hôtel le long du sable. Les lagons du complexe servent aux promenades en bateau et à pied plutôt qu’à la baignade.",
+  "rentalMarket": "Le marché locatif de Laguna est étroitement lié à ses hôtels et à la marque du resort. De nombreux logements sont loués via des programmes de gestion et attirent des familles et des couples en quête de services hôteliers.",
+  "rentalDetails": [
+    {
+      "title": "Location saisonnière de courte durée",
+      "text": "Les équipements et les marques du resort attirent les clients ; la demande suit la haute saison."
+    },
+    {
+      "title": "Location longue durée",
+      "text": "Familles et cadres souhaitant un cadre verdoyant et sécurisé près des écoles et des services de Bang Tao."
+    },
+    {
+      "title": "Programmes de location",
+      "text": "Certains projets proposent des programmes hôteliers ou de location gérée ; lisez attentivement les conditions et ne considérez pas les rendements annoncés comme des résultats de marché."
+    },
+    {
+      "title": "Types de biens adaptés",
+      "text": "Appartements de resort, maisons de ville et villas de marque."
+    },
+    {
+      "title": "Atouts et limites",
+      "text": "Atout : gestion professionnelle et marque forte. Limites : prix et charges plus élevés que dans les secteurs voisins hors resort."
+    }
+  ],
+  "investment": "Les acheteurs choisissent Laguna pour une propriété gérée, sans contraintes, dans un cadre hôtelier reconnu. Les prix et les charges sont plus élevés qu’aux alentours, et les rendements dépendent du programme de location et des frais.",
+  "investmentDetails": [
+    {
+      "title": "Profils d’investisseurs types",
+      "text": "Propriétaires de résidence de vacances souhaitant une gestion professionnelle ; acheteurs de résidences de marque."
+    },
+    {
+      "title": "Risques à considérer",
+      "text": "Frais de programme et restrictions d’usage par le propriétaire ; lisez le contrat de gestion avant d’acheter."
+    },
+    {
+      "title": "Coûts de détention",
+      "text": "Charges de copropriété plus élevées, redevances du resort, commission de gestion et entretien."
+    }
+  ],
+  "faq": [
+    {
+      "question": "Qu’est-ce que Laguna Phuket ?",
+      "answer": "Laguna Phuket est un complexe intégré de la côte ouest, avec plusieurs hôtels, villas, résidences, un golf 18 trous et des lagons derrière la plage de Bang Tao."
+    },
+    {
+      "question": "Les étrangers peuvent-ils acheter un bien à Laguna Phuket ?",
+      "answer": "Oui, sous réserve de la réglementation thaïlandaise : les appartements compris dans le quota étranger peuvent être détenus en pleine propriété, tandis que les villas sont généralement en bail (leasehold). Vérifiez le titre de chaque bien."
+    },
+    {
+      "question": "Laguna est-il proche de la plage ?",
+      "answer": "Laguna borde la plage de Bang Tao ; la navette du complexe et les allées relient les résidences au sable et à Boat Avenue."
+    },
+    {
+      "question": "À quelle distance Laguna se trouve-t-il de l’aéroport de Phuket ?",
+      "answer": "Nos données indiquent environ 12 à 17 km jusqu’à l’aéroport, soit généralement environ 25 minutes en voiture."
+    },
+    {
+      "question": "Les biens de Laguna proposent-ils des programmes de location ?",
+      "answer": "Certains projets proposent des programmes de location gérée ou hôtelière. Les conditions varient : lisez-les attentivement ; les rendements annoncés ne sont pas des résultats de marché garantis."
+    }
+  ],
+  "seoDescription": "Laguna Phuket : appartements de resort, maisons de ville et résidences de marque près de la plage de Bang Tao et du golf. Guide, prix, location et FAQ."
+}

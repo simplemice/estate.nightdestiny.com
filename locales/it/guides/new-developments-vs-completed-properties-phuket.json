@@ -1,0 +1,206 @@
+{
+  "category": "buying",
+  "published": "2026-12-13",
+  "modified": "2026-12-13",
+  "title": "Nuovi progetti o immobili completati a Phuket",
+  "description": "Nuovo progetto o immobile pronto a Phuket? Condo e ville off-plan e completati a confronto: tempi, pagamenti, servizi, avvio dell’affitto e per chi sono.",
+  "h1": "Nuovi progetti immobiliari o immobili completati a Phuket",
+  "sub": "Case off-plan, in costruzione e pronte all’uso a confronto",
+  "image": "/assets/images/projects/the-title-sierra/g1.jpg",
+  "intro": "A Phuket chi compra si trova di solito davanti a due tipi di immobili: i nuovi progetti, che comprendono le vendite su progetto (off-plan) e gli edifici ancora in costruzione, e gli immobili completati, già esistenti e visitabili. Nessuno dei due è migliore in ogni caso. Questa guida spiega come differiscono per disponibilità, servizi, contesto, pagamenti e tempi di affitto, così da capire quale tipo corrisponde ai vostri piani prima di guardare i singoli progetti.",
+  "sections": [
+    {
+      "h2": "Cosa sono i nuovi progetti?",
+      "img": {
+        "src": "/assets/images/projects/the-title-sierra/g1.jpg",
+        "alt": "Immagine di The Title Sierra, condominio in pre-vendita a Bang Tao, Phuket",
+        "credit": "Immagine del costruttore di The Title Sierra (pre-vendita, completamento indicato per luglio 2028). Il progetto può subire modifiche."
+      },
+      "p": [
+        "Un nuovo progetto è un immobile venduto prima o durante la costruzione, o appena terminato. A Phuket rientrano in questa categoria i condomini e i progetti di ville off-plan, annunciati e venduti sulla carta, gli edifici in costruzione e i progetti completati di recente che hanno ancora unità disponibili presso il costruttore.",
+        "Gli acquirenti li prendono in considerazione per le planimetrie e la scelta delle unità, per i servizi progettati come un insieme, ad esempio piscina sul tetto, palestra o spazio di coworking, e per i piani di pagamento del costruttore che distribuiscono il prezzo lungo la costruzione. Le posizioni tipiche sono le zone in cui c’è ancora terreno per grandi progetti, tra cui Bang Tao e Cherng Talay, Rawai, Kamala, Naiyang e Kathu. Il nostro catalogo elenca attualmente {n_offplan} progetti in pre-vendita o in costruzione."
+      ]
+    },
+    {
+      "h2": "Cosa sono gli immobili completati?",
+      "img": {
+        "src": "/assets/images/projects/the-title-heritage-bang-tao/g1.jpg",
+        "alt": "Edificio residenziale completato con piscina a laguna presso The Title Heritage Bang Tao, Phuket",
+        "credit": "Rendering del costruttore di The Title Heritage Bang Tao (completato, gennaio 2026 nel nostro catalogo). Immagine generata al computer."
+      },
+      "p": [
+        "Un immobile completato è già costruito. Può essere un appartamento pronto acquistato dal costruttore, un appartamento in rivendita, una villa finita o un’unità in un complesso residenziale consolidato, con servizi funzionanti e vicini di casa.",
+        "Gli acquirenti li prendono in considerazione perché unità, edificio e dintorni si possono vedere di persona, mobili e finiture si possono valutare sul posto e la casa si può usare prima. Il nostro catalogo elenca attualmente {n_completed} progetti completati."
+      ]
+    },
+    {
+      "h2": "Differenze principali",
+      "p": [
+        "La tabella mette le due opzioni una accanto all’altra. Quale colonna conti di più dipende dai vostri tempi e dal vostro obiettivo."
+      ],
+      "table": {
+        "head": [
+          "Aspetto",
+          "Nuovi progetti",
+          "Immobili completati"
+        ],
+        "rows": [
+          [
+            "Condizioni dell’immobile",
+            "Dipendono dalla fase di costruzione",
+            "Si può visionare nello stato attuale"
+          ],
+          [
+            "Disponibilità",
+            "Dipende dal completamento",
+            "Di solito disponibile prima"
+          ],
+          [
+            "Servizi",
+            "Possono essere ancora in fase di realizzazione",
+            "I servizi esistenti si possono ispezionare"
+          ],
+          [
+            "Dintorni",
+            "Possono cambiare durante i lavori",
+            "Contesto più consolidato"
+          ],
+          [
+            "Struttura dei pagamenti",
+            "Piani di pagamento specifici del costruttore",
+            "Dipende dal venditore e dall’immobile"
+          ],
+          [
+            "Disponibilità per l’affitto",
+            "Dipende dal completamento e dalla prontezza",
+            "Potenzialmente prima"
+          ],
+          [
+            "Scelta dell’immobile",
+            "Unità e planimetrie disponibili",
+            "Offerta esistente"
+          ],
+          [
+            "Interni e arredi",
+            "Dipendono dal capitolato del costruttore",
+            "Si possono valutare di persona"
+          ]
+        ]
+      }
+    },
+    {
+      "h2": "Costruzione e consegna: cosa considerare",
+      "p": [
+        "Un nuovo progetto attraversa diverse fasi: lancio e vendite, fondazioni e struttura, finiture, poi consegna. La data di completamento pubblicata è un obiettivo, e la fase indicata nella pagina del progetto mostra a che punto sono i lavori. Ad esempio, The Title Sierra a Bang Tao è indicato in pre-vendita con completamento a luglio 2028, mentre The Title Heritage Bang Tao è indicato come completato.",
+        "La disponibilità segue la costruzione. Un’unità in un edificio non ultimato non può essere abitata né affittata, e la data di consegna può differire dal primo annuncio. Anche ciò che il costruttore ha indicato in brochure e rendering non è sempre identico a quanto consegnato, quindi le immagini generate al computer vanno lette come un’intenzione, non come una fotografia dell’opera finita. Un immobile completato elimina gran parte di questa incertezza, perché il risultato consegnato è visibile."
+      ]
+    },
+    {
+      "h2": "Differenze di prezzo e di pagamento",
+      "p": [
+        "I costruttori pubblicizzano un prezzo di partenza, spesso riferito all’unità più piccola o meno costosa, e possono aggiungere promozioni o piani di pagamento durante la costruzione. Le unità effettivamente disponibili possono costare più della cifra in evidenza, e un prezzo pubblicizzato non garantisce che l’unità sia ancora in vendita.",
+        "Il prezzo degli immobili completati è fissato dal venditore, sia esso il costruttore o un proprietario, e le condizioni dipendono da quel venditore e dall’immobile. Poiché prezzi e offerte cambiano, controllate le cifre aggiornate su ogni pagina di progetto, dove indichiamo la fonte e la data dell’ultima verifica. Il nostro catalogo comprende entrambi i tipi, ad esempio The Title Sierra in pre-vendita e Arise Vibe, completato, a Si Sunthon."
+      ]
+    },
+    {
+      "h2": "Affitto e investimento: cosa considerare",
+      "p": [
+        "Il reddito da affitto può iniziare solo quando l’unità esiste, è arredata ed è pronta per essere locata: un nuovo progetto comporta di solito un periodo di attesa senza canone, mentre un’unità completata può potenzialmente essere affittata prima. Dopodiché il canone dipende dalla posizione, dal tipo di immobile, dall’arredamento, dai servizi dell’edificio e dalla domanda nella zona, fattori che variano da un progetto all’altro.",
+        "Anche i costi di gestione differiscono: spese per le aree comuni, sinking fund, gestione e riparazioni. Nessuna fonte può promettere un rendimento da affitto o una futura crescita dei prezzi, e un nuovo progetto non è automaticamente un investimento migliore di un immobile completato. Potete simulare le vostre ipotesi con il calcolatore e leggere più sotto della gestione."
+      ],
+      "block": "calc-link"
+    },
+    {
+      "h2": "Gestione degli affitti",
+      "p": [
+        "I proprietari che non vivono a Phuket si affidano spesso a una società di gestione per ospiti, pulizie e manutenzione. Commissioni e servizi variano, quindi confrontateli prima di decidere."
+      ],
+      "block": "mgmt-link"
+    },
+    {
+      "h2": "Quale opzione può adattarsi ai diversi acquirenti?",
+      "p": [
+        "Si tratta di scenari neutri, non di consigli per la vostra situazione."
+      ],
+      "ul": [
+        "Trasloco a breve: un immobile completato si può usare prima e visionare prima di decidere.",
+        "Una futura casa per le vacanze: un nuovo progetto può andare bene se potete aspettare e volete scegliere presto la planimetria.",
+        "Investitori interessati al reddito da affitto: confrontate la data di avvio del canone, la posizione e i costi di gestione di ogni progetto, non solo il prezzo.",
+        "Chi vuole servizi nuovi: i nuovi progetti sono concepiti con moderni servizi condivisi, che si possono confrontare tramite i rendering e in seguito con una visita.",
+        "Chi preferisce un contesto consolidato: i progetti completati mostrano i vicini reali, il traffico, il rumore e le condizioni delle parti comuni."
+      ]
+    },
+    {
+      "h2": "Il passo successivo",
+      "p": [
+        "State valutando un nuovo progetto o un immobile completato a Phuket? NightDestiny può aiutarvi a confrontare gli immobili disponibili e a trovare soluzioni adatte alle vostre esigenze.",
+        "Le regole di proprietà per gli stranieri e i costi di possesso di un condo sono spiegati nelle nostre guide su freehold e leasehold e sulle spese condominiali."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "I nuovi progetti a Phuket costano meno degli immobili completati?",
+      "a": "Non sempre. I costruttori pubblicizzano spesso un prezzo di partenza interessante per un’unità piccola, ma quanto pagherete dipende dall’unità, dal progetto e dalla sua posizione. Il prezzo degli immobili completati è fissato dai venditori. Confrontate soluzioni omogenee su ogni pagina di progetto."
+    },
+    {
+      "q": "Un appartamento completato può generare subito un reddito da affitto?",
+      "a": "Un’unità completata e arredata può potenzialmente essere affittata prima di una ancora in costruzione, ma il reddito non è garantito. Dipende da posizione, condizioni, regole dell’edificio sugli affitti e domanda."
+    },
+    {
+      "q": "Quanto tempo serve di solito per completare un progetto a Phuket?",
+      "a": "Varia in base al progetto e alle sue dimensioni. Fate riferimento alla data di completamento dichiarata e alla fase dei lavori del progetto specifico, tenendo presente che le date possono slittare. Le nostre pagine di progetto indicano la fase e la data."
+    },
+    {
+      "q": "I nuovi progetti sono sempre un investimento migliore?",
+      "a": "No. Un nuovo progetto può offrire servizi nuovi e piani di pagamento, mentre un immobile completato offre certezze sull’edificio e sui dintorni. Nessuno dei due garantisce rendimenti o una crescita dei prezzi."
+    },
+    {
+      "q": "Gli stranieri possono comprare appartamenti completati a Phuket?",
+      "a": "Gli stranieri possono generalmente detenere appartamenti in condominio in piena proprietà entro la quota straniera dell’edificio. Il leasehold è un’altra strada. Dettagli e limiti sono nella nostra guida su freehold e leasehold; per il vostro caso richiedete una consulenza legale."
+    },
+    {
+      "q": "Che differenza c’è tra un immobile off-plan e uno appena completato?",
+      "a": "Off-plan significa che l’unità è venduta sulla carta, prima che l’edificio sia terminato. Un immobile appena completato è finito e si può ispezionare, anche se il costruttore potrebbe essere ancora impegnato nella consegna delle unità."
+    }
+  ],
+  "projects": [
+    "the-title-sierra",
+    "the-modeva",
+    "the-title-heritage-bang-tao",
+    "the-title-legendary-bang-tao",
+    "the-title-cielo-rawai",
+    "arise-vibe"
+  ],
+  "locations": [
+    "bang-tao",
+    "cherng-talay",
+    "rawai",
+    "naiyang"
+  ],
+  "relatedGuides": [
+    "buying-villa-vs-condominium",
+    "freehold-leasehold",
+    "condo-sinking-fund-common-area-fees-phuket",
+    "best-areas-to-buy-property-phuket",
+    "phuket-rental-yield-calculator",
+    "property-management-phuket",
+    "living-in-phuket-schools-healthcare-infrastructure"
+  ],
+  "related": [
+    {
+      "href": "/sale/",
+      "label": "Immobili in vendita a Phuket"
+    },
+    {
+      "href": "/projects/",
+      "label": "Nuovi progetti immobiliari a Phuket"
+    },
+    {
+      "href": "/contact/",
+      "label": "Contatta NightDestiny"
+    }
+  ],
+  "waMsg": "Buongiorno! Sto confrontando nuovi progetti e immobili completati a Phuket. Potete suggerirmi delle opzioni?",
+  "disclaimer": "Informazioni di carattere generale, non costituiscono consulenza legale, fiscale o di investimento. Prezzi, disponibilità e date di completamento cambiano: confermateli con il costruttore o il venditore prima di versare una caparra."
+}

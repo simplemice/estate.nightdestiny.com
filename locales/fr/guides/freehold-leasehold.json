@@ -1,0 +1,78 @@
+{
+  "title": "Pleine propriété ou leasehold à Phuket : la différence",
+  "description": "Pleine propriété ou leasehold à Phuket : ce que vous détenez, pour combien de temps, le quota étranger de 49 % et les questions à poser à un avocat.",
+  "h1": "Pleine propriété (freehold) ou leasehold à Phuket",
+  "sub": "Ce que vous possédez réellement en achetant un condo ou une villa",
+  "intro": "Les descriptions de projets à Phuket emploient sans cesse deux termes : freehold (pleine propriété) et leasehold (bail de longue durée). Ils déterminent ce que vous détenez, pour combien de temps et avec quels droits. Ce guide les explique en termes simples pour vous aider à préparer de meilleures questions pour un avocat.",
+  "sections": [
+    {
+      "h2": "Ce que signifie la pleine propriété",
+      "p": [
+        "La pleine propriété (freehold) est une propriété sans limite de durée. En Thaïlande, les acheteurs étrangers peuvent détenir en leur nom un appartement en condominium en pleine propriété, à condition que la part de l’immeuble détenue par des étrangers reste dans le quota légal.",
+        "Actuellement, notre catalogue compte {n_freehold} proposant une option en pleine propriété. Vérifiez toujours la ligne sur la propriété de la page du projet et confirmez-la dans le contrat de vente."
+      ]
+    },
+    {
+      "h2": "Ce que signifie le leasehold",
+      "p": [
+        "Le leasehold est un bail de longue durée, et non une propriété. En droit thaïlandais, un bail immobilier enregistré est limité à 30 ans. De nombreux contrats ajoutent des options de renouvellement, mais celles-ci sont un engagement contractuel : demandez à un avocat dans quelle mesure elles sont exécutoires dans votre cas.",
+        "Les villas construites sur un terrain qu’un acheteur étranger ne peut pas posséder sont souvent vendues en leasehold. Actuellement, notre catalogue compte {n_leasehold} proposant une option en leasehold."
+      ]
+    },
+    {
+      "h2": "Pourquoi villas et condos sont traités différemment",
+      "p": [
+        "Les ressortissants étrangers ne peuvent en général pas posséder de terrain en Thaïlande : les projets de villas sont donc habituellement proposés par bail, via une société ou un autre arrangement. Les appartements en condominium sont différents : le Condominium Act autorise la pleine propriété étrangère des lots dans la limite d’un quota.",
+        "Les montages de sociétés détenant un terrain pour le compte d’un propriétaire étranger sont examinés de près par les autorités. N’en acceptez aucun sans conseil juridique indépendant."
+      ]
+    },
+    {
+      "h2": "Les questions à poser avant d’acheter",
+      "ul": [
+        "Le bien est-il en pleine propriété ou en leasehold, et est-ce écrit dans le contrat ?",
+        "Pour un leasehold : combien d’années, quelles conditions de renouvellement, et le bail est-il enregistré au Land Department ?",
+        "Pour un condo en pleine propriété : quelle part du quota étranger est déjà utilisée dans l’immeuble ?",
+        "Qui détient le titre de propriété ou chanote, et le bien est-il grevé d’hypothèques ou de charges ?",
+        "Que devient le bail si le promoteur ou le bailleur change ?"
+      ],
+      "p": []
+    },
+    {
+      "h2": "Comment cela apparaît dans notre catalogue",
+      "p": [
+        "Les pages de projets indiquent les types de propriété proposés par le promoteur. Vous pouvez filtrer le catalogue des ventes par pleine propriété ou leasehold. Lorsqu’une page ne précise pas le type de propriété, nous indiquons qu’il reste à confirmer auprès du promoteur plutôt que de le supposer."
+      ]
+    }
+  ],
+  "related": [
+    {
+      "href": "/sale/",
+      "label": "Biens à vendre à Phuket"
+    }
+  ],
+  "sources": [
+    {
+      "name": "Land Department de Thaïlande",
+      "url": "https://www.dol.go.th/"
+    }
+  ],
+  "status": "needs-legal-review",
+  "disclaimer": "Informations générales uniquement, sans valeur de conseil juridique ou fiscal, et les règles peuvent changer. Confirmez chaque point auprès d’un avocat thaïlandais agréé et du Land Department avant de verser un acompte.",
+  "published": "2026-11-23",
+  "modified": "2026-11-23",
+  "category": "legal",
+  "relatedGuides": [
+    "property-management-phuket",
+    "buying-villa-vs-condominium"
+  ],
+  "faq": [
+    {
+      "q": "Un étranger peut-il posséder une villa à Phuket ?",
+      "a": "Les ressortissants étrangers ne peuvent en général pas posséder de terrain en Thaïlande. Les villas sont donc souvent proposées via un bail enregistré ou un autre montage. Prenez un conseil juridique indépendant sur ce montage avant de payer."
+    },
+    {
+      "q": "Un bail de 30 ans équivaut-il à la propriété ?",
+      "a": "Non. Un bail confère des droits pour une durée déterminée. Les clauses de renouvellement sont des engagements contractuels et doivent être examinées par votre avocat."
+    }
+  ]
+}

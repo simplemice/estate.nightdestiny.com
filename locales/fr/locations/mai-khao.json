@@ -1,0 +1,110 @@
+{
+  "name": "Mai Khao",
+  "intro": "Mai Khao est la plage la plus longue et la plus sauvage de Phuket, le long de la côte nord-ouest, au sein du parc national de Sirinat. On y trouve de grands hôtels et quelques programmes résidentiels, avec l’aéroport à son extrémité sud.",
+  "overview": "Mai Khao est le secteur le plus septentrional de notre catalogue, sur la côte nord-ouest de Phuket, district de Thalang, au-delà de Nai Yang. Nous y répertorions deux projets : une résidence d’appartements (Maviston Mai Khao) et un programme de villas avec piscine privée près de la plage de Mai Khao.\nNos données de projet ne comportent pas encore de distances pour ce secteur : demandez-nous les temps de trajet jusqu’à la plage et à l’aéroport.",
+  "nearbyAreas": [
+    "naiyang"
+  ],
+  "suitableFor": [
+    "Acheteurs en quête d’intimité et de nature",
+    "Résidences de vacances gérées par un resort",
+    "Voyageurs appréciant la proximité de l’aéroport"
+  ],
+  "highlights": [
+    "La plus longue plage de Phuket",
+    "Zone protégée de ponte des tortues marines",
+    "Proche de l’aéroport",
+    "Cadre de type resort, très calme"
+  ],
+  "photos": [
+    {
+      "image": "/assets/images/areas/mai-khao/mai-khao-beach.jpg",
+      "alt": "La longue plage paisible de Mai Khao",
+      "author": "Xatab86",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mai_Khao.jpg"
+    },
+    {
+      "image": "/assets/images/areas/mai-khao/mai-khao-plane.jpg",
+      "alt": "Un avion à l’atterrissage au-dessus de la plage de Mai Khao",
+      "author": "Ben Reeves from Phuket, Thailand",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mai_Khao_Banner.jpg"
+    },
+    {
+      "image": "/assets/images/areas/mai-khao/mai-khao-coast.jpg",
+      "alt": "Le littoral de Mai Khao",
+      "author": "::::=UT=::::",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Unnamed_Road,_Tambon_Mai_Khao,_Amphoe_Thalang,_Chang_Wat_Phuket_83110,_Thailand_-_panoramio.jpg"
+    }
+  ],
+  "stats": [],
+  "map": {
+    "lat": 8.1456,
+    "lng": 98.2972,
+    "zoom": 13
+  },
+  "lifestyle": "Mai Khao est très tranquille, avec les restaurants des hôtels, un petit village local et le centre commercial Turtle Village. La plupart des besoins quotidiens nécessitent un trajet en voiture.",
+  "beaches": "La plage de Mai Khao s’étire sur de nombreux kilomètres avec peu de constructions. Son extrémité sud est célèbre pour les avions qui atterrissent juste au-dessus des têtes. La plage est un site de ponte des tortues marines, et les vagues peuvent être fortes pendant la mousson.",
+  "rentalMarket": "La location à Mai Khao concerne surtout des séjours de vacances gérés par des resorts. Le marché est restreint et vise une clientèle en quête d’une plage calme et naturelle.",
+  "rentalDetails": [
+    {
+      "title": "Location saisonnière de courte durée",
+      "text": "Les lots en resort ou condotel sont loués aux vacanciers, principalement en saison sèche."
+    },
+    {
+      "title": "Location longue durée",
+      "text": "Limitée, car les services du quotidien sont éloignés."
+    },
+    {
+      "title": "Types de biens adaptés",
+      "text": "Appartements et villas gérés par un resort."
+    },
+    {
+      "title": "Atouts et limites",
+      "text": "Atout : une plage unique et peu fréquentée. Limites : peu de services, éloignement du reste de l’île et vivier de locataires réduit."
+    }
+  ],
+  "investment": "Mai Khao convient aux acheteurs qui privilégient la nature et l’intimité, souvent avec une gestion par un resort. Les revenus locatifs sont généralement saisonniers et dépendent de l’exploitant.",
+  "investmentDetails": [
+    {
+      "title": "Profils d’investisseurs types",
+      "text": "Propriétaires de résidence de vacances recourant à la gestion d’un resort."
+    },
+    {
+      "title": "Risques à considérer",
+      "text": "Marché étroit, dépendance à l’exploitant du resort et restrictions liées au parc national."
+    },
+    {
+      "title": "Coûts de détention",
+      "text": "Redevances du resort, commission de gestion et entretien."
+    }
+  ],
+  "faq": [
+    {
+      "question": "Mai Khao est-elle la plus longue plage de Phuket ?",
+      "answer": "Oui, Mai Khao est généralement présentée comme la plus longue plage de Phuket, le long de la côte nord-ouest, au sein du parc national de Sirinat."
+    },
+    {
+      "question": "Peut-on observer les avions à la plage de Mai Khao ?",
+      "answer": "Oui, l’extrémité sud de la plage est proche de la piste et les avions atterrissent juste au-dessus des têtes."
+    },
+    {
+      "question": "La plage de Mai Khao est-elle propice à la baignade ?",
+      "answer": "En saison sèche, oui ; d’environ mai à octobre, les vagues et les courants peuvent être forts."
+    },
+    {
+      "question": "À quelle distance Mai Khao se trouve-t-il de l’aéroport ?",
+      "answer": "Nos données indiquent environ 10 à 17 km jusqu’à l’aéroport international de Phuket."
+    },
+    {
+      "question": "Y a-t-il des commerces et des restaurants à Mai Khao ?",
+      "answer": "On y trouve les restaurants des hôtels et le centre commercial Turtle Village, mais les grands équipements nécessitent un trajet en voiture."
+    }
+  ],
+  "seoDescription": "Mai Khao, Phuket : biens en resort sur la plus longue plage de l’île, près de l’aéroport. Guide du quartier, prix annoncés, marché locatif et FAQ."
+}

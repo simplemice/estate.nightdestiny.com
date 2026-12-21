@@ -1,0 +1,112 @@
+{
+  "name": "Thalang",
+  "intro": "Thalang est le cœur historique de Phuket, au nord de l’île, avec le monument des Héroïnes, le musée national de Thalang et des temples comme Wat Phra Thong. Ses villages paisibles de l’intérieur et ses nouveaux ensembles de villas sont proches de l’aéroport et des plages du nord-ouest.",
+  "overview": "Thalang est le district qui couvre la majeure partie du nord de Phuket, dont Cherng Talay, Si Sunthon, Nai Yang et Mai Khao. Cette page répertorie les projets dont les fiches indiquent Thalang (ou les sous-districts de Thep Krasattri et Pru Jampa) comme localisation, sans secteur balnéaire plus précis.\nIl s’agit surtout de programmes de villas situés dans les terres (The Harmony by Wallaya, MONO Champaca, Sinara Pool Villas, The Manour et Botanica Verdant), plus des maisons de ville à Kahli Terraces et I Leaf Prive Thalang-Phuket. Selon son promoteur, Botanica Verdant se trouve à Pru Jampa, à environ 13 minutes de l’aéroport, 12 minutes de la plage de Nai Yang et 10 minutes de Thalang Hospital ; les données de proximité d’autres projets mentionnent les plages de Bang Tao et Layan, les écoles UWC et HEI et Thalang Hospital. La liste comprend aussi Botanica Four Seasons et Anchan Emerald à Pru Jampa, Luna Vista by Wilawan en direction de Nai Yang et The Headland au cap Yamu, sur la côte est.",
+  "nearbyAreas": [
+    "si-sunthon",
+    "cherng-talay"
+  ],
+  "suitableFor": [
+    "Familles et résidents permanents",
+    "Acheteurs voulant de plus grandes villas à des prix inférieurs",
+    "Personnes ayant besoin d’un accès facile à l’aéroport"
+  ],
+  "highlights": [
+    "Sites historiques et bourgs thaïlandais locaux",
+    "Proche de l’aéroport et des plages du nord-ouest",
+    "Forêt de Khao Phra Thaeo et cascades",
+    "Grands terrains et nouveaux ensembles de villas"
+  ],
+  "photos": [
+    {
+      "image": "/assets/images/areas/thalang/wat-phra-thong.jpg",
+      "alt": "Temple Wat Phra Thong à Thalang",
+      "author": "กสิณธร ราชโอรส",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:(2024)_%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B8%9E%E0%B8%A3%E0%B8%B0%E0%B8%97%E0%B8%AD%E0%B8%87_%E0%B8%AD.%E0%B8%96%E0%B8%A5%E0%B8%B2%E0%B8%87_%E0%B8%88.%E0%B8%A0%E0%B8%B9%E0%B9%80%E0%B8%81%E0%B9%87%E0%B8%95_(33).jpg"
+    },
+    {
+      "image": "/assets/images/areas/thalang/wat-phra-thong-hall.jpg",
+      "alt": "Salle d’ordination de Wat Phra Thong, Thalang",
+      "author": "กสิณธร ราชโอรส",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:(2024)_%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B8%9E%E0%B8%A3%E0%B8%B0%E0%B8%97%E0%B8%AD%E0%B8%87_%E0%B8%AD.%E0%B8%96%E0%B8%A5%E0%B8%B2%E0%B8%87_%E0%B8%88.%E0%B8%A0%E0%B8%B9%E0%B9%80%E0%B8%81%E0%B9%87%E0%B8%95_(2).jpg"
+    },
+    {
+      "image": "/assets/images/areas/thalang/thalang-national-museum.jpg",
+      "alt": "Musée national de Thalang",
+      "author": "Roma Neus",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Thalang_National_Museum_2010_-_panoramio_(1).jpg"
+    }
+  ],
+  "stats": [],
+  "map": {
+    "lat": 8.0294,
+    "lng": 98.3332,
+    "zoom": 13
+  },
+  "lifestyle": "Thalang est un secteur local et verdoyant, avec marchés de produits frais, restaurants thaïlandais, supermarchés et écoles internationales dans les environs. On y vit davantage la Thaïlande du quotidien que dans les stations balnéaires.",
+  "beaches": "Le district de Thalang compte plusieurs plages, dont Nai Thon, Nai Yang et Layan. Les projets de notre catalogue sont surtout dans les terres, généralement à 5 à 10 km de la plage la plus proche.",
+  "rentalMarket": "Thalang est principalement un marché de location longue durée. Les locataires comprennent des familles, des personnes travaillant à l’aéroport et dans le nord de l’île, et des résidents souhaitant plus d’espace pour leur budget.",
+  "rentalDetails": [
+    {
+      "title": "Location longue durée",
+      "text": "Familles et salariés recherchent des villas fonctionnelles avec jardin et stationnement."
+    },
+    {
+      "title": "Location saisonnière de courte durée",
+      "text": "Possible pour les villas avec piscine, mais la demande est plus faible que dans les villes balnéaires."
+    },
+    {
+      "title": "Types de biens adaptés",
+      "text": "Villas de trois ou quatre chambres avec piscine et maisons familiales."
+    },
+    {
+      "title": "Atouts et limites",
+      "text": "Atout : espace et bon rapport qualité-prix, près de l’aéroport. Limites : une voiture est nécessaire et la demande de vacances est limitée."
+    }
+  ],
+  "investment": "On choisit Thalang pour des villas plus grandes, du terrain et un bon prix. Le secteur convient davantage aux propriétaires occupants et à la location longue durée qu’à la location saisonnière.",
+  "investmentDetails": [
+    {
+      "title": "Profils d’investisseurs types",
+      "text": "Familles achetant leur résidence, acheteurs de villas louées à l’année."
+    },
+    {
+      "title": "Risques à considérer",
+      "text": "Demande de vacances plus faible et nombreux ensembles de villas en construction ; vérifiez le promoteur et le titre foncier."
+    },
+    {
+      "title": "Coûts de détention",
+      "text": "Entretien de la villa, de la piscine et du jardin, assurance et charges de lotissement."
+    }
+  ],
+  "faq": [
+    {
+      "question": "Où se trouve Thalang à Phuket ?",
+      "answer": "Thalang est le district nord de Phuket ; il couvre la zone de l’aéroport, la ville historique de Thalang et les plages du nord-ouest."
+    },
+    {
+      "question": "Thalang est-il adapté aux familles ?",
+      "answer": "Oui, de nombreuses familles choisissent Thalang pour ses maisons plus spacieuses, ses marchés locaux et son accès rapide aux écoles, à l’aéroport et aux plages."
+    },
+    {
+      "question": "À quelle distance Thalang se trouve-t-il de la plage ?",
+      "answer": "Les projets de notre catalogue sont surtout dans les terres, généralement à 5 à 10 km de plages comme Nai Thon, Nai Yang ou Bang Tao."
+    },
+    {
+      "question": "À quelle distance Thalang se trouve-t-il de l’aéroport de Phuket ?",
+      "answer": "Nos données indiquent environ 7 à 26 km selon l’emplacement dans le district."
+    },
+    {
+      "question": "Que voir à Thalang ?",
+      "answer": "Le monument des Héroïnes, le musée national de Thalang, Wat Phra Thong et la forêt de Khao Phra Thaeo avec ses cascades."
+    }
+  ],
+  "seoDescription": "Thalang, Phuket : villas familiales dans le nord historique, proches de l’aéroport et des plages du nord-ouest. Guide du quartier, prix, location et FAQ.",
+  "updated": "2026-12-04"
+}

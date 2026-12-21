@@ -2,7 +2,7 @@
 
 > Estate Nightdestiny (estate.nightdestiny.com) is a Phuket, Thailand real estate agency site: new development projects, condominiums and villas for sale, rentals, Phuket area guides and buyer guides. Prices are developers' or owners' advertised prices and change; every project page lists its sources and the date the data was last checked.
 
-Contact: WhatsApp / phone +66942654121, email sales@nightdestiny.com. Office: Phuket, Thailand, Patong Office. Languages: English (main), Russian (/ru/), Simplified Chinese (/zh/).
+Contact: WhatsApp / phone +66942654121, email sales@nightdestiny.com. Office: Phuket, Thailand, Patong Office. Languages: English (main), Russian (/ru/), Simplified Chinese (/zh/), French (/fr/), Italian (/it/).
 
 ## Main pages
 
@@ -253,3 +253,5 @@ Contact: WhatsApp / phone +66942654121, email sales@nightdestiny.com. Office: Ph
 - [XML sitemap](https://estate.nightdestiny.com/sitemap.xml)
 - [Russian version](https://estate.nightdestiny.com/ru/)
 - [Simplified Chinese version](https://estate.nightdestiny.com/zh/)
+- [French version](https://estate.nightdestiny.com/fr/)
+- [Italian version](https://estate.nightdestiny.com/it/)

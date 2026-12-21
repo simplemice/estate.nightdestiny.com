@@ -1,0 +1,107 @@
+{
+  "name": "Kamala",
+  "intro": "Kamala est un village balnéaire de taille moyenne entre Patong et Surin, plus calme que Patong mais doté de ses propres commerces, restaurants et du parc à spectacles Phuket FantaSea. Les collines au-dessus de la baie comptent nombre des villas de luxe de Phuket.",
+  "overview": "Kamala est un secteur de la côte ouest, dans le district de Kathu, entre Surin et Patong. La plage de Kamala, un hôpital et plusieurs commerces figurent dans les données des projets ; l’un des programmes est à environ 300 m de la plage d’après son descriptif.\nLe catalogue réunit des villas et des appartements à Kamala, dont une résidence de style côtier italien avec navette vers la plage et trois résidences de The Title (Rhom Bho Property) : Vivana, Coralina Kamala et Darayana Kamala, récemment annoncée, dont le promoteur n’a pas encore publié les lots, les prix ni la date de livraison.",
+  "nearbyAreas": [
+    "patong"
+  ],
+  "suitableFor": [
+    "Familles et couples en quête d’une plage plus calme",
+    "Propriétaires de résidence secondaire",
+    "Acheteurs de villas de luxe",
+    "Investisseurs en location saisonnière"
+  ],
+  "highlights": [
+    "La plage de Kamala et son village paisible",
+    "Villas de luxe à flanc de colline le long de la route côtière",
+    "Parc de divertissement Phuket FantaSea",
+    "Patong à environ 15 minutes"
+  ],
+  "photos": [
+    {
+      "image": "/assets/images/areas/kamala/kamala-coast-aerial.jpg",
+      "alt": "La côte et le cap de Kamala vus du ciel",
+      "author": "Roma Neus",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Phuket,_Kamala_2014_febr_-_panoramio_(2).jpg"
+    },
+    {
+      "image": "/assets/images/areas/kamala/kamala-beach.jpg",
+      "alt": "La plage de Kamala",
+      "author": "govertvissers",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kamala_beach.jpg"
+    }
+  ],
+  "stats": [],
+  "map": {
+    "lat": 7.9501,
+    "lng": 98.279,
+    "zoom": 14
+  },
+  "lifestyle": "Kamala possède un centre de village authentique, un marché de produits frais, des restaurants de plage et des beach clubs. Les soirées y sont plus calmes qu’à Patong, avec un accès facile aux commerces de Patong et aux beach clubs de Surin et Bang Tao.",
+  "beaches": "La plage de Kamala est une longue baie en courbe douce, agréable pour la baignade en saison sèche. De petites criques jalonnent la route côtière vers Surin.",
+  "rentalMarket": "Kamala associe location de vacances et marché croissant des longs séjours. La demande touristique est saisonnière mais régulière grâce à la plage et à l’atmosphère de village ; les villas de luxe se louent à des groupes et à des familles.",
+  "rentalDetails": [
+    {
+      "title": "Location saisonnière de courte durée",
+      "text": "Les appartements près de la plage et les villas avec vue mer sont les plus performants. La demande culmine d’environ novembre à avril."
+    },
+    {
+      "title": "Location longue durée",
+      "text": "Demande modérée des familles et des longs séjours qui souhaitent un cadre plus tranquille que Patong."
+    },
+    {
+      "title": "Locataires types",
+      "text": "Familles, couples, groupes louant des villas, quelques résidents en long séjour."
+    },
+    {
+      "title": "Types de biens adaptés",
+      "text": "Appartements en résidence de style resort accessibles à pied depuis la plage ; villas avec piscine et vue mer."
+    },
+    {
+      "title": "Atouts et limites",
+      "text": "Atout : une plage et un village séduisants, avec un bon accès à Patong et Surin. Limites : saisonnalité et accès en pente dans certains ensembles de villas."
+    }
+  ],
+  "investment": "Kamala est choisi par les acheteurs qui veulent un village balnéaire au rythme plus paisible et au fort attrait pour l’art de vivre. Les villas de luxe sur les collines et les appartements près de la plage sont les principaux types de biens.",
+  "investmentDetails": [
+    {
+      "title": "Profils d’investisseurs types",
+      "text": "Propriétaires de résidence de vacances, acheteurs de villas de luxe, investisseurs locatifs en résidence de style resort."
+    },
+    {
+      "title": "Risques à considérer",
+      "text": "Demande saisonnière, qualité variable de la gestion des villas et routes d’accès raides dans certains ensembles à flanc de colline."
+    },
+    {
+      "title": "Coûts de détention",
+      "text": "Charges de copropriété, entretien de la villa, de la piscine et du jardin, commission de gestion et assurance."
+    }
+  ],
+  "faq": [
+    {
+      "question": "Kamala est-il plus calme que Patong ?",
+      "answer": "Oui. Kamala compte des restaurants et des beach clubs, mais ses nuits sont bien plus tranquilles que celles de Patong, à environ 15 minutes en voiture."
+    },
+    {
+      "question": "La plage de Kamala est-elle propice à la baignade ?",
+      "answer": "La baignade à Kamala est agréable d’environ novembre à avril ; pendant la mousson, surveillez les drapeaux signalant vagues et courants."
+    },
+    {
+      "question": "À quelle distance Kamala se trouve-t-il de l’aéroport de Phuket ?",
+      "answer": "D’après nos données, les programmes de Kamala sont à environ 24 à 28 km de l’aéroport international de Phuket, soit généralement 35 à 45 minutes en voiture."
+    },
+    {
+      "question": "Que faire à Kamala ?",
+      "answer": "Plage, marchés et restaurants locaux, beach clubs et parc à spectacles culturels Phuket FantaSea."
+    },
+    {
+      "question": "Y a-t-il des villas de luxe à Kamala ?",
+      "answer": "Oui, les collines entre Kamala et Surin sont l’un des principaux secteurs de Phuket pour les villas de luxe avec vue mer."
+    }
+  ],
+  "seoDescription": "Kamala, Phuket : appartements près de la plage de Kamala et villas de luxe vue mer entre Patong et Surin. Guide du quartier, prix, location et calculateur."
+}

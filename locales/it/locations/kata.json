@@ -1,0 +1,118 @@
+{
+  "name": "Kata",
+  "intro": "Kata è una cittadina balneare raccolta sulla costa sud-occidentale di Phuket, sviluppata intorno a due belle baie: Kata (Kata Yai) e la più piccola Kata Noi. Unisce un centro vivace ma adatto alle famiglie a case in collina affacciate sul mare.",
+  "overview": "Kata è una zona balneare della costa occidentale nel distretto di Mueang Phuket, a sud di Karon e a nord di Nai Harn. Il nostro catalogo include qui tre progetti di condomini, tutti ancora in prevendita o in costruzione, con costruttori tra cui Origin Property e Rhom Bho Property.\nI portali che abbiamo consultato non concordano sul fatto che alcuni di questi progetti appartengano a Kata o alla vicina Karon (Kata e Karon condividono un sottodistretto), quindi conferma con noi l'indirizzo esatto prima di fare affidamento sulla posizione.",
+  "nearbyAreas": [
+    "karon",
+    "rawai",
+    "nai-harn",
+    "chalong"
+  ],
+  "suitableFor": [
+    "Vacanzieri e proprietari di seconde case",
+    "Famiglie che vogliono una spiaggia balneabile",
+    "Investitori in affitti a breve termine",
+    "Surfisti (nella stagione dei monsoni)"
+  ],
+  "highlights": [
+    "Due baie sabbiose: Kata e Kata Noi",
+    "Ristoranti, negozi e vita notturna senza l'intensità di Patong",
+    "Lotti in collina con vista mare",
+    "Stagione del surf da circa maggio a ottobre"
+  ],
+  "photos": [
+    {
+      "image": "/assets/images/areas/kata/kata-beach-from-above.jpg",
+      "alt": "Kata Beach vista dal promontorio",
+      "author": "ADwarf",
+      "license": "Public domain",
+      "licenseUrl": "",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Phuket_-_Kata_Beach_001.jpg"
+    },
+    {
+      "image": "/assets/images/areas/kata/kata-beach-longtails.jpg",
+      "alt": "Longtail boat sull'acqua a Kata Beach",
+      "author": "Radek Kucharski",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kata_Beach1.jpg"
+    },
+    {
+      "image": "/assets/images/areas/kata/kata-beach-morning.jpg",
+      "alt": "Kata Beach al mattino con Koh Pu al largo",
+      "author": "HutheMeow",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kata_beach_morning_2.jpg"
+    }
+  ],
+  "stats": [],
+  "map": {
+    "lat": 7.819,
+    "lng": 98.2985,
+    "zoom": 15
+  },
+  "lifestyle": "Kata ha un centro percorribile a piedi con ristoranti, caffè, bar, studi di yoga e scuole di surf. È animata in alta stagione e più tranquilla in bassa stagione; Karon e Patong sono a breve distanza in auto verso nord.",
+  "beaches": "Kata Beach è una delle spiagge balneabili più popolari dell'isola, con l'isola di Koh Pu al largo. Kata Noi, oltre il promontorio, è più tranquilla. Da circa maggio a ottobre la costa occidentale ha onde e giorni di bandiera rossa: è allora che Kata diventa uno spot da surf.",
+  "rentalMarket": "Kata è principalmente un mercato di affitti turistici. La domanda è più forte nella stagione secca (all'incirca da novembre ad aprile) e proviene da famiglie e coppie che vogliono raggiungere la spiaggia a piedi. Gli affitti a lungo termine esistono, ma pesano meno che a Rawai o Chalong.",
+  "rentalDetails": [
+    {
+      "title": "Affitti turistici a breve termine",
+      "text": "La distanza a piedi da Kata Beach e la vista mare sono i fattori principali. L'alta stagione è forte; i mesi del monsone sono più lenti, a parte surfisti e viaggiatori attenti al budget."
+    },
+    {
+      "title": "Affitti a lungo termine",
+      "text": "Mercato più piccolo, soprattutto chi lavora nel turismo locale o visitatori di lungo periodo che cercano uno stile di vita da spiaggia."
+    },
+    {
+      "title": "Inquilini tipici",
+      "text": "Famiglie e coppie in vacanza, surfisti in bassa stagione, alcuni stranieri residenti a lungo."
+    },
+    {
+      "title": "Tipologie adatte",
+      "text": "Condomini con piscine e servizi da resort raggiungibili a piedi dalla spiaggia; ville vista mare per gruppi e famiglie."
+    },
+    {
+      "title": "Vantaggi e limiti",
+      "text": "Vantaggio: nome di spiaggia noto e domanda turistica costante. Limiti: forte stagionalità, strade in salita e circa 47 km dall'aeroporto."
+    }
+  ],
+  "investment": "Kata attira chi desidera una casa vacanza da affittare quando non la usa. Il suo richiamo si basa sulla spiaggia e sulla cittadina; i rendimenti dipendono molto dalla stagione, dalla qualità della gestione e dalla vicinanza dell'unità alla sabbia.",
+  "investmentDetails": [
+    {
+      "title": "Profili tipici di investitori",
+      "text": "Proprietari di seconde case che le affittano per parte dell'anno; acquirenti di piccoli appartamenti per affitti turistici."
+    },
+    {
+      "title": "Rischi da considerare",
+      "text": "Reddito stagionale, concorrenza degli hotel e norme sulle licenze per gli affitti brevi; informati sulle regole di affitto dell'edificio."
+    },
+    {
+      "title": "Costi di proprietà",
+      "text": "Spese condominiali e fondo di accantonamento (sinking fund), commissione di gestione (spesso più alta per gli affitti brevi), pulizie, utenze e sostituzione degli arredi."
+    }
+  ],
+  "faq": [
+    {
+      "question": "Kata Beach è adatta alle famiglie?",
+      "answer": "Sì, Kata Beach è una delle spiagge di Phuket più adatte alle famiglie, con un fondale che degrada dolcemente e molti ristoranti. Attenzione alle bandiere rosse nella stagione dei monsoni (circa da maggio a ottobre)."
+    },
+    {
+      "question": "Qual è la differenza tra Kata e Karon?",
+      "answer": "Kata è più piccola, con due baie e una cittadina raccolta; Karon ha una spiaggia molto più lunga e più grandi hotel. La nostra guida Kata vs Karon le confronta nel dettaglio."
+    },
+    {
+      "question": "Qual è il periodo migliore per affittare un immobile a Kata?",
+      "answer": "La domanda turistica è massima da circa novembre ad aprile. I mesi del monsone sono più tranquilli, anche se i surfisti frequentano Kata da circa maggio a ottobre."
+    },
+    {
+      "question": "Quanto dista Kata dall'aeroporto di Phuket?",
+      "answer": "Secondo i dati dei nostri progetti, quelli di Kata sono a circa 47 km dall'aeroporto, in genere circa un'ora di auto."
+    },
+    {
+      "question": "Si può fare surf a Kata?",
+      "answer": "Sì, Kata è uno dei principali spot da surf di Phuket durante il monsone di sud-ovest, all'incirca da maggio a ottobre, con scuole di surf sulla spiaggia."
+    }
+  ],
+  "seoDescription": "Kata, Phuket: appartamenti vicino a Kata Beach e Kata Noi, zona di vacanza adatta alle famiglie. Guida, prezzi indicati, affitti e calcolo del rendimento."
+}

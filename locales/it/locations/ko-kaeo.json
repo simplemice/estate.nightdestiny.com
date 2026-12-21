@@ -1,0 +1,103 @@
+{
+  "name": "Ko Kaeo",
+  "intro": "Ko Kaeo è un sottodistretto residenziale sul lato est di Phuket, tra Phuket Town e Thalang. Ospita porti turistici, grandi complessi residenziali, scuole internazionali e una comunità composta soprattutto da thailandesi e residenti di lungo periodo, lontano dalle spiagge turistiche.",
+  "overview": "Ko Kaeo si trova sul lato orientale del distretto di Mueang Phuket, lontano dalle spiagge della costa occidentale. Le descrizioni dei progetti indicano come principali destinazioni vicine l'area del porto turistico Boat Lagoon, scuole come la British International School e Finnway, e ospedali; un complesso di ville dichiara di non essere raggiungibile a piedi da una spiaggia.\nI nostri tre progetti qui sono ville e townhouse, con un mix di interventi sulla carta e completati. Zenithy La Ville aggiunge 22 ville con piscina su due piani, con le collezioni di design Tropical e Oasis e la British International School a circa 1,8 km.",
+  "nearbyAreas": [
+    "phuket-town"
+  ],
+  "suitableFor": [
+    "Famiglie con figli nelle vicine scuole internazionali",
+    "Proprietari di barche",
+    "Residenti stabili"
+  ],
+  "highlights": [
+    "Boat Lagoon e Royal Phuket Marina",
+    "Grandi complessi di case e ville",
+    "Vicino a Phuket Town e a Central Phuket",
+    "Ambiente residenziale e non turistico"
+  ],
+  "photos": [
+    {
+      "image": "/assets/images/areas/ko-kaeo/ko-kaeo-houses.jpg",
+      "alt": "Abitazioni a Ko Kaeo",
+      "author": "Roma Neus",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Phuket_2014_December_-_panoramio_(1).jpg"
+    },
+    {
+      "image": "/assets/images/areas/ko-kaeo/ko-kaeo-road.jpg",
+      "alt": "Una strada principale di Ko Kaeo",
+      "author": "Roma Neus",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Phuket_2014_february_-_panoramio_(2).jpg"
+    }
+  ],
+  "stats": [],
+  "map": {
+    "lat": 7.9518,
+    "lng": 98.3752,
+    "zoom": 13
+  },
+  "lifestyle": "Ko Kaeo è pratica e residenziale, con supermercati, scuole internazionali, porti turistici e un facile accesso agli ospedali e allo shopping di Phuket Town.",
+  "beaches": "Ko Kaeo è sulla costa orientale, che ha mangrovie e porti turistici più che spiagge balneabili. Le spiagge della costa occidentale sono a circa 20–30 minuti di auto.",
+  "rentalMarket": "Ko Kaeo è un mercato di affitti a lungo termine. Gli inquilini sono soprattutto famiglie con figli nelle scuole vicine, proprietari di barche e professionisti che lavorano a Phuket Town.",
+  "rentalDetails": [
+    {
+      "title": "Affitti a lungo termine",
+      "text": "Famiglie e professionisti cercano case e ville con giardino vicino alle scuole."
+    },
+    {
+      "title": "Affitti turistici a breve termine",
+      "text": "Limitati, perché non c'è una spiaggia nelle vicinanze."
+    },
+    {
+      "title": "Tipologie adatte",
+      "text": "Case unifamiliari, townhouse e ville."
+    },
+    {
+      "title": "Vantaggi e limiti",
+      "text": "Vantaggio: domanda residenziale costante. Limiti: poca domanda turistica e distanza dalle spiagge della costa occidentale."
+    }
+  ],
+  "investment": "Ko Kaeo è adatta a chi desidera una casa per la famiglia o un immobile da affittare a lungo termine vicino a scuole, porti turistici e Phuket Town, più che una casa vacanza.",
+  "investmentDetails": [
+    {
+      "title": "Profili tipici di investitori",
+      "text": "Famiglie e investitori in affitti a lungo termine."
+    },
+    {
+      "title": "Rischi da considerare",
+      "text": "Canoni più bassi rispetto alle zone turistiche; molti complessi residenziali in concorrenza."
+    },
+    {
+      "title": "Costi di proprietà",
+      "text": "Manutenzione, spese del complesso, assicurazione e periodi senza inquilini."
+    }
+  ],
+  "faq": [
+    {
+      "question": "Dove si trova Ko Kaeo a Phuket?",
+      "answer": "Ko Kaeo è un sottodistretto sul lato est dell'isola, a nord di Phuket Town e a sud di Thalang."
+    },
+    {
+      "question": "Ci sono spiagge a Ko Kaeo?",
+      "answer": "Non ci sono spiagge balneabili; la costa orientale qui ha mangrovie e porti turistici. Le spiagge della costa occidentale sono a circa 20–30 minuti."
+    },
+    {
+      "question": "Ko Kaeo è adatta alle famiglie?",
+      "answer": "Sì, molte famiglie vivono qui per le scuole internazionali, i supermercati e i complessi residenziali."
+    },
+    {
+      "question": "Quali porti turistici ci sono a Ko Kaeo?",
+      "answer": "Boat Lagoon e Royal Phuket Marina si trovano entrambi a Ko Kaeo."
+    },
+    {
+      "question": "Quanto dista Ko Kaeo dall'aeroporto?",
+      "answer": "I dati dei nostri progetti indicano circa 22–25 km dall'aeroporto internazionale di Phuket."
+    }
+  ],
+  "seoDescription": "Ko Kaeo, Phuket: ville e townhouse per famiglie vicino a marina, scuole e Phuket Town. Guida con prezzi, affitti a lungo termine e domande frequenti.",
+  "updated": "2026-12-04"
+}

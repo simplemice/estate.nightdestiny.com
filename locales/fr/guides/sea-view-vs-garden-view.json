@@ -1,0 +1,99 @@
+{
+  "category": "legal",
+  "published": "2026-11-26",
+  "modified": "2026-11-26",
+  "title": "Condo à Phuket : vue mer ou vue jardin ?",
+  "description": "Condo vue mer ou vue jardin à Phuket ? Comparez le prix, l’attrait locatif et le risque de vue masquée, avec des projets issus de notre catalogue.",
+  "h1": "Condos vue mer ou vue jardin à Phuket",
+  "sub": "Ce que change la vue, et ce qu’il faut vérifier",
+  "intro": "À Phuket, la vue depuis votre balcon influe sur le prix, l’attrait locatif et la durée pendant laquelle vous en profiterez. Une vue mer fait le plus bel effet sur une brochure ; une vue jardin peut être plus calme et moins chère. Ce guide présente les compromis et les points à vérifier avant d’acheter.",
+  "sections": [
+    {
+      "h2": "Les principales différences",
+      "ul": [
+        "Vue mer : horizon dégagé et couchers de soleil sur la côte ouest ; souvent un prix plus élevé pour le même type de logement.",
+        "Vue jardin ou piscine : plus verte et plus calme, généralement moins chère, et la vue est maîtrisée par le projet lui-même.",
+        "L’étage et l’orientation comptent autant que l’appellation : un étage élevé peut voir par-dessus ce qui bouche un étage bas."
+      ]
+    },
+    {
+      "h2": "Prix et attrait locatif",
+      "p": [
+        "Au sein d’un même projet, les logements avec vue mer sont couramment plus chers que ceux côté jardin. Demandez la grille tarifaire par étage et par orientation. La vue mer est un argument commercial fort auprès des vacanciers, mais les vues jardin et piscine peuvent aussi bien se louer si l’immeuble et l’emplacement sont bons. Aucune ne garantit de revenus locatifs."
+      ]
+    },
+    {
+      "h2": "Vue masquée : ce qu’il faut vérifier",
+      "ul": [
+        "Demandez ce qui peut être construit devant le logement : parcelles voisines, phases ultérieures, plan directeur du projet.",
+        "Visitez à différents moments de la journée et vérifiez la vue depuis l’étage réel, et non depuis un appartement témoin situé plus bas.",
+        "Demandez si le promoteur garantit par écrit la protection de la vue, et ce que cela couvre.",
+        "Vérifiez quel côté donne sur la route, les collines ou un chantier."
+      ]
+    },
+    {
+      "h2": "Notre catalogue en parallèle",
+      "p": [
+        "Le tableau liste les condominiums de notre catalogue dont la description mentionne une vue mer, à côté de ceux qui mentionnent une vue sur jardin, lac ou piscine. Une mention n’est pas une garantie : confirmez la vue du logement précis."
+      ],
+      "block": "compare",
+      "p2": []
+    },
+    {
+      "h2": "Les quartiers prisés et comment choisir",
+      "p": [
+        "La vue mer est surtout recherchée autour de Kata, Karon, Kamala et Rawai, tandis que Laguna, Bang Tao et Layan offrent davantage de panoramas sur lagons, jardins et golf. Consultez nos pages de quartiers pour les projets actuels. Décidez si vous privilégiez la vue, le prix ou le calme, et comparez des logements au même étage."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "Une vue mer vaut-elle toujours le supplément ?",
+      "a": "Pas toujours. Cela dépend de l’étage, de la pérennité de la vue et de l’usage du logement. Comparez le supplément avec la grille tarifaire par orientation."
+    },
+    {
+      "q": "Une vue mer peut-elle être masquée plus tard ?",
+      "a": "Oui, si une construction s’élève devant. Renseignez-vous sur le plan directeur et les parcelles voisines avant de réserver."
+    }
+  ],
+  "compare": {
+    "a": {
+      "label": "Vue mer mentionnée",
+      "category": "Condominium",
+      "text": "sea[\\s-]?view|ocean[\\s-]?view|seaview|sea views|beachfront|seafront|oceanfront",
+      "textExclude": "garden[\\s-]?view|lake[\\s-]?view|pool[\\s-]?view|lagoon"
+    },
+    "b": {
+      "label": "Vue jardin, lac ou piscine mentionnée",
+      "category": "Condominium",
+      "text": "garden[\\s-]?view|garden views|lake[\\s-]?view|pool[\\s-]?view|lagoon",
+      "textExclude": "sea[\\s-]?view|ocean[\\s-]?view|seaview|sea views|beachfront|seafront|oceanfront"
+    }
+  },
+  "relatedGuides": [
+    "best-areas-to-buy-property-phuket",
+    "kata-vs-karon",
+    "property-management-phuket"
+  ],
+  "related": [
+    {
+      "href": "/sale/",
+      "label": "Biens à vendre à Phuket"
+    },
+    {
+      "href": "/projects/",
+      "label": "Immobilier neuf à Phuket"
+    }
+  ],
+  "locations": [
+    "kata",
+    "karon",
+    "kamala",
+    "rawai",
+    "laguna"
+  ],
+  "waMsg": "Bonjour ! Je recherche un condo à Phuket avec vue mer. Pourriez-vous me proposer des projets ?",
+  "sources": [],
+  "status": "editorial",
+  "disclaimer": "Informations générales uniquement. Les descriptions de vue proviennent des documents des projets et peuvent changer : confirmez la vue, l’étage et l’orientation du logement précis avant d’acheter."
+}

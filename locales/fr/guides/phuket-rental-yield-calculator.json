@@ -1,0 +1,154 @@
+{
+  "category": "rental",
+  "published": "2026-12-10",
+  "modified": "2026-12-10",
+  "title": "Calculateur de rendement locatif à Phuket",
+  "description": "Calculateur gratuit de rendement locatif à Phuket pour condos et villas : rendement net, seuil de rentabilité, saisons et projection sur 5 ou 10 ans.",
+  "h1": "Calculateur de rendement locatif à Phuket : évaluez votre investissement immobilier",
+  "sub": "Estimez revenus, rendement net, trésorerie et délai de récupération à partir de vos propres chiffres",
+  "intro": "Avant d’acheter un condo ou une villa à Phuket, il est utile d’estimer ce que le bien pourrait rapporter après frais. Ce calculateur utilise le prix, le loyer ou le tarif à la nuitée, la vacance, la commission de gestion et les charges que vous saisissez, et affiche le rendement brut, le rendement net, la trésorerie nette mensuelle et le délai de récupération. Il ne contient aucune moyenne de marché et les résultats sont des estimations, pas un rendement garanti.",
+  "sections": [
+    {
+      "h2": "Pourquoi calculer la rentabilité locative avant d’acheter à Phuket ?",
+      "p": [
+        "Un prix affiché et un loyer annoncé en disent peu sur ce que le propriétaire conserve. Frais de gestion, réparations, assurance, charges de parties communes et mois sans locataires ni voyageurs réduisent tous le revenu.",
+        "Le rendement brut est le revenu locatif annuel divisé par le prix d’achat. Le rendement net est ce qui reste après les frais de gestion et d’exploitation, divisé par l’investissement initial total. C’est le meilleur chiffre pour comparer des biens.",
+        "Les résultats réels dépendent de l’emplacement, de l’immeuble, de la gestion du bien, de la stratégie locative (longue durée, courte durée ou combinaison) et de conditions de marché qui évoluent. Aucun calculateur ne peut promettre un rendement."
+      ]
+    },
+    {
+      "h2": "Calculateur de rendement locatif : revenus, rendement net et récupération",
+      "p": [
+        "Choisissez Condo ou Villa, puis la location longue durée, courte durée ou hybride (courte durée pendant vos mois de haute saison, longue durée le reste de l’année), et saisissez votre prix, vos loyers ou tarifs à la nuitée et vos frais. Les frais facultatifs laissés vides ne sont pas pris en compte, et rien ici ne constitue un rendement garanti."
+      ],
+      "block": "calculator"
+    },
+    {
+      "h2": "Comment le calcul fonctionne",
+      "p": [
+        "Ouvrez un thème ci-dessous. Chaque chiffre provient des valeurs que vous saisissez ; le calculateur n’ajoute aucune donnée de marché."
+      ],
+      "acc": [
+        {
+          "q": "Comment calcule-t-on le rendement locatif ?",
+          "a": "Investissement initial total = prix d’achat + frais juridiques et de transfert + frais de mobilier ou d’installation. Revenu brut = loyer longue durée × mois loués, ou tarif moyen à la nuitée × nuits réservées. Revenu net = revenu brut − commission de gestion − frais d’exploitation. Rendement brut = revenu brut ÷ prix d’achat. Rendement net = revenu net ÷ investissement initial total. Délai de récupération = investissement initial total ÷ revenu net annuel, affiché uniquement si le revenu net est positif."
+        },
+        {
+          "q": "Rendement brut ou rendement net",
+          "a": "Le rendement brut ignore tous les frais, y compris les coûts d’achat supplémentaires, et paraît donc toujours plus élevé. Le rendement net déduit les frais de gestion et d’exploitation et divise par tout ce qui a été payé au départ. Comparez les biens sur le rendement net et vérifiez toujours quels frais ont été omis."
+        },
+        {
+          "q": "Revenus locatifs de courte ou de longue durée",
+          "a": "Le loyer longue durée est généralement un montant mensuel fixe sur un contrat de 12 mois ou plus. Le revenu de courte durée dépend du tarif à la nuitée et des nuits réservées, et entraîne ménage, commissions de plateforme et souvent une commission de gestion plus élevée. La location de courte durée est aussi soumise à des règles légales et de copropriété : vérifiez-les d’abord. L’option hybride combine les deux : courte durée pendant vos mois de haute saison et longue durée le reste de l’année."
+        },
+        {
+          "q": "Pourquoi le taux d’occupation compte",
+          "a": "Un mois vide ne rapporte rien alors que la plupart des frais continuent. En location longue durée, saisissez les mois vacants par an ; en courte durée, les nuits que vous prévoyez de réserver. La vacance n’est comptée qu’une fois : saisissez le loyer perçu lorsque le bien est loué et ne le réduisez pas de nouveau pour les mois vides."
+        },
+        {
+          "q": "Frais de gestion immobilière",
+          "a": "Les gestionnaires facturent généralement une commission fixée par contrat. Dans le calculateur, c’est un pourcentage du revenu locatif brut, et le champ l’indique. Ménage, blanchisserie, frais de plateforme et autres coûts peuvent s’ajouter : saisissez-les en frais d’exploitation si votre contrat les prévoit."
+        },
+        {
+          "q": "Entretien et coûts de propriété",
+          "a": "Réparations, entretien, assurance, charges de parties communes et fonds de réserve, services (eau, électricité) et autres frais sont des champs facultatifs sans valeur préremplie : ils dépendent de l’immeuble et du bien, et un champ vide signifie « non inclus ». Les villas et les maisons de ville utilisent les mêmes champs, les maisons de ville étant traitées comme des villas."
+        },
+        {
+          "q": "Investissement initial et frais d’achat supplémentaires",
+          "a": "Outre le prix, saisissez les frais juridiques et de transfert (un montant en THB ou un pourcentage du prix) et le mobilier ou l’installation que vous paierez. Un condo peut être vendu meublé : rien n’est donc ajouté automatiquement."
+        },
+        {
+          "q": "Comment interpréter les résultats",
+          "a": "Comparez le rendement net et le délai de récupération entre les biens avec les mêmes hypothèses. Un rendement élevé qui repose sur très peu de mois vacants ou sur une seule bonne saison est moins fiable. Modifiez le loyer, la vacance et les frais pour mesurer la sensibilité du résultat, et utilisez le rendement cible pour voir quel loyer serait nécessaire."
+        },
+        {
+          "q": "Les limites des estimations",
+          "a": "Les résultats reposent uniquement sur vos saisies. Ils n’incluent ni données de marché, ni évolution des prix, ni coûts de financement, ni variations de change, et les impôts ou autres déductions n’apparaissent que si vous les saisissez. Il s’agit d’informations générales, non de conseils financiers, fiscaux ou juridiques."
+        }
+      ]
+    },
+    {
+      "h2": "Avez-vous besoin d’un gestionnaire de biens ?",
+      "p": [
+        "Les propriétaires qui ne vivent pas à Phuket font souvent appel à une société de gestion pour les réservations, les voyageurs, le ménage, l’entretien et les comptes rendus. La gestion est un coût réel du calcul : saisissez la commission de votre propre contrat. Notre guide de la gestion immobilière explique ce que fait un gestionnaire, comment les honoraires sont facturés et qui paie quoi."
+      ],
+      "block": "mgmt-link"
+    },
+    {
+      "h2": "Partir d’un projet Nightdestiny",
+      "p": [
+        "Chaque page de projet comporte un lien « Calculer le rendement locatif ». Il ouvre ce calculateur avec le projet, le type de bien, l’emplacement, le nombre de chambres et le prix du logement déjà renseignés lorsque nos données de projet les contiennent. Le loyer, la vacance et les frais ne sont jamais devinés, et toutes les valeurs restent modifiables."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "Le calculateur de rendement locatif à Phuket est-il gratuit ?",
+      "a": "Oui. Il fonctionne dans votre navigateur et ne nécessite aucune inscription. Rien de ce que vous saisissez ne nous est envoyé, sauf si vous choisissez d’envoyer un récapitulatif sur WhatsApp."
+    },
+    {
+      "q": "Comment calcule-t-on le rendement locatif à Phuket ?",
+      "a": "Le rendement brut est le revenu locatif annuel divisé par le prix d’achat. Le rendement net est le revenu annuel après frais de gestion et d’exploitation, divisé par l’investissement total (prix plus frais d’acquisition et d’installation). La plus-value n’entre pas dans le rendement locatif."
+    },
+    {
+      "q": "Quelle est la différence entre rendement locatif brut et net ?",
+      "a": "Le rendement brut ignore les frais et n’utilise que le revenu locatif et le prix d’achat. Le rendement net déduit les frais de gestion et d’exploitation que vous saisissez et utilise l’investissement total : c’est le chiffre le plus réaliste."
+    },
+    {
+      "q": "Le calculateur inclut-il tous les frais ?",
+      "a": "Uniquement les montants que vous saisissez. Les frais facultatifs tels que réparations, assurance, entretien, charges de parties communes et impôts sont exclus s’ils sont vides, et les résultats listent ce qui est inclus et ce qui ne l’est pas. Ce sont des estimations, pas des rendements garantis."
+    },
+    {
+      "q": "Le calculateur utilise-t-il des loyers ou des taux d’occupation moyens à Phuket ?",
+      "a": "Non. Il ne contient aucune moyenne de marché. Seuls le prix et le loyer mensuel affichent une valeur d’exemple pour que la page ne soit pas vide, et les résultats l’indiquent tant que vous ne les avez pas remplacées par vos chiffres."
+    },
+    {
+      "q": "Dois-je ajouter des frais de mobilier pour un condo ?",
+      "a": "Seulement si vous payez vous-même le mobilier ou l’installation. De nombreux condos sont vendus meublés : le champ mobilier reste vide tant que vous n’avez pas saisi de montant."
+    },
+    {
+      "q": "Puis-je calculer une location hybride : courte durée en haute saison, longue durée le reste de l’année ?",
+      "a": "Oui. Choisissez Hybride, puis saisissez le nombre de mois loués en courte durée, votre tarif moyen à la nuitée et les nuits réservées pendant ces mois, ainsi que le loyer mensuel pour les mois restants. Vous pouvez ajouter des mois vides entre les deux et une commission de gestion pour chaque partie. Les frais communs comptent une fois par an ; le ménage et les frais de plateforme ne portent que sur le revenu de courte durée. Vérifiez d’abord les règles légales de la courte durée : tous les condominiums n’autorisent pas la location à la nuitée."
+    },
+    {
+      "q": "Puis-je calculer le rendement d’un projet Nightdestiny précis ?",
+      "a": "Oui. Utilisez le lien « Calculer le rendement locatif » d’une page de projet : il ouvre ce calculateur avec le projet, le type de bien, l’emplacement, les chambres et le prix renseignés, et toutes les valeurs restent modifiables."
+    },
+    {
+      "q": "Les maisons de ville sont-elles un type de bien distinct ?",
+      "a": "Non. Le calculateur propose deux types, Condo et Villa. Les maisons de ville sont traitées comme des villas et utilisent les mêmes champs."
+    },
+    {
+      "q": "Puis-je saisir des tarifs à la nuitée différents en haute et en basse saison ?",
+      "a": "Oui. Dans la stratégie de courte durée, activez les tarifs haute et basse saison et saisissez le tarif et les nuits réservées pour chacune. Le total des deux ne peut pas dépasser 365 nuits."
+    },
+    {
+      "q": "Puis-je voir le seuil de rentabilité et une projection sur 5 ou 10 ans ?",
+      "a": "Oui. Les résultats montrent combien de mois loués ou de nuits réservées couvrent les frais saisis. La projection pluriannuelle facultative utilise votre propre hausse des loyers, hausse des frais et prix de revente. C’est une estimation, pas une prévision."
+    }
+  ],
+  "relatedGuides": [
+    "property-management-phuket",
+    "condo-sinking-fund-common-area-fees-phuket",
+    "buying-villa-vs-condominium"
+  ],
+  "related": [
+    {
+      "href": "/sale/",
+      "label": "Biens à vendre à Phuket"
+    },
+    {
+      "href": "/contact/",
+      "label": "Contacter Nightdestiny"
+    }
+  ],
+  "projects": [],
+  "locations": [
+    "bang-tao",
+    "kamala",
+    "rawai"
+  ],
+  "waMsg": "Bonjour ! J’ai utilisé le calculateur de rendement locatif à Phuket et j’aimerais échanger sur un bien destiné à la location.",
+  "status": "needs-legal-review",
+  "disclaimer": "Informations générales uniquement, sans valeur de conseil juridique, fiscal ou financier. Le calculateur affiche des estimations à partir des chiffres que vous saisissez, et non des moyennes de marché ni des rendements garantis. Confirmez chaque point auprès d’un avocat thaïlandais agréé, d’un conseiller fiscal et de votre société de gestion."
+}

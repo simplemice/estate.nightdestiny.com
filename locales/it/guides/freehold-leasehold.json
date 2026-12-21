@@ -1,0 +1,78 @@
+{
+  "title": "Freehold e leasehold a Phuket: qual è la differenza",
+  "description": "Freehold e leasehold a Phuket: cosa si possiede, per quanto tempo, la quota straniera del 49% nei condo e cosa chiedere a un avvocato prima di comprare.",
+  "h1": "Freehold e leasehold a Phuket",
+  "sub": "Cosa si possiede davvero quando si compra un condo o una villa",
+  "intro": "Nelle descrizioni dei progetti a Phuket ricorrono due termini: freehold (piena proprietà) e leasehold (diritto di locazione a lungo termine). Determinano che cosa si possiede, per quanto tempo e con quali diritti. Questa guida spiega i termini in modo semplice, per aiutarvi a preparare domande migliori per un avvocato.",
+  "sections": [
+    {
+      "h2": "Cosa significa freehold",
+      "p": [
+        "Il freehold è la piena proprietà senza limiti di tempo. In Thailandia gli acquirenti stranieri possono detenere a proprio nome un appartamento in condominio in piena proprietà, a condizione che la quota di proprietà straniera dell’edificio resti entro il limite di legge.",
+        "Attualmente {n_freehold} progetti del nostro catalogo indicano un’opzione freehold. Controllate sempre la voce relativa alla proprietà nella pagina del progetto e confermatela nel contratto di vendita."
+      ]
+    },
+    {
+      "h2": "Cosa significa leasehold",
+      "p": [
+        "Il leasehold è una locazione a lungo termine, non una proprietà. Secondo la legge thailandese la locazione registrata di un immobile è limitata a 30 anni. Molti contratti aggiungono opzioni di rinnovo, ma i rinnovi sono una promessa contrattuale: chiedete a un avvocato quanto siano esigibili nel vostro caso.",
+        "Le ville su terreni che un acquirente straniero non può possedere sono spesso vendute in leasehold. Attualmente {n_leasehold} progetti del nostro catalogo indicano un’opzione leasehold."
+      ]
+    },
+    {
+      "h2": "Perché ville e condomini sono trattati diversamente",
+      "p": [
+        "Gli stranieri generalmente non possono possedere terreni in Thailandia, perciò i progetti di ville sono di solito offerti tramite una locazione, una struttura societaria o un altro accordo. Gli appartamenti in condominio sono diversi: il Condominium Act consente agli stranieri la piena proprietà delle unità entro una quota.",
+        "Le strutture societarie che detengono terreni per un proprietario straniero sono sottoposte a un attento controllo da parte delle autorità. Non accettatene una senza una consulenza legale indipendente."
+      ]
+    },
+    {
+      "h2": "Domande da fare prima di comprare",
+      "ul": [
+        "L’appartamento è in freehold o in leasehold, ed è scritto nel contratto?",
+        "Per il leasehold: quanti anni, quali condizioni di rinnovo, e la locazione è registrata presso il Land Department?",
+        "Per i condo in freehold: quanta parte della quota straniera è già utilizzata nell’edificio?",
+        "Chi detiene il titolo di proprietà o chanote, e vi sono ipoteche o gravami?",
+        "Che cosa succede alla locazione se cambia il costruttore o il locatore?"
+      ],
+      "p": []
+    },
+    {
+      "h2": "Come appare nel nostro catalogo",
+      "p": [
+        "Le pagine dei progetti mostrano i tipi di proprietà offerti dal costruttore. Potete filtrare il catalogo vendite per freehold o leasehold. Se una pagina non indica il tipo di proprietà, lo segnaliamo come da confermare con il costruttore, senza fare supposizioni."
+      ]
+    }
+  ],
+  "related": [
+    {
+      "href": "/sale/",
+      "label": "Immobili in vendita a Phuket"
+    }
+  ],
+  "sources": [
+    {
+      "name": "Land Department thailandese",
+      "url": "https://www.dol.go.th/"
+    }
+  ],
+  "status": "needs-legal-review",
+  "disclaimer": "Informazioni di carattere generale, non costituiscono consulenza legale o fiscale, e le norme possono cambiare. Verificate ogni punto con un avvocato thailandese abilitato e con il Land Department (ufficio del catasto) prima di versare una caparra.",
+  "published": "2026-11-23",
+  "modified": "2026-11-23",
+  "category": "legal",
+  "relatedGuides": [
+    "property-management-phuket",
+    "buying-villa-vs-condominium"
+  ],
+  "faq": [
+    {
+      "q": "Uno straniero può possedere una villa a Phuket?",
+      "a": "Gli stranieri generalmente non possono possedere terreni in Thailandia. Le ville sono quindi spesso offerte tramite una locazione registrata o un’altra struttura. Chiedete una consulenza legale indipendente sulla struttura prima di pagare."
+    },
+    {
+      "q": "Una locazione di 30 anni equivale alla proprietà?",
+      "a": "No. Una locazione conferisce diritti per un periodo determinato. Le clausole di rinnovo sono promesse contrattuali e devono essere esaminate dal vostro avvocato."
+    }
+  ]
+}

@@ -46,13 +46,13 @@
   /* ---- events (no personal data is sent) ---- */
   function send(name, params) { if (window.gtag) gtag('event', name, params || {}); }
   var lang = (document.documentElement.lang || 'en').slice(0, 2);
-  var path = location.pathname.replace(/^\/ru(?=\/)/, '');
+  var path = location.pathname.replace(/^\/(ru|zh|fr|it)(?=\/)/, '');
   var pageType = (path.split('/')[1] || 'home');
 
   // Which project / listing does an element belong to? Card links carry the slug; detail pages use the URL.
   function itemOf(el) {
     var m, card = el.closest && el.closest('.estate-card');
-    if (card) { var h = card.querySelector('h3 a'); m = h && h.getAttribute('href').replace(/^\/ru(?=\/)/, '').match(/^\/(projects|rent|sale)\/([^/]+)\//); }
+    if (card) { var h = card.querySelector('h3 a'); m = h && h.getAttribute('href').replace(/^\/(ru|zh|fr|it)(?=\/)/, '').match(/^\/(projects|rent|sale)\/([^/]+)\//); }
     if (!m) m = path.match(/^\/(projects|rent|sale)\/([^/]+)\//);
     return m ? { item_type: m[1] === 'projects' ? 'project' : m[1], item_slug: m[2] } : { item_type: '', item_slug: '' };
   }

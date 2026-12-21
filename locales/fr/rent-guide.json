@@ -1,0 +1,308 @@
+{
+  "seoTitle": "Location à Phuket courte et longue durée : prix et zones",
+  "seoDescription": "Louer un condo ou une villa à Phuket, quelques nuits ou un an : loyers mensuels par quartier, où loger, courts séjours, conseils aux locataires et FAQ.",
+  "intro": {
+    "heading": "Locations courte et longue durée à Phuket",
+    "text": "Phuket compte deux marchés locatifs. Les courts séjours commencent à environ 3 nuits et se réservent généralement pour une semaine, 10 jours, deux semaines ou un mois ; ils sont tarifés à la nuit ou à la semaine et varient selon la saison, les prix les plus élevés étant pratiqués à Noël, au Nouvel An et pendant la saison sèche, d’environ novembre à avril.\nLes locations longue durée portent sur 6 ou 12 mois et sont tarifées au mois. Expatriés, familles dont les enfants fréquentent des écoles internationales, télétravailleurs, retraités et personnes mutées pour leur travail louent ainsi des condos et des villas, et les propriétaires accordent généralement un meilleur loyer mensuel pour un engagement de 12 mois. Un séjour plus long vous laisse aussi le temps de découvrir un quartier avant de décider d’acheter.",
+    "benefits": [
+      "Courts séjours dès 3 nuits : formules à la semaine, 10 jours, 2 semaines ou au mois",
+      "Contrats longue durée de 6 ou 12 mois à des loyers mensuels plus bas",
+      "Condos meublés et villas avec piscine sur toute l’île",
+      "Le temps de tester un quartier avant d’acheter"
+    ],
+    "cta": "Trouver votre location",
+    "short": {
+      "heading": "Courts séjours",
+      "text": "Les courts séjours à partir de 3 nuits sont tarifés à la nuit ou à la semaine et dépendent de la saison, du bien et de la durée du séjour. Chacune de nos [locations disponibles](/rent/#rentals) affiche un prix de départ par nuit ; choisissez vos dates dans le formulaire pour obtenir une estimation. Notre équipe confirme la disponibilité et le prix final."
+    }
+  },
+  "prices": {
+    "intro": "Loyers mensuels demandés habituels pour les contrats longue durée (12 mois), par quartier et type de bien. Les fourchettes correspondent à la moitié centrale des prix relevés ; les biens les moins chers et les plus luxueux sont donc exclus. Les courts séjours sont tarifés à la nuit : voyez les prix de départ de nos locations ci-dessous.",
+    "method": "D’après notre étude des loyers demandés en longue durée à Phuket en novembre 2026. Seuls les biens proposés avec un contrat d’au moins 12 mois sont pris en compte ; les tarifs de vacances et au mois sont donc exclus. Chaque fourchette correspond à la moitié centrale (du 25e au 75e percentile) des loyers mensuels demandés pour le quartier et le type de bien concernés. Lorsque les biens comparables sont trop peu nombreux, le prix est sur demande. Il s’agit de loyers demandés et non de loyers conclus : le loyer final est souvent inférieur et dépend du bien et du contrat.",
+    "disclaimer": "Les loyers sont des fourchettes indicatives de prix demandés, fondées sur des annonces publiques. Les loyers réels dépendent de l’emplacement, de l’état du bien, de l’ameublement, de la durée du contrat, de la saison et de la disponibilité. Les prix peuvent changer.",
+    "columnNotes": {
+      "c1": "Pour une personne seule ou un couple",
+      "c23": "La norme pour un couple ou une petite famille",
+      "v23": "Jardin ou piscine privée, généralement à l’écart des rues les plus animées",
+      "v4": "Grandes familles et groupes ; surtout des villas avec piscine"
+    },
+    "rowNotes": [
+      "Plage, boutiques et restaurants accessibles à pied ; principale zone touristique",
+      "Plages plus calmes entre Patong et Bang Tao ; Surin est la partie la plus haut de gamme",
+      "Segment premium, souvent neuf ou proche de la plage ; le front de mer et Laguna se situent en haut de fourchette, l’intérieur de Cherng Talay est généralement moins cher",
+      "Le sud paisible, prisé des résidents de longue durée et des familles",
+      "Centre-sud au bon rapport qualité-prix, maisons avec jardin ; pas de plage pour la baignade",
+      "Le budget d’entrée de l’île ; vie citadine, écoles et hôpitaux, plages à 20-30 minutes"
+    ]
+  },
+  "areas": {
+    "cards": [
+      {
+        "name": "Bang Tao",
+        "description": "Une longue plage avec Boat Avenue, Porto de Phuket, des beach clubs et des restaurants internationaux.",
+        "rental": "Large offre de condos modernes et de villas avec piscine ; l’un des quartiers les plus chers en longue durée.",
+        "suits": "Familles, expatriés, télétravailleurs"
+      },
+      {
+        "name": "Laguna",
+        "description": "Domaine résidentiel et hôtelier fermé, avec lagons, golf et services hôteliers, derrière la plage de Bang Tao.",
+        "rental": "Condos, maisons de ville et villas gérés avec les équipements du resort ; prix supérieurs à la moyenne de l’île.",
+        "suits": "Familles en quête de sécurité, golfeurs"
+      },
+      {
+        "name": "Layan",
+        "description": "Une plage tranquille près du parc national de Sirinat, à quelques minutes au nord de Bang Tao.",
+        "rental": "Marché plus restreint de condos et villas de type resort ; plus calme et plus verdoyant que Bang Tao.",
+        "suits": "Couples et familles amoureux de la nature"
+      },
+      {
+        "name": "Cherng Talay",
+        "description": "Routes intérieures derrière Bang Tao et Laguna, proches des écoles internationales et des supermarchés.",
+        "rental": "Nombreux lotissements de villas avec piscine et condos récents, généralement moins chers qu’en front de mer.",
+        "suits": "Familles avec enfants scolarisés"
+      },
+      {
+        "name": "Kamala",
+        "description": "Un village balnéaire paisible entre Patong et Surin, avec marché local et restaurants de plage.",
+        "rental": "Condos près de la plage et villas vue mer sur les collines ; plus calme que Patong.",
+        "suits": "Couples, familles, rythme plus lent"
+      },
+      {
+        "name": "Surin",
+        "description": "Une petite plage haut de gamme entre Kamala et Bang Tao, bordée de resorts et de villas de luxe.",
+        "rental": "Offre limitée, surtout des condos et villas haut de gamme ; l’un des quartiers les plus chers pour les longs séjours.",
+        "suits": "Couples et familles recherchant une plage calme et chic"
+      },
+      {
+        "name": "Patong",
+        "description": "La station balnéaire la plus animée de Phuket, avec sa vie nocturne, le centre commercial Jungceylon et tout à portée de marche.",
+        "rental": "Surtout des studios et condos d’une chambre ; bruyant près du centre, pratique pour vivre sans voiture.",
+        "suits": "Ceux qui veulent un cadre urbain animé"
+      },
+      {
+        "name": "Rawai",
+        "description": "La pointe sud paisible de Phuket, avec sa baie de pêcheurs, son marché aux fruits de mer et de nombreux résidents au long cours.",
+        "rental": "Large choix de condos, maisons et villas avec piscine ; l’un des principaux secteurs de location longue durée.",
+        "suits": "Résidents longue durée, retraités, familles"
+      },
+      {
+        "name": "Nai Harn",
+        "description": "Une belle plage de baignade et un lac voisins de Rawai, avec cafés, studios de yoga et une vraie vie de quartier.",
+        "rental": "Secteur prisé où les biens se louent vite ; condos et villas à courte distance de la plage.",
+        "suits": "Personnes actives, familles, longs séjours"
+      },
+      {
+        "name": "Kata",
+        "description": "Une petite station balnéaire familiale, avec les baies de Kata et Kata Noi et une saison de surf.",
+        "rental": "Surtout des condos proches de la plage ; l’offre longue durée est plus réduite qu’à Rawai.",
+        "suits": "Amateurs de plage, surfeurs, couples"
+      },
+      {
+        "name": "Karon",
+        "description": "Une longue plage ouverte entre Patong et Kata, avec des hôtels le long de la route côtière.",
+        "rental": "Condos et maisons vue mer à flanc de colline ; plus calme que Patong la nuit.",
+        "suits": "Couples, professionnels du tourisme"
+      },
+      {
+        "name": "Chalong",
+        "description": "Secteur résidentiel du centre-sud avec Wat Chalong, la jetée de Chalong, de grands supermarchés, des salles de sport et des camps de Muay Thai.",
+        "rental": "Maisons et villas avec jardin à bon prix ; pas de plage pour la baignade, une base centrale pour le sud.",
+        "suits": "Familles, longs séjours à budget maîtrisé"
+      },
+      {
+        "name": "Phuket Town",
+        "description": "Le centre commercial et culturel de l’île, avec la vieille ville, des hôpitaux, des écoles et des marchés locaux.",
+        "rental": "Appartements, maisons de ville et maisons, avec généralement les loyers les plus bas de l’île ; les plages sont à 20-30 minutes.",
+        "suits": "Actifs travaillant en ville, amateurs de vie locale"
+      }
+    ]
+  },
+  "guide": {
+    "note": "Informations générales, sans valeur de conseil juridique. Les éléments marqués « Loi » sont des obligations légales ; « Usage courant » décrit ce qui se fait habituellement mais reste négociable. Faites vérifier tout point important par un avocat avant de signer.",
+    "sections": [
+      {
+        "title": "Contrat de location",
+        "items": [
+          {
+            "kind": "practice",
+            "title": "Durée du contrat",
+            "text": "La plupart des contrats longue durée portent sur 6 ou 12 mois ; les durées plus courtes coûtent en général plus cher par mois."
+          },
+          {
+            "kind": "verify",
+            "title": "Séjours de moins de 30 jours",
+            "text": "Les règles thaïlandaises sur les licences hôtelières peuvent s’appliquer lorsqu’un logement est loué pour moins de 30 jours à la fois. Pour un court séjour, demandez comment le bien est exploité et consultez le règlement des copropriétés, dont certaines n’autorisent pas la location à la journée ou à la semaine."
+          },
+          {
+            "kind": "law",
+            "title": "Contrat écrit",
+            "text": "Selon le Code civil et commercial, un bail immobilier doit être prouvé par un écrit signé par la partie engagée pour être opposable en justice ; un bail de plus de 3 ans doit être écrit et enregistré pour être opposable au-delà de 3 ans. Conservez un exemplaire signé."
+          },
+          {
+            "kind": "practice",
+            "title": "Clauses essentielles à vérifier",
+            "text": "Loyer et date de paiement, ce qui est inclus (charges, internet, ménage, entretien du jardin et de la piscine), tarifs de l’eau et de l’électricité, montant et conditions de restitution du dépôt, règles sur les animaux, nombre maximal d’occupants et qui paie les réparations."
+          },
+          {
+            "kind": "practice",
+            "title": "Renouvellement et préavis",
+            "text": "Les conditions de renouvellement et les hausses de loyer doivent figurer au contrat. Un préavis écrit de 30 jours avant l’échéance est courant, mais ce n’est pas une règle légale fixe pour tous les baux."
+          },
+          {
+            "kind": "verify",
+            "title": "Résiliation anticipée",
+            "text": "Si vous partez avant le terme, de nombreux contrats permettent au propriétaire de conserver tout ou partie du dépôt. Les bailleurs louant 5 logements ou plus sont soumis à une notification gouvernementale sur les baux d’habitation (2018, révisée en 2019) comportant des règles supplémentaires ; la plupart des particuliers propriétaires d’un condo ou d’une villa n’y sont pas soumis. Convenez par écrit des conditions de départ anticipé et faites-les vérifier."
+          }
+        ]
+      },
+      {
+        "title": "Dépôt de garantie",
+        "items": [
+          {
+            "kind": "practice",
+            "title": "Modalités habituelles",
+            "text": "En longue durée, il est courant de verser à la signature un dépôt de garantie d’un à deux mois de loyer, plus le premier mois d’avance."
+          },
+          {
+            "kind": "verify",
+            "title": "Bailleurs professionnels",
+            "text": "Pour les exploitants louant 5 logements ou plus, la notification sur les baux d’habitation plafonne les dépôts et impose leur restitution à la fin du bail, sous réserve des retenues autorisées. Demandez si le bailleur est concerné et vérifiez les règles en vigueur avec un avocat."
+          },
+          {
+            "kind": "practice",
+            "title": "Restitution et retenues",
+            "text": "Le dépôt est normalement restitué après l’état des lieux de sortie, une fois les factures de services réglées. Des retenues couvrent les factures impayées et les dégâts dépassant l’usure normale, d’où l’importance des photos à l’entrée."
+          }
+        ]
+      },
+      {
+        "title": "Électricité et eau",
+        "items": [
+          {
+            "kind": "practice",
+            "title": "Mode de facturation",
+            "text": "Dans la plupart des locations longue durée, l’électricité et l’eau sont payées par le locataire en plus du loyer, d’après les relevés de compteurs. Certains propriétaires appliquent le tarif officiel, d’autres un tarif fixe plus élevé par unité : demandez-le avant de signer."
+          },
+          {
+            "kind": "verify",
+            "title": "Tarifs des bailleurs professionnels",
+            "text": "Pour les bailleurs soumis à la notification sur les baux d’habitation, les charges de services ne peuvent dépasser les tarifs fixés par les autorités. Demandez comment le tarif est calculé."
+          },
+          {
+            "kind": "practice",
+            "title": "Éviter les surprises",
+            "text": "Photographiez les compteurs le jour de l’emménagement, demandez les factures des mois précédents et sachez que la climatisation et les pompes de piscine représentent l’essentiel du coût dans une villa."
+          }
+        ]
+      },
+      {
+        "title": "Internet",
+        "items": [
+          {
+            "kind": "practice",
+            "title": "Inclus ou non",
+            "text": "Beaucoup de condos et de villas incluent une connexion internet dans le loyer ; d’autres la laissent au locataire. Vérifiez le débit et le fournisseur avant de signer, surtout si vous télétravaillez."
+          },
+          {
+            "kind": "practice",
+            "title": "Installation",
+            "text": "Si une nouvelle ligne est nécessaire, l’installation est souvent gratuite ou peu coûteuse avec un forfait de 12 mois, mais peut exiger un contrat à votre nom ; convenez de qui la paie."
+          }
+        ]
+      },
+      {
+        "title": "Entretien",
+        "items": [
+          {
+            "kind": "practice",
+            "title": "Obligations du propriétaire",
+            "text": "Le propriétaire prend généralement en charge les réparations structurelles, les appareils en panne fournis avec le bien (sauf dégât causé par le locataire) et les problèmes majeurs comme les fuites."
+          },
+          {
+            "kind": "practice",
+            "title": "Obligations du locataire",
+            "text": "Le locataire paie généralement les petites fournitures comme les ampoules et assure l’entretien courant. Pour une villa, le contrat doit préciser qui paie l’entretien de la piscine et du jardin."
+          },
+          {
+            "kind": "practice",
+            "title": "Climatisation",
+            "text": "Les climatiseurs doivent être nettoyés régulièrement (souvent tous les 3 à 6 mois avec l’humidité de Phuket) ; précisez au contrat qui l’organise et le paie."
+          },
+          {
+            "kind": "practice",
+            "title": "Signaler un dégât",
+            "text": "Signalez les problèmes par écrit (un message suffit) avec des photos, afin de garder une trace de la date de leur apparition."
+          }
+        ]
+      },
+      {
+        "title": "Immigration (TM30)",
+        "items": [
+          {
+            "kind": "law",
+            "title": "Déclaration de résidence",
+            "text": "Le propriétaire ou bailleur doit déclarer le lieu de résidence d’un locataire étranger à l’Immigration dans les 24 heures (formulaire TM30, article 38 de la loi sur l’immigration). Demandez au bailleur de confirmer le dépôt ; le reçu peut vous être demandé pour les prolongations de visa et les déclarations à 90 jours."
+          }
+        ]
+      }
+    ],
+    "checklist": [
+      "Vérifier chaque climatiseur",
+      "Vérifier la pression d’eau et l’eau chaude",
+      "Tester les appareils électroménagers",
+      "Vérifier portes, fenêtres et serrures",
+      "Photographier les dégâts existants",
+      "Relever les compteurs d’électricité et d’eau",
+      "Confirmer le débit internet et le fournisseur",
+      "Vérifier l’inventaire du mobilier",
+      "Confirmer les modalités de stationnement",
+      "Conserver un exemplaire signé du contrat de location"
+    ]
+  },
+  "faq": [
+    {
+      "question": "Combien coûte la location d’un bien à Phuket ?",
+      "answer": "Cela dépend surtout du quartier et de la surface. Selon notre étude de novembre 2026, les loyers demandés pour un studio ou un condo d’une chambre avec un contrat de 12 mois allaient d’environ 15 000-20 000 THB par mois à Phuket Town à 30 000-70 000 THB à Bang Tao, Layan et Laguna. Les courts séjours sont tarifés à la nuit ou à la semaine. Consultez le [tableau des prix](/rent/#rental-prices) pour chaque quartier."
+    },
+    {
+      "question": "Quelle est la durée minimale de location à Phuket ?",
+      "answer": "Les courts séjours commencent généralement à environ 3 nuits, et beaucoup de voyageurs réservent une semaine, 10 jours, deux semaines ou un mois. Les locations longue durée sont conclues pour 6 ou 12 mois et tarifées au mois. À Noël et au Nouvel An, certains propriétaires exigent un séjour minimum plus long."
+    },
+    {
+      "question": "Puis-je louer un bien à Phuket pour quelques jours ou semaines ?",
+      "answer": "Oui. Les courts séjours à partir d’environ 3 nuits sont possibles, et les séjours d’une semaine, 10 jours ou deux semaines sont fréquents. Les prix sont à la nuit ou à la semaine et dépendent de la saison, avec des tarifs distincts pour Noël et le Nouvel An. Choisissez vos dates dans le formulaire pour voir une estimation ; notre équipe vérifie ensuite les disponibilités et confirme le prix final."
+    },
+    {
+      "question": "Est-il moins cher de louer un bien pour 12 mois ?",
+      "answer": "En général, oui. Les propriétaires préfèrent un locataire engagé sur 12 mois et acceptent souvent un loyer mensuel inférieur à celui des séjours de 1 à 6 mois, facturés au tarif de haute saison. Notre tableau des prix ne retient que les annonces exigeant un contrat d’au moins un an."
+    },
+    {
+      "question": "Quel dépôt de garantie faut-il pour louer en Thaïlande ?",
+      "answer": "Pour une location longue durée, l’usage est un dépôt d’un à deux mois de loyer plus le premier mois d’avance. Les bailleurs louant 5 logements ou plus relèvent de règles publiques particulières sur les dépôts ; vérifiez votre contrat et consultez un avocat en cas de doute."
+    },
+    {
+      "question": "L’électricité et l’eau sont-elles comprises dans le loyer ?",
+      "answer": "En général, non. Dans la plupart des locations longue durée, le locataire paie l’électricité et l’eau en plus du loyer selon les compteurs, à un tarif fixé par le propriétaire ou au tarif officiel. Demandez le tarif avant de signer et relevez les compteurs le jour de l’emménagement."
+    },
+    {
+      "question": "Les étrangers peuvent-ils louer un bien à Phuket ?",
+      "answer": "Oui. Les étrangers peuvent louer un condo, une maison ou une villa à leur nom avec un passeport. Le bailleur doit déclarer votre adresse à l’Immigration (formulaire TM30) dans les 24 heures, et ce reçu peut vous être demandé pour une prolongation de visa."
+    },
+    {
+      "question": "Quel est le meilleur quartier de Phuket pour vivre à l’année ?",
+      "answer": "Cela dépend de vos priorités : [Rawai](/locations/rawai/) et Nai Harn pour une vie résidentielle paisible dans le sud, [Bang Tao](/locations/bang-tao/) et [Cherng Talay](/locations/cherng-talay/) pour les familles près des écoles internationales, [Kamala](/locations/kamala/) pour un village balnéaire plus calme, et Phuket Town pour les loyers les plus bas et la vie locale. Voir [Dans quel quartier louer ?](/rent/#where-to-rent)."
+    },
+    {
+      "question": "Puis-je louer une villa ou un condo avec des animaux ?",
+      "answer": "Certains propriétaires et de nombreux lotissements de villas acceptent les animaux, alors que beaucoup de copropriétés les interdisent dans leur règlement. Parlez-nous de votre animal dès le départ pour que nous ne proposions que des biens adaptés, et veillez à ce que l’autorisation figure au contrat."
+    },
+    {
+      "question": "Que se passe-t-il si je veux résilier mon bail avant son terme ?",
+      "answer": "Cela dépend du contrat. De nombreux baux longue durée permettent au propriétaire de conserver tout ou partie du dépôt en cas de départ anticipé, tandis que certains autorisent une sortie avec préavis après une période minimale. Convenez par écrit des conditions de résiliation anticipée avant de signer."
+    },
+    {
+      "question": "Quelle est la meilleure période pour trouver une location longue durée à Phuket ?",
+      "answer": "Le choix est généralement le plus large et les propriétaires les plus souples sur le prix en basse saison, environ de mai à octobre. De novembre à avril, davantage de biens sont occupés par des vacanciers, surtout dans les quartiers de plage."
+    }
+  ]
+}

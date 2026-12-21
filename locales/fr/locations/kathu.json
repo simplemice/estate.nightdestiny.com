@@ -1,0 +1,113 @@
+{
+  "name": "Kathu",
+  "intro": "Kathu est un district intérieur entre Patong et Phuket Town, niché dans des collines verdoyantes avec des parcours de golf et la cascade de Kathu. Les prix y sont inférieurs à ceux des stations balnéaires, avec Patong juste de l’autre côté de la colline.",
+  "overview": "Kathu est le district de Phuket situé entre Patong, sur la côte ouest, et Phuket Town : il se trouve donc dans les terres et non en bord de plage ; la plage de Patong est la mer la plus proche. Nous y répertorions deux résidences achevées, Dcondo Reef Kathu et The Origin Kathu-Patong, avec des prix de départ annoncés à partir d’environ 2,3 millions de THB.\nPour Dcondo Reef, le site du promoteur indique environ 2,6 km jusqu’au campus de Phuket de la Prince of Songkla University, environ 3,5 km jusqu’à Central Phuket, environ 7 km jusqu’à la plage de Patong et 5 à 10 minutes jusqu’au Bangkok Hospital Phuket ; l’aéroport est à environ 32 km (40 minutes) en voiture. The Origin Kathu-Patong est situé par son promoteur entre la plage de Patong et la vieille ville ; ses propres distances ne sont pas encore publiées, demandez-nous les temps de trajet.",
+  "nearbyAreas": [
+    "patong",
+    "kamala",
+    "phuket-town"
+  ],
+  "suitableFor": [
+    "Personnes travaillant à Patong ou à Phuket Town",
+    "Golfeurs",
+    "Investisseurs en location longue durée",
+    "Acheteurs au budget plus modeste"
+  ],
+  "highlights": [
+    "Patong à environ 15 minutes de l’autre côté de la colline",
+    "Golfs de Loch Palm et Red Mountain",
+    "Cascade de Kathu et collines verdoyantes",
+    "Prix inférieurs à ceux des secteurs de plage"
+  ],
+  "photos": [
+    {
+      "image": "/assets/images/areas/kathu/kathu-waterfall.jpg",
+      "alt": "La cascade de Kathu dans la forêt au-dessus de Kathu",
+      "author": "Nicolas Voitot",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kathu_Waterfall_(60083096).jpeg"
+    },
+    {
+      "image": "/assets/images/areas/kathu/kathu-town-gate.jpg",
+      "alt": "La route menant au bourg de Kathu",
+      "author": "กิตติ เลขะกุล",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kathu,_Kathu_District,_Phuket,_Thailand_-_panoramio_(4).jpg"
+    },
+    {
+      "image": "/assets/images/areas/kathu/kathu-town.jpg",
+      "alt": "Le centre du bourg de Kathu",
+      "author": "กิตติ เลขะกุล",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kathu,_Kathu_District,_Phuket,_Thailand_-_panoramio_(5).jpg"
+    }
+  ],
+  "stats": [],
+  "map": {
+    "lat": 7.9099,
+    "lng": 98.3421,
+    "zoom": 14
+  },
+  "lifestyle": "Kathu est une ville locale avec marchés, écoles et restaurants, ainsi que des golfs et des ruelles résidentielles tranquilles. Phuket Town et Patong sont tous deux à quelques minutes en voiture.",
+  "beaches": "Kathu n’a pas de plage propre ; la plage de Patong est la plus proche, à environ 7 km d’après nos données.",
+  "rentalMarket": "Kathu est principalement un marché de location longue durée. Les locataires comprennent des personnes travaillant à Patong et à Phuket Town et des familles préférant un cadre intérieur plus calme.",
+  "rentalDetails": [
+    {
+      "title": "Location longue durée",
+      "text": "Salariés et familles recherchent des appartements et des maisons abordables avec un accès facile à Patong et Phuket Town."
+    },
+    {
+      "title": "Location saisonnière de courte durée",
+      "text": "Limitée, principalement des golfeurs et des voyageurs à petit budget."
+    },
+    {
+      "title": "Types de biens adaptés",
+      "text": "Appartements abordables, maisons de ville et maisons."
+    },
+    {
+      "title": "Atouts et limites",
+      "text": "Atout : une situation centrale et abordable. Limites : pas de plage et peu de demande touristique."
+    }
+  ],
+  "investment": "Kathu attire les acheteurs à la recherche d’un bien abordable à louer à l’année près de Patong et Phuket Town.",
+  "investmentDetails": [
+    {
+      "title": "Profils d’investisseurs types",
+      "text": "Investisseurs en location longue durée et propriétaires occupants."
+    },
+    {
+      "title": "Risques à considérer",
+      "text": "Loyers inférieurs à ceux des zones touristiques ; demande saisonnière limitée."
+    },
+    {
+      "title": "Coûts de détention",
+      "text": "Charges de copropriété, entretien et périodes sans locataire."
+    }
+  ],
+  "faq": [
+    {
+      "question": "Où se trouve Kathu à Phuket ?",
+      "answer": "Kathu est un district intérieur entre Patong et Phuket Town ; Patong fait d’ailleurs partie du district de Kathu."
+    },
+    {
+      "question": "À quelle distance Kathu se trouve-t-il de la plage de Patong ?",
+      "answer": "D’après nos données, les programmes de Kathu sont à environ 7 km de la plage de Patong, soit à peu près 15 minutes en voiture par la colline."
+    },
+    {
+      "question": "Y a-t-il des golfs à Kathu ?",
+      "answer": "Oui, les golfs de Loch Palm et Red Mountain se trouvent à Kathu."
+    },
+    {
+      "question": "Kathu est-il un bon secteur pour louer un bien ?",
+      "answer": "Kathu est surtout un marché de location longue durée pour les personnes travaillant à Patong et à Phuket Town ; la demande de vacances est limitée."
+    },
+    {
+      "question": "À quelle distance Kathu se trouve-t-il de l’aéroport ?",
+      "answer": "Nos données indiquent environ 32 à 33 km jusqu’à l’aéroport international de Phuket."
+    }
+  ],
+  "seoDescription": "Kathu, Phuket : appartements abordables entre Patong et Phuket Town, près des golfs et de la cascade de Kathu. Guide du quartier, prix et marché locatif."
+}

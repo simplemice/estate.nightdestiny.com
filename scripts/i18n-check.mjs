@@ -94,13 +94,13 @@ for (const f of all) {
   if (!isError && (html.match(/<h1[\s>]/g) || []).length > 1) err(f, 'more than one <h1>');
 
   // switcher present, exactly one active link, targets exist
-  const sw = [...html.matchAll(/<nav class="lang-switch [^"]*"[^>]*>([\s\S]*?)<\/nav>/g)];
+  const sw = [...html.matchAll(/<details class="lang-switch [^"]*"[^>]*>([\s\S]*?)<\/details>/g)];
   if (sw.length !== 3) err(f, `expected 3 language switchers, found ${sw.length}`);
   sw.forEach((m) => { const links = [...m[1].matchAll(/<a href="([^"]+)"([^>]*)>/g)]; if (links.length !== LANGS.length) err(f, 'switcher link count'); if (links.filter((l) => /is-active/.test(l[2])).length !== 1) err(f, 'switcher must mark exactly one active language'); links.forEach((l) => { if (!exists(urlToFile(l[1]))) err(f, `switcher target missing: ${l[1]}`); }); });
 
   // internal links: must exist, and each language stays inside its own prefix
   const body = html.slice(html.indexOf('<body'));
-  const bodyNoSwitch = body.replace(/<nav class="lang-switch[\s\S]*?<\/nav>/g, '');
+  const bodyNoSwitch = body.replace(/<details class="lang-switch[\s\S]*?<\/details>/g, '');
   for (const m of bodyNoSwitch.matchAll(/<a\b[^>]*\shref="([^"#]*)(#[^"]*)?"/g)) {
     const h = m[1];
     if (!h || /^(https?:|mailto:|tel:|javascript:)/.test(h)) continue;

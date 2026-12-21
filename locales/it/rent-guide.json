@@ -1,0 +1,295 @@
+{
+  "seoTitle": "Affitti brevi e lunghi a Phuket: prezzi e zone",
+  "seoDescription": "Affitta un appartamento o una villa a Phuket per pochi giorni o un anno: canoni mensili per zona, soggiorni brevi, consigli utili e domande frequenti.",
+  "intro": {
+    "heading": "Affitti brevi e a lungo termine a Phuket",
+    "text": "A Phuket ci sono due mercati dell’affitto. I soggiorni brevi partono da circa 3 notti e si prenotano di solito per una settimana, 10 giorni, due settimane o un mese; si pagano a notte o a settimana e cambiano con la stagione, con le tariffe più alte a Natale, Capodanno e nella stagione secca, all’incirca da novembre ad aprile.\nGli affitti a lungo termine durano 6 o 12 mesi e hanno un canone mensile. Così affittano appartamenti e ville expat, famiglie con figli nelle scuole internazionali, lavoratori da remoto, pensionati e persone che si trasferiscono per lavoro, e di solito i proprietari offrono un canone mensile migliore con un impegno di 12 mesi. Un soggiorno più lungo ti dà anche il tempo di conoscere una zona prima di decidere se comprare.",
+    "benefits": [
+      "Soggiorni brevi da 3 notti: formule di una settimana, 10 giorni, 2 settimane e un mese",
+      "Contratti a lungo termine di 6 o 12 mesi con canoni mensili più bassi",
+      "Appartamenti arredati e ville con piscina in tutta l’isola",
+      "Il tempo di provare una zona prima di comprare"
+    ],
+    "cta": "Trova il tuo immobile in affitto",
+    "short": {
+      "heading": "Soggiorni brevi",
+      "text": "I soggiorni brevi da 3 notti si pagano a notte o a settimana e dipendono da stagione, immobile e durata. Ognuno dei nostri [affitti disponibili](/rent/#rentals) mostra un prezzo di partenza a notte; scegli le date nel modulo di richiesta per vedere una stima. Il nostro team conferma la disponibilità e il prezzo finale."
+    }
+  },
+  "prices": {
+    "intro": "Canoni mensili richiesti tipici per contratti a lungo termine (12 mesi), per zona e tipo di immobile. Gli intervalli mostrano la metà centrale dei prezzi rilevati, quindi gli immobili più economici e quelli più lussuosi sono esclusi. I soggiorni brevi si pagano a notte: vedi i prezzi di partenza dei nostri affitti qui sotto.",
+    "method": "Basato sulla nostra ricerca sui canoni richiesti per affitti a lungo termine in tutta Phuket a novembre 2026. Sono inclusi solo immobili offerti con contratti di almeno 12 mesi, quindi le tariffe vacanza e mese per mese sono escluse. Ogni intervallo è la metà centrale (dal 25° al 75° percentile) dei canoni mensili richiesti per quella zona e quel tipo di immobile. Dove non ci sono abbastanza immobili confrontabili, il prezzo è disponibile su richiesta. Sono prezzi richiesti, non canoni concordati: il canone finale è spesso più basso e dipende dall’immobile e dal contratto.",
+    "disclaimer": "I canoni sono intervalli indicativi di prezzi richiesti, basati su annunci pubblici. I prezzi effettivi dipendono da posizione, stato dell’immobile, arredi, durata del contratto, stagione e disponibilità. I prezzi possono cambiare.",
+    "columnNotes": {
+      "c1": "Per una persona o una coppia",
+      "c23": "La scelta tipica per una coppia o una piccola famiglia",
+      "v23": "Giardino o piscina privata, di solito fuori dalle vie più affollate",
+      "v4": "Famiglie numerose e gruppi; soprattutto ville con piscina"
+    },
+    "rowNotes": [
+      "Spiaggia, negozi e ristoranti a piedi; la principale fascia turistica",
+      "Spiagge più tranquille tra Patong e Bang Tao; Surin è la zona più esclusiva",
+      "Segmento premium, spesso nuovo o vicino al mare; la prima linea e Laguna sono al vertice della fascia, l’entroterra di Cherng Talay è di solito più economico",
+      "Il sud rilassato, apprezzato dai residenti di lungo periodo e dalle famiglie",
+      "Centro-sud con un buon rapporto qualità-prezzo, case con giardino; nessuna spiaggia balneabile",
+      "Il budget d’ingresso dell’isola; vita di città, scuole e ospedali, spiagge a 20-30 minuti"
+    ]
+  },
+  "areas": {
+    "cards": [
+      {
+        "description": "Una lunga spiaggia con Boat Avenue, Porto de Phuket, beach club e ristoranti internazionali.",
+        "rental": "Ampia offerta di appartamenti moderni e ville con piscina; una delle zone più care per l’affitto a lungo termine.",
+        "suits": "Famiglie, expat, lavoratori da remoto"
+      },
+      {
+        "description": "Complesso residenziale recintato con lagune, golf e servizi alberghieri alle spalle di Bang Tao Beach.",
+        "rental": "Appartamenti, townhouse e ville in gestione con servizi da resort; prezzi sopra la media dell’isola.",
+        "suits": "Famiglie che cercano sicurezza, golfisti"
+      },
+      {
+        "description": "Una spiaggia tranquilla accanto al Sirinat National Park, pochi minuti a nord di Bang Tao.",
+        "rental": "Mercato più ridotto di appartamenti e ville in stile resort; più calma e verde di Bang Tao.",
+        "suits": "Coppie e famiglie che amano la natura"
+      },
+      {
+        "description": "Strade interne dietro Bang Tao e Laguna, vicine a scuole internazionali e supermercati.",
+        "rental": "Molti complessi di ville con piscina e condomini recenti, di solito più economici delle zone sul mare.",
+        "suits": "Famiglie con figli in età scolare"
+      },
+      {
+        "description": "Un villaggio balneare rilassato tra Patong e Surin, con un mercato locale e ristoranti sulla spiaggia.",
+        "rental": "Appartamenti vicino al mare e ville vista mare sulle colline; più tranquilla di Patong.",
+        "suits": "Coppie, famiglie, ritmi lenti"
+      },
+      {
+        "description": "Una piccola spiaggia esclusiva tra Kamala e Bang Tao, con resort di lusso e ville lungo la costa.",
+        "rental": "Offerta limitata, soprattutto appartamenti e ville di fascia alta; una delle zone più care per i soggiorni lunghi.",
+        "suits": "Coppie e famiglie che cercano una spiaggia più tranquilla ed elegante"
+      },
+      {
+        "description": "La cittadina balneare più vivace di Phuket, con vita notturna, il centro commerciale Jungceylon e tutto raggiungibile a piedi.",
+        "rental": "Soprattutto monolocali e appartamenti con 1 camera; rumorosa vicino al centro, comoda per vivere senza auto.",
+        "suits": "Chi vuole un ambiente urbano vivace"
+      },
+      {
+        "description": "La punta meridionale rilassata di Phuket, con una baia di pescatori, un mercato del pesce e molti residenti di lungo periodo.",
+        "rental": "Ampia scelta di appartamenti, case e ville con piscina; una delle principali zone per l’affitto a lungo termine.",
+        "suits": "Residenti di lungo periodo, pensionati, famiglie"
+      },
+      {
+        "description": "Una splendida spiaggia balneabile con un lago accanto a Rawai, con caffè, studi di yoga e un forte senso di comunità.",
+        "rental": "Richiesta e affittata rapidamente; appartamenti e ville a breve distanza dalla spiaggia.",
+        "suits": "Persone attive, famiglie, soggiorni lunghi"
+      },
+      {
+        "description": "Una cittadina balneare raccolta e adatta alle famiglie, con le baie di Kata e Kata Noi e una stagione del surf.",
+        "rental": "Soprattutto appartamenti vicino alla spiaggia; l’offerta a lungo termine è più ridotta che a Rawai.",
+        "suits": "Amanti della spiaggia, surfisti, coppie"
+      },
+      {
+        "description": "Una spiaggia lunga e aperta tra Patong e Kata, con hotel lungo la strada del mare.",
+        "rental": "Appartamenti e case vista mare in collina; di notte più tranquilla di Patong.",
+        "suits": "Coppie, chi lavora nel turismo"
+      },
+      {
+        "description": "Zona residenziale del centro-sud con Wat Chalong, Chalong Pier, grandi supermercati, palestre e campi di Muay Thai.",
+        "rental": "Case e ville con giardino a buon prezzo; nessuna spiaggia balneabile, una base centrale per il sud.",
+        "suits": "Famiglie, soggiorni lunghi attenti al budget"
+      },
+      {
+        "description": "Il centro commerciale e culturale dell’isola, con la Old Town, ospedali, scuole e mercati locali.",
+        "rental": "Appartamenti, townhouse e case, in genere con i canoni più bassi dell’isola; le spiagge sono a 20-30 minuti.",
+        "suits": "Chi lavora in città, amanti della vita locale"
+      }
+    ]
+  },
+  "guide": {
+    "note": "Informazioni generali, non una consulenza legale. Le voci contrassegnate «Legge» sono obblighi di legge; «Prassi comune» descrive ciò che è usuale ma negoziabile. Fai verificare da un avvocato ogni aspetto importante prima di firmare.",
+    "sections": [
+      {
+        "title": "Contratto di affitto",
+        "items": [
+          {
+            "kind": "practice",
+            "title": "Durata del contratto",
+            "text": "La maggior parte dei contratti a lungo termine dura 6 o 12 mesi; durate più brevi costano di solito di più al mese."
+          },
+          {
+            "kind": "verify",
+            "title": "Soggiorni brevi sotto i 30 giorni",
+            "text": "Le norme thailandesi sulle licenze alberghiere possono applicarsi quando un’abitazione viene affittata per meno di 30 giorni alla volta. Per i soggiorni brevi, chiedi come viene gestito l’immobile e controlla il regolamento dei condomini: alcuni non consentono affitti giornalieri o settimanali."
+          },
+          {
+            "kind": "law",
+            "title": "Contratto scritto",
+            "text": "Secondo il Civil and Commercial Code, per essere azionabile in tribunale la locazione di un immobile richiede una prova scritta firmata dalla parte obbligata; una locazione di oltre 3 anni deve essere scritta e registrata per essere azionabile oltre i 3 anni. Conserva una copia firmata."
+          },
+          {
+            "kind": "practice",
+            "title": "Clausole principali da controllare",
+            "text": "Canone e data di pagamento, cosa è incluso (spese condominiali, internet, pulizie, cura di giardino e piscina), tariffe delle utenze, importo del deposito e condizioni di restituzione, regole sugli animali, numero massimo di occupanti e chi paga le riparazioni."
+          },
+          {
+            "kind": "practice",
+            "title": "Rinnovo e preavviso",
+            "text": "Le condizioni di rinnovo e gli aumenti del canone vanno scritti nel contratto. Un preavviso scritto di 30 giorni prima della scadenza è una prassi comune, ma non è una regola di legge fissa per ogni locazione."
+          },
+          {
+            "kind": "verify",
+            "title": "Recesso anticipato",
+            "text": "Se lasci l’immobile prima della scadenza, molti contratti consentono al proprietario di trattenere in tutto o in parte il deposito. I locatori che affittano 5 o più unità sono soggetti a una notifica governativa sulle locazioni residenziali (2018, rivista nel 2019) con regole aggiuntive; la maggior parte dei proprietari privati di appartamenti o ville non vi rientra. Concorda per iscritto le condizioni di uscita anticipata e falle controllare."
+          }
+        ]
+      },
+      {
+        "title": "Deposito cauzionale",
+        "items": [
+          {
+            "kind": "practice",
+            "title": "Prassi abituale",
+            "text": "Negli affitti a lungo termine è comune un deposito cauzionale pari a uno o due mesi di canone, più il primo mese anticipato, da pagare alla firma del contratto."
+          },
+          {
+            "kind": "verify",
+            "title": "Locatori professionali",
+            "text": "Per chi affitta 5 o più unità, la notifica sulle locazioni residenziali limita i depositi e ne richiede la restituzione alla fine della locazione, con le detrazioni consentite. Chiedi se il locatore vi rientra e verifica le regole in vigore con un avvocato."
+          },
+          {
+            "kind": "practice",
+            "title": "Rimborso e detrazioni",
+            "text": "Il deposito viene di norma restituito dopo l’ispezione finale, una volta saldate le bollette. Le detrazioni riguardano bollette non pagate e danni oltre la normale usura: per questo le foto al check-in sono importanti."
+          }
+        ]
+      },
+      {
+        "title": "Elettricità e acqua",
+        "items": [
+          {
+            "kind": "practice",
+            "title": "Come vengono addebitate",
+            "text": "Nella maggior parte degli affitti a lungo termine elettricità e acqua sono pagate dall’inquilino oltre al canone, in base alla lettura dei contatori. Alcuni proprietari applicano la tariffa ufficiale, altri una tariffa fissa più alta per unità: chiedila prima di firmare."
+          },
+          {
+            "kind": "verify",
+            "title": "Tariffe per i locatori professionali",
+            "text": "Per i locatori soggetti alla notifica sulle locazioni residenziali, gli addebiti per le utenze non possono superare le tariffe stabilite dalle autorità. Chiedi come viene calcolata la tariffa."
+          },
+          {
+            "kind": "practice",
+            "title": "Evitare sorprese",
+            "text": "Il giorno dell’ingresso registra le letture dei contatori con delle foto, chiedi le bollette dei mesi precedenti e ricorda che in una villa la maggior parte dei costi dipende da aria condizionata e pompe della piscina."
+          }
+        ]
+      },
+      {
+        "title": "Internet",
+        "items": [
+          {
+            "kind": "practice",
+            "title": "Incluso o no",
+            "text": "Molti appartamenti e ville includono la connessione internet nel canone; altri la lasciano all’inquilino. Controlla velocità e operatore prima di firmare, soprattutto se lavori da casa."
+          },
+          {
+            "kind": "practice",
+            "title": "Installazione",
+            "text": "Se serve una nuova linea, l’installazione è spesso gratuita o a basso costo con un pacchetto di 12 mesi, ma può richiedere un contratto a tuo nome; concordate chi la paga."
+          }
+        ]
+      },
+      {
+        "title": "Manutenzione",
+        "items": [
+          {
+            "kind": "practice",
+            "title": "Responsabilità del proprietario",
+            "text": "Di solito il proprietario paga le riparazioni strutturali, gli elettrodomestici forniti con l’immobile che si guastano (salvo danni causati dall’inquilino) e i problemi importanti come le perdite."
+          },
+          {
+            "kind": "practice",
+            "title": "Responsabilità dell’inquilino",
+            "text": "Di solito l’inquilino paga le piccole cose, come le lampadine, e la cura quotidiana. Nelle ville il contratto deve indicare chi paga la manutenzione di piscina e giardino."
+          },
+          {
+            "kind": "practice",
+            "title": "Aria condizionata",
+            "text": "I condizionatori vanno puliti regolarmente (spesso ogni 3-6 mesi con l’umidità di Phuket); stabilite nel contratto chi organizza e paga l’intervento."
+          },
+          {
+            "kind": "practice",
+            "title": "Segnalare i danni",
+            "text": "Segnala i problemi per iscritto (basta un messaggio) con delle foto, così resta traccia di quando è iniziato il problema."
+          }
+        ]
+      },
+      {
+        "title": "Immigrazione (TM30)",
+        "items": [
+          {
+            "kind": "law",
+            "title": "Comunicazione di residenza",
+            "text": "Il proprietario o locatore deve comunicare all’Immigration il luogo di residenza di un inquilino straniero entro 24 ore (modulo TM30, Immigration Act, sezione 38). Chiedi al locatore conferma dell’invio; la ricevuta può servirti per le estensioni del visto e le comunicazioni dei 90 giorni."
+          }
+        ]
+      }
+    ],
+    "checklist": [
+      "Controlla tutti i condizionatori",
+      "Controlla la pressione dell’acqua e l’acqua calda",
+      "Prova gli elettrodomestici",
+      "Controlla porte, finestre e serrature",
+      "Fotografa i danni esistenti",
+      "Registra le letture dei contatori di elettricità e acqua",
+      "Verifica velocità e operatore internet",
+      "Controlla l’inventario dei mobili",
+      "Conferma le condizioni del parcheggio",
+      "Conserva una copia firmata del contratto di affitto"
+    ]
+  },
+  "faq": [
+    {
+      "question": "Quanto costa affittare un immobile a Phuket?",
+      "answer": "Dipende soprattutto dalla zona e dalle dimensioni. Nella nostra ricerca di novembre 2026, i canoni richiesti tipici con contratto di 12 mesi per un monolocale o appartamento con 1 camera andavano da circa 15.000-20.000 THB al mese a Phuket Town a 30.000-70.000 THB a Bang Tao, Layan e Laguna. I soggiorni brevi si pagano a notte o a settimana. Vedi la [tabella dei prezzi](/rent/#rental-prices) per tutte le zone."
+    },
+    {
+      "question": "Qual è il periodo minimo di affitto a Phuket?",
+      "answer": "I soggiorni brevi partono di solito da circa 3 notti e molti ospiti prenotano una settimana, 10 giorni, due settimane o un mese. Gli affitti a lungo termine si concordano per 6 o 12 mesi e hanno un canone mensile. A Natale e Capodanno alcuni proprietari richiedono un soggiorno minimo più lungo."
+    },
+    {
+      "question": "Posso affittare un immobile a Phuket per pochi giorni o settimane?",
+      "answer": "Sì. Sono possibili soggiorni brevi da circa 3 notti, e sono comuni quelli di una settimana, 10 giorni e due settimane. I prezzi sono a notte o a settimana e dipendono dalla stagione, con tariffe a parte per Natale e Capodanno. Scegli le date nel modulo di richiesta per vedere una stima; il nostro team verifica poi la disponibilità e conferma il prezzo finale."
+    },
+    {
+      "question": "Affittare per 12 mesi costa meno?",
+      "answer": "Di solito sì. I proprietari preferiscono un inquilino fisso per 12 mesi e spesso accettano un canone mensile più basso rispetto ai soggiorni di 1-6 mesi, che hanno prezzi da alta stagione. La nostra tabella dei prezzi usa solo annunci che richiedono un contratto di almeno un anno."
+    },
+    {
+      "question": "Quanto deposito serve per affittare in Thailandia?",
+      "answer": "Per gli affitti a lungo termine è prassi comune un deposito di uno o due mesi di canone più il primo mese anticipato. I locatori che affittano 5 o più unità sono soggetti a regole governative specifiche sui depositi; controlla il contratto e, in caso di dubbio, chiedi a un avvocato."
+    },
+    {
+      "question": "Elettricità e acqua sono incluse nel prezzo dell’affitto?",
+      "answer": "Di solito no. Nella maggior parte degli affitti a lungo termine l’inquilino paga elettricità e acqua oltre al canone, in base ai contatori, a una tariffa stabilita dal proprietario o a quella ufficiale. Chiedi la tariffa prima di firmare e registra le letture il giorno dell’ingresso."
+    },
+    {
+      "question": "Gli stranieri possono affittare a Phuket?",
+      "answer": "Sì. Gli stranieri possono affittare appartamenti, case e ville a proprio nome con il passaporto. Il locatore deve comunicare il tuo indirizzo all’Immigration (modulo TM30) entro 24 ore, e la ricevuta può servirti per le estensioni del visto."
+    },
+    {
+      "question": "Qual è la zona migliore di Phuket per viverci a lungo?",
+      "answer": "Dipende dalle tue priorità: [Rawai](/locations/rawai/) e Nai Harn per una vita residenziale rilassata nel sud, [Bang Tao](/locations/bang-tao/) e [Cherng Talay](/locations/cherng-talay/) per le famiglie vicino alle scuole internazionali, [Kamala](/locations/kamala/) per un villaggio balneare più tranquillo e Phuket Town per i canoni più bassi e la vita locale. Vedi [Dove conviene affittare?](/rent/#where-to-rent)."
+    },
+    {
+      "question": "Posso affittare una villa o un appartamento con animali?",
+      "answer": "Alcuni proprietari e molti complessi di ville accettano animali, mentre molti condomini non li consentono da regolamento. Parlaci subito del tuo animale, così ti proponiamo solo immobili adatti, e assicurati che il permesso sia scritto nel contratto."
+    },
+    {
+      "question": "Cosa succede se voglio recedere in anticipo dal contratto?",
+      "answer": "Dipende dal contratto. Molti accordi a lungo termine consentono al proprietario di trattenere in tutto o in parte il deposito se te ne vai prima, mentre alcuni permettono l’uscita anticipata con preavviso dopo un periodo minimo. Concorda per iscritto le condizioni di recesso prima di firmare."
+    },
+    {
+      "question": "Qual è il periodo migliore dell’anno per trovare un affitto a lungo termine a Phuket?",
+      "answer": "La scelta è in genere più ampia e i proprietari più flessibili sul prezzo in bassa stagione, all’incirca da maggio a ottobre. Da novembre ad aprile più immobili sono occupati da ospiti in vacanza, soprattutto nelle zone balneari."
+    }
+  ]
+}

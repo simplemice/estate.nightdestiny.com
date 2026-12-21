@@ -106,4 +106,11 @@
 	--------------------*/
     if ($.fn.niceSelect) $("select").niceSelect();
 
+    /* Language dropdown: close on selection, outside click or Escape */
+    $(document).on('click', function (e) {
+        $('details.lang-switch[open]').each(function () { if (!this.contains(e.target) || $(e.target).closest('a').length) this.open = false; });
+    }).on('keydown', function (e) {
+        if (e.key === 'Escape') $('details.lang-switch[open]').each(function () { this.open = false; $(this).find('summary').focus(); });
+    });
+
 })(jQuery);

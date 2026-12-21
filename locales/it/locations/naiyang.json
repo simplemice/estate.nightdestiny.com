@@ -1,0 +1,111 @@
+{
+  "name": "Naiyang",
+  "intro": "Nai Yang è un rilassato villaggio balneare all'interno del Parco Nazionale di Sirinat, a pochi minuti dall'aeroporto internazionale di Phuket. È noto per la spiaggia ombreggiata da casuarine, i ristoranti di pesce sul mare e gli aerei che passano sopra le teste.",
+  "overview": "Nai Yang si trova nel nord-ovest di Phuket, nel distretto di Thalang, accanto a Nai Yang Beach e al Parco Nazionale di Sirinat. L'aeroporto è a breve distanza: i dati del progetto indicano circa 2 km (7 minuti) per Botanica Skyport e le descrizioni dei condomini parlano di cinque-dieci minuti, ed è questa la principale differenza pratica rispetto alle zone centrali e meridionali della costa occidentale.\nLa maggior parte dei progetti qui sono condomini, soprattutto di Rhom Bho Property (The Title), oltre a The Balcony, The Olive e un progetto di The Zero; diversi sono in prevendita o in costruzione, con unità indicate nella quota estera. Botanica Skyport è un progetto di ville con piscina per chi desidera una casa vicino all'aeroporto; l'area è inoltre vicina al Blue Canyon Golf Club e a Mai Khao.",
+  "nearbyAreas": [
+    "mai-khao",
+    "layan"
+  ],
+  "suitableFor": [
+    "Chi viaggia spesso e apprezza la vicinanza all'aeroporto",
+    "Acquirenti che vogliono una spiaggia tranquilla e naturale",
+    "Investitori in affitti turistici"
+  ],
+  "highlights": [
+    "A circa 2 km dall'aeroporto",
+    "Spiaggia del parco nazionale con alberi che fanno ombra",
+    "Atmosfera di villaggio con edifici bassi",
+    "Spiagge di Nai Thon e Mai Khao nelle vicinanze"
+  ],
+  "photos": [
+    {
+      "image": "/assets/images/areas/naiyang/nai-yang-longtails.jpg",
+      "alt": "Longtail boat all'ancora al largo di Nai Yang Beach",
+      "author": "Wolfgang Holzem",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nai_Yang_Beach_(37).jpg"
+    },
+    {
+      "image": "/assets/images/areas/naiyang/nai-yang-beach.jpg",
+      "alt": "Nai Yang Beach fiancheggiata da casuarine",
+      "author": "Wolfgang Holzem",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nai_Yang_Beach_(29).jpg"
+    },
+    {
+      "image": "/assets/images/areas/naiyang/nai-yang-boat.jpg",
+      "alt": "Longtail boat sulla riva a Nai Yang",
+      "author": "Wolfgang Holzem",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nai_Yang_Beach_(36).jpg"
+    }
+  ],
+  "stats": [],
+  "map": {
+    "lat": 8.0904,
+    "lng": 98.2977,
+    "zoom": 14
+  },
+  "lifestyle": "Nai Yang ha ristoranti sulla spiaggia, piccoli negozi e un mercato locale. Le serate sono tranquille; per i centri commerciali più grandi bisogna spostarsi in auto.",
+  "beaches": "Nai Yang Beach è protetta da una barriera corallina al largo, che la rende più calma di molte spiagge della costa occidentale. Le casuarine fanno ombra e il parco nazionale limita le grandi costruzioni lungo la sabbia.",
+  "rentalMarket": "Gli affitti a Nai Yang beneficiano della vicinanza all'aeroporto: soggiorni brevi all'inizio o alla fine di una vacanza e ospiti che cercano una spiaggia tranquilla. La domanda a lungo termine arriva dal personale aeroportuale e alberghiero.",
+  "rentalDetails": [
+    {
+      "title": "Affitti turistici a breve termine",
+      "text": "Domanda di viaggiatori che cercano una spiaggia tranquilla vicino all'aeroporto; più forte nella stagione secca."
+    },
+    {
+      "title": "Affitti a lungo termine",
+      "text": "Personale di aeroporto e hotel e visitatori di lungo periodo."
+    },
+    {
+      "title": "Tipologie adatte",
+      "text": "Condomini con servizi da resort e piccole ville."
+    },
+    {
+      "title": "Vantaggi e limiti",
+      "text": "Vantaggio: accesso unico all'aeroporto e spiaggia protetta. Limiti: rumore degli aerei in alcune posizioni e meno servizi."
+    }
+  ],
+  "investment": "Nai Yang piace a chi preferisce comodità e calma alla vita notturna. Prima di acquistare verifica le rotte di volo e il rumore per i singoli progetti.",
+  "investmentDetails": [
+    {
+      "title": "Profili tipici di investitori",
+      "text": "Proprietari di case vacanza e acquirenti di appartamenti per soggiorni brevi."
+    },
+    {
+      "title": "Rischi da considerare",
+      "text": "Rumore degli aerei, norme edilizie del parco nazionale e domanda stagionale."
+    },
+    {
+      "title": "Costi di proprietà",
+      "text": "Spese condominiali, fondo di accantonamento (sinking fund), commissione di gestione e manutenzione."
+    }
+  ],
+  "faq": [
+    {
+      "question": "Quanto è vicina Nai Yang all'aeroporto di Phuket?",
+      "answer": "Secondo i dati dei nostri progetti, quelli di Nai Yang sono a circa 2 km dall'aeroporto internazionale di Phuket, spesso meno di 10 minuti in auto."
+    },
+    {
+      "question": "A Nai Yang si sente il rumore degli aerei?",
+      "answer": "Qui gli aerei si avvicinano sorvolando la costa, quindi il rumore dipende dalla posizione esatta. Visita il luogo in orari diversi prima di acquistare."
+    },
+    {
+      "question": "Nai Yang Beach è adatta per nuotare?",
+      "answer": "Sì, la barriera corallina al largo la rende più calma di molte spiagge della costa occidentale, soprattutto nella stagione secca."
+    },
+    {
+      "question": "Nai Yang fa parte di un parco nazionale?",
+      "answer": "Nai Yang Beach si trova nel Parco Nazionale di Sirinat, che limita le costruzioni lungo la spiaggia."
+    },
+    {
+      "question": "Nai Yang è un buon posto dove vivere?",
+      "answer": "È adatta a chi vuole un tranquillo villaggio balneare e un accesso rapido all'aeroporto; le principali zone di shopping e vita notturna sono più a sud."
+    }
+  ],
+  "seoDescription": "Nai Yang, Phuket: appartamenti presso una spiaggia del parco nazionale protetta dal reef, a circa 2 km dall'aeroporto. Guida, prezzi, affitti e calcolo."
+}

@@ -1,0 +1,116 @@
+{
+  "name": "Chalong",
+  "updated": "2026-11-28",
+  "seoTitle": "Appartamenti e ville in vendita a Chalong, Phuket | Guida",
+  "seoDescription": "Chalong, Phuket: condomini e ville con piscina in vendita vicino a Wat Chalong, al molo e a Robinson Lifestyle. Guida, prezzi, progetti, FAQ e rendimento.",
+  "intro": "Chalong è un'area residenziale centrale nel sud di Phuket, sede di Wat Chalong, il tempio più importante dell'isola, e del molo di Chalong, punto di partenza per molte escursioni alle isole. Offre case e condomini con un buon rapporto qualità-prezzo e un accesso facile a Rawai, Kata e Phuket Town.",
+  "overview": "Chalong si trova nell'entroterra della baia di Chalong, tra Rawai, Kata e Phuket Town, intorno alla rotonda di Chalong. È una zona prevalentemente residenziale, con complessi di case, ville con giardino, condomini e attività locali.\nLa baia è un porto operativo con il molo di Chalong più che una spiaggia balneabile; per andare al mare i residenti raggiungono in auto Rawai, Nai Harn o Kata.\nIl nostro catalogo include sia condomini vicino alla rotonda di Chalong e a Wat Chalong sia nuovi complessi di ville con piscina sul lato più tranquillo di Palai, verso la baia di Chalong.",
+  "nearbyAreas": [
+    "rawai",
+    "nai-harn",
+    "kata",
+    "phuket-town"
+  ],
+  "suitableFor": [
+    "Famiglie che cercano spazio a un buon prezzo",
+    "Residenti di lungo periodo",
+    "Proprietari di barche e subacquei",
+    "Chi si allena nelle palestre di Muay Thai e nei fitness camp locali"
+  ],
+  "highlights": [
+    "Wat Chalong e il belvedere del Big Buddha nelle vicinanze",
+    "Molo di Chalong per gite in barca e immersioni",
+    "Grandi supermercati, palestre e camp di Muay Thai",
+    "Posizione centrale per Rawai, Kata e Phuket Town"
+  ],
+  "photos": [
+    {
+      "image": "/assets/images/rent/wat-chalong.jpg",
+      "alt": "Il tempio Wat Chalong a Chalong",
+      "author": "CEphoto, Uwe Aranas",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Phuket_Thailand_Wat-Chalong-02.jpg"
+    },
+    {
+      "image": "/assets/images/areas/chalong/wat-chalong-grounds.jpg",
+      "alt": "Il complesso del tempio Wat Chalong ai piedi delle colline",
+      "author": "Valeria Bolotova",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Wat_Chalong_-_Phuket.jpg"
+    },
+    {
+      "image": "/assets/images/areas/chalong/chalong-temple-hills.jpg",
+      "alt": "Tetti del tempio e colline a Chalong",
+      "author": "Максим Улитин",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Chalong,_Mueang_Phuket_District,_Phuket,_Thailand_-_panoramio_(53).jpg"
+    }
+  ],
+  "stats": [],
+  "map": {
+    "lat": 7.848,
+    "lng": 98.3401,
+    "zoom": 14
+  },
+  "lifestyle": "Chalong ha grandi supermercati, ristoranti internazionali e locali, palestre e alcuni dei più noti camp di Muay Thai di Phuket. È pratica per la vita quotidiana e meno turistica delle località balneari, con un rapido accesso alle spiagge della costa sud e a Phuket Town.",
+  "beaches": "La baia di Chalong è usata dalle barche e dal molo, quindi non è una spiaggia balneabile. Le spiagge di Rawai, Nai Harn e Kata sono in genere a 10–20 minuti di auto.",
+  "rentalMarket": "Chalong è un mercato di affitti a lungo termine. La domanda arriva da famiglie, residenti di lungo periodo, persone che lavorano nel sud dell'isola e chi si allena nei fitness camp e nei camp di Muay Thai. La domanda turistica è limitata perché non c'è una spiaggia balneabile.",
+  "rentalDetails": [
+    {
+      "title": "Affitti a lungo termine",
+      "text": "Case e ville con giardino sono apprezzate dalle famiglie; i condomini da chi si allena o lavora in zona."
+    },
+    {
+      "title": "Affitti a breve termine",
+      "text": "Soprattutto appassionati di fitness e Muay Thai con soggiorni mensili; poca domanda da classica vacanza al mare."
+    },
+    {
+      "title": "Tipologie adatte",
+      "text": "Case e ville con piscina con giardino; condomini funzionali."
+    },
+    {
+      "title": "Vantaggi e limiti",
+      "text": "Vantaggio: convenienza e posizione centrale. Limiti: nessuna spiaggia balneabile e traffico intorno alla rotonda di Chalong."
+    }
+  ],
+  "investment": "Chalong attira chi cerca convenienza e domanda di affitti a lungo termine più che locazioni turistiche fronte mare. Case e ville nelle strade secondarie più tranquille sono adatte agli inquilini con famiglia.",
+  "investmentDetails": [
+    {
+      "title": "Profili tipici di investitori",
+      "text": "Acquirenti che vi abitano e acquirenti per affitti a lungo termine."
+    },
+    {
+      "title": "Rischi da considerare",
+      "text": "Domanda turistica più bassa; molti complessi di case simili si contendono gli inquilini."
+    },
+    {
+      "title": "Costi di proprietà",
+      "text": "Manutenzione, cura di giardino e piscina, assicurazione e periodi senza inquilini."
+    }
+  ],
+  "faq": [
+    {
+      "question": "C'è una spiaggia a Chalong?",
+      "answer": "La baia di Chalong è usata dalle barche e dal molo e non è una spiaggia balneabile. Le spiagge di Rawai, Nai Harn e Kata sono a circa 10–20 minuti di auto."
+    },
+    {
+      "question": "Chalong è un buon posto dove vivere a Phuket?",
+      "answer": "Chalong è adatta a chi vuole una base pratica e centrale con supermercati, palestre e scuole nelle vicinanze, a prezzi convenienti rispetto alle zone balneari."
+    },
+    {
+      "question": "A cosa serve il molo di Chalong?",
+      "answer": "Il molo di Chalong è il principale punto di partenza per gite in barca e immersioni verso le isole a sud di Phuket."
+    },
+    {
+      "question": "Posso comprare casa a Chalong?",
+      "answer": "Sì. Il nostro catalogo include nuovi condomini come Wyndham Fantasea Condo Chalong e Andaman Bay View Residences, e complessi di ville come Botanica Chalong Bay, 9 Nile Residence, Unique Eco Viva e Your Space Private Pool Villas. Gli stranieri possono acquistare unità in condominio in piena proprietà entro la quota estera; le ville si acquistano di solito con un contratto di leasing registrato."
+    },
+    {
+      "question": "Chalong è adatta alle famiglie?",
+      "answer": "Sì, molte famiglie scelgono Chalong per le case con giardino a prezzi inferiori rispetto alle zone balneari, con scuole e negozi vicini."
+    }
+  ]
+}

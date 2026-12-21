@@ -1,0 +1,101 @@
+{
+  "name": "Nai Thon",
+  "updated": "2026-12-04",
+  "seoDescription": "Nai Thon, Phuket : plage calme du nord-ouest près de l’aéroport. Guide du quartier avec résidences dont Sea Heaven, lieux à proximité et FAQ.",
+  "intro": "Nai Thon est un paisible village balnéaire du sous-district de Sakhu, à Thalang, sur la côte nord-ouest de Phuket. La baie est adossée à des collines verdoyantes et au parc national de Sirinat, et l’aéroport est à quelques minutes en voiture.",
+  "suitableFor": [
+    "Acheteurs souhaitant une plage calme",
+    "Voyageurs fréquents appréciant la proximité de l’aéroport",
+    "Propriétaires de résidence de vacances"
+  ],
+  "overview": "Nai Thon se situe entre Nai Yang au nord et Layan au sud, dans le district de Thalang. Le secteur est bien moins construit que le centre de la côte ouest.\nNos projets ici sont Sea Heaven, une résidence d’appartements de Bestart Heaven sur la plage, commercialisée en phases distinctes, et Vista Del Mar, des villas avec piscine et vue mer construites sur commande à flanc de colline au-dessus de la baie.",
+  "highlights": [
+    "Plages de Nai Thon et Banana Beach",
+    "Parc national de Sirinat à côté",
+    "Aéroport international de Phuket à courte distance en voiture",
+    "Ambiance de village discrète"
+  ],
+  "photos": [
+    {
+      "image": "/assets/images/areas/nai-thon/nai-thon-beach-boardwalk.jpg",
+      "alt": "Passerelle en bois entre les palmiers menant à la plage de Nai Thon",
+      "author": "Veseye7118",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Naithon-beach-wooden-bridge.jpg"
+    },
+    {
+      "image": "/assets/images/areas/nai-thon/nai-thon-beach-sunset.jpg",
+      "alt": "Ciel rose du soir sur la plage de Nai Thon",
+      "author": "::::=UT=::::",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Naiton_beach_-_panoramio.jpg"
+    },
+    {
+      "image": "/assets/images/areas/nai-thon/banana-beach-sunrise.jpg",
+      "alt": "Lever de soleil à Banana Beach près de Nai Thon",
+      "author": "Anton Zelenov",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Banana_beach_Phuket_2017_-_01.jpg"
+    }
+  ],
+  "nearbyAreas": [
+    "naiyang",
+    "layan",
+    "thalang"
+  ],
+  "stats": [],
+  "map": {
+    "lat": 8.0629,
+    "lng": 98.2793,
+    "zoom": 14
+  },
+  "lifestyle": "Une petite route de plage avec restaurants, supérettes et quelques hôtels. Les grands centres commerciaux et les écoles internationales sont à un trajet en voiture, vers Cherng Talay et Thalang.",
+  "beaches": "La plage de Nai Thon est une baie encadrée de collines. Banana Beach, une petite crique, se trouve juste au sud. Comme ailleurs sur la côte ouest, la mer peut être agitée pendant la mousson : respectez les drapeaux.",
+  "rentalMarket": "La demande locative concerne surtout des séjours de vacances de visiteurs en quête de calme et de proximité avec l’aéroport, plus forte en saison sèche. La demande longue durée est plus faible que dans les secteurs plus animés.",
+  "rentalDetails": [
+    {
+      "title": "Location saisonnière de courte durée",
+      "text": "Vérifiez la réglementation : les courts séjours en copropriété sont restreints, sauf si le bien dispose d’une licence hôtelière."
+    },
+    {
+      "title": "Location longue durée",
+      "text": "Marché plus restreint, essentiellement des personnes recherchant une côte tranquille."
+    }
+  ],
+  "investment": "Nai Thon est un emplacement balnéaire de niche à l’offre limitée. Comparez la phase, le titre, le contrat de gestion et les frais courants avant d’acheter, et considérez toute projection locative comme non garantie tant qu’elle ne figure pas dans un contrat signé.",
+  "investmentDetails": [
+    {
+      "title": "Risques à considérer",
+      "text": "Demande saisonnière, risque de livraison sur plan et dépendance à la société de gestion."
+    },
+    {
+      "title": "Coûts de détention",
+      "text": "Charges des parties communes, fonds d’amortissement, charges d’énergie et d’eau et frais de gestion."
+    }
+  ],
+  "faq": [
+    {
+      "question": "Où se trouve Nai Thon ?",
+      "answer": "Sur la côte nord-ouest de Phuket, dans le sous-district de Sakhu, district de Thalang, entre Nai Yang et Layan."
+    },
+    {
+      "question": "Nai Thon est-il proche de l’aéroport ?",
+      "answer": "Oui. Le promoteur de Sea Heaven annonce environ 13 minutes par la route."
+    },
+    {
+      "question": "Nai Thon est-il un secteur animé ?",
+      "answer": "Non. C’est l’une des plages les plus calmes de la côte ouest, avec peu de vie nocturne et de commerces."
+    },
+    {
+      "question": "Que peut-on acheter à Nai Thon ?",
+      "answer": "Principalement des appartements près de la plage et des villas dans les collines à l’arrière."
+    },
+    {
+      "question": "Peut-on y louer un appartement ?",
+      "answer": "La location longue durée est simple ; les courts séjours exigent généralement une licence hôtelière : vérifiez le dispositif prévu par le programme."
+    }
+  ]
+}

@@ -1,0 +1,94 @@
+{
+  "category": "locations",
+  "title": "Rawai o Nai Harn: dove è meglio comprare un condo?",
+  "description": "Rawai e Nai Harn a confronto per chi compra: contesto, spiagge, tipi di progetto, prezzi pubblicizzati e stato dal catalogo, e per chi è ogni zona.",
+  "h1": "Rawai o Nai Harn",
+  "sub": "Due zone confinanti all’estremità meridionale di Phuket",
+  "intro": "Rawai e Nai Harn si trovano una accanto all’altra nel sud di Phuket e hanno molto in comune: un’atmosfera residenziale, una comunità che vive qui tutto l’anno più numerosa rispetto ai grandi centri turistici e un lungo tragitto dall’aeroporto. Restano comunque diverse. Questo confronto unisce informazioni sulla zona e dati del nostro catalogo.",
+  "sections": [
+    {
+      "h2": "Contesto e atmosfera",
+      "p": [
+        "Rawai si trova sulla costa meridionale, tra Nai Harn e Chalong. Ha un lungomare attivo con la spiaggia di Rawai e il suo molo, ristoranti locali e la più ampia varietà di immobili del nostro catalogo: condomini, ville con piscina e townhouse.",
+        "Nai Harn si sviluppa intorno alla spiaggia di Nai Harn e al lago alle sue spalle, con la spiaggia di Ya Nui e il belvedere di Capo Promthep a breve distanza. È più piccola e tranquilla della maggior parte delle zone turistiche della costa occidentale, e il catalogo vi conta meno progetti."
+      ]
+    },
+    {
+      "h2": "Il nostro catalogo a confronto",
+      "p": [
+        "La tabella è costruita a partire dai dati dei nostri progetti. Quando l’indirizzo di un progetto cita Nai Harn lo conteggiamo sotto Nai Harn; il resto della zona di Rawai è conteggiato sotto Rawai."
+      ],
+      "block": "compare"
+    },
+    {
+      "h2": "A chi si addice di solito ciascuna zona",
+      "ul": [
+        "Rawai: chi vuole scelta di progetti e tipologie, una scena gastronomica locale e una base per vivere a Phuket.",
+        "Nai Harn: chi vuole stare vicino alla spiaggia e al lago e accetta una scelta più ridotta di progetti.",
+        "Entrambe: chi intende vivere a Phuket e non ha bisogno di stare vicino all’aeroporto."
+      ],
+      "p": []
+    },
+    {
+      "h2": "Aspetti pratici",
+      "ul": [
+        "Aeroporto: il sud ha il tragitto più lungo dall’aeroporto di Phuket nei nostri dati, circa un’ora in auto per Rawai.",
+        "Spiaggia: consultate la sezione «Nelle vicinanze» di ogni pagina di progetto, che indica la distanza dalla spiaggia più vicina (spesso in linea d’aria, non su strada).",
+        "Scuole e ospedali: nella zona di Rawai i dati dei progetti riportano scuole internazionali e ospedali; verificate i tempi per il progetto specifico."
+      ],
+      "p": []
+    }
+  ],
+  "faq": [
+    {
+      "q": "Quale zona è più economica?",
+      "a": "Usate la tabella qui sopra: mostra il prezzo pubblicizzato più basso per zona nel nostro catalogo. È un prezzo d’ingresso, non una media, e cambia."
+    },
+    {
+      "q": "Nai Harn ha una pagina di località separata?",
+      "a": "Sì. Nai Harn ha una propria pagina di zona per i progetti vicini alla spiaggia di Nai Harn; la pagina di Rawai copre il resto della zona di Rawai, e le due pagine sono collegate tra loro."
+    }
+  ],
+  "relatedGuides": [
+    "best-areas-to-buy-property-phuket"
+  ],
+  "related": [
+    {
+      "href": "/locations/rawai/",
+      "label": "Immobili in vendita a Rawai"
+    }
+  ],
+  "projects": [
+    "the-one-naiharn",
+    "babylon-sky-garden-2",
+    "the-title-cielo-rawai",
+    "next-point-rawai",
+    "sunny-moon-village"
+  ],
+  "locations": [
+    "rawai"
+  ],
+  "waMsg": "Buongiorno! Sto confrontando Rawai e Nai Harn. Potete consigliarmi dei progetti in base al mio budget?",
+  "sources": [
+    {
+      "name": "Ente del turismo della Thailandia",
+      "url": "https://www.tourismthailand.org/"
+    }
+  ],
+  "status": "reviewed-by-nightdestiny",
+  "disclaimer": "Informazioni di carattere generale. Prezzi, disponibilità e dettagli dei progetti cambiano: verificateli con noi e con il costruttore prima di decidere.",
+  "published": "2026-11-23",
+  "modified": "2026-11-23",
+  "compare": {
+    "a": {
+      "label": "Rawai",
+      "slug": "rawai",
+      "exclude": "nai\\s*harn",
+      "link": "/locations/rawai/"
+    },
+    "b": {
+      "label": "Nai Harn",
+      "match": "nai\\s*harn"
+    }
+  }
+}

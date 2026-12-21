@@ -1,0 +1,111 @@
+{
+  "name": "Naiyang",
+  "intro": "Nai Yang est un village balnéaire décontracté au sein du parc national de Sirinat, à quelques minutes de l’aéroport international de Phuket. Il est connu pour sa plage bordée de filaos, ses restaurants de fruits de mer en bord de mer et les avions qui passent au-dessus des têtes.",
+  "overview": "Nai Yang se trouve au nord-ouest de Phuket, dans le district de Thalang, à côté de la plage de Nai Yang et du parc national de Sirinat. L’aéroport n’est qu’à quelques minutes en voiture : les données des projets indiquent environ 2 km (7 minutes) pour Botanica Skyport et les descriptifs des résidences annoncent cinq à dix minutes, ce qui constitue la principale différence pratique avec les secteurs du sud et du centre de la côte ouest.\nLa plupart des programmes sont des résidences d’appartements, surtout de Rhom Bho Property (The Title), plus The Balcony, The Olive et un projet de The Zero ; plusieurs sont en prévente ou en construction, avec des lots proposés dans le quota étranger. Botanica Skyport est un programme de villas avec piscine pour les acheteurs souhaitant une maison près de l’aéroport ; le secteur est aussi proche du Blue Canyon Golf Club et de Mai Khao.",
+  "nearbyAreas": [
+    "mai-khao",
+    "layan"
+  ],
+  "suitableFor": [
+    "Voyageurs fréquents appréciant la proximité de l’aéroport",
+    "Acheteurs souhaitant une plage calme et naturelle",
+    "Investisseurs en location saisonnière"
+  ],
+  "highlights": [
+    "À environ 2 km de l’aéroport",
+    "Plage de parc national ombragée d’arbres",
+    "Ambiance de village aux constructions basses",
+    "Plages de Nai Thon et Mai Khao à proximité"
+  ],
+  "photos": [
+    {
+      "image": "/assets/images/areas/naiyang/nai-yang-longtails.jpg",
+      "alt": "Bateaux longtail au mouillage au large de la plage de Nai Yang",
+      "author": "Wolfgang Holzem",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nai_Yang_Beach_(37).jpg"
+    },
+    {
+      "image": "/assets/images/areas/naiyang/nai-yang-beach.jpg",
+      "alt": "La plage de Nai Yang bordée de filaos",
+      "author": "Wolfgang Holzem",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nai_Yang_Beach_(29).jpg"
+    },
+    {
+      "image": "/assets/images/areas/naiyang/nai-yang-boat.jpg",
+      "alt": "Bateau longtail sur le rivage à Nai Yang",
+      "author": "Wolfgang Holzem",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nai_Yang_Beach_(36).jpg"
+    }
+  ],
+  "stats": [],
+  "map": {
+    "lat": 8.0904,
+    "lng": 98.2977,
+    "zoom": 14
+  },
+  "lifestyle": "Nai Yang compte des restaurants de plage, de petites boutiques et un marché local. Les soirées y sont calmes ; les grands centres commerciaux nécessitent un trajet en voiture.",
+  "beaches": "La plage de Nai Yang est protégée par un récif au large, ce qui la rend plus calme que beaucoup de plages de la côte ouest. Les filaos apportent de l’ombre, et le parc national limite les grandes constructions le long du sable.",
+  "rentalMarket": "La location à Nai Yang profite de la proximité de l’aéroport : courts séjours au début ou à la fin des vacances et clients souhaitant une plage tranquille. La demande longue durée vient du personnel de l’aéroport et de l’hôtellerie.",
+  "rentalDetails": [
+    {
+      "title": "Location saisonnière de courte durée",
+      "text": "Demande de voyageurs souhaitant une plage calme près de l’aéroport ; la plus forte en saison sèche."
+    },
+    {
+      "title": "Location longue durée",
+      "text": "Personnel de l’aéroport et des hôtels, visiteurs en long séjour."
+    },
+    {
+      "title": "Types de biens adaptés",
+      "text": "Appartements avec équipements de resort et petites villas."
+    },
+    {
+      "title": "Atouts et limites",
+      "text": "Atout : un accès à l’aéroport exceptionnel et une plage protégée. Limites : bruit des avions à certains endroits et moins de services."
+    }
+  ],
+  "investment": "Nai Yang séduit les acheteurs qui privilégient le côté pratique et le calme à la vie nocturne. Vérifiez les couloirs aériens et le bruit pour chaque projet avant d’acheter.",
+  "investmentDetails": [
+    {
+      "title": "Profils d’investisseurs types",
+      "text": "Propriétaires de résidence de vacances et acheteurs d’appartements destinés aux courts séjours."
+    },
+    {
+      "title": "Risques à considérer",
+      "text": "Bruit des avions, règles de construction du parc national et demande saisonnière."
+    },
+    {
+      "title": "Coûts de détention",
+      "text": "Charges de copropriété, fonds d’amortissement, commission de gestion et entretien."
+    }
+  ],
+  "faq": [
+    {
+      "question": "À quelle distance Nai Yang se trouve-t-il de l’aéroport de Phuket ?",
+      "answer": "D’après nos données, les programmes de Nai Yang sont à environ 2 km de l’aéroport international de Phuket, souvent à moins de 10 minutes en voiture."
+    },
+    {
+      "question": "Entend-on le bruit des avions à Nai Yang ?",
+      "answer": "Les avions en approche longent ici la côte : le bruit dépend donc de l’emplacement exact. Visitez le site à différents moments avant d’acheter."
+    },
+    {
+      "question": "La plage de Nai Yang est-elle propice à la baignade ?",
+      "answer": "Oui, le récif au large la rend plus calme que beaucoup de plages de la côte ouest, surtout en saison sèche."
+    },
+    {
+      "question": "Nai Yang fait-il partie d’un parc national ?",
+      "answer": "La plage de Nai Yang se trouve dans le parc national de Sirinat, ce qui limite les constructions le long de la plage."
+    },
+    {
+      "question": "Nai Yang est-il un endroit agréable à vivre ?",
+      "answer": "Il convient à ceux qui veulent un village balnéaire tranquille et un accès rapide à l’aéroport ; les grandes zones commerciales et nocturnes sont plus au sud."
+    }
+  ],
+  "seoDescription": "Nai Yang, Phuket : appartements près d’une plage de parc national protégée par un récif, à environ 2 km de l’aéroport. Guide, prix, location, calculateur."
+}

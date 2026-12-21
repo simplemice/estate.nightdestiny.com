@@ -2,7 +2,7 @@
  * Secondary-currency equivalent for THB prices (indicative only).
  * The page always contains the original THB price. This script only fills in
  * <small class="usd" data-thb="22840000" data-prefix="From "> elements.
- * Currency by page language: Chinese (zh) pages show CNY, every other language shows USD.
+ * Currency by page language: Chinese (zh) pages show CNY, French and Italian pages show EUR, English and Russian show USD.
  * Shared rate service: one fetch per page, cached in localStorage, never blocks rendering.
  * USD providers (no API key, CORS enabled): Frankfurter, fallback open.er-api.com.
  * CNY provider: Frankfurter only (free, no key, commercial use allowed, no attribution required). If it is down and the
@@ -38,8 +38,44 @@
     { name: 'Frankfurter', url: 'https://api.frankfurter.dev/v2/rate/THB/CNY',
       parse: function (j) { return { rate: j && j.base === 'THB' && j.quote === 'CNY' ? j.rate : null, asOf: j && j.date }; } }
   ];
+  // EUR profile (French and Italian pages). Rate = EUR per 1 THB; EUR = THB x rate.
+  var CFG_EUR = { key: 'ndfx_eur_v1', freshMs: 6 * 3600e3, maxStaleMs: 72 * 3600e3, timeoutMs: 6000, maxAgeDays: 10, minRate: 0.012, maxRate: 0.06 };
+  var PROVIDERS_EUR = [
+    { name: 'Frankfurter', url: 'https://api.frankfurter.dev/v2/rate/THB/EUR',
+      parse: function (j) { return { rate: j && j.base === 'THB' && j.quote === 'EUR' ? j.rate : null, asOf: j && j.date }; } },
+    { name: 'ExchangeRate-API', url: 'https://open.er-api.com/v6/latest/THB',
+      parse: function (j) { return { rate: j && j.result === 'success' && j.rates ? j.rates.EUR : null, asOf: j && j.time_last_update_unix ? new Date(j.time_last_update_unix * 1000).toISOString().slice(0, 10) : null }; } }
+  ];
   function isCny() { return pageLang() === 'zh'; }
-  function cfg() { return isCny() ? CFG_CNY : CFG; }
+  function isEur() { var l = pageLang(); return l === 'fr' || l === 'it'; }
+  function cfg() { return isCny() ? CFG_CNY : isEur() ? CFG_EUR : CFG; }
+  function formatEur(eur, lang) {
+    if (typeof eur !== 'number' || !isFinite(eur) || eur <= 0) return '';
+    var step = eur >= 100000 ? 1000 : eur >= 10000 ? 100 : 10;
+    var r = Math.round(eur / step) * step;
+    return r > 0 ? r.toLocaleString(lang === 'it' ? 'it-IT' : 'fr-FR') + '\u00A0\u20AC' : '';
+  }
+  function renderEur(doc, c) {
+    var lang = pageLang(), it = lang === 'it', els = doc.querySelectorAll('[data-thb]'), shown = 0, i, el, txt;
+    for (i = 0; i < els.length; i++) {
+      el = els[i];
+      var n = toNumber(el.getAttribute('data-thb'));
+      txt = c && n !== null ? formatEur(n * c.rate, lang) : '';
+      if (txt) { el.textContent = (el.getAttribute('data-prefix') || (it ? 'Circa ' : 'Env. ')) + txt + (el.getAttribute('data-suffix') || ''); shown++; }
+      else el.textContent = '';
+    }
+    var notes = doc.querySelectorAll('[data-usd-note]');
+    for (i = 0; i < notes.length; i++) {
+      var span = notes[i].querySelector('.usd-note-text');
+      if (!shown || !c) { if (span) span.textContent = ''; continue; }
+      if (!span) { span = doc.createElement('span'); span.className = 'usd-note-text'; notes[i].appendChild(span); }
+      var rate = c.rate.toLocaleString(it ? 'it-IT' : 'fr-FR', { maximumFractionDigits: 5 });
+      span.textContent = it
+        ? ' Importi in euro calcolati al cambio 1 THB = ' + rate + ' EUR (' + c.provider + ', ' + c.asOf + '). Valori indicativi; fanno fede i prezzi in baht.'
+        : ' Montants en euros calculés au taux de 1 THB = ' + rate + ' EUR (' + c.provider + ', ' + c.asOf + '). Valeurs indicatives ; les prix en bahts font foi.';
+    }
+    return shown;
+  }
 
   function validRate(r, c) { c = c || cfg(); return typeof r === 'number' && isFinite(r) && r >= c.minRate && r <= c.maxRate; }
   // Publication date check (CNY only): a missing or too old date means the rate is not shown.
@@ -89,7 +125,7 @@
     try {
       var s = store(); if (!s) return null;
       var c = JSON.parse(s.getItem(cfg().key) || 'null');
-      if (c && validRate(c.rate) && typeof c.fetchedAt === 'number' && (!isCny() || recentAsOf(c.asOf))) return c;
+      if (c && validRate(c.rate) && typeof c.fetchedAt === 'number' && ((!isCny() && !isEur()) || recentAsOf(c.asOf))) return c;
     } catch (e) { /* ignore */ }
     return null;
   }
@@ -113,12 +149,16 @@
           if (!recentAsOf(o.asOf)) throw new Error('rate too old');
           return { base: 'THB', target: 'CNY', rate: o.rate, asOf: o.asOf, provider: p.name, fetchedAt: Date.now() };
         }
+        if (isEur()) {
+          if (!recentAsOf(o.asOf)) throw new Error('rate too old');
+          return { base: 'THB', target: 'EUR', rate: o.rate, asOf: o.asOf, provider: p.name, fetchedAt: Date.now() };
+        }
         return { base: 'USD', target: 'THB', rate: o.rate, asOf: o.asOf || null, provider: p.name, fetchedAt: Date.now() };
       }, function (e) { if (timer) clearTimeout(timer); throw e; });
   }
   function fetchRate() {
     if (inflight) return inflight;
-    var i = 0, list = isCny() ? PROVIDERS_CNY : PROVIDERS;
+    var i = 0, list = isCny() ? PROVIDERS_CNY : isEur() ? PROVIDERS_EUR : PROVIDERS;
     function next() {
       if (i >= list.length) return Promise.reject(new Error('all providers failed'));
       return fetchOne(list[i++]).catch(next);
@@ -163,6 +203,7 @@
   }
   function render(doc, c) {
     if (isCny()) return renderCny(doc, c);
+    if (isEur()) return renderEur(doc, c);
     var els = doc.querySelectorAll('[data-thb]'), shown = 0, i, el, txt, ru = pageLang() === 'ru', zh = pageLang() === 'zh';
     for (i = 0; i < els.length; i++) {
       el = els[i];
@@ -191,7 +232,7 @@
     return getRate().then(function (c) { return render(doc, c); });
   }
 
-  var API = { convert: convert, formatUsd: formatUsd, formatCny: formatCny, configCny: CFG_CNY, _providersCny: PROVIDERS_CNY, getRate: getRate, render: render, init: init, config: CFG, _providers: PROVIDERS };
+  var API = { convert: convert, formatUsd: formatUsd, formatCny: formatCny, formatEur: formatEur, isEur: isEur, configEur: CFG_EUR, configCny: CFG_CNY, _providersCny: PROVIDERS_CNY, getRate: getRate, render: render, init: init, config: CFG, _providers: PROVIDERS };
   if (typeof module !== 'undefined' && module.exports) module.exports = API;
   else {
     root.NDFX = API;

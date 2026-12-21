@@ -13,6 +13,7 @@
   try { cfg = JSON.parse(cfgEl.textContent) || {}; } catch (e) { return; }
   var LANG = (cfg.lang || 'en').slice(0, 2);
   var pluralIdx = function (n) {
+    if (LANG === 'fr') return Math.abs(n) < 2 ? 0 : 1;
     if (LANG === 'ru') { var a = Math.abs(n) % 100, b = a % 10; return a > 10 && a < 20 ? 2 : b > 1 && b < 5 ? 1 : b === 1 ? 0 : 2; }
     return n === 1 ? 0 : 1;
   };
@@ -57,7 +58,7 @@
     if (!window.NDRent || !a || !b || b <= a || a < today()) return null;
     try { return window.NDRent.quote(cfg.rates, state.slug, { checkIn: iso(a), checkOut: iso(b) }); } catch (e) { return null; } // no rates for this option
   };
-  var baht = function (n) { return LANG === 'ru' ? n.toLocaleString('ru-RU') + ' ฿' : '฿' + n.toLocaleString('en-US'); };
+  var baht = function (n) { return LANG === 'ru' ? n.toLocaleString('ru-RU') + ' ฿' : '฿' + n.toLocaleString(LANG === 'fr' ? 'fr-FR' : LANG === 'it' ? 'it-IT' : 'en-US'); };
   var refreshEstimate = function () {
     var q = estimate(), seq = ++estSeq;
     estEl.hidden = !q;
@@ -72,6 +73,7 @@
     if (!fx || q.totalThb === null) return;
     fx.getRate().then(function (c) {
       if (!c || seq !== estSeq) return;
+      if (c.target === 'EUR') { show(fx.formatEur(q.totalThb * c.rate, LANG)); return; }
       var cny = c.target === 'CNY', v = fx.convert(q.totalThb, c.rate, cny);
       show(cny ? fx.formatCny(v) : fx.formatUsd(v, LANG) + (LANG === 'ru' ? '' : ' USD'));
     });

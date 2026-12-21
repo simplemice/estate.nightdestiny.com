@@ -1,0 +1,115 @@
+{
+  "name": "Nai Harn",
+  "updated": "2026-11-28",
+  "seoTitle": "Nai Harn, Phuket : guide du quartier, achat et location",
+  "seoDescription": "Nai Harn, Phuket : l’une des plus belles plages de baignade de l’île, un lac et une communauté de longs séjours. Guide, projets, loyers, FAQ et rendement.",
+  "intro": "Nai Harn est une petite baie à la pointe sud de Phuket, voisine de Rawai, avec l’une des plages de baignade les plus séduisantes de l’île et un lac ceinturé d’une piste de marche et de course. Une communauté soudée de résidents en long séjour y mène une vie plus lente, tournée vers le plein air.",
+  "overview": "Nai Harn se situe entre Rawai et le cap Promthep, à l’extrémité sud de l’île. La plage est adossée aux collines et au lac, si bien que les constructions sont surtout en retrait, dans les rues alentour, plutôt que sur le sable.\nNotre catalogue y répertorie des résidences et des villas, dont Wallaya Residence Nai Harn, The One Naiharn et Sunny Moon Village ; les commerces, les marchés de Rawai et les écoles internationales du sud sont à quelques minutes en voiture.",
+  "nearbyAreas": [
+    "rawai",
+    "chalong",
+    "kata"
+  ],
+  "suitableFor": [
+    "Résidents en long séjour et familles",
+    "Sportifs aimant la natation, la course et le yoga",
+    "Acheteurs voulant une plage près de chez eux",
+    "Investisseurs en location longue durée"
+  ],
+  "highlights": [
+    "La plage de Nai Harn, calme et claire en saison sèche",
+    "Lac de Nai Harn avec piste de marche et de course",
+    "Cafés, studios de yoga et salles de sport autour du lac",
+    "Ya Nui, cap Promthep et Rawai à quelques minutes"
+  ],
+  "photos": [
+    {
+      "image": "/assets/images/rent/nai-harn-beach.jpg",
+      "alt": "La plage et la baie de Nai Harn",
+      "author": "Wolfgang Holzem",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nai_harn_beach_phuket_(63).jpg"
+    },
+    {
+      "image": "/assets/images/areas/nai-harn/nai-harn-beach-crowd.jpg",
+      "alt": "Baigneurs et transats sur la plage de Nai Harn",
+      "author": "Wolfgang Holzem",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nai_harn_beach_phuket_(58).jpg"
+    },
+    {
+      "image": "/assets/images/areas/nai-harn/nai-harn-sunset.jpg",
+      "alt": "Coucher de soleil sur la plage de Nai Harn",
+      "author": "ADwarf",
+      "license": "Public domain",
+      "licenseUrl": "",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Phuket_-_Nai_Harn_Beach_019.jpg"
+    }
+  ],
+  "stats": [],
+  "map": {
+    "lat": 7.7757,
+    "lng": 98.3058,
+    "zoom": 15
+  },
+  "lifestyle": "La vie à Nai Harn est détendue et au grand air : baignades matinales, marche ou course autour du lac, yoga et cafés. Les restaurants et bars sont petits et locaux ; pour les supermarchés, les hôpitaux et les grands commerces, les habitants se rendent à Rawai et Chalong.",
+  "beaches": "La plage de Nai Harn est une baie abritée au sable fin, calme pour la baignade d’environ novembre à avril ; de mai à octobre, les vagues peuvent être fortes et les drapeaux rouges fréquents. La plage de Ya Nui et le point de vue du cap Promthep sont à quelques minutes.",
+  "rentalMarket": "Nai Harn connaît une demande locative longue durée régulière de la part des résidents en long séjour, des familles et des télétravailleurs, ainsi qu’une bonne demande de vacances en saison sèche grâce à la plage. Les appartements et villas bien situés près de la plage et du lac se louent généralement vite.",
+  "rentalDetails": [
+    {
+      "title": "Location longue durée",
+      "text": "Résidents en long séjour, familles et télétravailleurs recherchent des appartements et des villas à courte distance de la plage et du lac."
+    },
+    {
+      "title": "Location saisonnière de courte durée",
+      "text": "La plus forte d’environ novembre à avril ; les biens proches de la plage sont les plus faciles à louer."
+    },
+    {
+      "title": "Types de biens adaptés",
+      "text": "Appartements d’une ou deux chambres ; villas avec piscine pour les familles."
+    },
+    {
+      "title": "Atouts et limites",
+      "text": "Atout : un art de vivre entre plage et lac, avec des résidents toute l’année. Limites : foncier restreint près de la plage, environ une heure jusqu’à l’aéroport et basse saison plus calme pour la location de vacances."
+    }
+  ],
+  "investment": "Les acheteurs choisissent Nai Harn surtout pour le cadre de vie, en combinant souvent usage personnel et location longue durée. L’offre près de la plage est limitée : l’emplacement précis dans Nai Harn compte davantage que dans les grands secteurs.",
+  "investmentDetails": [
+    {
+      "title": "Profils d’investisseurs types",
+      "text": "Propriétaires occupants qui louent pendant leurs absences ; acheteurs d’appartements destinés à des locataires à l’année."
+    },
+    {
+      "title": "Risques à considérer",
+      "text": "Résidences neuves en concurrence pour les mêmes locataires ; vérifiez la distance à pied jusqu’à la plage annoncée par les projets."
+    },
+    {
+      "title": "Coûts de détention",
+      "text": "Charges de copropriété et fonds d’amortissement, commission de gestion, entretien et assurance."
+    }
+  ],
+  "faq": [
+    {
+      "question": "La plage de Nai Harn est-elle propice à la baignade ?",
+      "answer": "Oui, d’environ novembre à avril, Nai Harn est l’une des meilleures plages de baignade de Phuket. De mai à octobre, les vagues et les courants peuvent être dangereux : respectez les drapeaux."
+    },
+    {
+      "question": "Quelle est la différence entre Nai Harn et Rawai ?",
+      "answer": "Ils sont voisins : Nai Harn, c’est la plage de baignade et le lac ; Rawai, la baie de pêcheurs avec la jetée, le marché aux fruits de mer et la plupart des commerces. Consultez notre guide « Rawai ou Nai Harn »."
+    },
+    {
+      "question": "Nai Harn est-il adapté aux familles ?",
+      "answer": "Oui, de nombreuses familles vivent à Nai Harn et alentour grâce à la plage, au parc du lac et aux écoles internationales du sud de l’île."
+    },
+    {
+      "question": "Les étrangers peuvent-ils acheter un bien à Nai Harn ?",
+      "answer": "Oui, dans le cadre de la loi thaïlandaise : les étrangers peuvent détenir des appartements en pleine propriété dans la limite du quota étranger de 49 % d’une résidence, tandis que les villas et les terrains s’acquièrent généralement avec un bail enregistré. Faites vérifier le titre de chaque bien par un avocat avant d’acheter."
+    },
+    {
+      "question": "À quelle distance Nai Harn se trouve-t-il de l’aéroport ?",
+      "answer": "Nai Harn est à l’extrémité sud de l’île, à environ une heure de l’aéroport international de Phuket en voiture, selon la circulation."
+    }
+  ]
+}

@@ -1,0 +1,122 @@
+{
+  "name": "Rawai",
+  "intro": "Rawai est la pointe sud décontractée de Phuket : une baie de pêcheurs en activité avec une jetée, un marché aux fruits de mer et des bateaux longtail, entourée de rues résidentielles où vivent de nombreux résidents en long séjour. On y vient moins pour se baigner devant chez soi que pour la vie au quotidien, avec les plages de Nai Harn et Ya Nui à quelques minutes en voiture.",
+  "overview": "Rawai se trouve à l’extrémité sud de Phuket, dans le district de Mueang Phuket, entre Nai Harn et Chalong. C’est le secteur à l’offre la plus variée de notre catalogue : appartements (Aura Condominium, Babylon Sky Garden et Babylon Sky Garden 2, The Title Adora et Cielo Rawai, Next Point, VIP Space Odyssey), villas avec piscine (Monetaria Villas, VIP Galaxy Villas, Botanica Grand Sea Through) et maisons de ville (Aileen Rawai Townhouses, Villa Sumalee). Cinq des douze sont achevés, et les prix de départ annoncés pour les appartements commencent à environ 2,9 millions de THB. Les projets proches de la plage de Nai Harn, comme Wallaya Residence Nai Harn et The One Naiharn, figurent sur la page Nai Harn.\nLes données des projets mentionnent la plage de Rawai et sa jetée, les plages de Nai Harn et Ya Nui, Wat Sawang Arom, les écoles internationales et les hôpitaux ; l’aéroport est à environ 42 à 52 km (près d’une heure en voiture), le trajet le plus long de tous les secteurs répertoriés : vérifiez les temps de parcours avant de vous décider.",
+  "nearbyAreas": [
+    "kata",
+    "nai-harn",
+    "chalong"
+  ],
+  "suitableFor": [
+    "Résidents permanents et retraités",
+    "Familles souhaitant des écoles internationales à proximité",
+    "Acheteurs visant la demande locative longue durée",
+    "Télétravailleurs préférant un cadre plus calme"
+  ],
+  "highlights": [
+    "Grande communauté de résidents en long séjour toute l’année",
+    "Plages de Nai Harn, Ya Nui et Rawai à proximité",
+    "Large choix d’appartements, de villas avec piscine et de maisons de ville",
+    "Excursions en bateau vers les îles du sud depuis la jetée de Rawai"
+  ],
+  "photos": [
+    {
+      "image": "/assets/images/areas/rawai/rawai-beach-longtail-boats.jpg",
+      "alt": "Bateaux longtail au mouillage devant la plage de Rawai",
+      "author": "ADwarf",
+      "license": "Public domain",
+      "licenseUrl": "",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Phuket_-_Rawai_Beach_11.jpg"
+    },
+    {
+      "image": "/assets/images/areas/rawai/rawai-bay-boats.jpg",
+      "alt": "Bateaux dans la baie de Rawai avec les îles au large",
+      "author": "ADwarf",
+      "license": "Public domain",
+      "licenseUrl": "",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Phuket_-_Rawai_Beach_02.jpg"
+    },
+    {
+      "image": "/assets/images/areas/rawai/rawai-pier.jpg",
+      "alt": "La jetée de Rawai s’avançant dans la baie",
+      "author": "ADwarf",
+      "license": "Public domain",
+      "licenseUrl": "",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Phuket_-_Rawai_Beach_06.jpg"
+    }
+  ],
+  "stats": [],
+  "map": {
+    "lat": 7.7703,
+    "lng": 98.3193,
+    "zoom": 14
+  },
+  "lifestyle": "La vie quotidienne s’organise autour des cafés locaux, salles de sport, camps de muay-thaï, marchés et supermarchés internationaux le long des routes de Rawai et Chalong. Les soirées sont calmes par rapport aux stations de la côte ouest, et la plupart des services sont accessibles en quelques minutes en voiture ou en scooter.",
+  "beaches": "La plage de Rawai est peu profonde et utilisée par les bateaux de pêche et d’excursion ; elle se prête davantage aux restaurants de fruits de mer et à la jetée qu’à la baignade. La plage de Nai Harn, à quelques kilomètres à l’ouest, est la principale plage de baignade du sud (la plus calme de novembre à avril), avec Ya Nui et le cap Promthep tout près.",
+  "rentalMarket": "Rawai est avant tout connu pour la location longue durée. La demande vient des familles, des retraités, des télétravailleurs et des personnes qui vivent à Phuket plusieurs mois par an, et elle se poursuit en basse saison. La location saisonnière existe aussi, surtout près de Nai Harn, mais elle est plus irrégulière.",
+  "rentalDetails": [
+    {
+      "title": "Location saisonnière de courte durée",
+      "text": "La demande de vacances culmine d’environ novembre à avril. Les biens proches de la plage de Nai Harn ou avec vue mer sont les plus faciles à louer pour de courts séjours ; à l’intérieur des terres, tout dépend davantage du prix et des équipements."
+    },
+    {
+      "title": "Location longue durée",
+      "text": "Les baux de six et douze mois sont courants. Les locataires recherchent des plans fonctionnels, un parking, une bonne connexion internet et des charges raisonnables plutôt que des services de resort."
+    },
+    {
+      "title": "Locataires types",
+      "text": "Étrangers en long séjour, familles dont les enfants fréquentent les écoles internationales voisines, retraités et télétravailleurs."
+    },
+    {
+      "title": "Types de biens adaptés",
+      "text": "Appartements d’une ou deux chambres pour les personnes seules et les couples ; villas de deux à quatre chambres avec piscine et maisons de ville pour les familles."
+    },
+    {
+      "title": "Atouts et limites",
+      "text": "Atout : une occupation plus régulière sur l’année que dans les secteurs purement touristiques. Limites : environ une heure de l’aéroport, et la plage de Rawai n’est pas une plage de baignade, ce qui compte pour les courts séjours."
+    }
+  ],
+  "investment": "Les acheteurs choisissent Rawai surtout pour le cadre de vie et la location longue durée. Le mélange de programmes achevés et neufs offre une large gamme de prix, et la communauté de résidents fait que la demande locative ne dépend pas uniquement des arrivées touristiques.",
+  "investmentDetails": [
+    {
+      "title": "Profils d’investisseurs types",
+      "text": "Propriétaires occupants qui louent pendant leurs absences ; investisseurs recherchant des locataires à l’année ; familles achetant une maison près des écoles."
+    },
+    {
+      "title": "Risques à considérer",
+      "text": "L’offre croissante de résidences neuves se dispute les mêmes locataires ; vérifiez les antécédents du promoteur et le loyer réaliste de biens achevés comparables."
+    },
+    {
+      "title": "Coûts de détention",
+      "text": "Charges des parties communes et fonds d’amortissement pour les appartements, entretien pour les villas, frais de gestion si vous passez par une agence, assurance et périodes sans locataire."
+    }
+  ],
+  "faq": [
+    {
+      "question": "Rawai est-il agréable à vivre à Phuket ?",
+      "answer": "Rawai convient à ceux qui veulent un point d’ancrage résidentiel et calme, avec une importante communauté internationale, des marchés et des services locaux. C’est plus tranquille que Patong ou Kata et les résidents en long séjour y sont nombreux."
+    },
+    {
+      "question": "Peut-on se baigner à la plage de Rawai ?",
+      "answer": "La plage de Rawai est peu profonde et fréquentée par les bateaux : on se baigne plutôt à Nai Harn ou Ya Nui, à quelques kilomètres. Nai Harn est la plus calme d’environ novembre à avril."
+    },
+    {
+      "question": "À quelle distance Rawai se trouve-t-il de l’aéroport de Phuket ?",
+      "answer": "D’après nos données, les programmes de Rawai sont à environ 42 à 52 km de l’aéroport international de Phuket, soit généralement près d’une heure en voiture selon la circulation."
+    },
+    {
+      "question": "La demande de location longue durée existe-t-elle à Rawai ?",
+      "answer": "Oui, Rawai est l’un des principaux secteurs de location longue durée de Phuket, avec une demande des familles, retraités et télétravailleurs. Le loyer et l’occupation réels dépendent du bien, du prix et de la gestion."
+    },
+    {
+      "question": "Quelles écoles internationales se trouvent près de Rawai ?",
+      "answer": "Plusieurs écoles et jardins d’enfants internationaux sont à quelques minutes en voiture ; les listes de lieux à proximité sur nos fiches projets indiquent les distances jusqu’à des établissements précis."
+    },
+    {
+      "question": "Quelle est la différence entre Rawai et Nai Harn ?",
+      "answer": "Ils sont voisins. Rawai, c’est la baie avec la jetée et le marché aux fruits de mer ; Nai Harn, la plage de baignade et le lac à l’ouest. Consultez notre guide « Rawai ou Nai Harn » pour les détails."
+    }
+  ],
+  "seoDescription": "Rawai, Phuket : appartements, villas avec piscine et maisons de ville au sud, près de Nai Harn. Guide du quartier, prix, location longue durée, rendement.",
+  "updated": "2026-11-28"
+}

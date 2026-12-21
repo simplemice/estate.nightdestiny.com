@@ -8,6 +8,7 @@
   var LANG = (document.documentElement.lang || 'en').slice(0, 2);
   var fmt = function (s, vars) { return String(s).replace(/\{(\w+)\}/g, function (_, k) { return vars[k] === undefined ? '{' + k + '}' : vars[k]; }); };
   var pluralIdx = function (n) {
+    if (LANG === 'fr') return Math.abs(n) < 2 ? 0 : 1;
     if (LANG === 'ru') { var a = Math.abs(n) % 100, b = a % 10; return a > 10 && a < 20 ? 2 : b > 1 && b < 5 ? 1 : b === 1 ? 0 : 2; }
     return n === 1 ? 0 : 1;
   };

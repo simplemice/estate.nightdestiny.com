@@ -1,0 +1,281 @@
+{
+  "category": "legal",
+  "published": "2026-11-26",
+  "modified": "2026-12-10",
+  "title": "Gestione immobiliare a Phuket: commissioni e affitti",
+  "description": "Gestione di condo e ville a Phuket: cosa fa il gestore, commissioni tipiche, cosa copre una commissione del 30%, costi di esercizio e chi paga cosa.",
+  "h1": "Gestione immobiliare a Phuket: commissioni di affitto e responsabilità del proprietario",
+  "sub": "Cosa fa un gestore, quanto costa e chi paga cosa",
+  "intro": "Se non vivete a Phuket tutto l’anno, una società di gestione può occuparsi del vostro condo o della vostra villa: trovare ospiti o inquilini, gestire pulizie e riparazioni e versarvi il reddito. Le commissioni variano in base alla società, all’immobile e all’ampiezza del servizio, e le cifre qui sotto sono indicative, non tariffe fisse né prezzi di Nightdestiny.",
+  "sections": [
+    {
+      "h2": "Cosa fa una società di gestione",
+      "ul": [
+        "Marketing e annunci su Airbnb, Booking.com e altre piattaforme.",
+        "Prenotazioni, comunicazione con gli ospiti, check-in e check-out.",
+        "Coordinamento di pulizie, lavanderia e manutenzione.",
+        "Rendiconto mensile e versamento della quota spettante al proprietario.",
+        "Ispezioni e un referente mentre siete all’estero."
+      ]
+    },
+    {
+      "h2": "Commissioni indicative e modalità di addebito",
+      "p": [
+        "In Thailandia non esiste una tariffa ufficiale. Le guide pubblicate riportano intervalli come questi, e una singola società può chiedere di più o di meno:"
+      ],
+      "table": {
+        "head": [
+          "Tipo di affitto",
+          "Commissione di gestione indicativa"
+        ],
+        "rows": [
+          [
+            "Affitti brevi per vacanze",
+            "15–30%"
+          ],
+          [
+            "Affitti a medio termine",
+            "15–20%"
+          ],
+          [
+            "Affitti a lungo termine",
+            "8–15%"
+          ]
+        ]
+      },
+      "p2": [
+        "Le società possono applicare una percentuale sul ricavo lordo, sul ricavo al netto delle commissioni delle piattaforme di prenotazione o sul ricavo al netto dei costi operativi, oppure un canone mensile fisso, talvolta con l’aggiunta di un compenso una tantum per la ricerca dell’inquilino. Gli affitti brevi richiedono più assistenza agli ospiti e più pulizie, quindi le commissioni sono in genere più alte rispetto agli affitti lunghi."
+      ]
+    },
+    {
+      "h2": "Esempio: una commissione del 30% e gli altri costi",
+      "p": [
+        "Solo a scopo illustrativo, ipotizzando che la commissione sia calcolata sul ricavo lordo mensile:"
+      ],
+      "table": {
+        "head": [
+          "Voce",
+          "Importo"
+        ],
+        "rows": [
+          [
+            "Ricavo mensile da affitto",
+            "100.000 THB"
+          ],
+          [
+            "Commissione di gestione (30%)",
+            "30.000 THB"
+          ],
+          [
+            "Residuo prima di spese e imposte (70%)",
+            "70.000 THB"
+          ]
+        ]
+      },
+      "p2": [
+        "I restanti 70.000 THB non sono il vostro guadagno. La commissione di gestione è distinta dalle spese proprie dell’immobile e dalle imposte: elettricità, acqua e internet; pulizie, lavanderia e materiali di consumo; riparazioni, manutenzione dei condizionatori e, per le ville, cura di piscina e giardino; spese per le aree comuni e sinking fund del condominio; assicurazione; e le imposte applicabili, che dipendono dalla vostra situazione. Alcune di queste voci sono pagate con il reddito da affitto e altre vi vengono addebitate, a seconda dell’accordo."
+      ]
+    },
+    {
+      "h2": "Quanto costa davvero mantenere un immobile in affitto a Phuket?",
+      "p": [
+        "In breve: oltre alla commissione di gestione, una villa in affitto costa in genere circa ฿8.000–25.000 al mese di esercizio (utenze, internet, piscina e giardino), mentre per un condo si aggiunge una quota mensile per le aree comuni, di solito circa ฿40–80 al mq. Le cifre qui sotto sono intervalli di mercato indicativi per Phuket, non prezzi di Nightdestiny né un preventivo; il vostro immobile, la stagione e il fornitore le faranno variare."
+      ],
+      "table": {
+        "head": [
+          "Costo",
+          "Intervallo tipico a Phuket",
+          "Da sapere"
+        ],
+        "rows": [
+          [
+            "Internet in fibra",
+            "≈ ฿700 al mese",
+            "Costa poco, e ospiti e inquilini si aspettano che funzioni."
+          ],
+          [
+            "Elettricità",
+            "฿3.000–10.000+ al mese quando è occupato",
+            "Condizionatori e pompe della piscina pesano di più; la tariffa standard è di circa ฿4–5 per kWh."
+          ],
+          [
+            "Acqua",
+            "Qualche centinaio di baht al mese",
+            "L’acqua di rete è economica."
+          ],
+          [
+            "Manutenzione piscina (ville)",
+            "≈ ฿2.500–5.000 al mese",
+            "Di solito 2-3 visite a settimana; ridurle costa di più in seguito in riparazioni."
+          ],
+          [
+            "Manutenzione giardino (ville)",
+            "≈ ฿1.000–4.000 al mese",
+            "Varia con le dimensioni del lotto; le piante tropicali crescono tutto l’anno."
+          ],
+          [
+            "Pulizie tra un soggiorno e l’altro",
+            "Addebitate a ogni check-out, in base alle dimensioni",
+            "Spesso coperte dal costo di pulizia pagato dagli ospiti degli affitti brevi."
+          ],
+          [
+            "Biancheria e lavanderia",
+            "Addebitate a soggiorno",
+            "Lavata a ogni cambio; i capi usurati o danneggiati vengono sostituiti."
+          ],
+          [
+            "Spese per le aree comuni del condo (CAM)",
+            "≈ ฿40–80 al mq al mese",
+            "Stabilite dall’edificio; solo per i condo. Controllate la quota effettiva nella pagina del progetto."
+          ],
+          [
+            "Assicurazione e imposta annuale",
+            "Una volta l’anno",
+            "Assicurazione del locatore più la Land and Building Tax annuale (imposta su terreni e fabbricati)."
+          ]
+        ]
+      },
+      "p2": [
+        "Pulizie e biancheria crescono con il numero di soggiorni, quindi pesano soprattutto negli affitti brevi. Chiedete sempre come sono fatturate le riparazioni: al costo con ricevute o con un ricarico. Una commissione bassa può essere annullata da fatture di riparazione gonfiate: pretendete rendiconti mensili dettagliati."
+      ]
+    },
+    {
+      "h2": "Chi paga cosa nell’affitto breve e in quello a lungo termine?",
+      "p": [
+        "In breve: in un programma di affitto breve il proprietario paga quasi tutti i costi di esercizio; in una locazione a lungo termine l’inquilino paga di norma utenze e internet e il proprietario sostiene i costi legati all’immobile. Per questo un canone a lungo termine può rendere, al netto, un reddito più vicino a quello dell’affitto breve di quanto suggerisca la cifra di partenza."
+      ],
+      "table": {
+        "head": [
+          "Costo",
+          "Affitto breve (vacanze)",
+          "Locazione a lungo termine"
+        ],
+        "rows": [
+          [
+            "Elettricità e acqua",
+            "Proprietario, perché gli ospiti le usano liberamente",
+            "Inquilino"
+          ],
+          [
+            "Internet",
+            "Proprietario, ≈ ฿700 al mese",
+            "Di solito l’inquilino"
+          ],
+          [
+            "Piscina e giardino",
+            "Proprietario",
+            "Spesso il proprietario, per tutelare l’immobile"
+          ],
+          [
+            "Pulizie",
+            "Proprietario dopo ogni check-out, spesso compensate dal costo di pulizia pagato dagli ospiti",
+            "Inquilino durante il soggiorno; la pulizia finale è detratta dal deposito"
+          ],
+          [
+            "Biancheria e materiali di consumo",
+            "Proprietario; i danni si possono richiedere dal deposito dell’ospite o dalla piattaforma",
+            "L’inquilino porta i propri"
+          ],
+          [
+            "Spese comuni, assicurazione, imposte",
+            "Proprietario",
+            "Proprietario"
+          ]
+        ]
+      },
+      "p2": [
+        "Le locazioni a lungo termine comportano anche meno periodi vuoti e nessuna pulizia di avvicendamento. Gli affitti brevi rendono di solito un reddito lordo più alto ma sostengono questi costi e una commissione di gestione più elevata. Usate il calcolatore di rendimento qui sotto con i vostri numeri per confrontare i risultati netti."
+      ]
+    },
+    {
+      "h2": "Calcolate il potenziale reddito da affitto a Phuket",
+      "p": [
+        "State pensando di investire in un immobile a Phuket? Stimate il potenziale reddito da affitto, le spese operative, il flusso di cassa annuale e il rendimento con il nostro calcolatore di investimento interattivo."
+      ],
+      "block": "calc-link"
+    },
+    {
+      "h2": "Prima di firmare",
+      "ul": [
+        "Qual è la percentuale e su cosa è calcolata?",
+        "Quali servizi sono inclusi e quali si pagano a parte?",
+        "Con che frequenza venite pagati e ricevete un rendiconto mensile?",
+        "Esiste un tetto di spesa per le riparazioni oltre il quale serve la vostra approvazione?",
+        "Quali sono le condizioni per l’uso da parte del proprietario, la durata del contratto e le modalità di recesso?"
+      ]
+    },
+    {
+      "h2": "Affitti brevi: aspetti legali",
+      "p": [
+        "In Thailandia gli affitti brevi possono rientrare nell’Hotel Act, che richiede una licenza, e i soggiorni inferiori a 30 giorni sono generalmente considerati attività alberghiera. Anche il regolamento condominiale può limitare i soggiorni brevi. I requisiti stanno cambiando: verificateli per il vostro edificio con un avvocato thailandese qualificato e con il vostro gestore."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "Quanto costa la gestione di un immobile a Phuket?",
+      "a": "Le tariffe variano in base alla società, all’immobile e all’ampiezza del servizio. Gli intervalli indicativi pubblicati sono circa il 15–30% per gli affitti brevi e l’8–15% per quelli lunghi. Chiedete per iscritto la percentuale, la base di calcolo e i servizi inclusi."
+    },
+    {
+      "q": "Il reddito da affitto è garantito?",
+      "a": "No. Il reddito dipende dall’immobile, dalla stagione, dai prezzi, dalla gestione e dalle norme applicabili."
+    },
+    {
+      "q": "Quali costi sostiene un proprietario a Phuket oltre alla commissione di gestione?",
+      "a": "In genere utenze e internet negli affitti brevi, servizio piscina e giardino per le ville, pulizie e biancheria dopo ogni soggiorno, spese per le aree comuni del condo (circa ฿40–80 al mq al mese), assicurazione e la Land and Building Tax annuale. Gli importi sono indicativi e dipendono dall’immobile."
+    },
+    {
+      "q": "Chi paga elettricità e acqua in un affitto a Phuket?",
+      "a": "Nell’affitto breve paga di norma il proprietario, perché gli ospiti usano liberamente le utenze. Nella locazione a lungo termine è di solito l’inquilino a pagare elettricità, acqua e spesso internet."
+    },
+    {
+      "q": "Dove posso stimare il reddito e il rendimento da affitto?",
+      "a": "Usate il nostro calcolatore del rendimento da affitto a Phuket. Stima reddito, costi, rendimento netto, flusso di cassa mensile e tempo di recupero per l’affitto a lungo termine, breve o ibrido partendo dai vostri numeri, e non promette alcun rendimento."
+    }
+  ],
+  "relatedGuides": [
+    "phuket-rental-yield-calculator",
+    "condo-sinking-fund-common-area-fees-phuket",
+    "freehold-leasehold",
+    "buying-villa-vs-condominium"
+  ],
+  "related": [
+    {
+      "href": "/sale/",
+      "label": "Immobili in vendita a Phuket"
+    },
+    {
+      "href": "/contact/",
+      "label": "Contatta Nightdestiny"
+    }
+  ],
+  "projects": [
+    "the-one-naiharn",
+    "botanica-montazure"
+  ],
+  "locations": [
+    "rawai",
+    "kamala"
+  ],
+  "waMsg": "Buongiorno! Mi interessa un immobile a Phuket da affittare. Potete illustrarmi le opzioni di gestione degli affitti e i costi?",
+  "sources": [
+    {
+      "name": "Phuket101: società di gestione di ville",
+      "url": "https://www.phuket101.net/villa-management-companies-in-phuket/"
+    },
+    {
+      "name": "OneFineBnB: recensione sui gestori immobiliari a Phuket",
+      "url": "https://onefinebnb.com/phuket"
+    },
+    {
+      "name": "Nishimura & Asahi: aggiornamento legale sugli affitti brevi (gennaio 2026)",
+      "url": "https://www.nishimura.com/en/knowledge/publications/20260115-118456"
+    },
+    {
+      "name": "Tilleke & Gibbins: normativa sulle attività alberghiere",
+      "url": "https://www.tilleke.com/insights/operating-hotel-business-new-regulations-using-certain-types-building/9/"
+    }
+  ],
+  "status": "needs-legal-review",
+  "disclaimer": "Informazioni di carattere generale, non costituiscono consulenza legale, fiscale o finanziaria. Gli intervalli delle commissioni sono cifre di mercato indicative tratte da fonti pubblicate, non prezzi o preventivi di Nightdestiny. Verificate ogni punto con un avvocato thailandese abilitato, un consulente fiscale e la vostra società di gestione."
+}
