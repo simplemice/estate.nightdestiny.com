@@ -169,7 +169,7 @@
   "priceNote": "Lowest advertised price.",
   "lastVerified": "2026-12-12",
   "floorPlans": [],
-  "researchNotes": "New project added 2026-11-22. Units 5 (portal, property-scout) vs 1 (Hipflat). Floors \"2\" not confirmed - removed. Completion 2027 on one listing only. Location Sakhu (portal) vs Nai Yang (villa site). Ownership not stated. All figures are advertised/third-party and not confirmed by the developer unless noted. Images added 2026-11-22 from the developer website (https://www.botanicaluxuryvilla.com/projects/botanica-sky-port/). Nearby places refreshed 2026-11-23: beaches, hospitals, big stores (Tesco Lotus, Big C, Makro), markets, schools and kindergartens added from OpenStreetMap as straight-line distances from the FazWaz project coordinates (not road distance). Where a category already had a distance from the developer or a portal, it was kept and not replaced.",
+  "researchNotes": "New project added 2026-11-22. Units 5 (portal, property-scout) vs 1 (Hipflat). Floors \"2\" not confirmed - removed. Completion 2027 on one listing only. Location Sakhu (portal) vs Nai Yang (villa site). Ownership not stated. All figures are advertised/third-party and not confirmed by the developer unless noted. Images added 2026-11-22 from the developer website (https://www.botanicaluxuryvilla.com/projects/botanica-sky-port/). Nearby places refreshed 2026-11-23: beaches, hospitals, big stores (Tesco Lotus, Big C, Makro), markets, schools and kindergartens added from OpenStreetMap as straight-line distances from the FazWaz project coordinates (not road distance). Where a category already had a distance from the developer or a portal, it was kept and not replaced. | 2026-12-21: completion Q4 2027 from third-party listings (Aster of Asia only), not confirmed by developer.",
   "images": [
     "/assets/images/projects/botanica-skyport/skyport-2.jpg",
     "/assets/images/projects/botanica-skyport/skyport-3.jpg",
@@ -187,5 +187,6 @@
     "Botanica Skyport villa pool and covered terrace",
     "Botanica Skyport villa pool deck"
   ],
-  "imageCredit": "Marketing images from the developer website, mostly artist renders. Layouts and finishes may differ from the final product."
+  "imageCredit": "Marketing images from the developer website, mostly artist renders. Layouts and finishes may differ from the final product.",
+  "completionDate": "Q4 2027"
 }

@@ -128,7 +128,7 @@
       "url": "https://www.fazwaz.com/projects/thailand/phuket/thalang/sakhu/the-olive"
     }
   ],
-  "researchNotes": "Phase 4 (2026-11-19) a property portal fields filled where empty: floors. a property portal is a portal; values not confirmed by the developer. | Phase 4 (2026-11-19) portal unit listings (a sample, may not cover every unit type) used for: bathrooms, built-up area. Property portal audit 2026-11-21: starting price, units advertised, completion, floors/buildings and unit table taken from the portal project and listing pages (unit table replaced). Nearby places refreshed 2026-11-23: beaches, hospitals, big stores (Tesco Lotus, Big C, Makro), markets, schools and kindergartens added from OpenStreetMap as straight-line distances from the FazWaz project coordinates (not road distance). Where a category already had a distance from the developer or a portal, it was kept and not replaced. | 2026-12-20: starting price and unit table replaced with lowest available price per unit type from the developer price list updated 04.12.26. Floor plans and site plan taken from the developer project page, 2026-12-20.",
+  "researchNotes": "Phase 4 (2026-11-19) a property portal fields filled where empty: floors. a property portal is a portal; values not confirmed by the developer. | Phase 4 (2026-11-19) portal unit listings (a sample, may not cover every unit type) used for: bathrooms, built-up area. Property portal audit 2026-11-21: starting price, units advertised, completion, floors/buildings and unit table taken from the portal project and listing pages (unit table replaced). Nearby places refreshed 2026-11-23: beaches, hospitals, big stores (Tesco Lotus, Big C, Makro), markets, schools and kindergartens added from OpenStreetMap as straight-line distances from the FazWaz project coordinates (not road distance). Where a category already had a distance from the developer or a portal, it was kept and not replaced. | 2026-12-20: starting price and unit table replaced with lowest available price per unit type from the developer price list updated 04.12.26. Floor plans and site plan taken from the developer project page, 2026-12-20. | 2026-12-21: completion Q4 2028 from third-party listings (Phuket.pro, Aster of Asia), not confirmed by developer.",
   "bathroomsMin": 1,
   "bathroomsMax": 2,
   "builtUpMin": 32.05,
@@ -147,5 +147,6 @@
     "Layout: 1 Bedroom Plus",
     "Layout: 2 Bedroom S",
     "Layout: 2 Bedroom M"
-  ]
+  ],
+  "completionDate": "Q4 2028"
 }

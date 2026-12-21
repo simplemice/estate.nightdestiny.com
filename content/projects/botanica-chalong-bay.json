@@ -117,7 +117,7 @@
     "botanica-grand-sea-through",
     "9-nile-residence"
   ],
-  "researchNotes": "Added 2026-11-28. Official project page (botanicaluxuryvilla.com/projects/botanica-chalong-bay/) returned 404 on 2026-11-28; listed on the developer's home page. Facts from FazWaz mirror. Private pool: renders and brochure plans show a pool for each villa; not stated in portal text. Starting price conflict: banner \"from THB 37.5M\", header THB 37.639M (used), one summary THB 43.2M; top THB 91.07M. Built-up vs land per listing not labelled (larger figure assumed land). Completion date not published. Sinking fund basis conflicts, not shown. Photos of a completed Botanica project in the gallery (possibly another estate) were not used.",
+  "researchNotes": "Added 2026-11-28. Official project page (botanicaluxuryvilla.com/projects/botanica-chalong-bay/) returned 404 on 2026-11-28; listed on the developer's home page. Facts from FazWaz mirror. Private pool: renders and brochure plans show a pool for each villa; not stated in portal text. Starting price conflict: banner \"from THB 37.5M\", header THB 37.639M (used), one summary THB 43.2M; top THB 91.07M. Built-up vs land per listing not labelled (larger figure assumed land). Completion date not published. Sinking fund basis conflicts, not shown. Photos of a completed Botanica project in the gallery (possibly another estate) were not used. | 2026-12-21: completion Q4 2027 from third-party listings (Aster of Asia), not confirmed by developer.",
   "cover": "/assets/images/projects/botanica-chalong-bay/botanica-chalong-bay-villa-pool.jpg",
   "images": [
     "/assets/images/projects/botanica-chalong-bay/botanica-chalong-bay-pool-terrace.jpg",
@@ -157,5 +157,6 @@
   "publishedAt": "2026-11-28",
   "lastVerified": "2026-12-12",
   "priceStatus": "advertised",
-  "priceNote": "Advertised price from the source named below; may change. Ask us for the current price list."
+  "priceNote": "Advertised price from the source named below; may change. Ask us for the current price list.",
+  "completionDate": "Q4 2027"
 }
