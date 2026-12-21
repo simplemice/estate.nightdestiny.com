@@ -17,7 +17,7 @@
     "Nai Harn condominium off plan"
   ],
   "constructionStatus": "Pre-sale",
-  "completionDate": "Dec 2027 (phase 1)",
+  "completionDate": "Dec 2027",
   "totalUnits": "285",
   "floors": "7",
   "startingPrice": 4500000,
@@ -99,7 +99,7 @@
     }
   ],
   "priceSourceUrl": "https://samuitimes.com/projects/thailand/phuket/phuket-town/rawai/wallaya-residence-nai-harn",
-  "researchNotes": "Added 2026-11-27. Separate from The Harmony by Wallaya Villas (Thalang, already on site). Buildings conflict: 3 (thailand-property, FazWaz overview) vs 4 (FazWaz header), not shown. Completion Dec 2027 for phase 1 (VillaCarte); FazWaz \"off plan\". Prices THB 4.5-14.57M (FazWaz mirror); freehold premium THB 10,000/sqm. Sinking fund basis conflicts (THB 1,000 per sqm vs fixed), not shown. Rawai Beach 1.6 km is a district figure, not used. No images. 2026-11-27: 6 images and 3 plans added from https://papayaproperty.com/wallaya-villas-development-co-ltd/wallaya-residence-nai-harn-1 (see IMAGE_SOURCES_AND_LICENSES.md). 2026-11-28: area changed from Rawai to Nai Harn (new Nai Harn area page); Rawai kept as nearby area.",
+  "researchNotes": "Added 2026-11-27. Separate from The Harmony by Wallaya Villas (Thalang, already on site). Buildings conflict: 3 (thailand-property, FazWaz overview) vs 4 (FazWaz header), not shown. Completion Dec 2027 for phase 1 (VillaCarte); FazWaz \"off plan\". Prices THB 4.5-14.57M (FazWaz mirror); freehold premium THB 10,000/sqm. Sinking fund basis conflicts (THB 1,000 per sqm vs fixed), not shown. Rawai Beach 1.6 km is a district figure, not used. No images. 2026-11-27: 6 images and 3 plans added from https://papayaproperty.com/wallaya-villas-development-co-ltd/wallaya-residence-nai-harn-1 (see IMAGE_SOURCES_AND_LICENSES.md). 2026-11-28: area changed from Rawai to Nai Harn (new Nai Harn area page); Rawai kept as nearby area. | 2026-12-22: completion field simplified, was \"Dec 2027 (phase 1)\".",
   "currency": "THB",
   "published": true,
   "featured": false,

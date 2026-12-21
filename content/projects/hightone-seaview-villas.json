@@ -17,7 +17,7 @@
     "Phuket9 villas Karon"
   ],
   "constructionStatus": "Under construction",
-  "completionDate": "Q1 2026 target (agent figure; check current stage)",
+  "completionDate": "Q1 2026",
   "totalUnits": "11",
   "floors": "3",
   "startingPrice": 30910000,
@@ -112,7 +112,7 @@
     }
   ],
   "priceSourceUrl": "https://kellerhenson.com/project/hightone-seaview-villas-garden",
-  "researchNotes": "Added 2026-11-27. Name: developer \"HighTone Seaview Villas & Garden\"; Keller Henson \"Karon Seaview Villas & Garden\". Area: developer district field says Rawai (its head office); project is near Karon Beach (both sources), area Karon. Sizes: developer \"from 515 sqm\" built / \"from 450 sqm\" land vs Keller Henson unit figures 530-590 / 446-570 (unit figures used). Completion 2026 Q1 (Keller Henson, July 2026) vs developer \"under construction\". Price THB 30.91-35.4M (Keller Henson, July 2026). Payment plan and booking fee conflict within Keller Henson, not shown. Rental-return projections (5-10%) not shown. Sinking fund \"THB 58,717 per sqm\" looks wrong, not shown. No images. 2026-11-27: 7 images and 0 plans added from https://phuket9.com/projects/hightone (see IMAGE_SOURCES_AND_LICENSES.md). Floor/site plan images added 2026-12-20 from: cdn.kellerhenson.com.",
+  "researchNotes": "Added 2026-11-27. Name: developer \"HighTone Seaview Villas & Garden\"; Keller Henson \"Karon Seaview Villas & Garden\". Area: developer district field says Rawai (its head office); project is near Karon Beach (both sources), area Karon. Sizes: developer \"from 515 sqm\" built / \"from 450 sqm\" land vs Keller Henson unit figures 530-590 / 446-570 (unit figures used). Completion 2026 Q1 (Keller Henson, July 2026) vs developer \"under construction\". Price THB 30.91-35.4M (Keller Henson, July 2026). Payment plan and booking fee conflict within Keller Henson, not shown. Rental-return projections (5-10%) not shown. Sinking fund \"THB 58,717 per sqm\" looks wrong, not shown. No images. 2026-11-27: 7 images and 0 plans added from https://phuket9.com/projects/hightone (see IMAGE_SOURCES_AND_LICENSES.md). Floor/site plan images added 2026-12-20 from: cdn.kellerhenson.com. | 2026-12-22: completion field simplified, was \"Q1 2026 target (agent figure; check current stage)\".",
   "currency": "THB",
   "published": true,
   "featured": false,

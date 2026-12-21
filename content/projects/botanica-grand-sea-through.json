@@ -17,7 +17,7 @@
     "Botanica villas Rawai"
   ],
   "constructionStatus": "Status on request",
-  "completionDate": "Q3 2026 (agent figure, not confirmed)",
+  "completionDate": "Q3 2026",
   "totalUnits": "4",
   "floors": "2",
   "startingPrice": 28800000,
@@ -107,7 +107,7 @@
     }
   ],
   "priceSourceUrl": "https://kellerhenson.com/project/grand-sea-through-luxury-villas",
-  "researchNotes": "Added 2026-11-27. Name: portals use \"Grand Sea Through\" / \"The Grand Sea Through Villas Rawai\"; brief name kept. Developer conflict: Papaya and FazWaz name Botanica Luxury Phuket; Keller Henson names AAP Architecture Properties & Development (FazWaz text says developed by AAP in 2018). Status conflict: Papaya \"completed / made to order 12 months\", FazWaz \"off plan, 0%\", Keller Henson completion 2026 Q3, so status set to \"Status on request\". Ownership: Papaya says freehold, Keller Henson leasehold for foreigners (freehold for Thai), shown as Leasehold. Price THB 28.8-30.9M for 4-bed (Keller Henson, July 2026); a 5-bed 350 sqm / 738 sqm plot listing at THB 42M appears only on FazWaz and is not used. Rawai Beach 3.2 km (FazWaz FAQ) vs 4.2 km drive. Keller Henson sinking fund figure (THB 150,000 \"per sqm\") looks like an error, not used. No images. 2026-11-27: 9 images and 2 plans added from https://www.botanicaluxuryvilla.com/projects/grand-sea-through-luxury-villas/ (see IMAGE_SOURCES_AND_LICENSES.md).",
+  "researchNotes": "Added 2026-11-27. Name: portals use \"Grand Sea Through\" / \"The Grand Sea Through Villas Rawai\"; brief name kept. Developer conflict: Papaya and FazWaz name Botanica Luxury Phuket; Keller Henson names AAP Architecture Properties & Development (FazWaz text says developed by AAP in 2018). Status conflict: Papaya \"completed / made to order 12 months\", FazWaz \"off plan, 0%\", Keller Henson completion 2026 Q3, so status set to \"Status on request\". Ownership: Papaya says freehold, Keller Henson leasehold for foreigners (freehold for Thai), shown as Leasehold. Price THB 28.8-30.9M for 4-bed (Keller Henson, July 2026); a 5-bed 350 sqm / 738 sqm plot listing at THB 42M appears only on FazWaz and is not used. Rawai Beach 3.2 km (FazWaz FAQ) vs 4.2 km drive. Keller Henson sinking fund figure (THB 150,000 \"per sqm\") looks like an error, not used. No images. 2026-11-27: 9 images and 2 plans added from https://www.botanicaluxuryvilla.com/projects/grand-sea-through-luxury-villas/ (see IMAGE_SOURCES_AND_LICENSES.md). | 2026-12-22: completion field simplified, was \"Q3 2026 (agent figure, not confirmed)\".",
   "currency": "THB",
   "published": true,
   "featured": false,

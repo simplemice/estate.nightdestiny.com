@@ -17,7 +17,7 @@
     "Banyan Group residences Laguna"
   ],
   "constructionStatus": "Under construction",
-  "completionDate": "Q3 2026 (agent figure)",
+  "completionDate": "Q3 2026",
   "totalUnits": "38 (agent figure)",
   "floors": "4",
   "startingPrice": 15400000,
@@ -112,7 +112,7 @@
     }
   ],
   "priceSourceUrl": "https://www.hospitalitynet.org/announcement/41013664.html",
-  "researchNotes": "Added 2026-11-27. Prices: developer Nov 2025 release THB 15.4M (1-bed) and from about THB 67.3M (penthouses); 2-bed THB 33.7M from Keller Henson (July 2026). 2024 launch price (THB 34M) superseded. Three-bedroom penthouses only in the Nov 2025 release; Keller Henson lists 2-bed penthouses. Units 38, 4 floors and completion 2026 Q3 from Keller Henson only. Ownership: Keller Henson says leasehold for foreigners; not shown. No images. 2026-11-27: 7 images and 0 plans added from https://www.banyangroupresidences.com/thailand/phuket/residences-at-garrya-phuket (see IMAGE_SOURCES_AND_LICENSES.md). Floor/site plan images added 2026-12-20 from: cdn.kellerhenson.com.",
+  "researchNotes": "Added 2026-11-27. Prices: developer Nov 2025 release THB 15.4M (1-bed) and from about THB 67.3M (penthouses); 2-bed THB 33.7M from Keller Henson (July 2026). 2024 launch price (THB 34M) superseded. Three-bedroom penthouses only in the Nov 2025 release; Keller Henson lists 2-bed penthouses. Units 38, 4 floors and completion 2026 Q3 from Keller Henson only. Ownership: Keller Henson says leasehold for foreigners; not shown. No images. 2026-11-27: 7 images and 0 plans added from https://www.banyangroupresidences.com/thailand/phuket/residences-at-garrya-phuket (see IMAGE_SOURCES_AND_LICENSES.md). Floor/site plan images added 2026-12-20 from: cdn.kellerhenson.com. | 2026-12-22: completion field simplified, was \"Q3 2026 (agent figure)\".",
   "currency": "THB",
   "published": true,
   "featured": false,

@@ -28,7 +28,7 @@
     "sea view pool villas Phuket"
   ],
   "constructionStatus": "Under construction",
-  "completionDate": "Q3 2027 (agency-listed; one agency says Q4 2026)",
+  "completionDate": "Q3 2027",
   "totalUnits": 8,
   "startingPrice": 61582680,
   "priceStatus": "advertised",
@@ -157,7 +157,7 @@
     "panorama-kata-ocean-view-villas",
     "mali-thai-kata"
   ],
-  "researchNotes": "Checked 2026-12-12. No official website, brochure or Facebook page found; Google Maps has no listing for the project, so no coordinates and no verified distances. Developer Uni Power Holding Co., Ltd. per several agencies (unverified). Prices: Home in Phuket (4BR 513.81 sqm 61,582,680; 6BR from 99,605,763 at 885 sqm; 7BR 1,229 sqm; range 61.583M-158.593M), MORE Group (V2 61,582,680 = ~120,000 per sqm), Aster of Asia and Keller Henson (similar). 7BR price is the lowest of 139.4M-158.6M quoted by agencies; the 7BR size is 1,218 or 1,229 sqm. Layan RE shows a different figure (about 2.96M USD). Completion Q3 2027 on most agencies, Q4 2026 on one. Payment plan differs between MORE Group (30/15/15/15/15/10) and Aster (2% / 28% / 15%). Some listings say Karon; Kata used. An agency mention of the architect Kerry Hill is not used (unverified). Rental yield claims (6.8%, 8.8%) deliberately not published. Images: four MORE Group renders; origin not confirmed as the developer's, licence not obtained. No floor plans or master plan found. Floor/site plan images added 2026-12-20 from: storage.googleapis.com.",
+  "researchNotes": "Checked 2026-12-12. No official website, brochure or Facebook page found; Google Maps has no listing for the project, so no coordinates and no verified distances. Developer Uni Power Holding Co., Ltd. per several agencies (unverified). Prices: Home in Phuket (4BR 513.81 sqm 61,582,680; 6BR from 99,605,763 at 885 sqm; 7BR 1,229 sqm; range 61.583M-158.593M), MORE Group (V2 61,582,680 = ~120,000 per sqm), Aster of Asia and Keller Henson (similar). 7BR price is the lowest of 139.4M-158.6M quoted by agencies; the 7BR size is 1,218 or 1,229 sqm. Layan RE shows a different figure (about 2.96M USD). Completion Q3 2027 on most agencies, Q4 2026 on one. Payment plan differs between MORE Group (30/15/15/15/15/10) and Aster (2% / 28% / 15%). Some listings say Karon; Kata used. An agency mention of the architect Kerry Hill is not used (unverified). Rental yield claims (6.8%, 8.8%) deliberately not published. Images: four MORE Group renders; origin not confirmed as the developer's, licence not obtained. No floor plans or master plan found. Floor/site plan images added 2026-12-20 from: storage.googleapis.com. | 2026-12-22: completion field simplified, was \"Q3 2027 (agency-listed; one agency says Q4 2026)\".",
   "floorPlans": [
     "/assets/images/floorplans/aurora-kata/floor-plan-1.jpg",
     "/assets/images/floorplans/aurora-kata/floor-plan-2.jpg"

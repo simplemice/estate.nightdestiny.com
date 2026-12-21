@@ -17,7 +17,7 @@
     "Fantasea Plus Chalong"
   ],
   "constructionStatus": "Under construction",
-  "completionDate": "Apr 2027 (sources give Q4 2026 to Apr 2027)",
+  "completionDate": "Apr 2027",
   "totalUnits": "398",
   "floors": "8",
   "buildings": "3",
@@ -112,7 +112,7 @@
     "andaman-bay-view-residences",
     "aura-condominium"
   ],
-  "researchNotes": "Added 2026-11-28. Separate from Wyndham Fantasea Condo Rawai. Status: FazWaz mirror \"Off Plan\" (construction start 01/11/2024), Papaya \"under construction\"; shown Under construction. Completion Apr 2027 (FazWaz) vs Q4 2026 (Papaya). Prices FazWaz mirror listings THB 2.636-10.304M (header \"from THB 2.62M\"); Papaya 1BR THB 2.856M, 3BR THB 9.996M with 3 baths (FazWaz 2 baths). Freehold premium THB 300,000. Pets not allowed. Unit plan boards on FazWaz carry a FazWaz watermark and were not used; master plan used.",
+  "researchNotes": "Added 2026-11-28. Separate from Wyndham Fantasea Condo Rawai. Status: FazWaz mirror \"Off Plan\" (construction start 01/11/2024), Papaya \"under construction\"; shown Under construction. Completion Apr 2027 (FazWaz) vs Q4 2026 (Papaya). Prices FazWaz mirror listings THB 2.636-10.304M (header \"from THB 2.62M\"); Papaya 1BR THB 2.856M, 3BR THB 9.996M with 3 baths (FazWaz 2 baths). Freehold premium THB 300,000. Pets not allowed. Unit plan boards on FazWaz carry a FazWaz watermark and were not used; master plan used. | 2026-12-22: completion field simplified, was \"Apr 2027 (sources give Q4 2026 to Apr 2027)\".",
   "cover": "/assets/images/projects/wyndham-fantasea-condo-chalong/wyndham-fantasea-condo-chalong-building.jpg",
   "images": [
     "/assets/images/projects/wyndham-fantasea-condo-chalong/wyndham-fantasea-condo-chalong-pool-courtyard.jpg",

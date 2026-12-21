@@ -13,7 +13,7 @@
   "category": "Condominium",
   "location": "Nai Thon (Sakhu, Thalang)",
   "constructionStatus": "Under construction",
-  "completionDate": "Phase 3.1: Q4 2027 (agency listings)",
+  "completionDate": "Q4 2027",
   "totalUnits": "Phase 3.1: 223 (agencies); Phase 2.1: 124; Phase 2.2: 127",
   "floors": "7 (Phase 3.1); 5 (Phases 2.1 and 2.2)",
   "startingPrice": 4800000,
@@ -337,5 +337,5 @@
       "url": "https://kellerhenson.com/project/sea-heaven-beachfront-naithon-phase-3-1/"
     }
   ],
-  "researchNotes": "Added 2026-12-04. Developer site/brochure cover phases 2.1 and 2.2 only (developer Bestart Heaven Co., Ltd.). Phase 3.1 from agencies only: 223 units, 2 x 7 floors, Q4 2027, studio 4.8M / 1BR 5.06084M / 2BR 6.3M (Aster = Kalinka, same text); Keller Henson 3.92M and 108 units. Brochure 7% x 5 years (Wyndham Garden / Sea Heaven Hospitality, 60:40 years 6-10, expenses deducted, 90 days owner stay) deliberately not advertised: applicability to current stock unconfirmed. Airport: brochure 13 min, website 2.2 km / 6 min."
+  "researchNotes": "Added 2026-12-04. Developer site/brochure cover phases 2.1 and 2.2 only (developer Bestart Heaven Co., Ltd.). Phase 3.1 from agencies only: 223 units, 2 x 7 floors, Q4 2027, studio 4.8M / 1BR 5.06084M / 2BR 6.3M (Aster = Kalinka, same text); Keller Henson 3.92M and 108 units. Brochure 7% x 5 years (Wyndham Garden / Sea Heaven Hospitality, 60:40 years 6-10, expenses deducted, 90 days owner stay) deliberately not advertised: applicability to current stock unconfirmed. Airport: brochure 13 min, website 2.2 km / 6 min. | 2026-12-22: completion field simplified, was \"Phase 3.1: Q4 2027 (agency listings)\"."
 }

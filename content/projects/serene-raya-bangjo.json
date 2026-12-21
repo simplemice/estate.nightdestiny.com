@@ -293,11 +293,11 @@
       "url": "https://asterofasia.com/property/thailand/phuket/serene-raya-villas-bangjo"
     }
   ],
-  "researchNotes": "Added 2026-12-04. Developer brochures: 23 units, 12,095 sqm, unit 341-408 sqm, plot 326-446 sqm, 12 plot plans, payment schedule, CBRE. Plot figures in the developer table are used as plot (land) areas because they match agency land areas. No developer prices. Agencies conflict: Aster from 17.585M, Keller Henson 19.9M-29.1M, Phuket.Net 26M-29.6M; so no starting price. Completion: brochure Dec 2025 (passed), agencies Q4 2027. Bathrooms not stated by developer (agencies say 3, 4 or 5). UPDATE 2026-12-04: price list supplied by the site owner as verified: 3BR 1-storey 272-283 sqm, plots 326-405, from 15.9M; 3BR 2-storey 341-359, from 22.5M; 4BR 2-storey 381, from 29.7M; CAM 22.50/sqm/month; sinking 80,000; Bang Tao Beach ~4.2 km; mix of ready and under construction. To check: the same note says remaining units span up to about 29.66M, below the 4BR starting price (not published); brochure single-storey plot plans are 326-365.",
+  "researchNotes": "Added 2026-12-04. Developer brochures: 23 units, 12,095 sqm, unit 341-408 sqm, plot 326-446 sqm, 12 plot plans, payment schedule, CBRE. Plot figures in the developer table are used as plot (land) areas because they match agency land areas. No developer prices. Agencies conflict: Aster from 17.585M, Keller Henson 19.9M-29.1M, Phuket.Net 26M-29.6M; so no starting price. Completion: brochure Dec 2025 (passed), agencies Q4 2027. Bathrooms not stated by developer (agencies say 3, 4 or 5). UPDATE 2026-12-04: price list supplied by the site owner as verified: 3BR 1-storey 272-283 sqm, plots 326-405, from 15.9M; 3BR 2-storey 341-359, from 22.5M; 4BR 2-storey 381, from 29.7M; CAM 22.50/sqm/month; sinking 80,000; Bang Tao Beach ~4.2 km; mix of ready and under construction. To check: the same note says remaining units span up to about 29.66M, below the 4BR starting price (not published); brochure single-storey plot plans are 326-365. | 2026-12-22: completion field simplified, was \"Single-storey 3-bedroom villas: around Q4 2027; some villas ready to move in\".",
   "startingPrice": 15900000,
   "currency": "THB",
   "priceNote": "Starting price of a single-storey 3-bedroom villa, from the price list verified in December 2026. The price depends on plot and layout; confirm availability with us.",
-  "completionDate": "Single-storey 3-bedroom villas: around Q4 2027; some villas ready to move in",
+  "completionDate": "Q4 2027",
   "commonAreaFee": "THB 22.50 per sqm per month",
   "sinkingFund": "THB 80,000, one-off payment"
 }

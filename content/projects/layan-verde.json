@@ -17,7 +17,7 @@
     "Layan Verde condominium"
   ],
   "constructionStatus": "Under construction",
-  "completionDate": "2028 (phased)",
+  "completionDate": "2028",
   "totalUnits": "776",
   "floors": "7",
   "startingPrice": 6500000,
@@ -136,7 +136,7 @@
     }
   ],
   "priceSourceUrl": "https://kellerhenson.com/project/layan-verde",
-  "researchNotes": "Added 2026-11-27. Completion conflict: Keller Henson 2028 Q3 (its own text says 2026-2027), FazWaz Dec 2028, VillaCarte 12.2028; shown as 2028 (phased). Floors: 7 (Keller Henson, building list) vs \"15 floors\" in FazWaz header. Beach 0.7 km (FazWaz FAQ) vs 1.0 km vs 800 m (VillaCarte). Site 77,280 sqm (FazWaz); VillaCarte says over 108,000 sqm of site (unclear). VillaCarte says hotel management by Dusit International; not confirmed elsewhere, not shown. Guaranteed/projected returns (5-7%) not shown. Prices Keller Henson Nov 2026: THB 6.5-128.4M. No images. 2026-11-27: 11 images and 3 plans added from https://papayaproperty.com/villa-carte-group/layan-verde (see IMAGE_SOURCES_AND_LICENSES.md).",
+  "researchNotes": "Added 2026-11-27. Completion conflict: Keller Henson 2028 Q3 (its own text says 2026-2027), FazWaz Dec 2028, VillaCarte 12.2028; shown as 2028 (phased). Floors: 7 (Keller Henson, building list) vs \"15 floors\" in FazWaz header. Beach 0.7 km (FazWaz FAQ) vs 1.0 km vs 800 m (VillaCarte). Site 77,280 sqm (FazWaz); VillaCarte says over 108,000 sqm of site (unclear). VillaCarte says hotel management by Dusit International; not confirmed elsewhere, not shown. Guaranteed/projected returns (5-7%) not shown. Prices Keller Henson Nov 2026: THB 6.5-128.4M. No images. 2026-11-27: 11 images and 3 plans added from https://papayaproperty.com/villa-carte-group/layan-verde (see IMAGE_SOURCES_AND_LICENSES.md). | 2026-12-22: completion field simplified, was \"2028 (phased)\".",
   "currency": "THB",
   "published": true,
   "featured": false,

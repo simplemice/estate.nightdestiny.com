@@ -17,7 +17,6 @@
     "sea view pool villa Phuket airport"
   ],
   "constructionStatus": "Pre-sale",
-  "completionDate": "Built to order (about 12-15 months)",
   "floors": "2",
   "startingPrice": 29400000,
   "bedroomsMin": 3,
@@ -103,7 +102,7 @@
     }
   ],
   "priceSourceUrl": "https://kellerhenson.com/project/vista-del-mar-phuket",
-  "researchNotes": "Added 2026-11-27. Units conflict: 18 (Keller Henson), 22 (FazWaz header), 6 (FazWaz overview), not shown. Status conflict: \"15 months made to order\" vs \"completed Jan 2025\" (FazWaz) vs completion 2024 Q4 (Keller Henson); shown as pre-sale / built to order. Bedrooms 2-4 on FazWaz (a 2-bed variant), 3-4 on Keller Henson; 3-4 shown. Prices: KH THB 29.4-59.8M (July 2026); FazWaz from THB 32M, listings up to 115M (custom). Developer from FazWaz. No images. 2026-11-27: 9 images and 0 plans added from https://kellerhenson.com/project/vista-del-mar-phuket (see IMAGE_SOURCES_AND_LICENSES.md). Floor/site plan images added 2026-12-20 from: cdn.kellerhenson.com.",
+  "researchNotes": "Added 2026-11-27. Units conflict: 18 (Keller Henson), 22 (FazWaz header), 6 (FazWaz overview), not shown. Status conflict: \"15 months made to order\" vs \"completed Jan 2025\" (FazWaz) vs completion 2024 Q4 (Keller Henson); shown as pre-sale / built to order. Bedrooms 2-4 on FazWaz (a 2-bed variant), 3-4 on Keller Henson; 3-4 shown. Prices: KH THB 29.4-59.8M (July 2026); FazWaz from THB 32M, listings up to 115M (custom). Developer from FazWaz. No images. 2026-11-27: 9 images and 0 plans added from https://kellerhenson.com/project/vista-del-mar-phuket (see IMAGE_SOURCES_AND_LICENSES.md). Floor/site plan images added 2026-12-20 from: cdn.kellerhenson.com. | 2026-12-22: completion field simplified, was \"Built to order (about 12-15 months)\".",
   "currency": "THB",
   "published": true,
   "featured": false,

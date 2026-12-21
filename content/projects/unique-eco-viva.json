@@ -17,7 +17,7 @@
     "solar pool villa Phuket"
   ],
   "constructionStatus": "Pre-sale",
-  "completionDate": "Built to order (about 14 months); 2028 Q1 per agent",
+  "completionDate": "Q1 2028",
   "totalUnits": "10",
   "floors": "2",
   "startingPrice": 20300000,
@@ -118,7 +118,7 @@
     "9-nile-residence",
     "botanica-chalong-bay"
   ],
-  "researchNotes": "Added 2026-11-28. Brief name \"Unique Eco Viva Villas\". Developer Mira Unique Naiharn Co., Ltd. (FazWaz); \"Unique\" (Keller Henson). Status \"made to order, 14 months\" (FazWaz) vs 2028 Q1 (Keller Henson). Prices THB 20.3-28.3M (FazWaz), 20.3-22.9M (KH). Type A/B labels conflict between sources; plans labelled as in the developer drawings. Common fee THB 45/sqm (FazWaz) vs THB 8,000 (KH); sinking fund THB 65,000 \"per sqm\" (KH) looks wrong, not shown. Freehold for Thai buyers, leasehold 30+30+30 for foreigners (KH).",
+  "researchNotes": "Added 2026-11-28. Brief name \"Unique Eco Viva Villas\". Developer Mira Unique Naiharn Co., Ltd. (FazWaz); \"Unique\" (Keller Henson). Status \"made to order, 14 months\" (FazWaz) vs 2028 Q1 (Keller Henson). Prices THB 20.3-28.3M (FazWaz), 20.3-22.9M (KH). Type A/B labels conflict between sources; plans labelled as in the developer drawings. Common fee THB 45/sqm (FazWaz) vs THB 8,000 (KH); sinking fund THB 65,000 \"per sqm\" (KH) looks wrong, not shown. Freehold for Thai buyers, leasehold 30+30+30 for foreigners (KH). | 2026-12-22: completion field simplified, was \"Built to order (about 14 months); 2028 Q1 per agent\".",
   "cover": "/assets/images/projects/unique-eco-viva/unique-eco-viva-villa-type-a.jpg",
   "images": [
     "/assets/images/projects/unique-eco-viva/unique-eco-viva-villa-front.jpg",
