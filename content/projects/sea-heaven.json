@@ -19,7 +19,7 @@
   "startingPrice": 4800000,
   "currency": "THB",
   "priceStatus": "advertised",
-  "priceType": "Agent advertised price",
+  "priceType": "Advertised price",
   "priceNote": "Phase 3.1 studio, from agency listings checked 4 December 2026; not confirmed by the developer, and another agency shows a lower figure.",
   "priceSourceUrl": "https://asterofasia.com/property/thailand/phuket/sea-heaven-phuket-naithon-phase-3-1",
   "lastVerified": "2026-12-04",
@@ -27,8 +27,8 @@
   "bedroomsMax": 2,
   "builtUpMin": 30.33,
   "builtUpMax": 79.42,
-  "commonAreaFee": "Phase 3.1: THB 60 per sqm per month (agency listings)",
-  "sinkingFund": "Phase 3.1: THB 600 per sqm, one-time (agency listings)",
+  "commonAreaFee": "Phase 3.1: THB 60 per sqm per month",
+  "sinkingFund": "Phase 3.1: THB 600 per sqm, one-time",
   "shortDescription": "Sea Heaven is a low-rise condominium development by Bestart Heaven at Nai Thon Beach, Phuket, part of a mixed-use masterplan. Agencies currently market Phase 3.1.",
   "cardDescription": "Nai Thon Beach condominium by Bestart Heaven: studios to 2 bedrooms, Phase 3.1 marketed for Q4 2027.",
   "description": "Sea Heaven is a condominium development by Bestart Heaven Co., Ltd. at Nai Thon Beach, Sakhu, Thalang district, on the north-west coast of Phuket. The developer presents it as part of a mixed-use masterplan with condominiums, villas, hotels, shops, a community mall, a sports club, a MICE centre and medical wellness.\nKeep the phases apart. Phase 2.1: one 5-floor building, 124 units, 2.26 rai, 30 parking spaces, studio to 2 bedrooms of 37-70 sqm, finish 2023 (developer progress report of 7 August 2024: 100%). Phase 2.2: one 5-floor building, 127 units, 2.05 rai, 32 parking spaces, 30-79 sqm, finish 2025 in the developer material; the last published progress, dated 7 August 2024, showed structure 60%.\nPhase 3.1 is what agencies are selling now: two 7-floor buildings with 223 units of about 31-60 sqm and completion given as Q4 2027. Starting figures in the listings are about THB 4.8 million for a studio, THB 5.06 million for one bedroom and THB 6.3 million for two bedrooms. We have not found developer plans or renders labelled Phase 3.1, so the layouts and images on this page belong to Phase 2 and the overall masterplan.\nThe developer lists Nai Thon Beach as a one-minute walk, Banana Beach 5 minutes, Nai Yang Beach 7 minutes, the airport 13 minutes, Blue Canyon Country Club 15 minutes and UWC Thailand school 17 minutes.\nThe developer brochure describes hotel management through Sea Heaven Hospitality with Wyndham Garden branding. Terms, costs and which units are included must be taken from the signed agreement; this page makes no promise of rental income. Images are developer renders except the dated construction photographs.",
@@ -38,7 +38,7 @@
     "Phase 2 buildings: rooftop infinity pool deck",
     "Phase 2 buildings: wooden deck, garden and sunbed areas",
     "Developer renders: lobby, fitness room and meeting room",
-    "Phase 3.1 (agency listings): pool, sky garden, fitness centre, lobby, lifts and parking",
+    "Phase 3.1: pool, sky garden, fitness centre, lobby, lifts and parking",
     "Wider masterplan, status not confirmed: community mall, hotel, sports club, villas and wellness centre"
   ],
   "unitTypes": [
@@ -47,7 +47,7 @@
       "bedrooms": 0,
       "size": "31",
       "price": 4800000,
-      "priceType": "Agent advertised price",
+      "priceType": "Advertised price",
       "availability": "Listed by agencies"
     },
     {
@@ -55,7 +55,7 @@
       "bedrooms": 1,
       "size": "37",
       "price": 5060840,
-      "priceType": "Agent advertised price",
+      "priceType": "Advertised price",
       "availability": "Listed by agencies"
     },
     {
@@ -63,7 +63,7 @@
       "bedrooms": 2,
       "size": "58",
       "price": 6300000,
-      "priceType": "Agent advertised price",
+      "priceType": "Advertised price",
       "availability": "Listed by agencies"
     },
     {

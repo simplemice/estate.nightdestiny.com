@@ -29,7 +29,7 @@
   "totalUnits": 181,
   "floors": "8 (single building)",
   "completionDate": "Dec 2027",
-  "furniture": "Fully furnished (portal listings)",
+  "furniture": "Fully furnished",
   "bedroomsMin": 1,
   "bedroomsMax": 1,
   "bathroomsMin": 1,
@@ -39,7 +39,7 @@
   ],
   "startingPrice": 3412340,
   "priceStatus": "advertised",
-  "priceType": "Lowest advertised price (resale listing)",
+  "priceType": "Lowest advertised price",
   "priceNote": "Lowest asking price for a 28 sqm unit on FazWaz and Dot Property (a resale listing, flagged leasehold there). Papaya Property shows a project 'from' of THB 3,160,000, and the sales partner's site shows two promotional units at THB 3,367,200 and 3,440,310 until 31 December 2026. Not an official developer price list.",
   "priceSourceUrl": "https://www.fazwaz.com/projects/thailand/phuket/thalang/choeng-thale/the-title-vivi",
   "lastVerified": "2026-12-13",
@@ -50,7 +50,7 @@
       "bathrooms": 1,
       "size": "27.91",
       "price": 3412340,
-      "priceType": "Lowest advertised price (resale listing)"
+      "priceType": "Lowest advertised price"
     },
     {
       "name": "1 Bedroom M",
@@ -58,7 +58,7 @@
       "bathrooms": 1,
       "size": "29.81",
       "price": 3570000,
-      "priceType": "Advertised resale price"
+      "priceType": "Advertised price"
     },
     {
       "name": "1 Bedroom Plus",

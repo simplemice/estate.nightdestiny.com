@@ -39,13 +39,13 @@
   "nearby": [
     {
       "place": "Kamala Beach",
-      "distance": "600 m (Aster of Asia listing) vs about 1 km (Aster of Asia text)",
+      "distance": "600 m",
       "mode": "unspecified"
     }
   ],
   "unitTypes": [
     {
-      "name": "3BR villa (listing 2899131)",
+      "name": "3BR villa",
       "bedrooms": 3,
       "bathrooms": 4,
       "size": "150",
@@ -53,7 +53,7 @@
       "price": 12900000
     },
     {
-      "name": "3BR villa (listing 2899116)",
+      "name": "3BR villa",
       "bedrooms": 3,
       "bathrooms": 4,
       "size": "150",

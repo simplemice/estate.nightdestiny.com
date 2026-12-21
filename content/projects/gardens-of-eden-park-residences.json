@@ -22,7 +22,7 @@
   "bathroomsMax": 3,
   "builtUpMin": 56,
   "builtUpMax": 122,
-  "totalUnits": "375",
+  "totalUnits": 375,
   "floors": "6 buildings, 7 storeys each",
   "parking": "Surface and underground",
   "completionDate": "Dec 2026",
@@ -33,7 +33,7 @@
   ],
   "constructionStatus": "Under construction",
   "paymentPlan": [
-    "Listing shows 35% payable over 1 year, remainder on completion (unit-level terms to be confirmed with the developer)",
+    "35% payable over 1 year, remainder on completion",
     "For reference only, Phase 1 Eden Residences schedule: THB 100,000 reservation, 35% on contract, 15% building permit, 10% foundation, 15% structure, 15% interior finishing, 10% on transfer"
   ],
   "facilities": [

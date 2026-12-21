@@ -97,7 +97,7 @@
   "nearbyAreas": [
     "Bang Tao"
   ],
-  "priceType": "Agent advertised price",
+  "priceType": "Advertised price",
   "startingPrice": 100700000,
   "priceNote": "Three-bedroom duplex from agency listings checked 2026-12-12; the developer has not published a price list that we found.",
   "priceSourceUrl": "https://getyourphuket.com/en/real-estate/sale/object/banyan-tree-beach-residences-nerea-apartments-3-bedroom/",
@@ -107,13 +107,13 @@
       "bedrooms": 3,
       "size": "292 to 304",
       "price": 100700000,
-      "priceType": "Agent advertised price"
+      "priceType": "Advertised price"
     },
     {
       "name": "3 Bedroom Penthouse",
       "bedrooms": 3,
       "price": 143400000,
-      "priceType": "Agent advertised price"
+      "priceType": "Advertised price"
     }
   ]
 }

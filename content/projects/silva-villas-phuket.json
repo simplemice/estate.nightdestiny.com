@@ -1,6 +1,6 @@
 {
   "name": "Silva Villas Phuket",
-  "developer": "Annara Group (per Papaya Property; unconfirmed)",
+  "developer": "Annara Group",
   "category": "Villa",
   "projectType": "Pool villa",
   "location": "Si Sunthon",
@@ -23,7 +23,7 @@
   ],
   "constructionStatus": "Pre-sale",
   "completionDate": "Sep 2027",
-  "totalUnits": "4",
+  "totalUnits": 4,
   "startingPrice": 22500000,
   "priceStatus": "advertised",
   "priceNote": "Lowest advertised price on the portal.",

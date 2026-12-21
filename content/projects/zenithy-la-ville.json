@@ -18,7 +18,7 @@
   "description": "Zenithy La Ville is a villa community by Zenithy Development in Koh Kaew (Ko Kaeo) on the east side of Phuket. The developer gives about 7 rai, 22 villas and a community zone, with construction under way.\nEvery villa has two floors, three en-suite bedrooms, four bathrooms, a private pool with an attached jacuzzi, an automatic gate and a double carport. Total living space is 351.61-357.40 sqm. Type A (357.40 sqm: 244.10 on the first floor, 113.30 on the second) sits on plots of 300.52-439.91 sqm and has a 3 x 10 x 1.45 m pool; Type B (351.61 sqm: 238.31 and 113.30) sits on plots of 259-472.35 sqm with a 3 x 9.5 x 1.45 m pool. Both upper floors hold two bedrooms, a family room, a working area and outdoor living space.\nTropical and Oasis are design collections within the same project, not separate projects. Tropical Collection: bright and contemporary, a light neutral palette with warm natural accents and large areas of glass. Oasis Collection: a warmer and deeper scheme with rich tones, layered textures and natural materials. Agency listings start at about THB 19.9 million for Oasis and THB 26.9 million for Tropical.\nThe master plan places the villas beside two commercial zones, and developer renders show shops, courtyards and a padel court. Treat these as part of the wider plan whose timing is not published, not as finished villa facilities.\nThe developer measures the British International School at 1.8 km, Finnway International School and Villa Market Boat Lagoon at 3 km, Royal Phuket Marina at 3.8 km, Bangkok Hospital Siriroj at 9 km and Phuket International Airport at 30.6 km. Koh Kaew is not a beach area: Bang Tao Beach is about 15 km away. All images are developer renders.",
   "startingPrice": 19900000,
   "priceStatus": "advertised",
-  "priceType": "Agent advertised price",
+  "priceType": "Advertised price",
   "priceNote": "Lowest figure in agency listings (Oasis Collection), checked 12 December 2026. Not published by the developer; confirm price and availability with us.",
   "priceSourceUrl": "https://homeinphuket.com/development/zenithy-la-ville",
   "lastVerified": "2026-12-12",
@@ -63,7 +63,7 @@
       "bathrooms": 4,
       "size": "351.61-357.4",
       "price": 19900000,
-      "priceType": "Agent advertised price"
+      "priceType": "Advertised price"
     },
     {
       "name": "Tropical Collection",
@@ -71,7 +71,7 @@
       "bathrooms": 4,
       "size": "351.61-357.4",
       "price": 26905500,
-      "priceType": "Agent advertised price"
+      "priceType": "Advertised price"
     }
   ],
   "paymentPlan": [

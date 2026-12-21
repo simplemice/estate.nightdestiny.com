@@ -38,49 +38,49 @@
     "Management office",
     "Garbage collection",
     "Estate pool, garden and pest-control maintenance",
-    "Property and rental management (CBRE, per developer brochure)"
+    "Property and rental management (CBRE)"
   ],
   "unitTypes": [
     {
       "name": "Standard Villa",
       "bedrooms": 3,
       "bathrooms": 4,
-      "availability": "Sold out (developer website)",
+      "availability": "Sold out",
       "floorPlan": "/assets/images/floorplans/serene-raya-bangtao/serene-raya-bangtao-standard-villa.jpg"
     },
     {
       "name": "Villa Extra 1",
       "bedrooms": 4,
       "bathrooms": 5,
-      "availability": "Sold out (developer website)",
+      "availability": "Sold out",
       "floorPlan": "/assets/images/floorplans/serene-raya-bangtao/serene-raya-bangtao-villa-extra-1.jpg"
     },
     {
       "name": "Villa Extra 2",
       "bedrooms": 4,
       "bathrooms": 5,
-      "availability": "Sold out (developer website)",
+      "availability": "Sold out",
       "floorPlan": "/assets/images/floorplans/serene-raya-bangtao/serene-raya-bangtao-villa-extra-2.jpg"
     },
     {
       "name": "Villa Extra 3",
       "bedrooms": 4,
       "bathrooms": 5,
-      "availability": "Sold out (developer website)",
+      "availability": "Sold out",
       "floorPlan": "/assets/images/floorplans/serene-raya-bangtao/serene-raya-bangtao-villa-extra-3.jpg"
     },
     {
       "name": "Special Villa 1 (fourth bedroom optional)",
       "bedrooms": 3,
       "bathrooms": 4,
-      "availability": "Sold out (developer website)",
+      "availability": "Sold out",
       "floorPlan": "/assets/images/floorplans/serene-raya-bangtao/serene-raya-bangtao-special-villa-1.jpg"
     },
     {
       "name": "Special Villa 2",
       "bedrooms": 3,
       "bathrooms": 4,
-      "availability": "Sold out (developer website)",
+      "availability": "Sold out",
       "floorPlan": "/assets/images/floorplans/serene-raya-bangtao/serene-raya-bangtao-special-villa-2.jpg"
     }
   ],

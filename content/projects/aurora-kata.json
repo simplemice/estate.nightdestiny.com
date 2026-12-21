@@ -32,7 +32,7 @@
   "totalUnits": 8,
   "startingPrice": 61582680,
   "priceStatus": "advertised",
-  "priceType": "Agent advertised price",
+  "priceType": "Advertised price",
   "priceNote": "Villa V2, 4 bedrooms, 513.81 sqm, from agency listings checked 2026-12-12. The developer publishes no price list that we could find.",
   "priceSourceUrl": "https://homeinphuket.com/development/aurora-villa",
   "lastVerified": "2026-12-20",
@@ -51,21 +51,21 @@
       "bedrooms": 4,
       "size": "513.81",
       "price": 61582680,
-      "priceType": "Agent advertised price"
+      "priceType": "Advertised price"
     },
     {
       "name": "6 Bedroom Villa",
       "bedrooms": 6,
       "size": "885",
       "price": 99605763,
-      "priceType": "Agent advertised price"
+      "priceType": "Advertised price"
     },
     {
       "name": "7 Bedroom Villa",
       "bedrooms": 7,
       "size": "1,218 to 1,229",
       "price": 139379000,
-      "priceType": "Agent advertised price"
+      "priceType": "Advertised price"
     }
   ],
   "facilities": [
@@ -79,7 +79,7 @@
     "Gated estate with 24-hour security"
   ],
   "paymentPlan": [
-    "Payment in six stages: 30%, then four stages of 15%, then 10% (MORE Group listing)",
+    "Payment in six stages: 30%, then four stages of 15%, then 10%",
     "Another agency lists a 2% reservation deposit, 28% on signing the contract and 15% on completion of the foundation"
   ],
   "nearby": [
