@@ -1,0 +1,207 @@
+{
+  "name": "The Baya Villas",
+  "developer": "The Baya Property",
+  "category": "Villa",
+  "projectType": "private pool villa",
+  "location": "Si Sunthon",
+  "area": "Si Sunthon",
+  "neighbourhood": "Ban Ya",
+  "currency": "THB",
+  "published": true,
+  "featured": false,
+  "publishedAt": "2026-12-22",
+  "shortDescription": "Three private pool villas with 3 or 4 bedrooms in Si Sunthon near Bang Tao Beach; the Type A show villa is ready to move in.",
+  "description": "The Baya Villas (also searched as Baya Phuket Villas) is a boutique development of only three private pool villas by The Baya Property in Ban Ya, Si Sunthon, Thalang, in the wider Bang Tao and Cherng Talay area of Phuket. The three plots form a site of 1,637.58 sqm in total.\n\nThe Type A villa, which is the show villa, is complete and ready to move in. The Type B and Type C villas are offered off-plan. Ask us to confirm current availability.\n\nEach two-storey villa combines contemporary tropical architecture with an open-plan living and dining pavilion, a kitchen with island, tall glass doors, cross ventilation and ceilings of 2.6 to 3.6 m. Every villa has its own overflow swimming pool with a salt chlorinator, a plunge pool, a landscaped garden, covered terraces, a laundry and storage room and parking for two cars. The master bedroom has a walk-in wardrobe and an outdoor bathtub.\n\nType A: 3 bedrooms, 4 bathrooms, 2 x 11 m pool. Indoor 206 sqm, outdoor and semi-outdoor 139 sqm, pool 29 sqm; total built-up 372.72 sqm on a 390 sqm plot.\n\nType B: 4 bedrooms, 4 bathrooms, 2.5 x 11 m pool. Indoor 233 sqm, outdoor and semi-outdoor 146 sqm, pool 45 sqm; total built-up 419.07 sqm on a 455.60 sqm plot.\n\nType C: 4 bedrooms, 4 bathrooms, 2.75 x 12.20 m pool. Indoor 238 sqm, outdoor and semi-outdoor 172 sqm, pool 44 sqm; total built-up 449.93 sqm on a 474.80 sqm plot.\n\nConstruction uses reinforced concrete and an insulated shingle roof, with stone or marble bathroom countertops. The oven, microwave, fridge and dishwasher are not included.\n\nAn optional furniture package is THB 1.5 million for Type A and THB 2.2 million for Types B and C. The common area fee covers garbage removal, the main gate service, plant maintenance and electricity in the common area.\n\nThe developer offers freehold and leasehold options. Freehold is for eligible Thai nationals and Thai companies; foreign buyers typically take a 30-year registered lease. Lease renewals are contractual and not guaranteed, so have the terms checked by an independent lawyer.",
+  "startingPrice": 25800000,
+  "priceStatus": "advertised",
+  "priceNote": "Developer price list 2026.",
+  "lastVerified": "2026-12-22",
+  "bedroomsMin": 3,
+  "bedroomsMax": 4,
+  "bathroomsMin": 4,
+  "bathroomsMax": 4,
+  "builtUpMin": 372.72,
+  "builtUpMax": 449.93,
+  "landMin": 390,
+  "landMax": 474.8,
+  "totalUnits": 3,
+  "floors": 2,
+  "parking": "2 covered cars per villa",
+  "privatePool": "yes",
+  "ownership": [
+    "Leasehold",
+    "Freehold"
+  ],
+  "constructionStatus": "Under construction",
+  "facilities": [
+    "Private overflow pool in each villa",
+    "Plunge pool in each villa",
+    "Private landscaped garden",
+    "Covered terraces",
+    "Kitchen with island",
+    "Laundry and storage room",
+    "Outdoor bathtub",
+    "Covered parking for 2 cars",
+    "Boundary wall with sliding gate"
+  ],
+  "nearby": [
+    {
+      "place": "Boat Avenue",
+      "distance": "3 km",
+      "mode": "unspecified"
+    },
+    {
+      "place": "Bang Tao Beach",
+      "distance": "4 km",
+      "mode": "unspecified"
+    },
+    {
+      "place": "Layan Beach",
+      "distance": "6 km",
+      "mode": "unspecified"
+    },
+    {
+      "place": "Laguna Golf Club",
+      "distance": "6 km",
+      "mode": "unspecified"
+    },
+    {
+      "place": "Surin Beach",
+      "distance": "7 km",
+      "mode": "unspecified"
+    },
+    {
+      "place": "British International School",
+      "distance": "10 km",
+      "mode": "unspecified"
+    },
+    {
+      "place": "UWC Thailand school",
+      "distance": "11 km",
+      "mode": "unspecified"
+    },
+    {
+      "place": "Bangkok Hospital Phuket",
+      "distance": "17 km",
+      "mode": "unspecified"
+    },
+    {
+      "place": "Phuket Old Town",
+      "distance": "17 km",
+      "mode": "unspecified"
+    },
+    {
+      "place": "Phuket International Airport",
+      "distance": "18 km",
+      "mode": "unspecified"
+    }
+  ],
+  "unitTypes": [
+    {
+      "name": "Type A, 3 Bedroom Pool Villa",
+      "bedrooms": 3,
+      "bathrooms": 4,
+      "size": "372.72",
+      "landSqm": 390,
+      "price": 25800000,
+      "priceType": "Developer price list",
+      "furniturePrice": 1500000,
+      "availability": "Ready to move in (show villa)"
+    },
+    {
+      "name": "Type B, 4 Bedroom Pool Villa",
+      "bedrooms": 4,
+      "bathrooms": 4,
+      "size": "419.07",
+      "landSqm": 455.6,
+      "price": 29000000,
+      "priceType": "Developer price list",
+      "furniturePrice": 2200000,
+      "availability": "Off-plan villa"
+    },
+    {
+      "name": "Type C, 4 Bedroom Pool Villa",
+      "bedrooms": 4,
+      "bathrooms": 4,
+      "size": "449.93",
+      "landSqm": 474.8,
+      "price": 31000000,
+      "priceType": "Developer price list",
+      "furniturePrice": 2200000,
+      "availability": "Off-plan villa"
+    }
+  ],
+  "paymentPlan": [
+    "Reservation fee: THB 100,000",
+    "30% contract payment, 21 days after reservation",
+    "20% on completion of the foundation posts",
+    "15% on completion of the concrete structure",
+    "15% on completion of the walls and roof tiles",
+    "15% on completion of floor finishes, doors and windows",
+    "5% on completion and handover"
+  ],
+  "commonAreaFee": "THB 40 per sqm of plot area (billing period not stated)",
+  "sinkingFund": "THB 100,000, one-time",
+  "cover": "/assets/images/projects/the-baya-villas/the-baya-villas-show-villa-pool-pavilion.jpg",
+  "images": [
+    "/assets/images/projects/the-baya-villas/the-baya-villas-show-villa-pool-pavilion.jpg",
+    "/assets/images/projects/the-baya-villas/the-baya-villas-show-villa-pool-garden.jpg",
+    "/assets/images/projects/the-baya-villas/the-baya-villas-show-villa-living-dining.jpg",
+    "/assets/images/projects/the-baya-villas/the-baya-villas-show-villa-living-pool-view.jpg",
+    "/assets/images/projects/the-baya-villas/the-baya-villas-show-villa-kitchen-island.jpg",
+    "/assets/images/projects/the-baya-villas/the-baya-villas-show-villa-bedroom-pool-view.jpg",
+    "/assets/images/projects/the-baya-villas/the-baya-villas-show-villa-bathroom-outdoor-tub.jpg",
+    "/assets/images/projects/the-baya-villas/the-baya-villas-show-villa-upper-bedroom.jpg",
+    "/assets/images/projects/the-baya-villas/the-baya-villas-aerial-view.jpg",
+    "/assets/images/projects/the-baya-villas/the-baya-villas-villa-exterior-garden.jpg"
+  ],
+  "imageCaptions": [
+    "Show villa: pool and living pavilion",
+    "Show villa: swimming pool and garden",
+    "Show villa: living and dining room",
+    "Show villa: living room with pool view",
+    "Show villa: kitchen island and dining table",
+    "Show villa: bedroom facing the pool",
+    "Show villa: bathroom with outdoor bathtub",
+    "Show villa: upper-floor bedroom",
+    "Render: aerial view of the three villas",
+    "Render: two-storey villa with timber screens and single-storey living pavilion"
+  ],
+  "imagesStatus": "available",
+  "imageCredit": "Developer photos of the completed show villa, followed by artist renders. Furniture and finishes shown may not be included.",
+  "floorPlans": [
+    "/assets/images/floorplans/the-baya-villas/the-baya-villas-master-plan.jpg",
+    "/assets/images/floorplans/the-baya-villas/the-baya-villas-type-a-lower-floor.jpg",
+    "/assets/images/floorplans/the-baya-villas/the-baya-villas-type-a-upper-floor.jpg",
+    "/assets/images/floorplans/the-baya-villas/the-baya-villas-type-b-lower-floor.jpg",
+    "/assets/images/floorplans/the-baya-villas/the-baya-villas-type-b-upper-floor.jpg",
+    "/assets/images/floorplans/the-baya-villas/the-baya-villas-type-c-lower-floor.jpg",
+    "/assets/images/floorplans/the-baya-villas/the-baya-villas-type-c-upper-floor.jpg"
+  ],
+  "floorPlanCaptions": [
+    "Master plan of the three villas",
+    "Type A, lower floor",
+    "Type A, upper floor",
+    "Type B, lower floor",
+    "Type B, upper floor",
+    "Type C, lower floor",
+    "Type C, upper floor"
+  ],
+  "seoTitle": "The Baya Villas Phuket: 3-4 Bedroom Pool Villas for Sale",
+  "seoDescription": "Private pool villas near Bang Tao Beach, Si Sunthon: Type A show villa ready to move in, 3-4 bedrooms, from THB 25.8M. Floor plans and price list.",
+  "sources": [
+    {
+      "label": "The Baya Property (developer website and sales kit)",
+      "url": "https://www.thebayaproperty.com/"
+    },
+    {
+      "label": "MP Real Estate",
+      "url": "https://mp-real-estate.com/properties/the-baya-villas/"
+    },
+    {
+      "label": "Papaya Property",
+      "url": "https://papayaproperty.com/the-baya"
+    }
+  ],
+  "researchNotes": "2026-12-22: prices, plot and built-up sizes, payment schedule, fees and furniture packages from the developer 2026 price list; specs, floor plans and distances from the developer sales kit (Sep 2023); show villa photos from the developer marketing folder. Status (show villa complete, 2 off-plan) from developer, relayed by site owner. Ownership terms from agencies, not developer-confirmed. Completion date unverified, so omitted. 2026-12-22: developer (via site owner): Type A is the completed show villa, ready to move in; freehold and leasehold options. No further developer information."
+}

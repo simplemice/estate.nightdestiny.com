@@ -96,6 +96,19 @@
  "sale": [],
  "projects": [
   {
+   "slug": "the-baya-villas",
+   "url": "/projects/the-baya-villas/",
+   "kind": "project",
+   "title": "The Baya Villas",
+   "location": "Si Sunthon",
+   "type": "private pool villa",
+   "price": 25800000,
+   "currency": "THB",
+   "cover": "/assets/images/projects/the-baya-villas/the-baya-villas-show-villa-pool-pavilion.jpg",
+   "publishedAt": "2026-12-22",
+   "featured": false
+  },
+  {
    "slug": "i-leaf-prive-thalang-phuket",
    "url": "/projects/i-leaf-prive-thalang-phuket/",
    "kind": "project",
