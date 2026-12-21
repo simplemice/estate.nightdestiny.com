@@ -269,9 +269,9 @@
   "hub.ld": "Immobili a Phuket per zona",
   "hub.h1": "Immobili a Phuket per zona",
   "hub.sub": "Esplora i nuovi progetti per zona",
-  "hub.title": "Immobili a Phuket per zona | {site}",
-  "hub.desc": "Immobili a Phuket per zona: {list} e altre. Nuovi progetti di ville, townhouse e condomini. Richieste via WhatsApp.",
-  "hub.intro": "Scegli una zona per vedere i progetti che proponiamo, con prezzi di partenza pubblicizzati, tipologie e luoghi vicini. Le zone con un solo progetto rimandano direttamente alla sua pagina. Puoi anche consultare l’{link}.",
+  "hub.title": "Immobili a Phuket per zona: prezzi e progetti | {site}",
+  "hub.desc": "Immobili a Phuket in {n} zone, prezzi pubblicizzati da {price}: Bang Tao, Laguna, Rawai, Kamala e altre.",
+  "hub.intro": "Scegliete una zona per vedere i progetti, i prezzi di partenza pubblicizzati, le tipologie e i luoghi vicini. Il catalogo comprende {np} in {n} zone di Phuket, con prezzi pubblicizzati da {price}. Le zone con un solo progetto rimandano direttamente alla sua pagina. Potete consultare anche l’{link}.",
   "hub.link": "elenco completo dei progetti",
   "loc.h1": "Immobili in vendita {in}, Phuket",
   "loc.sub": [
@@ -942,5 +942,6 @@
   "loc.bytype.Condominium": "Condomini in vendita",
   "loc.bytype.Villa": "Ville in vendita",
   "loc.bytype.Townhouse": "Villette a schiera in vendita",
-  "loc.bytype.note": "Prezzo di partenza pubblicizzato più basso per tipologia. «Su progetto» include i progetti in prevendita e in costruzione. Verificate prezzo, disponibilità e forma di proprietà di ogni unità."
+  "loc.bytype.note": "Prezzo di partenza pubblicizzato più basso per tipologia. «Su progetto» include i progetti in prevendita e in costruzione. Verificate prezzo, disponibilità e forma di proprietà di ogni unità.",
+  "hub.from": "Da {price}"
 }

@@ -1330,13 +1330,16 @@ function locationPage(g) {
 const OTHER_LOCS = [...locGroups.values()].filter((g) => !LOCS.includes(g)).sort((x, y) => x.name.localeCompare(y.name));
 const ALL_LOCS = [...LOCS, ...OTHER_LOCS].sort((a, b) => b.projects.length - a.projects.length || a.name.localeCompare(b.name));
 function locationsHub() {
+  const low = (ps) => Math.min(...ps.map((p) => facts(p).price || Infinity));
+  const all = ALL_LOCS.flatMap((g) => g.projects), min = low(all);
+  const vars = { n: ALL_LOCS.length, np: countLine(all.length, 'project'), price: money(min) };
   const body = `${pageHead(T('hub.h1'), T('hub.sub'), [['/', T('nav.home')], ['', T('nav.locations')]])}
 	<section class="spad-2"><div class="container">
-		<p>${T('hub.intro', { link: `<a href="${lp('/projects/')}">${T('hub.link')}</a>` })}</p>
-		<div class="loc-grid">${ALL_LOCS.map((g) => `<a class="loc-chip" href="${g.projects.length === 1 && !LOCS.includes(g) ? url(g.projects[0]) : lp(g.url)}"><strong>${esc(areaName(g.name))}</strong><span>${countLine(g.projects.length, 'project')}</span></a>`).join('')}</div>
+		<p>${T('hub.intro', { ...vars, link: `<a href="${lp('/projects/')}">${T('hub.link')}</a>` })}</p>
+		<div class="loc-grid">${ALL_LOCS.map((g) => `<a class="loc-chip" href="${g.projects.length === 1 && !LOCS.includes(g) ? url(g.projects[0]) : lp(g.url)}"><strong>${esc(areaName(g.name))}</strong><span>${countLine(g.projects.length, 'project')}</span>${isFinite(low(g.projects)) ? `<span class="loc-from">${T('hub.from', { price: money(low(g.projects)) })}</span>${usd(low(g.projects))}` : ''}</a>`).join('')}</div>
 	</div></section>
 	${jsonLd({ '@context': 'https://schema.org', '@type': 'ItemList', name: T('hub.ld'), inLanguage: LANG_META[LANG].htmlLang, itemListElement: LOCS.map((g, i) => ({ '@type': 'ListItem', position: i + 1, url: SITE + lp(g.url), name: areaName(g.name) })) })}`;
-  return layout({ title: T('hub.title', { site: settings.siteName }), description: clip(T('hub.desc', { list: LOCS.slice(0, 6).map((g) => areaName(g.name)).join(', ') })), pathname: '/locations/', active: 'locations', body });
+  return layout({ title: T('hub.title', { site: settings.siteName }), description: clip(T('hub.desc', vars)), pathname: '/locations/', active: 'locations', body });
 }
 function errorPageHtml(kind) {
   const home = lp('/');

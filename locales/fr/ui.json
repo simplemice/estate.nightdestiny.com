@@ -269,9 +269,9 @@
   "hub.ld": "Immobilier à Phuket par quartier",
   "hub.h1": "L’immobilier à Phuket par quartier",
   "hub.sub": "Parcourez nos programmes neufs par quartier",
-  "hub.title": "Immobilier à Phuket par quartier | {site}",
-  "hub.desc": "Immobilier à Phuket par quartier : {list} et plus. Programmes neufs de villas, maisons de ville et condos. Contact WhatsApp.",
-  "hub.intro": "Choisissez un quartier pour voir les programmes que nous y proposons, avec prix de départ annoncés, types de biens et lieux à proximité. Les quartiers n’ayant qu’un programme renvoient directement à sa page. Vous pouvez aussi consulter la {link}.",
+  "hub.title": "Immobilier à Phuket par quartier : prix et programmes | {site}",
+  "hub.desc": "Immobilier à Phuket dans {n} quartiers, prix annoncés dès {price} : Bang Tao, Laguna, Rawai, Kamala et plus.",
+  "hub.intro": "Choisissez un quartier pour voir ses programmes, les prix de départ annoncés, les types de biens et les lieux à proximité. Notre catalogue réunit {np} dans {n} quartiers de Phuket, avec des prix annoncés à partir de {price}. Les quartiers à programme unique renvoient directement à sa page. Vous pouvez aussi consulter la {link}.",
   "hub.link": "liste complète des programmes",
   "loc.h1": "Biens à vendre {in}, Phuket",
   "loc.sub": [
@@ -942,5 +942,6 @@
   "loc.bytype.Condominium": "Condos à vendre",
   "loc.bytype.Villa": "Villas à vendre",
   "loc.bytype.Townhouse": "Maisons de ville à vendre",
-  "loc.bytype.note": "Prix de départ annoncé le plus bas par type. « Sur plan » regroupe les programmes en prévente et en construction. Vérifiez le prix, la disponibilité et le régime de propriété de chaque lot."
+  "loc.bytype.note": "Prix de départ annoncé le plus bas par type. « Sur plan » regroupe les programmes en prévente et en construction. Vérifiez le prix, la disponibilité et le régime de propriété de chaque lot.",
+  "hub.from": "Dès {price}"
 }
