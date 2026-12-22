@@ -17,6 +17,10 @@ npm-debug.log*
 
 # internal docs, SEO reports and research - not part of the published site
 docs/
+# every Markdown file is internal: keep them in docs/ and never publish them (the site is plain HTML)
+*.md
+# ...except the repository README, which stays in the root and is published
+!/README.md
 SEO_*.md
 NEW_PHUKET_PROJECTS_RESEARCH_REPORT.md
 PAGES_CMS_IMPLEMENTATION_REPORT.md
