@@ -1,0 +1,17 @@
+{
+  "title": "The Manour",
+  "published": true,
+  "featured": false,
+  "publishedAt": "2026-11-12",
+  "project": "content/projects/the-manour.json",
+  "propertyType": "Villa",
+  "location": "Thalang (Thep Krasattri)",
+  "currency": "THB",
+  "shortDescription": "A small off-plan villa project of six units in Thep Krasattri, Thalang, reported by a property portal as 3-bedroom, 3-bathroom villas of about 262 sqm.",
+  "facilities": [],
+  "nearby": [],
+  "images": [],
+  "availability": "Available",
+  "price": 25780000,
+  "ownership": "Leasehold"
+}
