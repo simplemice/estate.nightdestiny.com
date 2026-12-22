@@ -1,16 +1,20 @@
 {
+  "project": "content/projects/the-baya-villas.json",
   "title": "The Baya Villas",
   "published": true,
   "featured": false,
   "publishedAt": "2026-12-22",
-  "project": "content/projects/the-baya-villas.json",
   "propertyType": "Villa",
   "location": "Si Sunthon",
+  "price": 25800000,
   "currency": "THB",
+  "pricePeriod": "month",
   "shortDescription": "Three private pool villas with 3 or 4 bedrooms in Si Sunthon near Bang Tao Beach; the Type A show villa is ready to move in.",
-  "facilities": [],
-  "nearby": [],
-  "images": [],
-  "availability": "Available",
-  "price": 25800000
+  "video": {
+    "enabled": true,
+    "youtubeUrl": "https://youtube.com/shorts/dQKVulH8fi8",
+    "title": "The Baya type A (showvilla)",
+    "orientation": "vertical"
+  },
+  "availability": "Available"
 }
