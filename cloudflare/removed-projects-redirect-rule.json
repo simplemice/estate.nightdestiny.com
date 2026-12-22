@@ -1,0 +1,20 @@
+{
+  "_note": "PREPARED, NOT APPLIED. Cloudflare Bulk Redirects (free plan: 5 lists, 15 rules, 10,000 URLs). 1) Create list 'removed_projects' (kind redirect) from the CSV (columns: source, target, status, preserve_query_string, include_subdomains, subpath_matching, preserve_path_suffix). 2) Create one Bulk Redirect Rule enabling it. Redirect targets are live 200 pages: no chains, none to the homepage.",
+  "list": {
+    "name": "removed_projects",
+    "kind": "redirect",
+    "description": "Removed project pages to their area guides (5 languages)"
+  },
+  "rule": {
+    "description": "Removed project pages -> area pages",
+    "expression": "http.request.full_uri in $removed_projects",
+    "action": "redirect",
+    "action_parameters": {
+      "from_list": {
+        "name": "removed_projects",
+        "key": "http.request.full_uri"
+      }
+    }
+  },
+  "items": 25
+}
