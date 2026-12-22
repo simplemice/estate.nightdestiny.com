@@ -1434,9 +1434,13 @@ function projectVideo(p) {
   const thumb = v.thumbnail && exists(v.thumbnail)
     ? img(v.thumbnail, title, { sizes: v.landscape ? '(max-width: 991px) 100vw, 720px' : '(max-width: 575px) 90vw, 360px', cls: 'pv-img' })
     : `<img class="pv-img" src="https://i.ytimg.com/vi/${v.id}/maxresdefault.jpg" data-fb="https://i.ytimg.com/vi/${v.id}/hqdefault.jpg" alt="${esc(title)}" width="1280" height="720" loading="lazy" decoding="async" referrerpolicy="no-referrer">`;
-  return `<h2 class="sec-h sec-sub">${esc(title)}</h2>${v.description ? `<p class="pv-desc">${esc(v.description)}</p>` : ''}
+  return `<h2 class="sec-h sec-sub" id="project-video">${esc(title)}</h2>${v.description ? `<p class="pv-desc">${esc(v.description)}</p>` : ''}
 					<div class="pv ${v.landscape ? 'pv-land' : 'pv-port'}" data-yt="${v.id}" data-title="${esc(title)}"><button type="button" class="pv-play" aria-label="${esc(T('video.play'))}: ${esc(title)}">${thumb}<span class="pv-btn" aria-hidden="true"><svg viewBox="0 0 24 24" width="28" height="28"><path d="M8 5v14l11-7z"/></svg></span></button></div>
 					<noscript><p class="ds-note"><a href="${yt}" target="_blank" rel="noopener">${T('video.watch_yt')}</a></p></noscript>`;
+}
+// Sidebar shortcut that jumps to the video section; empty when the page has no video.
+function videoJump(p) {
+  return videoOf(p) ? `<a class="pv-jump" href="#project-video"><i class="fa fa-play-circle"></i> ${esc(T('video.jump'))}</a>` : '';
 }
 // VideoObject JSON-LD only when the editor supplied the real upload date (Google requires it); nothing is invented.
 function videoLd(p, pageUrl) {
@@ -1487,8 +1491,8 @@ function propertyPage(p) {
 					<h2 class="sec-h">${T('about_property')}</h2>
 					${cat === 'rent' ? `<ul class="ec-specs ec-rent-specs rent-chips">${rentChips(p)}</ul><p class="rent-lead">${esc(rentLead)}</p>${p._proj ? `<p class="rent-projlink"><a href="${lp(`/projects/${p._proj.slug}/`)}">${esc(T('rental.project_link', { n: p._proj.name }))}</a></p>` : ''}` : ''}
 					<div class="desc">${paras(fld(p, 'description'))}</div>
-					${projectVideo(p)}
 					${p.facilities?.length ? `<h2 class="sec-h sec-sub">${T('facilities')}</h2>${list_(fldArr(p, 'facilities'))}` : ''}
+					${projectVideo(p)}
 					${nearby(p)}
 				</div>
 				<div class="col-lg-4">
@@ -1501,6 +1505,7 @@ function propertyPage(p) {
 							${spec('spec.living_area', num(p.livingArea) !== null ? (rf?.areaUpTo ? rentArea(rf) : I.sqm(p.livingArea)) : '')}${spec('spec.land_area', num(p.landArea) !== null ? I.sqm(p.landArea) : '')}
 							${spec('spec.floor', p.floor)}${spec('spec.ownership', ownName(p.ownership))}${spec('spec.furnishing', tx(p.furnishing, 'furnishing'))}${spec('spec.year_built', p.yearBuilt)}
 						</tbody></table>
+						${videoJump(p)}
 						${cat === 'rent' ? `<p class="rent-notice rent-notice-side">${esc(T('rental.notice'))}</p>${rentRequestBtn(p, 'primary-btn rent-request rent-request-block')}` : ''}${waBtn(waMsg[cat](t), 'wa-btn wa-block', T('inquire_wa'))}
 					</aside>
 				</div>
@@ -1581,8 +1586,8 @@ function projectPage(p) {
 					<h2 class="sec-h">${T('overview')}</h2>
 					<div class="desc">${paras(fld(p, 'description'))}</div>
 					${projGlance(p)}
-					${projectVideo(p)}
 					${p.facilities?.length ? `<h2 class="sec-h sec-sub">${T('facilities')}</h2>${list_(fldArr(p, 'facilities'))}` : ''}
+					${projectVideo(p)}
 					${units}${plans}${payBlock}${near}${faqBlock}
 					${p.googleMapsUrl ? `<p class="map-link"><a href="${esc(p.googleMapsUrl)}" target="_blank" rel="noopener">${T('open_gmaps')}</a></p>` : ''}
 				</div>
@@ -1599,6 +1604,7 @@ function projectPage(p) {
 							${spec('spec.parking', tx(p.parking, 'parking'))}${spec('spec.furniture', tx(p.furniture, 'furniture'))}${spec('spec.ownership', p.ownership.map((o) => ownName(o)).join(' / '))}
 							${spec('spec.construction_start', p.constructionStart)}${spec('spec.completion', tx(p.completionDate, 'completionDate'))}
 						</tbody></table>
+						${videoJump(p)}
 						${I.over.guides['phuket-rental-yield-calculator'] ? `<p class="ds-note yc-proj-link"><a href="${esc(calcLink(p))}" rel="nofollow"><i class="fa fa-calculator" aria-hidden="true"></i> ${T('yc.proj_link')}</a></p>` : ''}
 						${waBtn(waMsg.project(t, p.location), 'wa-btn wa-block', T('inquire_wa'))}
 ${wcBtn() ? `						${wcBtn()}

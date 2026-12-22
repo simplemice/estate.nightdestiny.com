@@ -334,3 +334,9 @@ html.rd-open{overflow:hidden}
 .rd-est span{display:block;font-size:13px;opacity:.75;margin-top:2px}
 .loc-chip span.loc-from{color:#946025;font-weight:700;font-size:15px;margin-top:8px}
 .loc-chip .usd{margin-top:0;min-height:1.4em}
+
+/* sidebar shortcut to the project video */
+.pv-jump{display:block;text-align:center;margin:0 0 12px;padding:11px 16px;border:1px solid #946025;color:#946025;font-weight:700;font-size:14px;border-radius:2px}
+.pv-jump i{margin-right:6px}
+.pv-jump:hover{background:#946025;color:#fff;text-decoration:none}
+#project-video{scroll-margin-top:80px}
