@@ -736,7 +736,7 @@ function projSaleCard(proj) {
     p.completionDate ? `<li><i class="fa fa-calendar"></i> ${esc(tx(p.completionDate, 'completionDate'))}</li>` : '',
   ].join('');
   const typeKey = p.projectType === 'Villas' ? 'Villa' : p.projectType === 'Condominium' ? 'Condo' : p.projectType;
-  const searchParts = [t, p.developer, p.location, p.projectType, sdEn, ...(e.facilities?.length ? e.facilities : p.facilities || [])];
+  const searchParts = [t, ...(Array.isArray(proj.alternateNames) ? proj.alternateNames : []), p.developer, p.location, p.projectType, sdEn, ...(e.facilities?.length ? e.facilities : p.facilities || [])];
   const data = ` data-kind="project"${isTitle(p) ? ' data-priority="1"' : ''} data-price="${sp ?? ''}" data-beds="${beds}" data-baths="${baths}" data-area="${area}" data-date="${Date.parse(e.publishedAt || p.publishedAt) || 0}" data-location="${esc(areaKey(p))}" data-type="${esc(typeKeyOf(p))}" data-ownership="${esc(own)}" data-search="${LANG === DEFAULT_LANG ? esc(searchParts.join(' ').toLowerCase()) : both(searchParts, loc, type, sd, fldArr(proj, 'facilities'))}"`;
   return `<div class="col-lg-4 col-md-6 js-card"${data}>
 	<article class="estate-card">
@@ -944,7 +944,7 @@ function listingPage(category, list, extra = []) {
 		</div>
 	</section>${rg ? rg.faqHtml : ''}${rg ? (() => { return (rg.faq.length ? jsonLd({ '@context': 'https://schema.org', '@type': 'FAQPage', inLanguage: LANG_META[LANG].htmlLang, mainEntity: rg.faq.map((x) => ({ '@type': 'Question', name: x.question, acceptedAnswer: { '@type': 'Answer', text: plainText(x.answer) } })) }) : ''); })() : ''}`;
   const rgSeo = rentC && RENT_GUIDE ? (LANG === DEFAULT_LANG ? RENT_GUIDE : (() => { try { return readJson(path.join(ROOT, `locales/${LANG}/rent-guide.json`)); } catch { return {}; } })()) : {};
-  return layout({ title: rgSeo.seoTitle || T(rentC ? 'rent.title' : 'sale.title', { site: settings.siteName }), description: rgSeo.seoDescription || desc, pathname: `/${category}/`, active: category, body: rentC ? body + rentalDialog().html : body, scripts: rentC ? rentalDialog().scripts : '', ogImage: (list[0] || extra[0])?.cover, i18nJs: true, entities: [{ '@type': 'ItemList', name: h1, itemListElement: list.concat(extra).slice(0, 50).map((x, i) => ({ '@type': 'ListItem', position: i + 1, url: SITE + url(x), name: x.name || title(x) })) }] });
+  return layout({ title: rgSeo.seoTitle || T(rentC ? 'rent.title' : 'sale.title', { site: settings.siteName }), description: rgSeo.seoDescription || desc, pathname: `/${category}/`, active: category, body: rentC ? body + rentalDialog().html : body, scripts: rentC ? rentalDialog().scripts : '', ogImage: (list[0] || extra[0])?.cover, i18nJs: true, entities: [{ '@type': 'CollectionPage', '@id': SITE + lp(`/${category}/`) + '#collection', url: SITE + lp(`/${category}/`), name: h1, description: desc, inLanguage: LANG_META[LANG].htmlLang, isPartOf: { '@id': WEBSITE_ID() } }, { '@type': 'ItemList', name: h1, itemListElement: list.concat(extra).slice(0, 50).map((x, i) => ({ '@type': 'ListItem', position: i + 1, url: SITE + url(x), name: x.name || title(x) })) }] });
 }
 
 function catalogFilter(list, lock) {
@@ -1582,7 +1582,7 @@ function projectPage(p) {
   const pageUrl = SITE + url(p);
   const ld = { '@context': 'https://schema.org', '@type': 'WebPage', '@id': pageUrl + '#webpage', url: pageUrl, name: projTitle(p), description: desc, inLanguage: LANG_META[LANG].htmlLang, isPartOf: { '@id': WEBSITE_ID() }, breadcrumb: { '@id': pageUrl + '#breadcrumb' },
     ...(p.cover ? { primaryImageOfPage: { '@type': 'ImageObject', url: SITE + p.cover } } : {}),
-    mainEntity: { '@type': p.category === 'Condominium' ? 'ApartmentComplex' : 'Residence', '@id': pageUrl + '#project', name: t, url: pageUrl, ...([p.cover, ...p.images].filter(Boolean).length ? { image: [p.cover, ...p.images].filter(Boolean).map((i) => SITE + i) } : {}), address: { '@type': 'PostalAddress', addressLocality: areaName(areaOf(p.location)), addressRegion: T('phuket'), addressCountry: 'TH' }, ...(p.coordinates?.lat ? { geo: { '@type': 'GeoCoordinates', latitude: p.coordinates.lat, longitude: p.coordinates.lng } } : {}), ...projLdFacts(p) } };
+    mainEntity: { '@type': p.category === 'Condominium' ? 'ApartmentComplex' : 'Residence', '@id': pageUrl + '#project', name: t, ...(Array.isArray(p.alternateNames) && p.alternateNames.length ? { alternateName: p.alternateNames } : {}), url: pageUrl, ...([p.cover, ...p.images].filter(Boolean).length ? { image: [p.cover, ...p.images].filter(Boolean).map((i) => SITE + i) } : {}), address: { '@type': 'PostalAddress', addressLocality: areaName(areaOf(p.location)), addressRegion: T('phuket'), addressCountry: 'TH' }, ...(p.coordinates?.lat ? { geo: { '@type': 'GeoCoordinates', latitude: p.coordinates.lat, longitude: p.coordinates.lng } } : {}), ...projLdFacts(p) } };
   const lpg = locPageFor(p);
   const body = `${pageHead(t, T('sub.type_in', { type: cat, loc }), crumbs)}
 	<section class="spad-2 detail-section">
