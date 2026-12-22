@@ -385,7 +385,14 @@ const navHtml = (active, cls = '') => `<nav class="mainmenu ${cls}"><ul>${NAV.fi
 
 // Language switcher (native <details> dropdown): links go to the equivalent page in the other language, or that language's home page, so they can never 404.
 const langSwitch = (pathname, cls = '', has = LANGS) => { const flag = (m) => `<img src="/img/flags/${m.flag}.svg" width="18" height="12" alt="" decoding="async">`; const me = LANG_META[LANG];
-  return `<details class="lang-switch ${cls}" translate="no"><summary aria-label="${esc(`${T('lang.label')}: ${me.name}`)}">${flag(me)}<span>${me.code}</span></summary><ul>${LANGS.map((l) => { const m = LANG_META[l]; const cur = l === LANG; return `<li><a href="${lpFor(l, cur || has.includes(l) ? pathname : '/')}" hreflang="${m.hreflang}" lang="${m.htmlLang}"${cur ? ' class="is-active" aria-current="true"' : ''}>${flag(m)}<span>${m.name} (${l.toUpperCase()})</span></a></li>`; }).join('')}</ul></details>`; };
+  return `<details class="lang-switch ${cls}" translate="no"><summary aria-label="${esc(`${T('lang.label')}: ${me.name}`)}">${flag(me)}<span>${me.code}</span></summary><ul>${LANGS.map((l) => { const m = LANG_META[l]; const cur = l === LANG; return `<li><a href="${lpFor(l, cur || has.includes(l) ? pathname : '/')}" hreflang="${m.hreflang}" lang="${m.htmlLang}" data-lang="${l}"${cur ? ' class="is-active" aria-current="true"' : ''}>${flag(m)}<span>${m.name} (${l.toUpperCase()})</span></a></li>`; }).join('')}</ul></details>`; };
+
+// First-visit language detection (see js/lang-detect.js). Inlined in the <head> of indexable English pages only, so a saved choice redirects before first paint.
+const LANG_DETECT_JS = (() => {
+  const cfg = { key: 'nd_lang', geo: '/api/geo', alt: Object.fromEntries(LANGS.map((l) => [l, LANG_META[l].hreflang])), home: Object.fromEntries(LANGS.map((l) => [l, LANG_META[l].prefix + '/'])) };
+  return fs.readFileSync(path.join(ROOT, 'js/lang-detect.js'), 'utf8').replace('/*CFG*/ null', JSON.stringify(cfg))
+    .replace(/\/\*[\s\S]*?\*\//g, '').replace(/\s+\/\/ [^\n]*$/gm, '').replace(/^[ \t]+/gm, '').replace(/\n{2,}/g, '\n').trim();
+})();
 
 let CRUMBS = []; // set by pageHead(); turned into BreadcrumbList JSON-LD by layout()
 const AGENT = () => ({ '@type': 'RealEstateAgent', '@id': SITE + '/#agent', name: settings.siteName, url: SITE + lp('/'), logo: { '@type': 'ImageObject', url: SITE + '/img/logo.png', width: 621, height: 401 }, image: SITE + '/img/logo.png', email: settings.email, telephone: '+' + WA_TEL, address: { '@type': 'PostalAddress', addressLocality: 'Phuket', addressCountry: 'TH' }, areaServed: { '@type': 'AdministrativeArea', name: T('ld.area_served') }, sameAs: SOCIAL.map((d) => d.url) });
@@ -420,7 +427,7 @@ ${/^G-[A-Z0-9]+$/.test(settings.gaMeasurementId || '') ? `	<!-- Google tag (gtag
 ` : ''}	<meta name="description" content="${esc(description)}">
 	<meta name="viewport" content="width=device-width, initial-scale=1.0">
 	<link rel="canonical" href="${esc(canonical)}">
-${alternates}	<meta property="og:title" content="${esc(ogTitle || t)}">
+${alternates}${alternates && LANG === DEFAULT_LANG ? `\t<script>${LANG_DETECT_JS}</script>\n` : ''}	<meta property="og:title" content="${esc(ogTitle || t)}">
 	<meta property="og:description" content="${esc(ogDescription || description)}">
 	<meta name="robots" content="${noindex || (LANG !== DEFAULT_LANG && !langs.includes(LANG)) ? 'noindex,follow' : 'index,follow,max-image-preview:large,max-snippet:-1'}">
 	<meta property="og:site_name" content="${esc(settings.siteName)}">
@@ -535,6 +542,7 @@ ${alternates}	<meta property="og:title" content="${esc(ogTitle || t)}">
 	${i18nJs ? `<script type="application/json" id="i18n-data">${JSON.stringify(Object.fromEntries(Object.entries(I.ui).filter(([k]) => k.startsWith('js.')))).replace(/</g, '\\u003c')}</script>\n\t` : ''}<script src="/js/jquery-3.3.1.min.js" defer></script>
 	${lightbox ? '<script src="/js/jquery.magnific-popup.min.js" defer></script>' : ''}
 	<script src="/js/jquery.slicknav.js" defer></script>
+	<script src="/js/lang-pref.js?v=${fileHash('js/lang-pref.js')}" defer></script>
 	<script src="/js/main.js?v=${JS_V.main}" defer></script>
 	<script src="/js/estate.js?v=${JS_V.estate}" defer></script>${wechatOn() ? `
 	<script src="/js/wechat.js?v=${fileHash('js/wechat.js')}" defer></script>` : ''}

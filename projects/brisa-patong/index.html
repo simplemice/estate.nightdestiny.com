@@ -16,6 +16,79 @@
 	<link rel="alternate" hreflang="fr" href="https://estate.nightdestiny.com/fr/projects/brisa-patong/">
 	<link rel="alternate" hreflang="it" href="https://estate.nightdestiny.com/it/projects/brisa-patong/">
 	<link rel="alternate" hreflang="x-default" href="https://estate.nightdestiny.com/projects/brisa-patong/">
+	<script>(function (root, factory) {
+var api = factory();
+if (typeof module === 'object' && module.exports) module.exports = api;
+else api.run(root);
+})(typeof window !== 'undefined' ? window : this, function () {
+var CFG = {"key":"nd_lang","geo":"/api/geo","alt":{"en":"en","ru":"ru","zh":"zh-Hans","fr":"fr","it":"it"},"home":{"en":"/","ru":"/ru/","zh":"/zh/","fr":"/fr/","it":"/it/"}};
+var DAY = 864e5;
+var COUNTRY = { FR: 'fr', IT: 'it', CN: 'zh', RU: 'ru' };
+var SUPPORTED = ['en', 'ru', 'zh', 'fr', 'it'];
+var BOT = /bot|crawl|spider|slurp|mediapartners|facebookexternalhit|bingpreview|lighthouse|pagespeed|gtmetrix|headless|prerender|yandex|baidu|duckduck|ahrefs|semrush|mj12/i;
+function fromBrowser(list) {
+for (var i = 0; i < (list || []).length; i++) {
+var p = String(list[i] || '').toLowerCase().split('-')[0];
+if (SUPPORTED.indexOf(p) > -1) return p;
+}
+return null;
+}
+function pick(country, langs) {
+var c = String(country || '').toUpperCase();
+return COUNTRY[c] || fromBrowser(langs) || 'en';
+}
+function valid(rec, now) {
+return !!rec && SUPPORTED.indexOf(rec.l) > -1 && typeof rec.x === 'number' && rec.x > now;
+}
+function target(lang, altHref, cfg) {
+var path = '';
+if (altHref) { try { path = new URL(altHref, 'https://x.invalid').pathname; } catch (e) { path = ''; } }
+return path || (cfg.home && cfg.home[lang]) || '';
+}
+function isLocalHost(h) { return h === 'localhost' || h === '127.0.0.1' || h === '[::1]'; }
+function run(w) {
+var d = w.document, nav = w.navigator, loc = w.location;
+if (!CFG || nav.webdriver || BOT.test(nav.userAgent || '')) return;
+function store() { try { return w.localStorage; } catch (e) { return null; } }
+function read() {
+var raw = null, rec = null;
+try { var s = store(); raw = s && s.getItem(CFG.key); if (!raw) { var m = d.cookie.match(new RegExp('(?:^|; )' + CFG.key + '=([^;]*)')); raw = m && decodeURIComponent(m[1]); } rec = raw && JSON.parse(raw); } catch (e) { rec = null; }
+return valid(rec, Date.now()) ? rec : null;
+}
+function write(lang, kind, days) {
+var rec = JSON.stringify({ l: lang, s: kind, x: Date.now() + days * DAY });
+try { var s = store(); if (s) s.setItem(CFG.key, rec); } catch (e) {}
+try { d.cookie = CFG.key + '=' + encodeURIComponent(rec) + ';path=/;max-age=' + days * 86400 + ';SameSite=Lax' + (loc.protocol === 'https:' ? ';Secure' : ''); } catch (e) {}
+}
+function go(lang) {
+if (lang === 'en') return;
+var a = d.querySelector('link[rel="alternate"][hreflang="' + (CFG.alt[lang] || lang) + '"]');
+var path = target(lang, a && a.getAttribute('href'), CFG);
+if (!path || path === loc.pathname) return;
+loc.replace(path + loc.search + loc.hash);
+}
+var rec = read();
+if (rec) { go(rec.l); return; }
+var langs = nav.languages && nav.languages.length ? nav.languages : [nav.language || nav.userLanguage];
+var finished = false;
+function fin(country) {
+if (finished) return; finished = true;
+var lang = pick(country, langs);
+write(lang, 'auto', country ? 30 : 1);
+go(lang);
+}
+var dev = isLocalHost(loc.hostname) && /[?&]nd_geo=([A-Za-z]{2}|none)/.exec(loc.search);
+if (dev) { fin(dev[1].toLowerCase() === 'none' ? null : dev[1]); return; }
+if (!w.fetch) { fin(null); return; }
+var ctl = w.AbortController ? new w.AbortController() : null;
+var timer = w.setTimeout(function () { if (ctl) ctl.abort(); fin(null); }, 1500);
+w.fetch(CFG.geo, { cache: 'no-store', credentials: 'omit', signal: ctl ? ctl.signal : undefined })
+.then(function (r) { return r.ok ? r.json() : null; })
+.then(function (j) { w.clearTimeout(timer); fin(j && /^[A-Za-z]{2}$/.test(j.country || '') ? j.country : null); })
+.catch(function () { w.clearTimeout(timer); fin(null); });
+}
+return { pick: pick, fromBrowser: fromBrowser, valid: valid, target: target, run: run, _cfg: function (c) { CFG = c; } };
+});</script>
 	<meta property="og:title" content="BRISA Patong by Sansiri | Condos near Patong Beach">
 	<meta property="og:description" content="BRISA Patong by Sansiri: 389 one- and two-bedroom condos of 30-71 sqm in three 8-storey buildings, about 900 m from Patong Beach. From THB 3.99M.">
 	<meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1">
@@ -47,11 +120,11 @@
 </head>
 <body>
 	<div class="offcanvas-menu-overlay"></div>
-	<details class="lang-switch lang-switch-bar" translate="no"><summary aria-label="Language: English"><img src="/img/flags/gb.svg" width="18" height="12" alt="" decoding="async"><span>EN</span></summary><ul><li><a href="/projects/brisa-patong/" hreflang="en" lang="en" class="is-active" aria-current="true"><img src="/img/flags/gb.svg" width="18" height="12" alt="" decoding="async"><span>English (EN)</span></a></li><li><a href="/ru/projects/brisa-patong/" hreflang="ru" lang="ru"><img src="/img/flags/ru.svg" width="18" height="12" alt="" decoding="async"><span>Русский (RU)</span></a></li><li><a href="/zh/projects/brisa-patong/" hreflang="zh-Hans" lang="zh-Hans"><img src="/img/flags/cn.svg" width="18" height="12" alt="" decoding="async"><span>简体中文 (ZH)</span></a></li><li><a href="/fr/projects/brisa-patong/" hreflang="fr" lang="fr"><img src="/img/flags/fr.svg" width="18" height="12" alt="" decoding="async"><span>Français (FR)</span></a></li><li><a href="/it/projects/brisa-patong/" hreflang="it" lang="it"><img src="/img/flags/it.svg" width="18" height="12" alt="" decoding="async"><span>Italiano (IT)</span></a></li></ul></details>
+	<details class="lang-switch lang-switch-bar" translate="no"><summary aria-label="Language: English"><img src="/img/flags/gb.svg" width="18" height="12" alt="" decoding="async"><span>EN</span></summary><ul><li><a href="/projects/brisa-patong/" hreflang="en" lang="en" data-lang="en" class="is-active" aria-current="true"><img src="/img/flags/gb.svg" width="18" height="12" alt="" decoding="async"><span>English (EN)</span></a></li><li><a href="/ru/projects/brisa-patong/" hreflang="ru" lang="ru" data-lang="ru"><img src="/img/flags/ru.svg" width="18" height="12" alt="" decoding="async"><span>Русский (RU)</span></a></li><li><a href="/zh/projects/brisa-patong/" hreflang="zh-Hans" lang="zh-Hans" data-lang="zh"><img src="/img/flags/cn.svg" width="18" height="12" alt="" decoding="async"><span>简体中文 (ZH)</span></a></li><li><a href="/fr/projects/brisa-patong/" hreflang="fr" lang="fr" data-lang="fr"><img src="/img/flags/fr.svg" width="18" height="12" alt="" decoding="async"><span>Français (FR)</span></a></li><li><a href="/it/projects/brisa-patong/" hreflang="it" lang="it" data-lang="it"><img src="/img/flags/it.svg" width="18" height="12" alt="" decoding="async"><span>Italiano (IT)</span></a></li></ul></details>
 	<button type="button" class="canvas-open" aria-label="Open menu"><i class="icon_menu"></i></button>
 	<div class="offcanvas-menu-wrapper">
 		<button type="button" class="canvas-close" aria-label="Close menu"><i class="icon_close"></i></button>
-		<details class="lang-switch lang-switch-m" translate="no"><summary aria-label="Language: English"><img src="/img/flags/gb.svg" width="18" height="12" alt="" decoding="async"><span>EN</span></summary><ul><li><a href="/projects/brisa-patong/" hreflang="en" lang="en" class="is-active" aria-current="true"><img src="/img/flags/gb.svg" width="18" height="12" alt="" decoding="async"><span>English (EN)</span></a></li><li><a href="/ru/projects/brisa-patong/" hreflang="ru" lang="ru"><img src="/img/flags/ru.svg" width="18" height="12" alt="" decoding="async"><span>Русский (RU)</span></a></li><li><a href="/zh/projects/brisa-patong/" hreflang="zh-Hans" lang="zh-Hans"><img src="/img/flags/cn.svg" width="18" height="12" alt="" decoding="async"><span>简体中文 (ZH)</span></a></li><li><a href="/fr/projects/brisa-patong/" hreflang="fr" lang="fr"><img src="/img/flags/fr.svg" width="18" height="12" alt="" decoding="async"><span>Français (FR)</span></a></li><li><a href="/it/projects/brisa-patong/" hreflang="it" lang="it"><img src="/img/flags/it.svg" width="18" height="12" alt="" decoding="async"><span>Italiano (IT)</span></a></li></ul></details>
+		<details class="lang-switch lang-switch-m" translate="no"><summary aria-label="Language: English"><img src="/img/flags/gb.svg" width="18" height="12" alt="" decoding="async"><span>EN</span></summary><ul><li><a href="/projects/brisa-patong/" hreflang="en" lang="en" data-lang="en" class="is-active" aria-current="true"><img src="/img/flags/gb.svg" width="18" height="12" alt="" decoding="async"><span>English (EN)</span></a></li><li><a href="/ru/projects/brisa-patong/" hreflang="ru" lang="ru" data-lang="ru"><img src="/img/flags/ru.svg" width="18" height="12" alt="" decoding="async"><span>Русский (RU)</span></a></li><li><a href="/zh/projects/brisa-patong/" hreflang="zh-Hans" lang="zh-Hans" data-lang="zh"><img src="/img/flags/cn.svg" width="18" height="12" alt="" decoding="async"><span>简体中文 (ZH)</span></a></li><li><a href="/fr/projects/brisa-patong/" hreflang="fr" lang="fr" data-lang="fr"><img src="/img/flags/fr.svg" width="18" height="12" alt="" decoding="async"><span>Français (FR)</span></a></li><li><a href="/it/projects/brisa-patong/" hreflang="it" lang="it" data-lang="it"><img src="/img/flags/it.svg" width="18" height="12" alt="" decoding="async"><span>Italiano (IT)</span></a></li></ul></details>
 		<nav class="mainmenu mobile-menu"><ul><li><a href="/">Home</a></li><li class="active"><a href="/sale/">Sale</a></li><li><a href="/rent/">Rent</a></li><li><a href="/projects/">New Projects</a></li><li><a href="/locations/">Locations</a></li><li><a href="/guides/">Guides</a></li><li><a href="/about/">About Us</a></li><li><a href="/contact/">Contact</a></li></ul></nav>
 		<div id="mobile-menu-wrap"></div>
 		<div class="top-social"><a href="https://www.instagram.com/simplemice_" target="_blank" rel="noopener noreferrer" aria-label="Instagram" title="Instagram"><i class="fa fa-instagram" aria-hidden="true"></i></a><a href="https://www.youtube.com/@simplemice" target="_blank" rel="noopener noreferrer" aria-label="YouTube" title="YouTube"><i class="fa fa-youtube-play" aria-hidden="true"></i></a><a href="https://x.com/4921780a5b7649" target="_blank" rel="noopener noreferrer" aria-label="X (Twitter)" title="X (Twitter)"><svg class="ico-x" viewBox="0 0 24 24" width="1em" height="1em" aria-hidden="true" focusable="false"><path fill="currentColor" d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg></a></div>
@@ -74,7 +147,7 @@
 					<div class="col-lg-6">
 						<div class="tn-right">
 							<div class="top-social"><a href="https://www.instagram.com/simplemice_" target="_blank" rel="noopener noreferrer" aria-label="Instagram" title="Instagram"><i class="fa fa-instagram" aria-hidden="true"></i></a><a href="https://www.youtube.com/@simplemice" target="_blank" rel="noopener noreferrer" aria-label="YouTube" title="YouTube"><i class="fa fa-youtube-play" aria-hidden="true"></i></a><a href="https://x.com/4921780a5b7649" target="_blank" rel="noopener noreferrer" aria-label="X (Twitter)" title="X (Twitter)"><svg class="ico-x" viewBox="0 0 24 24" width="1em" height="1em" aria-hidden="true" focusable="false"><path fill="currentColor" d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg></a></div>
-							<details class="lang-switch " translate="no"><summary aria-label="Language: English"><img src="/img/flags/gb.svg" width="18" height="12" alt="" decoding="async"><span>EN</span></summary><ul><li><a href="/projects/brisa-patong/" hreflang="en" lang="en" class="is-active" aria-current="true"><img src="/img/flags/gb.svg" width="18" height="12" alt="" decoding="async"><span>English (EN)</span></a></li><li><a href="/ru/projects/brisa-patong/" hreflang="ru" lang="ru"><img src="/img/flags/ru.svg" width="18" height="12" alt="" decoding="async"><span>Русский (RU)</span></a></li><li><a href="/zh/projects/brisa-patong/" hreflang="zh-Hans" lang="zh-Hans"><img src="/img/flags/cn.svg" width="18" height="12" alt="" decoding="async"><span>简体中文 (ZH)</span></a></li><li><a href="/fr/projects/brisa-patong/" hreflang="fr" lang="fr"><img src="/img/flags/fr.svg" width="18" height="12" alt="" decoding="async"><span>Français (FR)</span></a></li><li><a href="/it/projects/brisa-patong/" hreflang="it" lang="it"><img src="/img/flags/it.svg" width="18" height="12" alt="" decoding="async"><span>Italiano (IT)</span></a></li></ul></details>
+							<details class="lang-switch " translate="no"><summary aria-label="Language: English"><img src="/img/flags/gb.svg" width="18" height="12" alt="" decoding="async"><span>EN</span></summary><ul><li><a href="/projects/brisa-patong/" hreflang="en" lang="en" data-lang="en" class="is-active" aria-current="true"><img src="/img/flags/gb.svg" width="18" height="12" alt="" decoding="async"><span>English (EN)</span></a></li><li><a href="/ru/projects/brisa-patong/" hreflang="ru" lang="ru" data-lang="ru"><img src="/img/flags/ru.svg" width="18" height="12" alt="" decoding="async"><span>Русский (RU)</span></a></li><li><a href="/zh/projects/brisa-patong/" hreflang="zh-Hans" lang="zh-Hans" data-lang="zh"><img src="/img/flags/cn.svg" width="18" height="12" alt="" decoding="async"><span>简体中文 (ZH)</span></a></li><li><a href="/fr/projects/brisa-patong/" hreflang="fr" lang="fr" data-lang="fr"><img src="/img/flags/fr.svg" width="18" height="12" alt="" decoding="async"><span>Français (FR)</span></a></li><li><a href="/it/projects/brisa-patong/" hreflang="it" lang="it" data-lang="it"><img src="/img/flags/it.svg" width="18" height="12" alt="" decoding="async"><span>Italiano (IT)</span></a></li></ul></details>
 							<a href="https://wa.me/66942654121?text=Hello!%20I%20would%20like%20to%20receive%20more%20information%20about%20your%20properties." class="bk-btn" target="_blank" rel="noopener noreferrer">WhatsApp Us</a>
 						</div>
 					</div>
@@ -232,6 +305,7 @@
 	<script src="/js/jquery-3.3.1.min.js" defer></script>
 	<script src="/js/jquery.magnific-popup.min.js" defer></script>
 	<script src="/js/jquery.slicknav.js" defer></script>
+	<script src="/js/lang-pref.js?v=131ff475" defer></script>
 	<script src="/js/main.js?v=2df3697c" defer></script>
 	<script src="/js/estate.js?v=e40996dd" defer></script>
 	
