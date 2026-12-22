@@ -678,7 +678,7 @@ function propCard(p, { filterable = false } = {}) {
     num(p.livingArea) !== null ? `<li title="${T('spec.living_area')}"><i class="fa fa-arrows-alt"></i> ${I.sqm(p.livingArea)}</li>` : '',
   ].join('');
   const data = filterable
-    ? ` data-price="${num(p.price) ?? ''}" data-beds="${num(p.bedrooms) ?? 0}" data-baths="${num(p.bathrooms) ?? 0}" data-area="${num(p.livingArea) ?? 0}" data-date="${Date.parse(p.publishedAt) || 0}" data-location="${esc(areaKey(p))}" data-type="${esc(p.propertyType)}" data-ownership="${esc(p.ownership || '')}" data-search="${LANG === DEFAULT_LANG ? esc([t, p.location, p.propertyType, p.shortDescription, ...(p.facilities || [])].join(' ').toLowerCase()) : both(t, title(p), loc, p.location, type, fld(p, 'shortDescription'), p.shortDescription, fldArr(p, 'facilities'), p.facilities)}"`
+    ? ` data-price="${num(p.price) ?? ''}" data-beds="${num(p.bedrooms) ?? 0}" data-baths="${num(p.bathrooms) ?? 0}" data-area="${num(p.livingArea) ?? 0}" data-date="${Date.parse(p.publishedAt) || 0}" data-location="${esc(areaKey(p))}" data-type="${esc(typeKeyOf(p))}" data-ownership="${esc(p.ownership || '')}" data-search="${LANG === DEFAULT_LANG ? esc([t, p.location, p.propertyType, p.shortDescription, ...(p.facilities || [])].join(' ').toLowerCase()) : both(t, title(p), loc, p.location, type, fld(p, 'shortDescription'), p.shortDescription, fldArr(p, 'facilities'), p.facilities)}"`
     : '';
   const sd = fld(p, 'cardDescription') || fld(p, 'shortDescription');
   return `<div class="col-lg-4 col-md-6 js-card"${data}>
@@ -729,7 +729,7 @@ function projSaleCard(proj) {
   ].join('');
   const typeKey = p.projectType === 'Villas' ? 'Villa' : p.projectType === 'Condominium' ? 'Condo' : p.projectType;
   const searchParts = [t, p.developer, p.location, p.projectType, sdEn, ...(e.facilities?.length ? e.facilities : p.facilities || [])];
-  const data = ` data-kind="project"${isTitle(p) ? ' data-priority="1"' : ''} data-price="${sp ?? ''}" data-beds="${beds}" data-baths="${baths}" data-area="${area}" data-date="${Date.parse(e.publishedAt || p.publishedAt) || 0}" data-location="${esc(areaKey(p))}" data-type="${esc(typeKey)}" data-ownership="${esc(own)}" data-search="${LANG === DEFAULT_LANG ? esc(searchParts.join(' ').toLowerCase()) : both(searchParts, loc, type, sd, fldArr(proj, 'facilities'))}"`;
+  const data = ` data-kind="project"${isTitle(p) ? ' data-priority="1"' : ''} data-price="${sp ?? ''}" data-beds="${beds}" data-baths="${baths}" data-area="${area}" data-date="${Date.parse(e.publishedAt || p.publishedAt) || 0}" data-location="${esc(areaKey(p))}" data-type="${esc(typeKeyOf(p))}" data-ownership="${esc(own)}" data-search="${LANG === DEFAULT_LANG ? esc(searchParts.join(' ').toLowerCase()) : both(searchParts, loc, type, sd, fldArr(proj, 'facilities'))}"`;
   return `<div class="col-lg-4 col-md-6 js-card"${data}>
 	<article class="estate-card">
 		<a class="ec-img" href="${url(proj)}">${p.cover ? img(p.cover, (LANG === DEFAULT_LANG && proj.cardImageAlt) || projAlt(p)) : NOPHOTO()}${badge(avail && avail !== 'Available' ? avail : '') || `<span class="status status-proj">${esc(tx(p.constructionStatus, 'status'))}</span>`}${own ? `<span class="own">${esc(ownName(own, false))}</span>` : `<span class="own">${T('new_project')}</span>`}</a>
@@ -803,8 +803,10 @@ ${priced ? `<div class="form-group col-lg-2 col-md-4 col-6"><label for="f-min">$
 </form>`;
 }
 
+// One filter key per category, so free-text types ("private pool villa") still match the Villa/Townhouse/Condo tabs.
+const typeKeyOf = (p) => (p.category === 'Villa' ? 'Villa' : p.category === 'Townhouse' ? 'Townhouse' : 'Condo');
 function typeTabs(all) {
-  const typeOf = (p) => p.propertyType || p._saleEntry?.propertyType || (p.category === 'Villa' ? 'Villa' : p.category === 'Townhouse' ? 'Townhouse' : 'Condo');
+  const typeOf = typeKeyOf;
   const counts = {};
   all.forEach((p) => { const t = typeOf(p); counts[t] = (counts[t] || 0) + 1; });
   const order = ['Villa', 'Townhouse', 'Condo'].filter((t) => counts[t]).concat(Object.keys(counts).filter((t) => !['Villa', 'Townhouse', 'Condo'].includes(t)));
