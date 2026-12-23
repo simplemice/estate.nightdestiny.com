@@ -1302,6 +1302,8 @@ function locationPage(g) {
   const cards = ps.map((p, i) => { const c = projCard(p); return i < SHOW ? c : c.replace('class="', 'class="loc-more '); }).join('\n');
   const list = (arr, icon = 'fa-check') => (arr || []).filter(Boolean).length ? `<ul class="check-list">${arr.filter(Boolean).map((x) => `<li><i class="fa ${icon}"></i> ${esc(x)}</li>`).join('')}</ul>` : '';
   const guides = Object.entries(I.over.guides);
+  const areaGuides = guides.filter(([k, x]) => x.category === 'locations' && (k === 'best-areas-to-buy-property-phuket' || (x.locations || []).includes(g.slug))).sort((x, y) => (y[0] === 'best-areas-to-buy-property-phuket') - (x[0] === 'best-areas-to-buy-property-phuket'));
+  const otherGuides = guides.filter(([k]) => !areaGuides.some(([a]) => a === k));
   const body = `${pageHead(h1, T('loc.sub', { n: N, nm }), [['/', T('nav.home')], ['/locations/', T('nav.locations')], ['', nm]])}
 	<section class="spad-2 loc-page"><div class="container">
 		<div class="row"><div class="col-lg-8">
@@ -1329,9 +1331,10 @@ function locationPage(g) {
 		<div class="row"><div class="col-lg-5">${ed.investment ? `<div class="desc">${paras(ed.investment)}</div>${accordion(ed.investmentDetails)}` : `<p>${T('area.invest_generic')}</p>`}
 			${I.over.guides['property-management-phuket'] ? `<p class="ds-note"><a href="${lp('/guides/property-management-phuket/')}">${esc(I.over.guides['property-management-phuket'].h1)}</a>${I.over.guides['condo-sinking-fund-common-area-fees-phuket'] ? ` &middot; <a href="${lp('/guides/condo-sinking-fund-common-area-fees-phuket/')}">${esc(I.over.guides['condo-sinking-fund-common-area-fees-phuket'].h1)}</a>` : ''}</p>` : ''}
 		</div><div class="col-lg-7">${I.over.guides['phuket-rental-yield-calculator'] ? `<h3 class="sec-h h5">${T('calc.h')}</h3><p><a class="primary-btn" href="${lp('/guides/phuket-rental-yield-calculator/')}#yield-calculator">${T('calc.h')}</a></p>` : ''}</div></div>
+		${areaGuides.length ? `<h2 class="sec-h" id="compare">${T('area.compare_h', { nm: esc(nm) })}</h2><ul class="check-list guide-hub-list">${areaGuides.map(([k, x]) => `<li><i class="fa fa-angle-right"></i> <a href="${lp(`/guides/${k}/`)}"><strong>${esc(x.h1)}</strong></a><br>${esc(x.description)}</li>`).join('')}</ul>` : ''}
 		${faqHtml}
 		<p class="price-disclaimer" data-usd-note>${T('loc.disclaimer')}</p>
-		${guides.length ? `<p class="mt-3">${T('loc.guides')} ${guides.map(([k, x]) => `<a href="${lp(`/guides/${k}/`)}">${esc(x.h1)}</a>`).join(' &middot; ')}</p>` : ''}
+		${otherGuides.length ? `<p class="mt-3">${T('loc.guides')} ${otherGuides.map(([k, x]) => `<a href="${lp(`/guides/${k}/`)}">${esc(x.h1)}</a>`).join(' &middot; ')}</p>` : ''}
 		${photoCredits(ed.photos)}
 		<p class="mt-3">${T('loc.browse_more')} ${LOCS.filter((x) => x.slug !== g.slug).slice(0, 6).map((x) => `<a href="${lp(x.url)}">${esc(areaName(x.name))}</a>`).join(' &middot; ')} &middot; <a href="${lp('/locations/')}">${T('loc.all')}</a></p>
 	</div></section>
