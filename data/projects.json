@@ -2760,9 +2760,9 @@
   "url": "/projects/goldena-city-gems-villas/",
   "category": "Villa",
   "propertyType": "Duplex villa",
-  "developer": null,
+  "developer": "Goldena Group",
   "location": "Kamala",
-  "startingPrice": 12900000,
+  "startingPrice": 13500000,
   "currency": "THB",
   "priceStatus": "advertised",
   "bedrooms": [
@@ -2774,14 +2774,14 @@
    4
   ],
   "builtUpArea": [
-   150,
-   150
+   127,
+   127
   ],
   "status": "Under construction",
   "completionDate": "Feb 2028",
-  "cover": "/assets/images/projects/goldena-city-gems-villas/photo-2.jpg",
-  "imageCount": 1,
-  "lastVerified": "2026-12-20"
+  "cover": "/assets/images/projects/goldena-city-gems-villas/goldena-city-gems-villas-twin-villas-exterior-pool.jpg",
+  "imageCount": 10,
+  "lastVerified": "2026-12-23"
  },
  {
   "id": "goldena-twin",
@@ -2791,26 +2791,26 @@
   "propertyType": "Duplex villa",
   "developer": null,
   "location": "Kamala",
-  "startingPrice": 11000000,
+  "startingPrice": 10600000,
   "currency": "THB",
   "priceStatus": "advertised",
   "bedrooms": [
-   3,
+   2,
    3
   ],
   "bathrooms": [
-   3,
+   2,
    3
   ],
   "builtUpArea": [
    150,
    153
   ],
-  "status": "Completed",
+  "status": "Resale",
   "completionDate": "Nov 2024",
   "cover": "/assets/images/projects/goldena-twin/photo-1.jpg",
   "imageCount": 8,
-  "lastVerified": "2026-12-12"
+  "lastVerified": "2026-12-23"
  },
  {
   "id": "kahli-terraces",

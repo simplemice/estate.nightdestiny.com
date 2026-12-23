@@ -237,7 +237,7 @@ content:
           - { name: label, label: Label, type: string }
           - { name: url, label: URL, type: string }
       - { name: location, label: Location / area, type: string, required: true }
-      - { name: constructionStatus, label: Construction status, type: select, required: true, options: { values: [Pre-sale, Under construction, Completed, Sold out, Status on request] } }
+      - { name: constructionStatus, label: Construction status, type: select, required: true, options: { values: [Pre-sale, Under construction, Completed, Resale, Sold out, Status on request] } }
       - { name: completionDate, label: Completion date, type: string, description: "e.g. 2027-12 or Q4 2027" }
       - { name: totalUnits, label: Total units, type: number }
       - { name: startingPrice, label: Starting price, type: number }

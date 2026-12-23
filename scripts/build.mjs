@@ -1079,7 +1079,7 @@ function catalogIntro(key, list) {
   const areas = cnt(list.map((p) => areaKey(p)));
   const areaHtml = [...areas.entries()].filter(([a]) => a !== 'Phuket').sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0])).map(([a, n]) => { const pg = locPageFor({ location: a }); return `${pg ? `<a href="${lp(pg.url)}">${esc(areaName(a))}</a>` : esc(areaName(a))} (${n})`; }).join(', ');
   const st = cnt(list.map((p) => p.constructionStatus));
-  const status = ['Pre-sale', 'Under construction', 'Completed', 'Status on request'].filter((k) => st.has(k)).map((k) => `${tx(k, 'status')} (${st.get(k)})`).join(', ');
+  const status = ['Pre-sale', 'Under construction', 'Completed', 'Resale', 'Status on request'].filter((k) => st.has(k)).map((k) => `${tx(k, 'status')} (${st.get(k)})`).join(', ');
   const ow = cnt(list.flatMap((p) => p.ownership));
   const own = ['Freehold', 'Leasehold'].filter((k) => ow.has(k)).map((k) => `${ownName(k, false)} (${ow.get(k)})`).join(', ');
   const prices = list.map((p) => facts(p).price).filter(Boolean).sort((a, b) => a - b);
@@ -1281,7 +1281,7 @@ function locationPage(g) {
     prices.length ? [T('loc.faq.q_price', { nm, in: inn }), T('loc.faq.a_price', { nm, in: inn, from: money(prices[0]), to: money(prices[prices.length - 1]), k: prices.length, N })] : null,
     [T('loc.faq.q_types', { nm, in: inn }), T('loc.faq.a_types', { nm, in: inn, np: T('count.projects', { n: N }), types: typesTxt }) + (isFinite(bmn) ? ' ' + T('loc.faq.a_beds', { r: bmn === bmx ? bmn : `${bmn === 0 ? T('loc.faq.studio') : bmn}–${bmx}` }) : '')],
     ownTxt ? [T('loc.faq.q_own', { nm, in: inn }), T('loc.faq.a_own', { x: ownTxt })] : null,
-    [T('loc.faq.q_status', { nm, in: inn }), T('loc.faq.a_status', { early: stc('Pre-sale') + stc('Under construction'), done: stc('Completed'), N })],
+    [T('loc.faq.q_status', { nm, in: inn }), T('loc.faq.a_status', { early: stc('Pre-sale') + stc('Under construction'), done: stc('Completed') + stc('Resale'), N })],
   ].filter(Boolean);
   const faq = (faqEd.length ? [...faqEd, N ? faqData[0] : null] : N ? faqData : []).filter(Boolean).slice(0, 8);
   const byType = ['Condominium', 'Villa', 'Townhouse'].map((k) => {
