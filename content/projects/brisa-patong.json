@@ -11,13 +11,13 @@
   "publishedAt": "2026-11-14",
   "developer": "Sansiri PCL",
   "shortDescription": "Sansiri's new condominium of 389 homes in three eight-storey buildings in central Patong, a short walk from Jungceylon and about 900 m from Patong Beach.",
-  "description": "BRISA Patong is a new condominium by Sansiri in central Patong, on a site of about 4 rai. It stands directly behind the Jungceylon shopping mall, about 350 m away or a five-minute walk, with Walking Street ten minutes on foot and Patong Beach roughly 900 m away.\nThree eight-storey buildings hold 389 homes, mostly one- and two-bedroom units of about 30 to 71 m², handed over furnished with six appliances. Planned facilities include a swimming pool, a glass-walled gym, a sauna, a cold plunge and the Sansiri Backyard garden. Units are offered within the Thai foreign quota.\nSansiri lists the project on its Phuket page as a new launch from THB 3.9 million. Portal listings point to completion around the third quarter of 2028, but Sansiri has not announced a date, so ask us to confirm the current booking status and availability.",
-  "startingPrice": 4771000,
+  "description": "BRISA Patong is a new condominium by Sansiri in central Patong, on a site of about 4 rai. It stands directly behind the Jungceylon shopping mall, about 350 m away or a five-minute walk, with Walking Street ten minutes on foot and Patong Beach roughly 900 m away.\nThree eight-storey buildings hold 389 homes, mostly one- and two-bedroom units of about 30 to 71 m², handed over furnished with six appliances. Planned facilities include a swimming pool, a glass-walled gym, a sauna, a cold plunge and the Sansiri Backyard garden. Units are offered within the Thai foreign quota.\nSansiri lists the project on its Phuket page as a new launch from THB 3.9 million. Portal listings point to completion around the third quarter of 2028, but Sansiri has not announced a date, so ask us to confirm the current booking status and availability.\nSansiri's developer price lists dated 10 December 2026 cover 13 foreigner-freehold units in towers A, B and C and 5 foreigner-leasehold units in Tower C. Freehold: four one-bedroom units of 30.5 to 41.25 m² from THB 4,809,000 to 6,371,000; three two-bedroom, one-bathroom units of 48.75 to 55.75 m² from THB 8,234,000 to 8,483,000; and six two-bedroom, two-bathroom units of 61.5 to 71 m² from THB 10,119,000 to 12,277,000 (about THB 147,000 to 173,000 per m²). The leasehold list adds five two-bedroom, two-bathroom units in Tower C of 61.25 to 62.5 m² from THB 9,794,000 to 10,075,000. On both lists payment is a THB 100,000 booking (one-bedroom) or THB 200,000 (two-bedroom), 30% at contract signing (shown net of the booking), a 20% down payment and 50% at ownership transfer. The common area fee is THB 65 per m² per month in years 1-2 and THB 75 from year 3, paid 12 months in advance at transfer, plus a sinking fund of THB 500 per m². The promotion includes a furniture package, bedding and kitchenware, electrical appliances (TV, microwave, fridge, water heater, washing machine, hair dryer), a one-year welcome concierge package and a one-year long-stay visa. Prices are subject to change without notice; confirm availability before reserving.",
+  "startingPrice": 4809000,
   "priceStatus": "advertised",
-  "lastVerified": "2026-12-12",
+  "lastVerified": "2026-12-23",
   "bedroomsMin": 1,
   "bedroomsMax": 2,
-  "builtUpMin": 30,
+  "builtUpMin": 30.5,
   "builtUpMax": 71,
   "totalUnits": 389,
   "floors": "3 buildings, 8 storeys each",
@@ -25,7 +25,8 @@
   "parking": "198 spaces",
   "website": "https://www.thailand-property.com/condo/50310/brisa-patong-by-sansiri",
   "ownership": [
-    "Freehold"
+    "Freehold",
+    "Leasehold"
   ],
   "constructionStatus": "Pre-sale",
   "facilities": [
@@ -113,28 +114,37 @@
       "name": "1 Bedroom",
       "bedrooms": 1,
       "bathrooms": 1,
-      "size": "30-41.25",
-      "price": 4771000,
-      "priceType": "Lowest advertised price",
-      "availability": "71 units advertised"
+      "size": "30.5-41.25",
+      "price": 4809000,
+      "priceType": "Developer price list, foreigner freehold (10 Dec 2026)",
+      "availability": "4 units on the freehold price list"
     },
     {
       "name": "2 Bedroom",
       "bedrooms": 2,
       "bathrooms": 1,
       "size": "48.75-55.75",
-      "price": 6404000,
-      "priceType": "Lowest advertised price",
-      "availability": "10 units advertised"
+      "price": 8234000,
+      "priceType": "Developer price list, foreigner freehold (10 Dec 2026)",
+      "availability": "3 units on the freehold price list"
     },
     {
       "name": "2 Bedroom",
       "bedrooms": 2,
       "bathrooms": 2,
-      "size": "61.25-71.25",
-      "price": 9956000,
-      "priceType": "Lowest advertised price",
-      "availability": "14 units advertised"
+      "size": "61.5-71",
+      "price": 10119000,
+      "priceType": "Developer price list, foreigner freehold (10 Dec 2026)",
+      "availability": "6 units on the freehold price list"
+    },
+    {
+      "name": "2 Bedroom",
+      "bedrooms": 2,
+      "bathrooms": 2,
+      "size": "61.25-62.5",
+      "price": 9794000,
+      "priceType": "Developer price list, foreigner leasehold (10 Dec 2026)",
+      "availability": "5 units on the leasehold price list (Tower C, floors 4-5)"
     }
   ],
   "images": [
@@ -155,7 +165,7 @@
       "url": "https://www.fazwaz.com/projects/thailand/phuket/kathu/patong/brisa-patong-by-sansiri"
     }
   ],
-  "researchNotes": "Identity clear (Sansiri). Official Sansiri page not found. Launch dates conflict: booking 25 Nov 2026 vs public grand opening 7 Dec 2026 (a property portal). Completion not announced. Freehold assumed from search summary (condo); not read on an official page. No fees or payment plan found. Unit builtUp ranges given as strings in unitTypes. Only portal page was read directly; a property portal and Kaohoon returned 403. Land ~4 rai from search summary. | Portal shows 3,899,999-7,275,000 THB (2 units listed); Thai news reports 3.9-13.9M THB range. Starting price consistent at about 3.9M. | Phase 3 (2026-11-19): Sansiri page (read 2026-11-19): lists BRISA Patong, Condominium, New Project, start 3.9 MB; no units, dates or ownership on that page. a property portal (browser read): 389 units, 3 buildings, 8 floors, 6,400 sqm, completion Jul 2028 (portal), Jungceylon 350 m / 5 min walk, Walking Street 10 min walk, Patong Beach ~900 m. Sansiri card tagline ('single-house brand') conflicts with Condominium category: ignored. | Phase 4 (2026-11-19) portal unit listings (a sample, may not cover every unit type) used for: bathrooms. Property portal audit 2026-11-21: starting price, units advertised, completion, floors/buildings and unit table taken from the portal project and listing pages (unit table replaced). Nearby places refreshed 2026-11-23: beaches, hospitals, big stores (Tesco Lotus, Big C, Makro), markets, schools and kindergartens added from OpenStreetMap as straight-line distances from the FazWaz project coordinates (not road distance). Where a category already had a distance from the developer or a portal, it was kept and not replaced. 2026-11-27 SEO audit: title/meta description updated. | 2026-12-12 price update: from price 3,990,000 to 4,771,000 (FazWaz project page \"units from\" price).",
+  "researchNotes": "Identity clear (Sansiri). Official Sansiri page not found. Launch dates conflict: booking 25 Nov 2026 vs public grand opening 7 Dec 2026 (a property portal). Completion not announced. Freehold assumed from search summary (condo); not read on an official page. No fees or payment plan found. Unit builtUp ranges given as strings in unitTypes. Only portal page was read directly; a property portal and Kaohoon returned 403. Land ~4 rai from search summary. | Portal shows 3,899,999-7,275,000 THB (2 units listed); Thai news reports 3.9-13.9M THB range. Starting price consistent at about 3.9M. | Phase 3 (2026-11-19): Sansiri page (read 2026-11-19): lists BRISA Patong, Condominium, New Project, start 3.9 MB; no units, dates or ownership on that page. a property portal (browser read): 389 units, 3 buildings, 8 floors, 6,400 sqm, completion Jul 2028 (portal), Jungceylon 350 m / 5 min walk, Walking Street 10 min walk, Patong Beach ~900 m. Sansiri card tagline ('single-house brand') conflicts with Condominium category: ignored. | Phase 4 (2026-11-19) portal unit listings (a sample, may not cover every unit type) used for: bathrooms. Property portal audit 2026-11-21: starting price, units advertised, completion, floors/buildings and unit table taken from the portal project and listing pages (unit table replaced). Nearby places refreshed 2026-11-23: beaches, hospitals, big stores (Tesco Lotus, Big C, Makro), markets, schools and kindergartens added from OpenStreetMap as straight-line distances from the FazWaz project coordinates (not road distance). Where a category already had a distance from the developer or a portal, it was kept and not replaced. 2026-11-27 SEO audit: title/meta description updated. | 2026-12-12 price update: from price 3,990,000 to 4,771,000 (FazWaz project page \"units from\" price). | 2026-12-23: developer price list 'Foreigner Leasehold' as of 10 Dec 2026 (Sansiri, BRISA Patong, 1 page, provided by the owner): 5 units, Tower C floors 4-5, 2B/2B 61.25-62.5 sqm, THB 9,794,000-10,075,000; booking 200,000, contract 30%, down payment 20%, transfer 50%; fees 65/75 per sqm per month and sinking fund 500 per sqm; promotion furniture/RFH/appliances/concierge/long-stay visa. Bank details on the list deliberately not published. | 2026-12-23: developer 'Foreigner Freehold' price list as of 10 Dec 2026 (Sansiri, 1 page, provided by the owner): 13 units (A 6, B 4, C 3), 1B/1B 30.5-41.25 sqm THB 4,809,000-6,371,000; 2B/1B 48.75-55.75 sqm THB 8,234,000-8,483,000; 2B/2B 61.5-71 sqm THB 10,119,000-12,277,000; booking 100,000 (1B) / 200,000 (2B), contract 30%, down payment 20%, transfer 50%; same fees and promotion as the leasehold list. Freehold now confirmed. Replaces earlier agency unit rows (agency 1B from 4,771,000 and 2B from 6,404,000 were lower than the developer list). Bank details not published.",
   "cover": "/assets/images/projects/brisa-patong/photo-1.jpg",
   "imageCaptions": [
     "BRISA Patong exterior render (three 8-storey buildings)",
@@ -167,7 +177,15 @@
   "completionDate": "Jul 2028",
   "bathroomsMin": 1,
   "bathroomsMax": 2,
-  "priceNote": "Lowest advertised price.",
+  "priceNote": "From the developer's foreigner freehold and leasehold price lists of 10 December 2026 (prices subject to change without notice). The lowest price is a 30.5 sqm one-bedroom in Tower B.",
   "seoTitle": "BRISA Patong by Sansiri | Condos near Patong Beach",
-  "seoDescription": "BRISA Patong by Sansiri: 389 one- and two-bedroom condos of 30-71 sqm in three 8-storey buildings, about 900 m from Patong Beach. From THB 3.99M."
+  "seoDescription": "BRISA Patong by Sansiri: 389 one- and two-bedroom condos of 30-71 sqm in three 8-storey buildings, about 900 m from Patong Beach. Developer prices from THB 4.81M.",
+  "paymentPlan": [
+    "Booking THB 100,000 (1 bedroom) or THB 200,000 (2 bedrooms)",
+    "30% at contract signing (shown net of the booking)",
+    "20% down payment (timing not stated)",
+    "50% at ownership transfer"
+  ],
+  "commonAreaFee": "THB 65 per sqm per month in years 1-2, THB 75 from year 3 (12 months paid in advance at transfer)",
+  "sinkingFund": "THB 500 per sqm, paid at transfer"
 }

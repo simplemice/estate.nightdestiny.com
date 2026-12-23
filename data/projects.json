@@ -2008,7 +2008,7 @@
   "propertyType": "Low-rise condominium",
   "developer": "Sansiri PCL",
   "location": "Patong",
-  "startingPrice": 4771000,
+  "startingPrice": 4809000,
   "currency": "THB",
   "priceStatus": "advertised",
   "bedrooms": [
@@ -2020,14 +2020,14 @@
    2
   ],
   "builtUpArea": [
-   30,
+   30.5,
    71
   ],
   "status": "Pre-sale",
   "completionDate": "Jul 2028",
   "cover": "/assets/images/projects/brisa-patong/photo-1.jpg",
   "imageCount": 2,
-  "lastVerified": "2026-12-12"
+  "lastVerified": "2026-12-23"
  },
  {
   "id": "gardens-of-eden-park-residences",
