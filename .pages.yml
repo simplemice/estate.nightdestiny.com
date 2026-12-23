@@ -533,6 +533,284 @@ content:
           - { name: question, label: Question, type: string, required: true }
           - { name: answer, label: Answer, type: text, required: true }
 
+  - name: ruLocations
+    label: "Русский · Area pages (/ru/locations/)"
+    type: collection
+    path: locales/ru/locations
+    format: json
+    subfolders: false
+    filename: "{primary}.json"
+    description: "Russian texts of the area pages. The file name must match the English area file (e.g. bang-tao). Map coordinates and calculator defaults are taken from the English file; project lists and statistics are calculated on every build."
+    view: { fields: [ name ], primary: name }
+    fields:
+      - { name: name, label: "Area name in Russian (for your reference)", type: string }
+      - { name: updated, label: "Text last updated", type: date, options: { format: yyyy-MM-dd } }
+      - { name: seoTitle, label: "SEO title", type: string }
+      - { name: seoDescription, label: "Meta description", type: text }
+      - { name: intro, label: "Introduction", type: text }
+      - { name: suitableFor, label: "Suits (short labels)", type: string, list: true }
+      - { name: overview, label: "About the area", type: text }
+      - { name: highlights, label: "Main advantages", type: string, list: true }
+      - name: photos
+        label: "Area photos (same files as the English page; edit the Russian alt text)"
+        type: object
+        list: { max: 3, collapsible: { collapsed: true, summary: "{alt}" } }
+        fields:
+          - { name: image, label: Photo, type: image, options: { path: assets/images/areas, extensions: [jpg, jpeg, png, webp] } }
+          - { name: alt, label: "Alt text (Russian)", type: string, required: true }
+          - { name: author, label: "Photographer / author", type: string }
+          - { name: license, label: "Licence", type: string }
+          - { name: licenseUrl, label: Licence link, type: string }
+          - { name: sourceUrl, label: Source page of the photo, type: string }
+      - { name: nearbyAreas, label: "Neighbouring area pages (file names, e.g. kata)", type: string, list: true }
+      - { name: lifestyle, label: "Lifestyle and local amenities", type: text }
+      - { name: beaches, label: "Beaches and surroundings", type: text }
+      - { name: rentalMarket, label: "Rental demand summary", type: text }
+      - name: rentalDetails
+        label: "Rental market details"
+        type: object
+        list: { collapsible: { collapsed: true, summary: "{title}" } }
+        fields:
+          - { name: title, label: Title, type: string }
+          - { name: text, label: Text, type: text }
+      - { name: investment, label: "Investment information", type: text }
+      - name: investmentDetails
+        label: "Investment details"
+        type: object
+        list: { collapsible: { collapsed: true, summary: "{title}" } }
+        fields:
+          - { name: title, label: Title, type: string }
+          - { name: text, label: Text, type: text }
+      - name: faq
+        label: "FAQ (a price question from the project data is added automatically)"
+        type: object
+        list: { max: 8, collapsible: { collapsed: true, summary: "{question}" } }
+        fields:
+          - { name: question, label: Question, type: string, required: true }
+          - { name: answer, label: Answer, type: text, required: true }
+
+  - name: enGuides
+    label: "English · Buyer guides (/guides/)"
+    type: collection
+    path: locales/en/guides
+    format: json
+    subfolders: false
+    filename: "{primary}.json"
+    description: "English buyer guides. A guide is published in English when its file exists here. {n_freehold} / {n_leasehold} in a text are replaced by live project counts. 'block' (compare / fees) inserts a table generated from the catalogue: do not change it."
+    view: { primary: title, fields: [title, modified] }
+    fields:
+      - { name: title, label: "SEO title", type: string, required: true }
+      - { name: description, label: "Meta description", type: text, required: true }
+      - { name: h1, label: "Page heading (H1)", type: string, required: true }
+      - { name: sub, label: Subtitle, type: string }
+      - { name: intro, label: Introduction, type: text }
+      - name: sections
+        label: Sections
+        type: object
+        list: { collapsible: { collapsed: true, summary: "{h2}" } }
+        fields:
+          - { name: h2, label: Heading, type: string }
+          - { name: p, label: "Paragraphs", type: text, list: true }
+          - { name: ul, label: "Bullet points", type: text, list: true }
+          - name: table
+            label: "Table (optional)"
+            type: object
+            fields:
+              - { name: head, label: "Column headings", type: string, list: true }
+              - name: rows
+                label: Rows
+                type: object
+                list: true
+                fields:
+                  - { name: cells, label: "Cells (first cell = row label)", type: string, list: true }
+          - { name: block, label: "Generated block (compare / fees / calculator / calc-link / mgmt-link; do not change)", type: string, readonly: true }
+          - name: img
+            label: "Photo (optional; file already in assets/images, credit as plain text)"
+            type: object
+            fields:
+              - { name: src, label: "Image path (e.g. /assets/images/areas/kata/kata-beach-morning.jpg)", type: string }
+              - { name: alt, label: "Alt text (describe the picture)", type: string }
+              - { name: credit, label: "Photo credit (plain text, no link)", type: string }
+          - { name: p2, label: "Paragraphs after the table", type: text, list: true }
+          - name: acc
+            label: "Expandable topics (optional)"
+            type: object
+            list: { collapsible: { collapsed: true, summary: "{q}" } }
+            fields:
+              - { name: q, label: Title, type: string }
+              - { name: a, label: Text, type: text }
+      - name: faq
+        label: FAQ
+        type: object
+        list: { collapsible: { collapsed: true, summary: "{q}" } }
+        fields:
+          - { name: q, label: Question, type: string, required: true }
+          - { name: a, label: Answer, type: text, required: true }
+      - name: compare
+        label: "Comparison table settings (labels can be translated; other values select the projects)"
+        type: object
+        fields:
+          - { name: countOnly, label: "Counts only", type: boolean }
+          - name: a
+            label: Column A
+            type: object
+            fields:
+              - { name: label, label: "Label (English)", type: string }
+              - { name: slug, label: "Area file name", type: string, readonly: true }
+              - { name: link, label: Link, type: string, readonly: true }
+              - { name: category, label: Category, type: string, readonly: true }
+              - { name: match, label: "Address match (regex)", type: string, readonly: true }
+              - { name: exclude, label: "Address exclude (regex)", type: string, readonly: true }
+              - { name: text, label: "Text match (regex)", type: string, readonly: true }
+              - { name: textExclude, label: "Text exclude (regex)", type: string, readonly: true }
+          - name: b
+            label: Column B
+            type: object
+            fields:
+              - { name: label, label: "Label (English)", type: string }
+              - { name: slug, label: "Area file name", type: string, readonly: true }
+              - { name: link, label: Link, type: string, readonly: true }
+              - { name: category, label: Category, type: string, readonly: true }
+              - { name: match, label: "Address match (regex)", type: string, readonly: true }
+              - { name: exclude, label: "Address exclude (regex)", type: string, readonly: true }
+              - { name: text, label: "Text match (regex)", type: string, readonly: true }
+              - { name: textExclude, label: "Text exclude (regex)", type: string, readonly: true }
+
+      - name: related
+        label: "Related links"
+        type: object
+        list: true
+        fields:
+          - { name: href, label: "Link (site path, e.g. /sale/)", type: string }
+          - { name: label, label: "Link text (English)", type: string }
+      - { name: relatedGuides, label: "Related guides (file names)", type: string, list: true }
+      - { name: projects, label: "Projects mentioned (file names)", type: string, list: true }
+      - { name: locations, label: "Areas (file names)", type: string, list: true }
+      - { name: waMsg, label: "WhatsApp message (English)", type: text }
+      - name: sources
+        label: Sources
+        type: object
+        list: true
+        fields:
+          - { name: name, label: Name, type: string }
+          - { name: url, label: URL, type: string }
+      - { name: disclaimer, label: Disclaimer, type: text }
+      - { name: category, label: Category, type: select, options: { values: [buying, legal, locations, condos, rental, lifestyle] } }
+      - { name: status, label: "Review status", type: string }
+      - { name: published, label: Published, type: date, options: { format: yyyy-MM-dd } }
+      - { name: modified, label: "Last reviewed", type: date, options: { format: yyyy-MM-dd } }
+
+  - name: ruGuides
+    label: "Русский · Buyer guides (/ru/guides/)"
+    type: collection
+    path: locales/ru/guides
+    format: json
+    subfolders: false
+    filename: "{primary}.json"
+    description: "Russian buyer guides. A guide is published in Russian when its file exists here. {n_freehold} / {n_leasehold} in a text are replaced by live project counts. 'block' (compare / fees) inserts a table generated from the catalogue: do not change it."
+    view: { primary: title, fields: [title, modified] }
+    fields:
+      - { name: title, label: "SEO title", type: string, required: true }
+      - { name: description, label: "Meta description", type: text, required: true }
+      - { name: h1, label: "Page heading (H1)", type: string, required: true }
+      - { name: sub, label: Subtitle, type: string }
+      - { name: intro, label: Introduction, type: text }
+      - name: sections
+        label: Sections
+        type: object
+        list: { collapsible: { collapsed: true, summary: "{h2}" } }
+        fields:
+          - { name: h2, label: Heading, type: string }
+          - { name: p, label: "Paragraphs", type: text, list: true }
+          - { name: ul, label: "Bullet points", type: text, list: true }
+          - name: table
+            label: "Table (optional)"
+            type: object
+            fields:
+              - { name: head, label: "Column headings", type: string, list: true }
+              - name: rows
+                label: Rows
+                type: object
+                list: true
+                fields:
+                  - { name: cells, label: "Cells (first cell = row label)", type: string, list: true }
+          - { name: block, label: "Generated block (compare / fees / calculator / calc-link / mgmt-link; do not change)", type: string, readonly: true }
+          - name: img
+            label: "Photo (optional; file already in assets/images, credit as plain text)"
+            type: object
+            fields:
+              - { name: src, label: "Image path (e.g. /assets/images/areas/kata/kata-beach-morning.jpg)", type: string }
+              - { name: alt, label: "Alt text (describe the picture)", type: string }
+              - { name: credit, label: "Photo credit (plain text, no link)", type: string }
+          - { name: p2, label: "Paragraphs after the table", type: text, list: true }
+          - name: acc
+            label: "Expandable topics (optional)"
+            type: object
+            list: { collapsible: { collapsed: true, summary: "{q}" } }
+            fields:
+              - { name: q, label: Title, type: string }
+              - { name: a, label: Text, type: text }
+      - name: faq
+        label: FAQ
+        type: object
+        list: { collapsible: { collapsed: true, summary: "{q}" } }
+        fields:
+          - { name: q, label: Question, type: string, required: true }
+          - { name: a, label: Answer, type: text, required: true }
+      - name: compare
+        label: "Comparison table settings (labels can be translated; other values select the projects)"
+        type: object
+        fields:
+          - { name: countOnly, label: "Counts only", type: boolean }
+          - name: a
+            label: Column A
+            type: object
+            fields:
+              - { name: label, label: "Label (Russian)", type: string }
+              - { name: slug, label: "Area file name", type: string, readonly: true }
+              - { name: link, label: Link, type: string, readonly: true }
+              - { name: category, label: Category, type: string, readonly: true }
+              - { name: match, label: "Address match (regex)", type: string, readonly: true }
+              - { name: exclude, label: "Address exclude (regex)", type: string, readonly: true }
+              - { name: text, label: "Text match (regex)", type: string, readonly: true }
+              - { name: textExclude, label: "Text exclude (regex)", type: string, readonly: true }
+          - name: b
+            label: Column B
+            type: object
+            fields:
+              - { name: label, label: "Label (Russian)", type: string }
+              - { name: slug, label: "Area file name", type: string, readonly: true }
+              - { name: link, label: Link, type: string, readonly: true }
+              - { name: category, label: Category, type: string, readonly: true }
+              - { name: match, label: "Address match (regex)", type: string, readonly: true }
+              - { name: exclude, label: "Address exclude (regex)", type: string, readonly: true }
+              - { name: text, label: "Text match (regex)", type: string, readonly: true }
+              - { name: textExclude, label: "Text exclude (regex)", type: string, readonly: true }
+
+      - name: related
+        label: "Related links"
+        type: object
+        list: true
+        fields:
+          - { name: href, label: "Link (site path, e.g. /sale/)", type: string }
+          - { name: label, label: "Link text (Russian)", type: string }
+      - { name: relatedGuides, label: "Related guides (file names)", type: string, list: true }
+      - { name: projects, label: "Projects mentioned (file names)", type: string, list: true }
+      - { name: locations, label: "Areas (file names)", type: string, list: true }
+      - { name: waMsg, label: "WhatsApp message (Russian)", type: text }
+      - name: sources
+        label: Sources
+        type: object
+        list: true
+        fields:
+          - { name: name, label: Name, type: string }
+          - { name: url, label: URL, type: string }
+      - { name: disclaimer, label: Disclaimer, type: text }
+      - { name: category, label: Category, type: select, options: { values: [buying, legal, locations, condos, rental, lifestyle] } }
+      - { name: status, label: "Review status", type: string }
+      - { name: published, label: Published, type: date, options: { format: yyyy-MM-dd } }
+      - { name: modified, label: "Last reviewed", type: date, options: { format: yyyy-MM-dd } }
+
   - name: zhLocations
     label: "中文 · Area pages (/zh/locations/)"
     type: collection
@@ -624,6 +902,13 @@ content:
                 fields:
                   - { name: cells, label: "Cells (first cell = row label)", type: string, list: true }
           - { name: block, label: "Generated block (compare / fees / calculator / calc-link / mgmt-link; do not change)", type: string, readonly: true }
+          - name: img
+            label: "Photo (optional; file already in assets/images, credit as plain text)"
+            type: object
+            fields:
+              - { name: src, label: "Image path (e.g. /assets/images/areas/kata/kata-beach-morning.jpg)", type: string }
+              - { name: alt, label: "Alt text (describe the picture)", type: string }
+              - { name: credit, label: "Photo credit (plain text, no link)", type: string }
           - { name: p2, label: "Paragraphs after the table", type: text, list: true }
           - name: acc
             label: "Expandable topics (optional)"
@@ -891,6 +1176,13 @@ content:
                 fields:
                   - { name: cells, label: "Cells (first cell = row label)", type: string, list: true }
           - { name: block, label: "Generated block (compare / fees / calculator / calc-link / mgmt-link; do not change)", type: string, readonly: true }
+          - name: img
+            label: "Photo (optional; file already in assets/images, credit as plain text)"
+            type: object
+            fields:
+              - { name: src, label: "Image path (e.g. /assets/images/areas/kata/kata-beach-morning.jpg)", type: string }
+              - { name: alt, label: "Alt text (describe the picture)", type: string }
+              - { name: credit, label: "Photo credit (plain text, no link)", type: string }
           - { name: p2, label: "Paragraphs after the table", type: text, list: true }
           - name: acc
             label: "Expandable topics (optional)"
@@ -1158,6 +1450,13 @@ content:
                 fields:
                   - { name: cells, label: "Cells (first cell = row label)", type: string, list: true }
           - { name: block, label: "Generated block (compare / fees / calculator / calc-link / mgmt-link; do not change)", type: string, readonly: true }
+          - name: img
+            label: "Photo (optional; file already in assets/images, credit as plain text)"
+            type: object
+            fields:
+              - { name: src, label: "Image path (e.g. /assets/images/areas/kata/kata-beach-morning.jpg)", type: string }
+              - { name: alt, label: "Alt text (describe the picture)", type: string }
+              - { name: credit, label: "Photo credit (plain text, no link)", type: string }
           - { name: p2, label: "Paragraphs after the table", type: text, list: true }
           - name: acc
             label: "Expandable topics (optional)"
