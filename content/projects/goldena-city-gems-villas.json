@@ -9,7 +9,7 @@
   "featured": false,
   "publishedAt": "2026-11-12",
   "shortDescription": "Phase IV of Goldena's duplex pool villas in Kamala: 22 three-bedroom villas 600 m from the beach; four left at THB 13.5M.",
-  "description": "Goldena City Gems Villas is Phase IV of Goldena's Modern Duplex Pool Villas in Kamala, about 600 m from Kamala Beach: 22 two-storey villas built as mirrored pairs, each with a private pool. The developer's floor plan shows about 65 sqm of building area on the ground floor and 62 sqm on the upper floor, a 21 sqm pool and two balconies, with three bedrooms; agency listings quote about 150 sqm, so we show the floor-plan figure and ask you to confirm the area for the unit you choose.\nThe developer's master-plan price list received on 23 December 2026 marks 18 of the 22 villas as sold. Four are offered at THB 13,500,000 each (units C9, C12A, C16 and C17). Ownership is leasehold and agencies give a handover of around February 2028; the developer's documents state no completion date.\nCommon services are a 24-hour security guard, CCTV, gardening of the common areas and estate management. The common area fee is THB 5,500 per month and the sinking fund THB 30,000 every three years. From the project: Wattanapat Hospital 500 m, Tops Daily and Villa Market 700 m each, Phuket FantaSea 1 km and Cafe del Mar Beach Club 1.5 km.\nA rental manager's simulation for a Goldena three-bedroom villa (Prestige Horizons: 309 booked nights, 86% occupancy, 70% owner share) shows about THB 1.89M gross and THB 1.32M to the owner per year. It is a management company's projection, not a developer guarantee, so we do not treat it as a yield.",
+  "description": "Goldena City Gems Villas is Phase IV of Goldena's Modern Duplex Pool Villas in Kamala, about 600 m from Kamala Beach: 22 two-storey villas built as mirrored pairs, each with a private pool and three bedrooms. Plots are 127 sqm and built area is 165-175 sqm (developer figures, per the owner). The developer's floor plan shows a 21 sqm pool and two balconies per villa.\nThe developer's master-plan price list received on 23 December 2026 marks 18 of the 22 villas as sold. Four are offered at THB 13,500,000 each (units C9, C12A, C16 and C17). Ownership is leasehold and agencies give a handover of around February 2028; the developer's documents state no completion date.\nCommon services are a 24-hour security guard, CCTV, gardening of the common areas and estate management. The common area fee is THB 5,500 per month and the sinking fund THB 30,000 every three years. From the project: Wattanapat Hospital 500 m, Tops Daily and Villa Market 700 m each, Phuket FantaSea 1 km and Cafe del Mar Beach Club 1.5 km.\nA rental manager's simulation for a Goldena three-bedroom villa (Prestige Horizons: 309 booked nights, 86% occupancy, 70% owner share) shows about THB 1.89M gross and THB 1.32M to the owner per year. It is a management company's projection, not a developer guarantee, so we do not treat it as a yield.",
   "startingPrice": 13500000,
   "priceStatus": "advertised",
   "lastVerified": "2026-12-23",
@@ -17,8 +17,8 @@
   "bedroomsMax": 3,
   "bathroomsMin": 4,
   "bathroomsMax": 4,
-  "builtUpMin": 127,
-  "builtUpMax": 127,
+  "builtUpMin": 165,
+  "builtUpMax": 175,
   "totalUnits": 22,
   "floors": "2",
   "privatePool": "yes",
@@ -73,10 +73,11 @@
       "name": "3 Bedroom villa (Type A)",
       "bedrooms": 3,
       "bathrooms": 4,
-      "size": "127",
+      "size": "165-175",
       "price": 13500000,
       "priceType": "Developer price list",
-      "availability": "4 villas available (C9, C12A, C16, C17); 18 sold"
+      "availability": "4 villas available (C9, C12A, C16, C17); 18 sold",
+      "landSqm": "127"
     }
   ],
   "images": [
@@ -109,7 +110,7 @@
       "url": "https://propertyscout.co.th/en/3-br-villa-goldena-city-gems-villas-close-kamala-2899116/"
     }
   ],
-  "researchNotes": "No official developer site found. Images exist on PropertyScout (img2.propertyscout.co.th, only partial hash paths returned) but no full direct URLs obtained, so images left empty. Aster of Asia page flagged as AI-generated/not reviewed. Do not confuse with Golden Hillside Villas or Goldena Twin Private Villas hotel listings. | Matches claimed figure. Resale/listings on PropertyScout: 12,900,000 (150 sqm built, 140 sqm plot) and 13,500,000 (150 sqm built, 170 sqm plot). Aster of Asia range 12.9M-13.5M. No developer-official price found; source/portal prices only. | claimed price 12900000 Floor/site plan images added 2026-12-20 from: img.selectrealestate.online. | 2026-12-21: completion Feb 2028 from third-party listings (FazWaz, Hipflat, Aster of Asia), not confirmed by developer. | 2026-12-23: three developer documents read (Phase IV brochure, master-plan price list, Prestige Horizons rental report). Price list: 22 units, 18 sold, 4 at THB 13,500,000 (C9, C12A, C16, C17). Brochure: building area 65 sqm ground + 62 sqm upper, pool 21 sqm (agency listings say about 150 sqm); common fee THB 5,500/month, sinking fund THB 30,000 per 3 years; services; distances. Rental report is a management-company simulation (3BR: 309 nights, 86% occupancy, THB 1,885,515 gross, THB 1,319,861 owner share at 70%), not a guarantee. Completion date and ownership not in the documents (agency: Feb 2028, leasehold).",
+  "researchNotes": "No official developer site found. Images exist on PropertyScout (img2.propertyscout.co.th, only partial hash paths returned) but no full direct URLs obtained, so images left empty. Aster of Asia page flagged as AI-generated/not reviewed. Do not confuse with Golden Hillside Villas or Goldena Twin Private Villas hotel listings. | Matches claimed figure. Resale/listings on PropertyScout: 12,900,000 (150 sqm built, 140 sqm plot) and 13,500,000 (150 sqm built, 170 sqm plot). Aster of Asia range 12.9M-13.5M. No developer-official price found; source/portal prices only. | claimed price 12900000 Floor/site plan images added 2026-12-20 from: img.selectrealestate.online. | 2026-12-21: completion Feb 2028 from third-party listings (FazWaz, Hipflat, Aster of Asia), not confirmed by developer. | 2026-12-23: three developer documents read (Phase IV brochure, master-plan price list, Prestige Horizons rental report). Price list: 22 units, 18 sold, 4 at THB 13,500,000 (C9, C12A, C16, C17). Brochure: building area 65 sqm ground + 62 sqm upper, pool 21 sqm (agency listings say about 150 sqm); common fee THB 5,500/month, sinking fund THB 30,000 per 3 years; services; distances. Rental report is a management-company simulation (3BR: 309 nights, 86% occupancy, THB 1,885,515 gross, THB 1,319,861 owner share at 70%), not a guarantee. Completion date and ownership not in the documents (agency: Feb 2028, leasehold). | 2026-12-23 owner: plot 127 sqm, built area 165-175 sqm (the 65+62 sqm on the brochure plan are footprint figures per floor, not the total).",
   "imagesStatus": "available",
   "cover": "/assets/images/projects/goldena-city-gems-villas/goldena-city-gems-villas-twin-villas-exterior-pool.jpg",
   "imageCaptions": [
@@ -136,5 +137,7 @@
   "commonAreaFee": "THB 5,500 per month",
   "sinkingFund": "THB 30,000 every 3 years",
   "seoTitle": "Goldena City Gems Villas Kamala: Duplex Pool Villas from THB 13.5M",
-  "seoDescription": "Goldena City Gems Villas, Phase IV in Kamala: 3-bedroom duplex pool villas 600 m from the beach, four left at THB 13.5M. Floor plans, fees and master plan."
+  "seoDescription": "Goldena City Gems Villas, Phase IV in Kamala: 3-bedroom duplex pool villas 600 m from the beach, four left at THB 13.5M. Floor plans, fees and master plan.",
+  "landMin": 127,
+  "landMax": 127
 }
