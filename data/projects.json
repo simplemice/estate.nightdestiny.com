@@ -2796,15 +2796,15 @@
   "priceStatus": "advertised",
   "bedrooms": [
    2,
-   3
+   2
   ],
   "bathrooms": [
    2,
-   3
+   2
   ],
   "builtUpArea": [
-   150,
-   153
+   null,
+   null
   ],
   "status": "Resale",
   "completionDate": "Nov 2024",
