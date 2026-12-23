@@ -1675,6 +1675,13 @@ function homePage() {
     if (!base || rentL.length <= 3) return base;
     return base.replace('<div class="row">', '<div class="row" id="home-featured-rent">').replace('</section>', `<template id="home-featured-rent-pool">${rentL.map((p) => propCard(p)).join('')}</template></section>`);
   };
+  // New Developments: default set in the HTML for crawlers/no-JS; js/estate.js shows 3 random cards from all price-on-request projects on every page load.
+  const featDevSection = () => {
+    const pool = projL.filter((p) => !facts(p).price);
+    const base = section(T('home.new_dev'), T('home.new_projects_eyebrow'), feat(pool).map(projCard), lp('/projects/'), T('home.view_projects'));
+    if (!base || pool.length <= 3) return base;
+    return base.replace('<div class="row">', '<div class="row" id="home-featured-dev">').replace('</section>', `<template id="home-featured-dev-pool">${pool.map(projCard).join('')}</template></section>`);
+  };
   const locs = {};
   const L = (l) => (locs[l] ||= { rent: 0, sale: 0, proj: 0 });
   rentL.forEach((p) => L(areaKey(p)).rent++);
@@ -1700,7 +1707,7 @@ function homePage() {
 	</section>
 	${featSaleSection()}
 	${featRentSection()}
-	${section(T('home.new_dev'), T('home.new_projects_eyebrow'), feat(projL.filter((p) => !facts(p).price)).map(projCard), lp('/projects/'), T('home.view_projects'))}
+	${featDevSection()}
 	<section class="spad-2 home-section loc-section"><div class="container"><div class="section-title"><span>${T('home.browse_area')}</span><h2>${T('home.popular')}</h2></div><div class="loc-grid">${locCards}</div></div></section>
 	<section class="spad-2 home-section about-teaser"><div class="container"><div class="row align-items-center"><div class="col-lg-7"><div class="section-title text-left"><span>${T('home.about_eyebrow')}</span><h2>${T('home.about_h')}</h2></div><p>${esc(wechatOn() ? S('aboutText').replace('通过 WhatsApp ', '通过微信') : S('aboutText'))}</p><a class="primary-btn" href="${lp('/about/')}">${T('home.about_btn')}</a></div><div class="col-lg-5 text-lg-right mt-4 mt-lg-0"><p class="mb-2"><i class="fa fa-phone"></i> ${telLink()}</p><p class="mb-3"><i class="fa fa-envelope"></i> ${mailLink()}</p>${wechatOn() ? wcBtn('wc-btn') : waBtn(waMsg.general(), 'wa-btn', T('chat_wa'))}</div></div></div></section>`;
   return layout({
