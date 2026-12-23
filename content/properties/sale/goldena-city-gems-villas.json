@@ -1,12 +1,16 @@
 {
+  "project": "content/projects/goldena-city-gems-villas.json",
   "title": "Goldena City Gems Villas",
   "published": true,
   "featured": false,
   "publishedAt": "2026-11-12",
-  "project": "content/projects/goldena-city-gems-villas.json",
   "propertyType": "Villa",
   "location": "Kamala",
+  "price": 13500000,
   "currency": "THB",
+  "pricePeriod": "month",
+  "bedrooms": 3,
+  "ownership": "Leasehold",
   "shortDescription": "Phase IV of Goldena's duplex pool villas in Kamala: 22 three-bedroom villas 600 m from the beach; four left at THB 13.5M.",
   "description": "Goldena City Gems Villas is Phase IV of Goldena's Modern Duplex Pool Villas in Kamala, about 600 m from Kamala Beach: 22 two-storey villas built as mirrored pairs, each with a private pool. The developer's floor plan shows about 65 sqm of building area on the ground floor and 62 sqm on the upper floor, a 21 sqm pool and two balconies, with three bedrooms; agency listings quote about 150 sqm, so we show the floor-plan figure and ask you to confirm the area for the unit you choose.",
   "facilities": [
@@ -17,6 +21,12 @@
     "Balcony",
     "Pet-friendly"
   ],
+  "video": {
+    "enabled": true,
+    "youtubeUrl": "https://www.youtube.com/shorts/dkkAP6mUTes",
+    "title": "Goldena Duplex Villas Showroom",
+    "orientation": "vertical"
+  },
   "nearby": [
     {
       "place": "Kamala Beach",
@@ -24,10 +34,6 @@
       "mode": "unspecified"
     }
   ],
-  "images": [],
-  "availability": "Available",
-  "price": 13500000,
-  "bedrooms": 3,
-  "ownership": "Leasehold",
-  "cover": "/assets/images/projects/goldena-city-gems-villas/photo-2.jpg"
+  "cover": "/assets/images/projects/goldena-city-gems-villas/photo-2.jpg",
+  "availability": "Available"
 }
