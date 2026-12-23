@@ -1,0 +1,241 @@
+{
+  "name": "TAINA Wellbeing Residences",
+  "published": true,
+  "featured": false,
+  "publishedAt": "2026-12-23",
+  "developer": "AHEAD Development",
+  "area": "Kata",
+  "nearbyAreas": [
+    "Karon"
+  ],
+  "locationStatus": "verified",
+  "neighbourhood": "Between Kata and Karon",
+  "category": "Condominium",
+  "projectType": "Wellness condominium with hotel-style management",
+  "location": "Kata",
+  "constructionStatus": "Pre-sale",
+  "completionDate": "Q4 2029",
+  "totalUnits": 251,
+  "floors": 7,
+  "startingPrice": 4077297,
+  "currency": "THB",
+  "priceStatus": "advertised",
+  "priceType": "Advertised price",
+  "priceNote": "From agent price sheets (27.54 sqm leasehold studio), December 2026. The developer's website shows no prices and another agent sheet shows a higher starting price. Confirm before reserving.",
+  "lastVerified": "2026-12-23",
+  "bedroomsMin": 0,
+  "bedroomsMax": 3,
+  "builtUpMin": 27.54,
+  "builtUpMax": 100.39,
+  "ownership": [
+    "Leasehold",
+    "Freehold"
+  ],
+  "commonAreaFee": "THB 70 per sqm per month (agent sheets)",
+  "sinkingFund": "THB 800 per sqm, one-time (agent sheets)",
+  "shortDescription": "Three seven-storey buildings with 251 wellness-focused residences between Kata and Karon beaches, handover announced for Q4 2029.",
+  "cardDescription": "Kata and Karon condominium: studios to 3 bedrooms, rooftop pool and wellness spa, handover Q4 2029.",
+  "description": "TAINA Wellbeing Residences (marketed by the developer as TAINA Wellbeing Resort & Residences) is a pre-sale condominium between Kata and Karon beaches in south-west Phuket. Phase one has three seven-storey buildings (A, B and C) with 251 residences on a site of more than 13,000 sqm. The developer's site gives roughly 750 m to Kata Beach and 800 m to Karon Beach.\nThe mix runs from studios of about 28 sqm to three-bedroom residences of about 100 sqm: 117 studios, 95 one-bedroom, 32 two-bedroom and 7 three-bedroom units. Residences are described with built-in furniture, 2.7 m ceilings, soundproofing and humidity control; some have a private terrace or direct access to a private pool, and about 20% of units are said to have sea or island views.\nThe wellbeing concept is the main difference from other Kata condos: a dry sauna, ganbanyoku hot-stone therapy, contrast plunge pools and red light therapy sit alongside a gym, yoga terrace, coworking space, kids club, restaurant, coffee shop, rooftop pool with pool bar, rooftop cinema, BBQ area and a pet zone. Hotel-style management is planned with Stayora, which the developer says operates five hotels in Phuket.\nKey handover is announced for Q4 2029. The developer's website shows no prices; the starting price below comes from agent price sheets (from THB 4,077,297 for a 27.54 sqm studio), and a second agent sheet shows a higher figure, so confirm the current price list before reserving. The developer advertises a 6% yearly return, but we found no published contract terms, so we do not present it as a yield. One agent report says the environmental impact assessment was still under review in December 2026; ask for its status in writing.",
+  "facilities": [
+    "Rooftop pool and pool bar",
+    "Four pools in total, including rooftop terraces (agent report)",
+    "Dry sauna",
+    "Ganbanyoku hot-stone therapy and sound room",
+    "Contrast therapy plunge pools",
+    "Red light therapy",
+    "Gym",
+    "Rooftop yoga terrace",
+    "Coworking space",
+    "Kids club",
+    "Restaurant and coffee shop",
+    "Rooftop open-air cinema",
+    "BBQ area",
+    "Pet zone",
+    "Lobby",
+    "75 parking spaces with EV charging (agent report)"
+  ],
+  "unitTypes": [
+    {
+      "name": "Studio",
+      "bedrooms": 0,
+      "size": "27.54-35.6",
+      "price": 4077297,
+      "priceType": "Advertised price (from)",
+      "availability": "117 units in the project"
+    },
+    {
+      "name": "1 Bedroom",
+      "bedrooms": 1,
+      "size": "34.99-51.84",
+      "price": 4988940,
+      "priceType": "Advertised price (from)",
+      "availability": "95 units in the project"
+    },
+    {
+      "name": "2 Bedrooms",
+      "bedrooms": 2,
+      "size": "69.47-84.19",
+      "price": 9295173,
+      "priceType": "Advertised price (from)",
+      "availability": "32 units in the project"
+    },
+    {
+      "name": "3 Bedrooms",
+      "bedrooms": 3,
+      "size": "87.76-100.39",
+      "price": 11926584,
+      "priceType": "Advertised price (from)",
+      "availability": "7 units in the project"
+    }
+  ],
+  "paymentPlan": [
+    "Reservation from THB 100,000 (agent sheets; THB 200,000 for 2-3 bedroom units on some)",
+    "35% within 30 days",
+    "20% at start of construction (planned November 2027)",
+    "15% at completion of foundation (planned March 2028)",
+    "15% at completion of structure (planned December 2028)",
+    "10% at start of finishing (planned July 2029)",
+    "5% at handover (Q4 2029)"
+  ],
+  "nearby": [
+    {
+      "place": "Kata Beach",
+      "distance": "750 m",
+      "mode": "unspecified"
+    },
+    {
+      "place": "Karon Beach",
+      "distance": "800 m",
+      "mode": "unspecified"
+    },
+    {
+      "place": "Kata Night Market",
+      "distance": "nearby",
+      "mode": "unspecified"
+    },
+    {
+      "place": "Makro Karon",
+      "distance": "nearby",
+      "mode": "unspecified"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Where is TAINA Wellbeing Residences?",
+      "answer": "TAINA is between Kata and Karon beaches in south-west Phuket. The developer's map shows about 750 m to Kata Beach and 800 m to Karon Beach, roughly a 10-minute walk."
+    },
+    {
+      "question": "How many residences and buildings are there?",
+      "answer": "Phase one has three seven-storey buildings (A, B and C) with 251 residences: 117 studios, 95 one-bedroom, 32 two-bedroom and 7 three-bedroom units, from about 27.5 to 100.4 sqm."
+    },
+    {
+      "question": "When will TAINA be completed?",
+      "answer": "The developer announces key handover in Q4 2029. Agent payment sheets put the start of construction in November 2027, so treat the date as a target."
+    },
+    {
+      "question": "How much does a unit cost?",
+      "answer": "Agent price sheets list studios from THB 4,077,297, one-bedrooms from THB 4,988,940, two-bedrooms from THB 9,295,173 and three-bedrooms from THB 11,926,584. The developer's website shows no prices and a second agent sheet is higher, so these are advertised prices to confirm."
+    },
+    {
+      "question": "Can foreigners buy freehold?",
+      "answer": "Agents state that units are sold leasehold or freehold within the 49% foreign condominium quota, with a freehold surcharge of THB 10,000 per sqm. Confirm this in the reservation documents."
+    },
+    {
+      "question": "Is a rental return guaranteed?",
+      "answer": "The developer's website advertises a 6% yearly return with hotel-style management by Stayora, but no contract terms are published. We do not treat it as guaranteed income; ask for the written agreement."
+    },
+    {
+      "question": "What is the payment schedule?",
+      "answer": "Agent sheets list a reservation from THB 100,000 and six payments tied to construction: 35% within 30 days, 20% at construction start, 15% foundation, 15% structure, 10% finishing and 5% at handover."
+    }
+  ],
+  "relatedProjects": [
+    "the-kuartz",
+    "vibe-karon",
+    "ever-prime-residences"
+  ],
+  "seoTitle": "TAINA Wellbeing Residences Kata Phuket: Condos from THB 4.08M",
+  "seoDescription": "New wellness condos between Kata and Karon: studios to 3 bedrooms (27-100 sqm), rooftop pool, sauna and spa, handover Q4 2029. Advertised prices, floor plans.",
+  "primaryKeyword": "TAINA Wellbeing Residences Phuket",
+  "secondaryKeywords": [
+    "TAINA Kata Phuket",
+    "new condos in Kata Phuket",
+    "Kata condos for sale",
+    "wellness residences Phuket"
+  ],
+  "alternateNames": [
+    "TAINA Wellbeing Resort & Residences",
+    "TAINA Phuket"
+  ],
+  "website": "https://tainaphuket.com/en/",
+  "cover": "/assets/images/projects/taina-wellbeing-residences/taina-wellbeing-residences-facade-evening.webp",
+  "images": [
+    "/assets/images/projects/taina-wellbeing-residences/taina-wellbeing-residences-facade-evening.webp",
+    "/assets/images/projects/taina-wellbeing-residences/taina-wellbeing-residences-complex-aerial.webp",
+    "/assets/images/projects/taina-wellbeing-residences/taina-wellbeing-residences-courtyard-waterfall.webp",
+    "/assets/images/projects/taina-wellbeing-residences/taina-wellbeing-residences-sea-view-balcony.webp",
+    "/assets/images/projects/taina-wellbeing-residences/taina-wellbeing-residences-private-pool-terrace.webp",
+    "/assets/images/projects/taina-wellbeing-residences/taina-wellbeing-residences-rooftop-pool.webp",
+    "/assets/images/projects/taina-wellbeing-residences/taina-wellbeing-residences-rooftop-cinema.webp",
+    "/assets/images/projects/taina-wellbeing-residences/taina-wellbeing-residences-gym.webp",
+    "/assets/images/projects/taina-wellbeing-residences/taina-wellbeing-residences-coworking.webp",
+    "/assets/images/projects/taina-wellbeing-residences/taina-wellbeing-residences-living-kitchen.webp",
+    "/assets/images/projects/taina-wellbeing-residences/taina-wellbeing-residences-bedroom.webp",
+    "/assets/images/projects/taina-wellbeing-residences/taina-wellbeing-residences-bathroom.webp"
+  ],
+  "imageCaptions": [
+    "Render: building facade at dusk",
+    "Render: aerial view of the three buildings",
+    "Render: landscaped courtyard with waterfall",
+    "Render: balcony with sea view",
+    "Render: residence with private pool terrace",
+    "Render: rooftop pool",
+    "Render: rooftop open-air cinema",
+    "Render: gym",
+    "Render: coworking space",
+    "Render: living room and kitchen",
+    "Render: bedroom with wardrobe",
+    "Render: bathroom"
+  ],
+  "imagesStatus": "available",
+  "floorPlans": [
+    "/assets/images/floorplans/taina-wellbeing-residences/taina-wellbeing-residences-studio-30sqm.png",
+    "/assets/images/floorplans/taina-wellbeing-residences/taina-wellbeing-residences-1-bedroom-35-42sqm.png",
+    "/assets/images/floorplans/taina-wellbeing-residences/taina-wellbeing-residences-1-bedroom-52sqm.png",
+    "/assets/images/floorplans/taina-wellbeing-residences/taina-wellbeing-residences-2-bedroom-70sqm.png",
+    "/assets/images/floorplans/taina-wellbeing-residences/taina-wellbeing-residences-2-bedroom-83sqm.png",
+    "/assets/images/floorplans/taina-wellbeing-residences/taina-wellbeing-residences-3-bedroom-100sqm.png"
+  ],
+  "floorPlanCaptions": [
+    "Studio, about 30 sqm",
+    "1 bedroom, about 42 sqm",
+    "1 bedroom, about 52 sqm",
+    "2 bedrooms, about 70 sqm",
+    "2 bedrooms, about 83 sqm",
+    "3 bedrooms, about 100 sqm"
+  ],
+  "imageCredit": "Developer renders and interior visuals from the official TAINA website (tainaphuket.com). Visualisations are conceptual and subject to change. Floor plans are the developer's unit-type plans.",
+  "sources": [
+    {
+      "label": "TAINA Wellbeing Resort & Residences (official website)",
+      "url": "https://tainaphuket.com/en/"
+    },
+    {
+      "label": "TAINA official catalogue (unit types, sizes)",
+      "url": "https://tainaphuket.com/en/apartments/"
+    },
+    {
+      "label": "LumiThai (agency: price list, payment schedule, fees, EIA status)",
+      "url": "https://lumithai.com/en/properties/taina-wellbeing-residences"
+    },
+    {
+      "label": "Aperwind (agency)",
+      "url": "https://aperwind.com/en/complexes/phuket/taina-wellbeing-residences"
+    },
+    {
+      "label": "KVARIS (agency)",
+      "url": "https://kvaris.com/phuket/complex/taina-wellbeing-residences"
+    }
+  ],
+  "researchNotes": "2026-12-23: specs, unit mix and sizes counted from the official catalogue (251 units: A 101, B 80, C 70); facilities, handover date, distances and Stayora from the official site. Prices, developer name (AHEAD Development), payment plan, fees, ownership terms and EIA status from agent pages only; the developer's website shows no prices. Agent sheets disagree on the lowest price (THB 4,077,297 vs 4,696,017). 6% return advertised by the developer but contract terms not published, so not presented as a yield."
+}

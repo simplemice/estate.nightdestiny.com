@@ -24,6 +24,12 @@
   ]
  },
  {
+  "name": "AHEAD Development",
+  "projects": [
+   "taina-wellbeing-residences"
+  ]
+ },
+ {
   "name": "AYANA Phuket (T.H. Group Phuket Co., Ltd.)",
   "projects": [
    "the-terrace-by-ayana"
@@ -268,6 +274,12 @@
   "name": "Pearl Island Property Co., Ltd. (Anchan Villas)",
   "projects": [
    "anchan-emerald"
+  ]
+ },
+ {
+  "name": "Phang Nga - Phuket Tagteam Co., Ltd.",
+  "projects": [
+   "jwp-patong-hotel-residences"
   ]
  },
  {

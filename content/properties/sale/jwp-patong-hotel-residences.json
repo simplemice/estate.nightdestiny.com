@@ -1,0 +1,14 @@
+{
+  "project": "content/projects/jwp-patong-hotel-residences.json",
+  "title": "JWP Patong Hotel & Residences",
+  "published": true,
+  "featured": false,
+  "publishedAt": "2026-12-23",
+  "propertyType": "Condo",
+  "location": "Patong",
+  "price": 11649736,
+  "currency": "THB",
+  "pricePeriod": "month",
+  "shortDescription": "Hotel-style residences on the southern slope of Patong Bay: 10 buildings, 166 studios, apartments and duplexes from 43 to 111 sqm.",
+  "availability": "Available"
+}

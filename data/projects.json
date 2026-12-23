@@ -1,5 +1,62 @@
 [
  {
+  "id": "jwp-patong-hotel-residences",
+  "name": "JWP Patong Hotel & Residences",
+  "url": "/projects/jwp-patong-hotel-residences/",
+  "category": "Condominium",
+  "propertyType": "Hotel-style residences with duplexes",
+  "developer": "Phang Nga - Phuket Tagteam Co., Ltd.",
+  "location": "Patong",
+  "startingPrice": 11649736,
+  "currency": "THB",
+  "priceStatus": "advertised",
+  "bedrooms": [
+   1,
+   3
+  ],
+  "bathrooms": [
+   null,
+   null
+  ],
+  "builtUpArea": [
+   43.25,
+   111.45
+  ],
+  "status": "Status on request",
+  "completionDate": null,
+  "imageCount": 1,
+  "lastVerified": "2026-12-23"
+ },
+ {
+  "id": "taina-wellbeing-residences",
+  "name": "TAINA Wellbeing Residences",
+  "url": "/projects/taina-wellbeing-residences/",
+  "category": "Condominium",
+  "propertyType": "Wellness condominium with hotel-style management",
+  "developer": "AHEAD Development",
+  "location": "Kata",
+  "startingPrice": 4077297,
+  "currency": "THB",
+  "priceStatus": "advertised",
+  "bedrooms": [
+   1,
+   3
+  ],
+  "bathrooms": [
+   null,
+   null
+  ],
+  "builtUpArea": [
+   27.54,
+   100.39
+  ],
+  "status": "Pre-sale",
+  "completionDate": "Q4 2029",
+  "cover": "/assets/images/projects/taina-wellbeing-residences/taina-wellbeing-residences-facade-evening.webp",
+  "imageCount": 13,
+  "lastVerified": "2026-12-23"
+ },
+ {
   "id": "the-baya-villas",
   "name": "The Baya Villas",
   "url": "/sale/the-baya-villas/",

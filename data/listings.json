@@ -96,6 +96,31 @@
  "sale": [],
  "projects": [
   {
+   "slug": "jwp-patong-hotel-residences",
+   "url": "/projects/jwp-patong-hotel-residences/",
+   "kind": "project",
+   "title": "JWP Patong Hotel & Residences",
+   "location": "Patong",
+   "type": "Hotel-style residences with duplexes",
+   "price": 11649736,
+   "currency": "THB",
+   "publishedAt": "2026-12-23",
+   "featured": false
+  },
+  {
+   "slug": "taina-wellbeing-residences",
+   "url": "/projects/taina-wellbeing-residences/",
+   "kind": "project",
+   "title": "TAINA Wellbeing Residences",
+   "location": "Kata",
+   "type": "Wellness condominium with hotel-style management",
+   "price": 4077297,
+   "currency": "THB",
+   "cover": "/assets/images/projects/taina-wellbeing-residences/taina-wellbeing-residences-facade-evening.webp",
+   "publishedAt": "2026-12-23",
+   "featured": false
+  },
+  {
    "slug": "the-baya-villas",
    "url": "/sale/the-baya-villas/",
    "kind": "project",

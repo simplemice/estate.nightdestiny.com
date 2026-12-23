@@ -1,0 +1,201 @@
+{
+  "name": "JWP Patong Hotel & Residences",
+  "published": true,
+  "featured": false,
+  "publishedAt": "2026-12-23",
+  "developer": "Phang Nga - Phuket Tagteam Co., Ltd.",
+  "area": "Patong",
+  "nearbyAreas": [
+    "Kathu"
+  ],
+  "locationStatus": "verified",
+  "neighbourhood": "South of Patong Bay",
+  "category": "Condominium",
+  "projectType": "Hotel-style residences with duplexes",
+  "location": "Patong",
+  "constructionStatus": "Status on request",
+  "totalUnits": 166,
+  "startingPrice": 11649736,
+  "currency": "THB",
+  "priceStatus": "advertised",
+  "priceType": "Advertised price",
+  "priceNote": "From one agency listing dated 15 December 2026 (studio from THB 11,649,736). No developer price list found; confirm availability and price.",
+  "lastVerified": "2026-12-23",
+  "bedroomsMin": 0,
+  "bedroomsMax": 3,
+  "builtUpMin": 43.25,
+  "builtUpMax": 111.45,
+  "parking": "Surface parking",
+  "shortDescription": "Hotel-style residences on the southern slope of Patong Bay: 10 buildings, 166 studios, apartments and duplexes from 43 to 111 sqm.",
+  "cardDescription": "Patong residences: studios, apartments and duplexes with 1-3 bedrooms, rooftop infinity pool and sky bar, from THB 11.65M.",
+  "description": "JWP Patong Hotel & Residences is a hotel-style residential project on a slope at the southern end of Patong Bay, in Kathu district. Listings describe 10 buildings with 166 residences from a developer named as Phang Nga - Phuket Tagteam Co., Ltd. The name is easy to confuse with other JWP-branded projects on Phuket's west coast, which are in Layan and Bang Tao and are not part of this development.\nResidences range from studios of about 43 sqm to three-bedroom units of about 111 sqm. Studios and one-level apartments sit on the second level, while duplexes are entered from the first level and use a mezzanine, so two units with a similar total area can be arranged very differently; compare the floor plans, not only the sqm. The listed areas include balconies and, for duplexes, the mezzanine.\nShared facilities are listed as a lobby, restaurant and cafe, coworking space, kids club, gym, spa, a rooftop infinity pool and sky bar, and surface parking. 'Hotel-style' here describes this concept; we found no official star rating and no confirmed hotel operator.\nMeasured on the map, Patong Boat Pier is about 400 m away, Tri Trang Beach 900 m, Patong Beach near Bangla Road and Freedom Beach about 1.5 km, Jungceylon and Central Patong 1.6 km and Paradise Beach 2.4 km.\nAdvertised prices checked on 15 December 2026 start at THB 11,649,736 for a studio and run to THB 32,199,646 for a three-bedroom apartment; 41 lots in buildings 1 and 4 were offered. These figures come from one agency listing and we found no developer website, brochure, completion date, ownership terms or payment schedule, so we do not state them. Ask for the written price list, the title documents and the current availability before reserving.",
+  "facilities": [
+    "Lobby",
+    "Restaurant and cafe",
+    "Coworking space",
+    "Kids club",
+    "Gym",
+    "Spa",
+    "Rooftop infinity pool",
+    "Rooftop sky bar",
+    "Surface parking"
+  ],
+  "unitTypes": [
+    {
+      "name": "Studio",
+      "bedrooms": 0,
+      "size": "43.25-54.21",
+      "price": 11649736,
+      "priceType": "Advertised price (from)",
+      "availability": "14 lots offered"
+    },
+    {
+      "name": "1 Bedroom apartment",
+      "bedrooms": 1,
+      "size": "57.15-69.31",
+      "price": 15859914,
+      "priceType": "Advertised price (from)",
+      "availability": "5 lots offered"
+    },
+    {
+      "name": "2 Bedroom apartment",
+      "bedrooms": 2,
+      "size": "71.95",
+      "price": 19967119,
+      "priceType": "Advertised price (from)",
+      "availability": "1 lot offered"
+    },
+    {
+      "name": "3 Bedroom apartment",
+      "bedrooms": 3,
+      "size": "111.45",
+      "price": 32199646,
+      "priceType": "Advertised price (from)",
+      "availability": "1 lot offered"
+    },
+    {
+      "name": "1 Bedroom duplex",
+      "bedrooms": 1,
+      "size": "56.81-71.81",
+      "price": 14993346,
+      "priceType": "Advertised price (from)",
+      "availability": "14 lots offered"
+    },
+    {
+      "name": "2 Bedroom duplex",
+      "bedrooms": 2,
+      "size": "74.31-91.35",
+      "price": 20218016,
+      "priceType": "Advertised price (from)",
+      "availability": "5 lots offered"
+    },
+    {
+      "name": "3 Bedroom duplex",
+      "bedrooms": 3,
+      "size": "96.83",
+      "price": 26345182,
+      "priceType": "Advertised price (from)",
+      "availability": "1 lot offered"
+    }
+  ],
+  "paymentPlan": [
+    "Payment terms not found in published sources. Request the written schedule."
+  ],
+  "nearby": [
+    {
+      "place": "Patong Boat Pier",
+      "distance": "400 m",
+      "mode": "unspecified"
+    },
+    {
+      "place": "Tri Trang Beach",
+      "distance": "900 m",
+      "mode": "unspecified"
+    },
+    {
+      "place": "Patong Beach (Bangla Road)",
+      "distance": "1.5 km",
+      "mode": "unspecified"
+    },
+    {
+      "place": "Freedom Beach",
+      "distance": "1.5 km",
+      "mode": "unspecified"
+    },
+    {
+      "place": "Jungceylon",
+      "distance": "1.6 km",
+      "mode": "unspecified"
+    },
+    {
+      "place": "Central Patong",
+      "distance": "1.6 km",
+      "mode": "unspecified"
+    },
+    {
+      "place": "Paradise Beach",
+      "distance": "2.4 km",
+      "mode": "unspecified"
+    }
+  ],
+  "faq": [
+    {
+      "question": "What is the correct name of the project?",
+      "answer": "The project is listed as JWP Patong Hotel & Residences. We found no official five-star rating: 'hotel-style' describes the residence concept, with a lobby, restaurant, spa and rooftop sky bar, not a hotel star classification."
+    },
+    {
+      "question": "Where is JWP Patong Hotel & Residences?",
+      "answer": "On a slope at the southern end of Patong Bay, in the Kathu district. Listings give about 400 m to Patong Boat Pier, 900 m to Tri Trang Beach, 1.5 km to Patong Beach near Bangla Road and 1.6 km to Jungceylon and Central Patong, measured on the map rather than on foot."
+    },
+    {
+      "question": "How many buildings and residences are there?",
+      "answer": "Listings state 10 buildings and 166 residences. At the time of checking, 41 lots in buildings 1 and 4 were offered."
+    },
+    {
+      "question": "What unit types are offered?",
+      "answer": "Studios, one-level apartments and duplexes with 1, 2 or 3 bedrooms, from 43.25 to 111.45 sqm. Studios and one-level apartments are on the second level; duplexes are entered from the first level with a mezzanine. Sizes include balconies and, for duplexes, the mezzanine."
+    },
+    {
+      "question": "How much does a unit cost?",
+      "answer": "Advertised prices on 15 December 2026 run from THB 11,649,736 for a studio to THB 32,199,646 for a three-bedroom apartment. These come from an agency listing, not from a developer price list, so confirm availability and the current price."
+    },
+    {
+      "question": "Who is the developer?",
+      "answer": "Listings name Phang Nga - Phuket Tagteam Co., Ltd. as the developer. We found no developer website or brochure, so check the company and the title documents before reserving."
+    },
+    {
+      "question": "What are the completion date, ownership and payment terms?",
+      "answer": "We have not found them in published sources, so we do not state them. Ask for the written price list, payment schedule, ownership type and completion date."
+    }
+  ],
+  "relatedProjects": [
+    "brisa-patong",
+    "the-origin-kathu-patong"
+  ],
+  "seoTitle": "JWP Patong Hotel & Residences: Patong Residences from THB 11.65M",
+  "seoDescription": "Hotel-style residences in Patong: studios, apartments and duplexes (43-111 sqm), rooftop infinity pool and sky bar. Advertised prices from THB 11.65M.",
+  "primaryKeyword": "JWP Patong Hotel & Residences",
+  "secondaryKeywords": [
+    "JWP Patong Phuket",
+    "Patong residences for sale",
+    "hotel-style residences Phuket",
+    "Patong condos for sale"
+  ],
+  "alternateNames": [
+    "JWP Patong",
+    "JWP Patong Residences"
+  ],
+  "images": [],
+  "imageCaptions": [],
+  "imagesStatus": "unavailable",
+  "floorPlans": [],
+  "floorPlanCaptions": [],
+  "imageCredit": "No rights-cleared images yet. The project presentation and floor plans were not available from a developer source.",
+  "sources": [
+    {
+      "label": "Kivilab (agency listing: units, prices, distances, developer)",
+      "url": "https://kivilab.ru/property/prodazha-zhilyie-kompleksy/jwp-patong/"
+    }
+  ],
+  "researchNotes": "2026-12-23: a single agency listing (kivilab.ru, price update 15 Dec 2026) is the only source found for this project. No developer site or brochure located; the listing's presentation and floor-plan PDFs could not be retrieved. Completion date, ownership, payment terms, fees and hotel operator unknown and omitted. 'Five-star' is not an official rating anywhere found; 'hotel-style' is the listing's concept wording. Do not confuse with JWP's Layan and Bang Tao projects. No images added (not rights-cleared)."
+}

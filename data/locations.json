@@ -181,6 +181,7 @@
  {
   "name": "Kata",
   "projects": [
+   "taina-wellbeing-residences",
    "aurora-kata",
    "so-origin-kata-phuket",
    "fizz",
@@ -329,6 +330,7 @@
  {
   "name": "Patong",
   "projects": [
+   "jwp-patong-hotel-residences",
    "brisa-patong"
   ]
  },
