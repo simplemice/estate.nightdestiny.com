@@ -408,3 +408,9 @@ button.wa-btn{border:0;cursor:pointer;font-family:inherit;line-height:inherit}
 
 /* long WhatsApp button labels (FR/IT) wrap on narrow screens instead of overflowing */
 .wa-btn{max-width:100%;white-space:normal;text-align:center;box-sizing:border-box}
+
+/* guides hub: centre an incomplete last row instead of leaving an empty gap */
+.guide-hub-list{display:flex;flex-wrap:wrap;justify-content:center;gap:14px 18px}
+.guide-hub-list li{flex:0 1 calc(33.333% - 12px);box-sizing:border-box}
+@media (max-width:991px){.guide-hub-list li{flex-basis:calc(50% - 9px)}}
+@media (max-width:575px){.guide-hub-list li{flex-basis:100%}}
