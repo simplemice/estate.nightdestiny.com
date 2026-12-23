@@ -1762,7 +1762,7 @@ function guideFees() {
 // rows: [[...cells]] or [{cells: [...]}] (the object form is editable in Pages CMS)
 const guideTable = (t) => `<div class="table-responsive"><table class="comp-table"><thead><tr>${t.head.map((h) => `<th scope="col">${esc(h)}</th>`).join('')}</tr></thead><tbody>${t.rows.map((r) => `<tr>${(Array.isArray(r) ? r : r.cells || []).map((c, i) => (i === 0 ? `<th scope="row">${esc(c)}</th>` : `<td>${esc(c)}</td>`)).join('')}</tr>`).join('')}</tbody></table></div>`;
 // Optional photo inside a guide section: { src, alt, credit } (credit is plain text: no external links on image credits); reuses the area-photo figure styles
-const guideFigure = (i) => `<div class="area-photos n1"><figure>${img(i.src, i.alt, { sizes: '(min-width: 992px) 50vw, 100vw' })}</figure></div>${i.credit ? `<p class="ds-note">${esc(i.credit)}</p>` : ''}`;
+const guideFigure = (i) => `<div class="area-photos n1"><figure>${img(i.src, i.alt, { sizes: '(min-width: 992px) 50vw, 100vw' })}</figure></div>`; // photo credits are kept in the guide JSON (credit field) but not shown on the page
 // Guides that hold the rental yield calculator and the property management information (the management page links to the calculator)
 const CALC_GUIDE = 'phuket-rental-yield-calculator', MGMT_GUIDE = 'property-management-phuket';
 function guidePage(slug, g) {
