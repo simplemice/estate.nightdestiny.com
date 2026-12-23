@@ -338,7 +338,7 @@
       "url": "https://stormphuket.com/projects/your-space-private-pool-villas-phuket/"
     }
   ],
-  "researchNotes": "Developer price list dated 2026-11-24 and project summary sheet supplied by the site owner 2026-12-19. 27,291,336.23 is the list price of unit B16S (223 sqm), not a promotion, and unfurnished per the sheet footnote (the owner had earlier called it a furnished promotion). Summary sheet gives villa size 288 to 499 sqm, which matches neither plot nor built-up figures in the price list; not published. Availability per unit and promotion end date unknown. Agency map pin falls near Karon, not used. Completion date and developer company unknown.",
+  "researchNotes": "Developer price list dated 2026-11-24 and project summary sheet supplied by the site owner 2026-12-19. 27,291,336.23 is the list price of unit B16S (223 sqm), not a promotion, and unfurnished per the sheet footnote (the owner had earlier called it a furnished promotion). Summary sheet gives villa size 288 to 499 sqm, which matches neither plot nor built-up figures in the price list; not published. Availability per unit and promotion end date unknown. Agency map pin falls near Karon, not used. Completion date and developer company unknown. | 2026-12-23 Airport distance by road from Google Maps (route 4024/402, typical traffic), from the project pin.",
   "startingPrice": 25843095,
   "furniture": "Furniture package optional",
   "priceNote": "Promotion price for unit A2, fully furnished (price list of 24 November 2026).",
@@ -349,5 +349,12 @@
     "Electricity and water meter installation: THB 20,000",
     "EV charger and solar panels: THB 1,000,000",
     "Furniture package: THB 1,400,000 to 2,600,000, depending on the villa"
+  ],
+  "nearby": [
+    {
+      "place": "Phuket International Airport",
+      "mode": "driving",
+      "distance": "35.7 km / 37 minutes"
+    }
   ]
 }

@@ -1,4 +1,17 @@
 # Estate Nightdestiny - https://estate.nightdestiny.com
+# AI model-training crawlers: blocked. AI search/answer crawlers (OAI-SearchBot, ChatGPT-User, PerplexityBot, Claude-SearchBot, Bingbot, Googlebot) stay allowed by the default group below.
+User-agent: GPTBot
+User-agent: ClaudeBot
+User-agent: anthropic-ai
+User-agent: CCBot
+User-agent: Google-Extended
+User-agent: Applebot-Extended
+User-agent: Bytespider
+User-agent: Meta-ExternalAgent
+User-agent: cohere-ai
+User-agent: Diffbot
+Disallow: /
+
 User-agent: *
 Allow: /
 # Source/content folders, tooling and internal docs are not meant for search results

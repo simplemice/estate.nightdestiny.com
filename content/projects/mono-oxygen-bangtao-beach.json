@@ -48,7 +48,7 @@
       "url": "https://www.thailand-property.com/house/22773/mono-oxygen-bangtao-beach"
     }
   ],
-  "researchNotes": "No official developer site found; developer not named (brand Mono). Keller Henson/Hipflat pages blocked or 404 when fetched, only search snippets: sinking fund 250 THB/sqm, freehold for Thai company proposed (unverified, not stored). Image is only a low-res portal thumbnail. Sold out almost entirely; the claimed price likely stale. Separate Phase 2 project exists nearby (23.5-24.0M per Lazudi). | Thailand-Property shows 1 unit from 22,989,000 THB (page also says 'Contact for price'). Search snippets show ~22.99M for 281.7 sqm 3BR. Does not match the claimed 21.5M. | claimed price 21500000 FazWaz page lists 11 units / 2 floors; no unit cards. FazWaz audit 2026-11-21: filled floors=2. Source https://www.fazwaz.com/projects/thailand/phuket/thalang/choeng-thale/mono-oxygen-bangtao-beach. | 2026-12-22: completion field simplified, was \"Listed as January 2024 / completed 2024\".",
+  "researchNotes": "No official developer site found; developer not named (brand Mono). Keller Henson/Hipflat pages blocked or 404 when fetched, only search snippets: sinking fund 250 THB/sqm, freehold for Thai company proposed (unverified, not stored). Image is only a low-res portal thumbnail. Sold out almost entirely; the claimed price likely stale. Separate Phase 2 project exists nearby (23.5-24.0M per Lazudi). | Thailand-Property shows 1 unit from 22,989,000 THB (page also says 'Contact for price'). Search snippets show ~22.99M for 281.7 sqm 3BR. Does not match the claimed 21.5M. | claimed price 21500000 FazWaz page lists 11 units / 2 floors; no unit cards. FazWaz audit 2026-11-21: filled floors=2. Source https://www.fazwaz.com/projects/thailand/phuket/thalang/choeng-thale/mono-oxygen-bangtao-beach. | 2026-12-22: completion field simplified, was \"Listed as January 2024 / completed 2024\". | 2026-12-23 Airport distance by road from Google Maps (route 4030/402, typical traffic), from the project pin.",
   "imagesStatus": "available",
   "cover": "/assets/images/projects/mono-oxygen-bangtao-beach/photo-9.jpg",
   "imageCaptions": [
@@ -63,5 +63,12 @@
     "Leasehold"
   ],
   "floors": "2",
-  "seoDescription": "Mono Oxygen Bangtao Beach: completed 3-bedroom villas in Bang Tao, Phuket, from THB 22.99M. See unit types, facilities and enquire on WhatsApp."
+  "seoDescription": "Mono Oxygen Bangtao Beach: completed 3-bedroom villas in Bang Tao, Phuket, from THB 22.99M. See unit types, facilities and enquire on WhatsApp.",
+  "nearby": [
+    {
+      "place": "Phuket International Airport",
+      "mode": "driving",
+      "distance": "21.0 km / 29 minutes"
+    }
+  ]
 }

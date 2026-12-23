@@ -58,7 +58,7 @@
       "url": "https://assetpearl.co.th/casacurve/"
     }
   ],
-  "researchNotes": "Only seen in search snippets; page fetch blocked (403). Not to be confused with The Asset Curve Phuket (Si Sunthon, Thalang). Listing title hints '2 bed 3 bath' but size '1271 sqm' in URL looks like a typo/unclear; not used. Needs manual verification. | No price could be verified; claimed 3.89M not confirmed by any fetched source. | claimed price from 3,890,000 THB 2026-11-23 Asset Pearl official page (assetpearl.co.th/casacurve/, Thai): 2-storey townhome, 31 units; project 2-0-43.70 rai (843.7 sq wah), sale area 610.78 sq wah; three 2BR/3BA/1-parking models 116.00 / 127.10 / 142.25 sqm with 13 / 12 / 6 units (mapping of counts to models taken from page order). No price on the official page. Not on FazWaz (FazWaz only has The Asset Curve Phuket, a different project).",
+  "researchNotes": "Only seen in search snippets; page fetch blocked (403). Not to be confused with The Asset Curve Phuket (Si Sunthon, Thalang). Listing title hints '2 bed 3 bath' but size '1271 sqm' in URL looks like a typo/unclear; not used. Needs manual verification. | No price could be verified; claimed 3.89M not confirmed by any fetched source. | claimed price from 3,890,000 THB 2026-11-23 Asset Pearl official page (assetpearl.co.th/casacurve/, Thai): 2-storey townhome, 31 units; project 2-0-43.70 rai (843.7 sq wah), sale area 610.78 sq wah; three 2BR/3BA/1-parking models 116.00 / 127.10 / 142.25 sqm with 13 / 12 / 6 units (mapping of counts to models taken from page order). No price on the official page. Not on FazWaz (FazWaz only has The Asset Curve Phuket, a different project). | 2026-12-23 Airport distance by road from Google Maps (route 4024/402, typical traffic), from the project pin in Wichit.",
   "imagesStatus": "available",
   "cover": "/assets/images/projects/casa-curve-phuket/photo-1.webp",
   "imageCaptions": [
@@ -84,5 +84,12 @@
   "builtUpMin": 116,
   "builtUpMax": 142.25,
   "cardDescription": "31 two-storey 2-bedroom townhomes (116-142 sqm) in Mueang Phuket by Asset Pearl. Price on request.",
-  "lastVerified": "2026-11-23"
+  "lastVerified": "2026-11-23",
+  "nearby": [
+    {
+      "place": "Phuket International Airport",
+      "mode": "driving",
+      "distance": "36.8 km / 38 minutes"
+    }
+  ]
 }
