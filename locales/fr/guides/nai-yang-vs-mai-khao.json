@@ -1,0 +1,175 @@
+{
+  "category": "locations",
+  "title": "Nai Yang ou Mai Khao : biens près de l’aéroport comparés",
+  "description": "Nai Yang et Mai Khao pour les acheteurs : plages, parc national de Sirinat, distance à l’aéroport, condos et villas, prix annoncés et projets.",
+  "h1": "Nai Yang ou Mai Khao",
+  "sub": "Deux plages du nord-ouest de Phuket, près du parc national et de l’aéroport",
+  "intro": "Nai Yang et Mai Khao sont les deux secteurs balnéaires les plus au nord de notre catalogue, tous deux sur la côte nord-ouest de Phuket, dans le district de Thalang, et tous deux à côté du parc national de Sirinat. Ce sont les secteurs les plus proches de l’aéroport international de Phuket, plus calmes et moins construits que Patong ou Bang Tao. Nai Yang est le village le mieux établi ; Mai Khao est plus long, plus étendu et compte bien moins de projets.",
+  "sections": [
+    {
+      "h2": "Situation et aéroport",
+      "p": [
+        "Nai Yang est le secteur le plus proche de l’aéroport dans nos données : les projets concernés indiquent environ 2,1 à 2,3 km (6 à 7 minutes) ou environ cinq minutes, ce qui convient aux acheteurs qui voyagent souvent.",
+        "Mai Khao est un peu plus au nord. Les données donnent environ 9,8 km (16 minutes) pour un projet et 16,5 km (23 minutes) pour un autre : la distance dépend de l’emplacement du projet à Mai Khao."
+      ]
+    },
+    {
+      "h2": "Plages et parc national de Sirinat",
+      "p": [
+        "La plage de Nai Yang est ombragée, bordée de filaos, avec des restaurants de fruits de mer sur le sable et des bateaux à longue queue. Dans nos données, la distance à la plage va de la première ligne à environ 2,6 km (6 minutes en voiture) selon le projet.",
+        "Mai Khao est la plus longue et la plus calme des plages de Phuket, le long de la côte nord-ouest. Elle est connue comme site de ponte des tortues marines et reste largement non aménagée, avec quelques grands hôtels. Dans nos données, un projet de Mai Khao est à environ 1,2 km (2 minutes) par la route de la plage de Mai Khao, tandis que l’autre se trouve du côté du pont Sarasin, à environ 10,4 km (14 minutes) de la plage et à environ 950 m de la plage de Sai Kaew.",
+        "Les deux plages bordent le parc national de Sirinat : la construction près du rivage est limitée et la côte reste naturelle. Demandez-nous quels projets sont à distance de marche du sable."
+      ],
+      "img": {
+        "src": "/assets/images/areas/naiyang/nai-yang-beach.jpg",
+        "alt": "Plage de Nai Yang bordée de filaos",
+        "credit": "Photo : Wolfgang Holzem, CC BY-SA 4.0, via Wikimedia Commons"
+      }
+    },
+    {
+      "h2": "Services du quotidien",
+      "p": [
+        "Nai Yang a la vie locale la plus développée : Big C à 400 m–1,2 km des projets qui le citent, Tesco Lotus à 2,6–3,6 km et le marché nocturne de Nai Yang à 400–950 m. Bumrungrad International Hospital Phuket est à environ 8 minutes d’un projet et l’hôpital de Thalang à environ 8,5–8,9 km.",
+        "Mai Khao est plus rural. Les données citent Tesco Lotus à 750 m d’un projet et à 7 km d’un autre, Big C à 4,5–10,5 km, des écoles à 0,5–5,9 km et l’hôpital de Thalang à 12,1–18,4 km. Pour y vivre toute l’année, vérifiez les distances du projet concerné."
+      ],
+      "img": {
+        "src": "/assets/images/areas/mai-khao/mai-khao-beach.jpg",
+        "alt": "Le long sable tranquille de la plage de Mai Khao",
+        "credit": "Photo : Xatab86, CC BY-SA 4.0, via Wikimedia Commons"
+      }
+    },
+    {
+      "h2": "Types de biens dans chaque secteur",
+      "p": [
+        "Nai Yang est surtout un secteur de condominiums dans notre catalogue, avec plusieurs projets en pré-commercialisation ou en construction signés Rhom Bho (The Title) et d’autres, plus Botanica Skyport, un projet de villas avec piscine pour qui veut une maison près de l’aéroport.",
+        "Mai Khao compte moins de projets : un condominium et un ensemble de villas avec piscine. Le choix est plus étroit : comparer les deux projets est simple, mais la marge pour comparer est réduite."
+      ]
+    },
+    {
+      "h2": "Notre catalogue en parallèle",
+      "p": [
+        "Le tableau est construit à partir de nos données de projet. Chaque projet est compté une fois, dans son secteur principal."
+      ],
+      "block": "compare"
+    },
+    {
+      "h2": "Comparaison en un coup d’œil",
+      "table": {
+        "head": [
+          "",
+          "Nai Yang",
+          "Mai Khao"
+        ],
+        "rows": [
+          [
+            "Cadre",
+            "Village balnéaire établi, près du parc national de Sirinat",
+            "Plage la plus longue et la plus calme du nord-ouest, largement non aménagée"
+          ],
+          [
+            "Aéroport (données de projet)",
+            "Environ 2,1 à 2,3 km, 6 à 7 minutes",
+            "Environ 9,8 à 16,5 km, 16 à 23 minutes"
+          ],
+          [
+            "Biens dans notre catalogue",
+            "Surtout des condominiums, un projet de villas avec piscine",
+            "Un condominium et un projet de villas avec piscine"
+          ],
+          [
+            "Commerces (données de projet)",
+            "Big C, Tesco Lotus, marché nocturne",
+            "Tesco Lotus et Big C à distances variables"
+          ],
+          [
+            "Santé (données de projet)",
+            "Bumrungrad International, hôpital de Thalang",
+            "Hôpital de Thalang à 12–18 km, Wattanapat à 20 km"
+          ],
+          [
+            "Ambiance",
+            "Village balnéaire avec restaurants",
+            "Rural, spacieux, peu de services"
+          ]
+        ]
+      }
+    },
+    {
+      "h2": "À qui convient chaque secteur",
+      "ul": [
+        "Nai Yang : acheteurs qui veulent un village balnéaire calme avec services et le trajet le plus court depuis l’aéroport, en condominium ou en villa.",
+        "Mai Khao : acheteurs qui recherchent un cadre très naturel et spacieux et acceptent des trajets plus longs pour les courses et la santé.",
+        "Les deux : voyageurs fréquents et acheteurs de résidence de vacances qui préfèrent le calme à la vie nocturne."
+      ],
+      "p": []
+    }
+  ],
+  "faq": [
+    {
+      "q": "Quel secteur est le plus proche de l’aéroport, Nai Yang ou Mai Khao ?",
+      "a": "Dans nos données, Nai Yang est plus proche, à environ 2 km, alors que les projets de Mai Khao indiquent environ 10 à 16,5 km."
+    },
+    {
+      "q": "Nai Yang et Mai Khao sont-ils dans le parc national ?",
+      "a": "Les deux plages bordent le parc national de Sirinat. Vérifiez avec nous et le promoteur les limites exactes et les règles de construction pour tout terrain envisagé."
+    },
+    {
+      "q": "Quel secteur compte le plus de biens ?",
+      "a": "Voir le tableau ci-dessus : il compte les projets de notre catalogue dans chaque secteur. Les chiffres évoluent avec l’arrivée de nouveaux projets et les ventes."
+    },
+    {
+      "q": "Y a-t-il des villas dans ces secteurs ?",
+      "a": "Notre catalogue recense des projets de villas avec piscine dans les deux secteurs. Demandez-nous la liste à jour."
+    }
+  ],
+  "relatedGuides": [
+    "best-areas-to-buy-property-phuket",
+    "layan-vs-bang-tao",
+    "living-in-phuket-schools-healthcare-infrastructure"
+  ],
+  "related": [
+    {
+      "href": "/locations/naiyang/",
+      "label": "Immobilier à vendre à Nai Yang"
+    },
+    {
+      "href": "/locations/mai-khao/",
+      "label": "Immobilier à vendre à Mai Khao"
+    }
+  ],
+  "projects": [
+    "the-olive",
+    "the-title-serenity-naiyang",
+    "botanica-skyport",
+    "maviston-mai-khao",
+    "mouana-mai-khao"
+  ],
+  "locations": [
+    "naiyang",
+    "mai-khao",
+    "layan"
+  ],
+  "waMsg": "Bonjour ! Je compare Nai Yang et Mai Khao. Pouvez-vous me proposer des projets adaptés à mon budget ?",
+  "sources": [
+    {
+      "name": "Office du tourisme de Thaïlande",
+      "url": "https://www.tourismthailand.org/"
+    }
+  ],
+  "status": "needs-native-review",
+  "disclaimer": "Informations générales uniquement. Les prix, la disponibilité et les détails des projets évoluent : confirmez-les auprès de nous et du promoteur avant de décider.",
+  "published": "2026-12-23",
+  "modified": "2026-12-23",
+  "compare": {
+    "a": {
+      "label": "Nai Yang",
+      "slug": "naiyang",
+      "link": "/locations/naiyang/"
+    },
+    "b": {
+      "label": "Mai Khao",
+      "slug": "mai-khao",
+      "link": "/locations/mai-khao/"
+    }
+  }
+}

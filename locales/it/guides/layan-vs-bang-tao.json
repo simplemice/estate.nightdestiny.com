@@ -1,0 +1,178 @@
+{
+  "category": "locations",
+  "title": "Layan o Bang Tao: immobili a confronto per chi compra",
+  "description": "Layan e Bang Tao a confronto: spiaggia nord tranquilla o baia principale più animata, ville e condo, Boat Avenue e Porto de Phuket, prezzi e progetti.",
+  "h1": "Layan o Bang Tao",
+  "sub": "L’estremità nord tranquilla della baia o la sua zona principale più animata",
+  "intro": "Layan si trova all’estremità nord della baia di Bang Tao, al confine con il parco nazionale di Sirinat, mentre Bang Tao comprende la lunga spiaggia centrale e la zona alle sue spalle. Condividono la stessa baia e la stessa strada per l’aeroporto, ma il mercato è diverso: Layan è più tranquilla, a bassa densità e orientata a progetti premium; Bang Tao è più grande e animata, con una gamma di prezzi e tipologie molto più ampia.",
+  "sections": [
+    {
+      "h2": "Posizione e dintorni",
+      "p": [
+        "Layan è la zona balneare a nord di Bang Tao, a Choeng Thale, distretto di Thalang, e la spiaggia di Layan confina con il parco nazionale di Sirinat. Nei nostri dati la spiaggia di Layan è a circa 700 m da Kiara Reserve Residences, a 1,4 km (2 minuti in auto) da Ayana Heights e a circa cinque minuti da Aileen Villas Layan.",
+        "Bang Tao è la lunga spiaggia al centro della baia, con beach club come Catch Beach Club, il mercato notturno di Bang Tao (a 550–600 m da diversi progetti), l’area golf e resort di Laguna vicina e Boat Avenue e Porto de Phuket a pochi chilometri.",
+        "Entrambe sono dallo stesso lato dell’isola. I dati indicano circa 14,6 km (25 minuti) dall’aeroporto da Layan Verde, e 15,9 km (28 minuti) o circa 25–30 minuti dai progetti di Bang Tao."
+      ]
+    },
+    {
+      "h2": "Accesso alla spiaggia e atmosfera",
+      "p": [
+        "La spiaggia di Layan è tranquilla e naturale, con dune e vegetazione costiera, passeggiate a cavallo e poca edificazione in prima linea. Accanto ci sono resort di lusso e alcune residenze premium; la zona è fatta soprattutto di ville e condomini sui pendii più che di negozi.",
+        "La spiaggia di Bang Tao è più lunga e vivace, con lettini, beach club e ristoranti. La distanza dalla spiaggia varia molto da progetto a progetto: i nostri dati riportano la spiaggia di Bang Tao da circa 1,7 a 4 km per alcuni progetti, quindi guardate il dato del progetto che vi interessa."
+      ],
+      "img": {
+        "src": "/assets/images/areas/layan/layan-beach-dusk.jpg",
+        "alt": "Spiaggia di Layan al tramonto",
+        "credit": "Foto: Maleewan1wanpen2thai, CC BY-SA 4.0, via Wikimedia Commons"
+      }
+    },
+    {
+      "h2": "Servizi quotidiani",
+      "p": [
+        "Bang Tao è meglio servita: Boat Avenue (a 0,5–3,4 km dai progetti), Porto de Phuket (a circa 1–1,2 km), Tesco Lotus (a circa 1 km da alcuni progetti), Villa Market, scuole internazionali come HeadStart, Life School e British International School a distanze diverse e il golf club di Laguna.",
+        "Layan si appoggia di più ai centri vicini: i dati citano Tesco Lotus a circa 4,2 km e Mingle Mall Naiyang a circa 4,8–5,3 km dai progetti di Layan, l’ospedale di Thalang a 4,4–5,5 km e l’ospedale Bumrungrad a circa 8,5–9,1 km. Per quasi tutto si va in auto, adatto a chi cerca quiete."
+      ],
+      "img": {
+        "src": "/assets/images/areas/bang-tao/bang-tao-beach.jpg",
+        "alt": "Lettini sulla spiaggia di Bang Tao",
+        "credit": "Foto: Raita Futo from Tokyo, Japan, CC BY 2.0, via Wikimedia Commons"
+      }
+    },
+    {
+      "h2": "Tipi di immobile in ciascuna zona",
+      "p": [
+        "A Layan il nostro catalogo comprende sia la fascia premium (condomini di marca sul mare e grandi complessi di ville con piscina) sia condomini d’ingresso sui pendii.",
+        "Bang Tao ha la gamma più ampia della baia: condomini in piena proprietà accessibili, torri completate e su carta, e complessi di ville con piscina di alto livello. Un progetto di ville a Bang Tao è indicato come esaurito e tenuto come riferimento per le rivendite."
+      ]
+    },
+    {
+      "h2": "Il nostro catalogo a confronto",
+      "p": [
+        "La tabella è costruita sui dati dei nostri progetti. Ogni progetto è conteggiato una sola volta, nella zona principale; i progetti dentro Laguna Phuket hanno una pagina propria."
+      ],
+      "block": "compare"
+    },
+    {
+      "h2": "Confronto in sintesi",
+      "table": {
+        "head": [
+          "",
+          "Layan",
+          "Bang Tao"
+        ],
+        "rows": [
+          [
+            "Contesto",
+            "Estremità nord tranquilla della baia, accanto al parco nazionale di Sirinat",
+            "Lunga spiaggia centrale con beach club e negozi"
+          ],
+          [
+            "Atmosfera",
+            "Bassa densità, naturale, premium",
+            "Più vivace, più varia, comunità internazionale più numerosa"
+          ],
+          [
+            "Immobili nel nostro catalogo",
+            "Condomini e ville con piscina",
+            "Condomini, ville e ampia gamma di prezzi"
+          ],
+          [
+            "Negozi (dati dei progetti)",
+            "Tesco Lotus a circa 4,2 km, Mingle Mall Naiyang a circa 5 km",
+            "Boat Avenue, Porto de Phuket, Tesco Lotus, Villa Market"
+          ],
+          [
+            "Aeroporto (dati dei progetti)",
+            "Circa 14,6 km, 25 minuti",
+            "Circa 15,9 km, 25–30 minuti"
+          ],
+          [
+            "Sanità (dati dei progetti)",
+            "Ospedale di Thalang 4,4–5,5 km, Bumrungrad 8,5–9,1 km",
+            "Ospedale di Thalang circa 5 km, Wattanapat 4,4–5,4 km"
+          ]
+        ]
+      }
+    },
+    {
+      "h2": "A chi si addice ciascuna zona",
+      "ul": [
+        "Layan: chi vuole una spiaggia tranquilla e a bassa densità, spesso in una villa premium o in un condominio di marca, e non teme di guidare per la spesa.",
+        "Bang Tao: chi vuole beach club, ristoranti e negozi vicini e una scelta più ampia di prezzi e tipologie.",
+        "Entrambe: chi cerca un indirizzo nel nord della costa ovest con un tragitto ragionevole fino all’aeroporto."
+      ],
+      "p": []
+    }
+  ],
+  "faq": [
+    {
+      "q": "Layan fa parte di Bang Tao?",
+      "a": "Layan è all’estremità nord della baia di Bang Tao e ha una propria pagina di zona nel nostro catalogo. I progetti sono conteggiati nella loro zona principale."
+    },
+    {
+      "q": "Quale è più tranquilla, Layan o Bang Tao?",
+      "a": "La spiaggia di Layan è più tranquilla e meno edificata. Bang Tao ha più beach club, negozi e ristoranti."
+    },
+    {
+      "q": "Quale costa meno?",
+      "a": "Vedi la tabella: riporta il prezzo indicato più basso di ogni zona. È un prezzo d’ingresso, non una media, e cambia."
+    },
+    {
+      "q": "Boat Avenue e Porto de Phuket sono a Layan?",
+      "a": "No, si trovano nella zona di Bang Tao e Cherng Talay. I dati dei progetti li collocano a pochi chilometri dai progetti di Bang Tao e più lontano da Layan."
+    }
+  ],
+  "relatedGuides": [
+    "bang-tao-vs-laguna",
+    "cherng-talay-vs-bang-tao",
+    "surin-vs-bang-tao",
+    "best-areas-to-buy-property-phuket"
+  ],
+  "related": [
+    {
+      "href": "/locations/layan/",
+      "label": "Immobili in vendita a Layan"
+    },
+    {
+      "href": "/locations/bang-tao/",
+      "label": "Immobili in vendita a Bang Tao"
+    }
+  ],
+  "projects": [
+    "kiara-reserve-residences",
+    "layan-verde",
+    "the-terrace-by-ayana",
+    "purita-phuket-bangtao",
+    "the-title-heritage-bang-tao",
+    "millennium-condominium"
+  ],
+  "locations": [
+    "layan",
+    "bang-tao",
+    "laguna",
+    "cherng-talay"
+  ],
+  "waMsg": "Buongiorno! Sto confrontando Layan e Bang Tao. Potete consigliarmi dei progetti in base al mio budget?",
+  "sources": [
+    {
+      "name": "Ente del turismo della Thailandia",
+      "url": "https://www.tourismthailand.org/"
+    }
+  ],
+  "status": "needs-native-review",
+  "disclaimer": "Informazioni di carattere generale. Prezzi, disponibilità e dettagli dei progetti cambiano: confermateli con noi e con lo sviluppatore prima di decidere.",
+  "published": "2026-12-23",
+  "modified": "2026-12-23",
+  "compare": {
+    "a": {
+      "label": "Layan",
+      "slug": "layan",
+      "link": "/locations/layan/"
+    },
+    "b": {
+      "label": "Bang Tao",
+      "slug": "bang-tao",
+      "link": "/locations/bang-tao/"
+    }
+  }
+}

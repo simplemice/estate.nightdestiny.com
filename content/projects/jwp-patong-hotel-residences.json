@@ -140,6 +140,11 @@
       "place": "Paradise Beach",
       "distance": "2.4 km",
       "mode": "unspecified"
+    },
+    {
+      "place": "Phuket International Airport",
+      "distance": "about 39 km / 54 minutes",
+      "mode": "driving"
     }
   ],
   "faq": [
@@ -176,7 +181,7 @@
     "brisa-patong",
     "the-origin-kathu-patong"
   ],
-  "seoTitle": "JWP Patong Hotel & Residences: Patong Residences from THB 11.65M",
+  "seoTitle": "JWP Patong Hotel & Residences: Patong, from THB 11.65M",
   "seoDescription": "Hotel-style residences in Patong: studios, apartments and duplexes (43-111 sqm), rooftop infinity pool and sky bar. Advertised prices from THB 11.65M.",
   "primaryKeyword": "JWP Patong Hotel & Residences",
   "secondaryKeywords": [
@@ -262,6 +267,6 @@
       "url": "https://kivilab.ru/property/prodazha-zhilyie-kompleksy/jwp-patong/"
     }
   ],
-  "researchNotes": "2026-12-23: official presentation (57 pages) and floor-plan book (buildings 1 and 4, 20 pages) read; images are developer renders. Title 'Patong International Five-Star Hotel-Style Residences', JWP brand, site 16,114 sqm, masterplan 172 condo units + 50 hotel keys, floor-plan book 166 units in 10 buildings (conflict noted). Prices, 41 available lots and the developer company name come from the kivilab agency listing only (15 Dec 2026). No completion date, ownership, payment terms or hotel operator in the documents; omitted.",
+  "researchNotes": "2026-12-23: official presentation (57 pages) and floor-plan book (buildings 1 and 4, 20 pages) read; images are developer renders. Title 'Patong International Five-Star Hotel-Style Residences', JWP brand, site 16,114 sqm, masterplan 172 condo units + 50 hotel keys, floor-plan book 166 units in 10 buildings (conflict noted). Prices, 41 available lots and the developer company name come from the kivilab agency listing only (15 Dec 2026). No completion date, ownership, payment terms or hotel operator in the documents; omitted. | 2026-12-23 Airport distance by road from Google Maps, measured from the developer's Patong address pin, not the exact plot; confirm for the chosen unit.",
   "cover": "/assets/images/projects/jwp-patong-hotel-residences/jwp-patong-hotel-residences-aerial-view-pool.jpg"
 }

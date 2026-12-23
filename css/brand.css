@@ -405,3 +405,6 @@ html.wc-open { overflow: hidden; }
 
 button.wa-btn{border:0;cursor:pointer;font-family:inherit;line-height:inherit}
 .loc-chip span.loc-from{color:var(--accent)}
+
+/* long WhatsApp button labels (FR/IT) wrap on narrow screens instead of overflowing */
+.wa-btn{max-width:100%;white-space:normal;text-align:center;box-sizing:border-box}

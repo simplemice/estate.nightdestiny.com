@@ -1,0 +1,175 @@
+{
+  "category": "locations",
+  "title": "Surin ou Bang Tao : petite plage haut de gamme ou grand secteur ?",
+  "description": "Surin et Bang Tao pour les acheteurs : ambiance de plage, luxe et vie quotidienne, condos et villas, prix annoncés et projets.",
+  "h1": "Surin ou Bang Tao",
+  "sub": "Une petite plage haut de gamme ou la baie voisine, plus vaste et plus variée",
+  "intro": "Surin et Bang Tao sont voisines sur la côte ouest de Phuket, à quelques minutes en voiture. Surin est une petite plage haut de gamme, connue pour ses beach clubs et la bande côtière exclusive parfois surnommée Millionaire’s Mile ; Bang Tao est une plage bien plus longue, avec davantage de commerces, de projets résidentiels et une gamme de prix plus large. Les chiffres ci-dessous proviennent de notre catalogue.",
+  "sections": [
+    {
+      "h2": "Situation et déplacements",
+      "p": [
+        "Surin se trouve entre Kamala et Bang Tao. Nos données placent la plage de Surin à 47 m d’un projet et à environ 400 m d’un autre, la plage de Kamala à 3,9 km et Boat Avenue à environ 4,8 km de ce dernier. L’aéroport est à environ 23,2 km (40 minutes) du projet de Surin qui l’indique.",
+        "Bang Tao est la baie suivante vers le nord. Ses projets indiquent la plage de Bang Tao à environ 1,7–4 km, Boat Avenue à 0,5–3,4 km et l’aéroport à environ 15,9 km (28 minutes) ou 25 à 30 minutes : le trajet vers l’aéroport est plus court depuis Bang Tao. La plage de Surin est à 2,9–3,8 km de deux projets de Bang Tao."
+      ]
+    },
+    {
+      "h2": "Plage et ambiance",
+      "p": [
+        "La plage de Surin est petite, au pied d’un promontoire rocheux, avec beach clubs et restaurants et, en saison de mousson, un peu de surf. Le secteur a une ambiance calme et haut de gamme, et notre catalogue n’y recense que quelques projets.",
+        "La plage de Bang Tao est longue et étendue, avec un mélange de beach clubs, de restaurants, d’un marché nocturne et de grands hôtels. Elle est plus variée et plus résidentielle, avec une communauté internationale plus nombreuse."
+      ],
+      "img": {
+        "src": "/assets/images/areas/surin/surin-beach.jpg",
+        "alt": "Plage de Surin et son promontoire rocheux",
+        "credit": "Photo : Jpatokal, CC BY-SA 4.0, via Wikimedia Commons"
+      }
+    },
+    {
+      "h2": "Services du quotidien",
+      "p": [
+        "Surin est compact. Nos données citent, pour un projet de Surin, Big C à 3,1 km, Tesco Lotus à 2,7 km, le marché nocturne de Kamala à 2,5 km, l’hôpital Wattanapat à 3,0 km et l’hôpital de Thalang à 8,5 km : la plupart des courses se font en voiture à Kamala ou Bang Tao.",
+        "Bang Tao a des services proches des projets : Boat Avenue, Porto de Phuket, Tesco Lotus, Villa Market, le marché nocturne et des écoles internationales comme Life School, HeadStart et la British International School à distances variables."
+      ],
+      "img": {
+        "src": "/assets/images/areas/bang-tao/bang-tao-beach.jpg",
+        "alt": "Transats sur la plage de Bang Tao",
+        "credit": "Photo : Raita Futo from Tokyo, Japan, CC BY 2.0, via Wikimedia Commons"
+      }
+    },
+    {
+      "h2": "Types de biens dans chaque secteur",
+      "p": [
+        "Nos projets de Surin sont des condominiums près de la plage, tous deux en pleine propriété dans les données. Le choix est limité : à Surin, mieux vaut nous demander ce qui arrive avant de décider.",
+        "Bang Tao couvre des condominiums, livrés et sur plan, et des villas avec piscine haut de gamme. Un projet de villas y est indiqué complet et conservé comme référence. Les prix vont de condominiums compacts d’entrée de gamme aux villas de luxe."
+      ]
+    },
+    {
+      "h2": "Notre catalogue en parallèle",
+      "p": [
+        "Le tableau est construit à partir de nos données de projet. Chaque projet est compté une fois, dans son secteur principal."
+      ],
+      "block": "compare"
+    },
+    {
+      "h2": "Comparaison en un coup d’œil",
+      "table": {
+        "head": [
+          "",
+          "Surin",
+          "Bang Tao"
+        ],
+        "rows": [
+          [
+            "Cadre",
+            "Petite plage haut de gamme entre Kamala et Bang Tao",
+            "Longue plage avec clubs, restaurants et commerces à proximité"
+          ],
+          [
+            "Ambiance",
+            "Calme, haut de gamme, moins de projets",
+            "Plus variée et plus résidentielle"
+          ],
+          [
+            "Biens dans notre catalogue",
+            "Condominiums près de la plage",
+            "Condominiums, villas et large gamme de prix"
+          ],
+          [
+            "Distance à la plage (données de projet)",
+            "De 47 m à environ 400 m de la plage de Surin",
+            "Environ 1,7 à 4 km de la plage de Bang Tao"
+          ],
+          [
+            "Aéroport (données de projet)",
+            "Environ 23,2 km, 40 minutes",
+            "Environ 15,9 km, 25 à 30 minutes"
+          ],
+          [
+            "Commerces (données de projet)",
+            "Big C 3,1 km, Tesco Lotus 2,7 km",
+            "Boat Avenue, Porto de Phuket, Tesco Lotus, Villa Market"
+          ]
+        ]
+      }
+    },
+    {
+      "h2": "À qui convient chaque secteur",
+      "ul": [
+        "Surin : acheteurs qui veulent une adresse de plage calme et haut de gamme en condominium et acceptent un choix limité et des trajets en voiture pour les courses.",
+        "Bang Tao : acheteurs qui veulent un plus grand choix de projets et de prix, davantage de services à proximité et un trajet plus court jusqu’à l’aéroport.",
+        "Les deux : acheteurs qui veulent vivre près d’une plage de la côte ouest, loin de la foule de Patong."
+      ],
+      "p": []
+    }
+  ],
+  "faq": [
+    {
+      "q": "Surin est-il plus cher que Bang Tao ?",
+      "a": "Voir le tableau : il donne le prix annoncé le plus bas de chaque secteur. Surin compte très peu de projets, son chiffre ne reflète donc que quelques ensembles."
+    },
+    {
+      "q": "Quelle distance sépare Surin de Bang Tao ?",
+      "a": "Ce sont des baies voisines ; nos données placent la plage de Surin à 2,9–3,8 km de deux projets de Bang Tao."
+    },
+    {
+      "q": "Y a-t-il plus de choix à Bang Tao ?",
+      "a": "Notre catalogue recense plus de projets à Bang Tao qu’à Surin. Voir le tableau pour les chiffres actuels."
+    },
+    {
+      "q": "Depuis quel secteur l’aéroport est-il le plus proche ?",
+      "a": "Dans nos données, Bang Tao est plus proche (environ 15,9 km) que Surin (environ 23,2 km)."
+    }
+  ],
+  "relatedGuides": [
+    "layan-vs-bang-tao",
+    "cherng-talay-vs-bang-tao",
+    "kamala-vs-patong",
+    "best-areas-to-buy-property-phuket"
+  ],
+  "related": [
+    {
+      "href": "/locations/surin/",
+      "label": "Immobilier à vendre à Surin"
+    },
+    {
+      "href": "/locations/bang-tao/",
+      "label": "Immobilier à vendre à Bang Tao"
+    }
+  ],
+  "projects": [
+    "biancana",
+    "the-petit-tycoon",
+    "purita-phuket-bangtao",
+    "the-title-legendary-bang-tao",
+    "redwood-lakeside"
+  ],
+  "locations": [
+    "surin",
+    "bang-tao",
+    "kamala"
+  ],
+  "waMsg": "Bonjour ! Je compare Surin et Bang Tao. Pouvez-vous me proposer des projets adaptés à mon budget ?",
+  "sources": [
+    {
+      "name": "Office du tourisme de Thaïlande",
+      "url": "https://www.tourismthailand.org/"
+    }
+  ],
+  "status": "needs-native-review",
+  "disclaimer": "Informations générales uniquement. Les prix, la disponibilité et les détails des projets évoluent : confirmez-les auprès de nous et du promoteur avant de décider.",
+  "published": "2026-12-23",
+  "modified": "2026-12-23",
+  "compare": {
+    "a": {
+      "label": "Surin",
+      "slug": "surin",
+      "link": "/locations/surin/"
+    },
+    "b": {
+      "label": "Bang Tao",
+      "slug": "bang-tao",
+      "link": "/locations/bang-tao/"
+    }
+  }
+}

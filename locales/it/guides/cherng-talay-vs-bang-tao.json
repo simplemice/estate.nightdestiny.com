@@ -1,0 +1,177 @@
+{
+  "category": "locations",
+  "title": "Cherng Talay o Bang Tao: quale zona scegliere per l’acquisto?",
+  "description": "Cherng Talay e Bang Tao a confronto: zona residenziale o zona di spiaggia, Boat Avenue e Porto de Phuket, scuole, ville e condo, prezzi e progetti.",
+  "h1": "Cherng Talay o Bang Tao",
+  "sub": "Il sottodistretto residenziale dietro la spiaggia o la zona di spiaggia vera e propria",
+  "intro": "Cherng Talay (Choeng Thale) è il sottodistretto di Thalang in cui si trova la spiaggia di Bang Tao, quindi i due nomi si sovrappongono nell’uso comune. Nel nostro catalogo sono zone distinte: Bang Tao indica la zona di spiaggia, Cherng Talay le strade residenziali e i complessi di ville dietro Bang Tao, Laguna e Layan. Cambiano la distanza dalla sabbia e le fasce di prezzo, mentre i servizi quotidiani sono simili.",
+  "sections": [
+    {
+      "h2": "Che cosa è ciascuna zona",
+      "p": [
+        "Bang Tao è la lunga spiaggia della costa ovest di Phuket, con beach club, ristoranti e una grande comunità internazionale. I progetti conteggiati a Bang Tao sono nella zona di spiaggia, con la spiaggia di Bang Tao a circa 1,7–4 km nei nostri dati a seconda del progetto.",
+        "Cherng Talay è il sottodistretto nell’entroterra. I progetti conteggiati qui hanno Cherng Talay come posizione principale e tendono a essere un po’ più lontani dalla spiaggia: i nostri dati riportano la spiaggia di Bang Tao a 1,4 km da un condominio e a circa 3,4–4,5 km da progetti di ville, e la spiaggia di Layan a 700 m da un condominio."
+      ]
+    },
+    {
+      "h2": "Boat Avenue, Porto de Phuket e shopping",
+      "p": [
+        "Le due zone condividono gli stessi centri commerciali. Boat Avenue è a 1,6–3,7 km dai progetti di Cherng Talay che la citano e a 0,5–3,4 km da quelli di Bang Tao; Porto de Phuket è a circa 0,9–3 km dai progetti di Cherng Talay e a circa 1–1,2 km da quelli di Bang Tao.",
+        "La spesa quotidiana è simile: Tesco Lotus è a circa 2,4–3,2 km dai progetti di Cherng Talay e a circa 1 km da diversi progetti di Bang Tao; il mercato della frutta di Choeng Thale, il mercato di Thalang e i mercati notturni Panama e Friday sono tutti a breve distanza in auto. Il mercato notturno di Bang Tao è a 550–600 m da diversi progetti di Bang Tao."
+      ],
+      "img": {
+        "src": "/assets/images/areas/cherng-talay/cherng-talay-coast.jpg",
+        "alt": "La costa di Choeng Thale",
+        "credit": "Foto: Максим Улитин, CC BY 3.0, via Wikimedia Commons"
+      }
+    },
+    {
+      "h2": "Scuole e sanità",
+      "p": [
+        "Entrambe le zone sono ben posizionate per le scuole internazionali. I progetti di Cherng Talay citano HeadStart International School a circa 1,1–1,6 km da due progetti e Life School a circa 300 m da un progetto; quelli di Bang Tao citano Life School a 2,0–2,8 km, HeadStart a 1,7 km, Yedda Blue a 700 m e la British International School a 7,4–8,2 km.",
+        "L’ospedale di Thalang è a circa 2,6–4,6 km dai progetti di Cherng Talay e a circa 4,9–5,7 km da quelli di Bang Tao; l’ospedale Wattanapat Phuket è a 4,3–7,5 km e a 4,4–5,4 km rispettivamente."
+      ],
+      "img": {
+        "src": "/assets/images/areas/bang-tao/bang-tao-beach.jpg",
+        "alt": "Lettini sulla spiaggia di Bang Tao",
+        "credit": "Foto: Raita Futo from Tokyo, Japan, CC BY 2.0, via Wikimedia Commons"
+      }
+    },
+    {
+      "h2": "Tipi di immobile in ciascuna zona",
+      "p": [
+        "A Cherng Talay il nostro catalogo si divide tra complessi di ville, diversi già completati, e condomini in piena proprietà come The Base e Surfhouse. Le ville qui sono di norma in leasehold: controllate la riga «Proprietà» della tabella.",
+        "Bang Tao offre una scelta più ampia di condomini, dagli appartamenti compatti in piena proprietà nelle nuove torri alle grandi residenze sul mare, più un gruppo di complessi di ville con piscina di alto livello. Le villette a schiera di Laguna e Thalang compaiono nelle rispettive pagine di zona."
+      ]
+    },
+    {
+      "h2": "Il nostro catalogo a confronto",
+      "p": [
+        "La tabella è costruita sui dati dei nostri progetti. Ogni progetto è conteggiato una sola volta, nella zona principale; Laguna Phuket e Layan hanno pagine proprie."
+      ],
+      "block": "compare"
+    },
+    {
+      "h2": "Confronto in sintesi",
+      "table": {
+        "head": [
+          "",
+          "Cherng Talay",
+          "Bang Tao"
+        ],
+        "rows": [
+          [
+            "Contesto",
+            "Sottodistretto residenziale dietro le spiagge",
+            "Zona di spiaggia con beach club e ristoranti"
+          ],
+          [
+            "Accesso alla spiaggia (dati dei progetti)",
+            "Da 1,4 km a circa 4,5 km dalla spiaggia di Bang Tao",
+            "Circa 1,7–4 km dalla spiaggia di Bang Tao"
+          ],
+          [
+            "Boat Avenue (dati dei progetti)",
+            "1,6–3,7 km",
+            "0,5–3,4 km"
+          ],
+          [
+            "Immobili nel nostro catalogo",
+            "Complessi di ville e condomini",
+            "Condomini, ville e ampia gamma di prezzi"
+          ],
+          [
+            "Scuole (dati dei progetti)",
+            "HeadStart, Life School",
+            "HeadStart, Life School, British International, Yedda Blue"
+          ],
+          [
+            "Aeroporto (dati dei progetti)",
+            "Circa 19–20,5 km, 20–30 minuti",
+            "Circa 15,9 km, 25–30 minuti"
+          ]
+        ]
+      }
+    },
+    {
+      "h2": "A chi si addice ciascuna zona",
+      "ul": [
+        "Cherng Talay: residenti stabili e famiglie che preferiscono un contesto residenziale, una villa con giardino e un breve tragitto fino a spiaggia, negozi e scuole.",
+        "Bang Tao: chi compra per le vacanze e residenti che vogliono spiaggia, club e ristoranti vicini.",
+        "Entrambe: chi vuole Boat Avenue e Porto de Phuket a pochi chilometri."
+      ],
+      "p": []
+    }
+  ],
+  "faq": [
+    {
+      "q": "Cherng Talay e Bang Tao sono la stessa cosa?",
+      "a": "Non nel nostro catalogo. Cherng Talay (Choeng Thale) è il sottodistretto e la spiaggia di Bang Tao ne fa parte. Classifichiamo come Bang Tao la zona di spiaggia e come Cherng Talay le strade residenziali alle sue spalle."
+    },
+    {
+      "q": "Quale è meglio per i residenti stabili?",
+      "a": "Cherng Talay è più residenziale, Bang Tao più vicina alla spiaggia. Entrambe sono vicine a Boat Avenue, Porto de Phuket e scuole internazionali."
+    },
+    {
+      "q": "Ci sono ville anche a Bang Tao?",
+      "a": "Sì, il nostro catalogo elenca anche complessi di ville con piscina a Bang Tao, nella fascia alta dei prezzi."
+    },
+    {
+      "q": "Dove si trovano Boat Avenue e Porto de Phuket?",
+      "a": "Nella zona di Cherng Talay e Bang Tao. I nostri dati riportano la distanza per ogni progetto nella sezione «Nelle vicinanze»."
+    }
+  ],
+  "relatedGuides": [
+    "bang-tao-vs-laguna",
+    "layan-vs-bang-tao",
+    "surin-vs-bang-tao",
+    "living-in-phuket-schools-healthcare-infrastructure"
+  ],
+  "related": [
+    {
+      "href": "/locations/cherng-talay/",
+      "label": "Immobili in vendita a Cherng Talay"
+    },
+    {
+      "href": "/locations/bang-tao/",
+      "label": "Immobili in vendita a Bang Tao"
+    }
+  ],
+  "projects": [
+    "villa-kirara",
+    "naturale-cherng-talay",
+    "the-base-cherngtalay",
+    "surfhouse-residences",
+    "the-title-sierra",
+    "sudara-residences"
+  ],
+  "locations": [
+    "cherng-talay",
+    "bang-tao",
+    "laguna",
+    "layan"
+  ],
+  "waMsg": "Buongiorno! Sto confrontando Cherng Talay e Bang Tao. Potete consigliarmi dei progetti in base al mio budget?",
+  "sources": [
+    {
+      "name": "Ente del turismo della Thailandia",
+      "url": "https://www.tourismthailand.org/"
+    }
+  ],
+  "status": "needs-native-review",
+  "disclaimer": "Informazioni di carattere generale. Prezzi, disponibilità e dettagli dei progetti cambiano: confermateli con noi e con lo sviluppatore prima di decidere.",
+  "published": "2026-12-23",
+  "modified": "2026-12-23",
+  "compare": {
+    "a": {
+      "label": "Cherng Talay",
+      "slug": "cherng-talay",
+      "link": "/locations/cherng-talay/"
+    },
+    "b": {
+      "label": "Bang Tao",
+      "slug": "bang-tao",
+      "link": "/locations/bang-tao/"
+    }
+  }
+}

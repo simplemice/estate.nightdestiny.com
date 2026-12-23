@@ -1,0 +1,178 @@
+{
+  "category": "locations",
+  "title": "莱扬与邦涛对比：购房者须知",
+  "description": "莱扬与邦涛对比：安静的北部海滩还是更热闹的主海湾、别墅与公寓、Boat Avenue 与 Porto de Phuket、价格与项目。",
+  "h1": "莱扬与邦涛对比",
+  "sub": "海湾安静的北端，还是更热闹的主海滩区",
+  "intro": "莱扬位于邦涛湾北端，紧邻斯里纳国家公园；邦涛则涵盖中央长长的海滩及其后方区域。两地共用同一个海湾和同一条机场路，但市场不同：莱扬更安静、密度更低、偏高端项目；邦涛更大、更热闹，价格区间和项目类型也丰富得多。",
+  "sections": [
+    {
+      "h2": "位置与周边",
+      "p": [
+        "莱扬是邦涛以北的海滨区域，位于他朗县珍他莱（Choeng Thale）分区，莱扬海滩与斯里纳国家公园接壤。在我们的项目数据中，莱扬海滩距 Kiara Reserve Residences 约 700 米，距 Ayana Heights 1.4 公里（驾车 2 分钟），距 Aileen Villas Layan 约五分钟。",
+        "邦涛是海湾中部的长海滩，有 Catch Beach Club 等海滩俱乐部、邦涛夜市（距数个项目 550 至 600 米）、近在咫尺的乐古浪（Laguna）高尔夫与度假区，Boat Avenue 和 Porto de Phuket 在几公里之内。",
+        "两地在岛的同一侧。数据显示从 Layan Verde 到机场约 14.6 公里（25 分钟），从邦涛项目约 15.9 公里（28 分钟）或约 25 至 30 分钟。"
+      ]
+    },
+    {
+      "h2": "海滩与氛围",
+      "p": [
+        "莱扬海滩安静而自然，有沙丘和滨海植被，可骑马，海滨几乎没有开发。旁边是豪华度假村和少数高端住宅，区域内多为山坡上的别墅和公寓，而不是商店。",
+        "邦涛海滩更长、更热闹，有躺椅、海滩俱乐部和餐厅。各项目距海滩的距离差异很大：我们的数据中，部分项目距邦涛海滩约 1.7 至 4 公里，请查看您看中项目的具体数字。"
+      ],
+      "img": {
+        "src": "/assets/images/areas/layan/layan-beach-dusk.jpg",
+        "alt": "黄昏时分的莱扬海滩",
+        "credit": "摄影：Maleewan1wanpen2thai，CC BY-SA 4.0，Wikimedia Commons"
+      }
+    },
+    {
+      "h2": "日常配套",
+      "p": [
+        "邦涛配套更好：Boat Avenue（距项目 0.5 至 3.4 公里）、Porto de Phuket（约 1 至 1.2 公里）、Tesco Lotus（距部分项目约 1 公里）、Villa Market、HeadStart、Life School、英国国际学校等距离不一的国际学校，以及乐古浪高尔夫球场。",
+        "莱扬更依赖附近的中心：数据显示 Tesco Lotus 距莱扬项目约 4.2 公里，Mingle Mall Naiyang 约 4.8 至 5.3 公里，他朗医院 4.4 至 5.5 公里，Bumrungrad 医院约 8.5 至 9.1 公里。大多数事情都需要开车，适合追求安静的买家。"
+      ],
+      "img": {
+        "src": "/assets/images/areas/bang-tao/bang-tao-beach.jpg",
+        "alt": "邦涛海滩上的躺椅",
+        "credit": "摄影：Raita Futo from Tokyo, Japan，CC BY 2.0，Wikimedia Commons"
+      }
+    },
+    {
+      "h2": "各区域的物业类型",
+      "p": [
+        "莱扬在我们的目录中既有高端项目（品牌海滨公寓和大型泳池别墅社区），也有山坡上的入门级公寓。",
+        "邦涛是海湾内选择最广的区域：价格亲民的永久产权公寓、现房与期房塔楼，以及高端泳池别墅项目。邦涛有一个别墅项目已标注售罄，保留作为转售参考。"
+      ]
+    },
+    {
+      "h2": "我们目录中的项目对比",
+      "p": [
+        "下表依据我们的项目数据生成。每个项目只在其主要区域统计一次；乐古浪（Laguna Phuket）内的项目有独立页面。"
+      ],
+      "block": "compare"
+    },
+    {
+      "h2": "一览对比",
+      "table": {
+        "head": [
+          "",
+          "莱扬",
+          "邦涛"
+        ],
+        "rows": [
+          [
+            "环境",
+            "海湾安静的北端，紧邻斯里纳国家公园",
+            "中央长海滩，有海滩俱乐部和商店"
+          ],
+          [
+            "氛围",
+            "低密度、自然、高端",
+            "更热闹、更多元，国际社区更大"
+          ],
+          [
+            "目录中的物业",
+            "公寓和泳池别墅",
+            "公寓、别墅，价格区间宽"
+          ],
+          [
+            "购物（项目数据）",
+            "Tesco Lotus 约 4.2 公里，Mingle Mall Naiyang 约 5 公里",
+            "Boat Avenue、Porto de Phuket、Tesco Lotus、Villa Market"
+          ],
+          [
+            "机场（项目数据）",
+            "约 14.6 公里，25 分钟",
+            "约 15.9 公里，25 至 30 分钟"
+          ],
+          [
+            "医疗（项目数据）",
+            "他朗医院 4.4 至 5.5 公里，Bumrungrad 8.5 至 9.1 公里",
+            "他朗医院约 5 公里，Wattanapat 4.4 至 5.4 公里"
+          ]
+        ]
+      }
+    },
+    {
+      "h2": "各区域适合谁",
+      "ul": [
+        "莱扬：想要安静、低密度的海滩环境，常选高端别墅或品牌公寓，且不介意开车购物的买家。",
+        "邦涛：想要海滩俱乐部、餐厅和商店近在身边，并希望有更多价格与类型选择的买家。",
+        "两者皆可：想要西海岸北部地址、机场车程合理的买家。"
+      ],
+      "p": []
+    }
+  ],
+  "faq": [
+    {
+      "q": "莱扬属于邦涛吗？",
+      "a": "莱扬位于邦涛湾北端，在我们的目录中有自己的区域页面。项目按其主要位置统计。"
+    },
+    {
+      "q": "莱扬和邦涛哪个更安静？",
+      "a": "莱扬海滩更安静、开发更少。邦涛有更多海滩俱乐部、商店和餐厅。"
+    },
+    {
+      "q": "哪个更便宜？",
+      "a": "请看表格：它显示各区域的最低公布价格。这是入门价，不是平均价，并且会变化。"
+    },
+    {
+      "q": "Boat Avenue 和 Porto de Phuket 在莱扬吗？",
+      "a": "不在，它们位于邦涛和珍他莱一带。项目数据显示它们距邦涛项目几公里之内，距莱扬更远。"
+    }
+  ],
+  "relatedGuides": [
+    "bang-tao-vs-laguna",
+    "cherng-talay-vs-bang-tao",
+    "surin-vs-bang-tao",
+    "best-areas-to-buy-property-phuket"
+  ],
+  "related": [
+    {
+      "href": "/locations/layan/",
+      "label": "莱扬待售房产"
+    },
+    {
+      "href": "/locations/bang-tao/",
+      "label": "邦涛待售房产"
+    }
+  ],
+  "projects": [
+    "kiara-reserve-residences",
+    "layan-verde",
+    "the-terrace-by-ayana",
+    "purita-phuket-bangtao",
+    "the-title-heritage-bang-tao",
+    "millennium-condominium"
+  ],
+  "locations": [
+    "layan",
+    "bang-tao",
+    "laguna",
+    "cherng-talay"
+  ],
+  "waMsg": "您好！我正在比较莱扬和邦涛，能根据我的预算推荐一些项目吗？",
+  "sources": [
+    {
+      "name": "Tourism Authority of Thailand",
+      "url": "https://www.tourismthailand.org/"
+    }
+  ],
+  "status": "needs-native-review",
+  "disclaimer": "以上仅为一般信息。价格、可售情况和项目详情会变动：请在决定前与我们和开发商确认。",
+  "published": "2026-12-23",
+  "modified": "2026-12-23",
+  "compare": {
+    "a": {
+      "label": "莱扬",
+      "slug": "layan",
+      "link": "/locations/layan/"
+    },
+    "b": {
+      "label": "邦涛",
+      "slug": "bang-tao",
+      "link": "/locations/bang-tao/"
+    }
+  }
+}

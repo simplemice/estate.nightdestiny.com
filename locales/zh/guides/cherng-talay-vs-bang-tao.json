@@ -1,0 +1,177 @@
+{
+  "category": "locations",
+  "title": "珍他莱与邦涛对比：哪个区域适合您购房？",
+  "description": "珍他莱与邦涛对比：居住区还是海滩区、Boat Avenue 与 Porto de Phuket、学校、别墅与公寓、价格与项目。",
+  "h1": "珍他莱与邦涛对比",
+  "sub": "海滩后方的居住分区，还是海滩区本身",
+  "intro": "珍他莱（Choeng Thale）是他朗县的一个分区，邦涛海滩就位于其中，因此日常使用中两个名称会重叠。在我们的目录中它们是两个独立区域：邦涛指海滩区本身，珍他莱指邦涛、乐古浪和莱扬后方的居住街区和别墅社区。两者距沙滩的距离和价位不同，日常配套则相近。",
+  "sections": [
+    {
+      "h2": "两个区域分别指什么",
+      "p": [
+        "邦涛是普吉岛西海岸的长海滩，有海滩俱乐部、餐厅和较大的国际社区。归入邦涛的项目位于海滩区，在我们的数据中距邦涛海滩约 1.7 至 4 公里，视项目而定。",
+        "珍他莱是其内陆一侧的分区。归入此处的项目以珍他莱为主要位置，通常离海滩稍远：我们的数据显示一个公寓距邦涛海滩 1.4 公里，别墅项目约 3.4 至 4.5 公里，另有一个公寓距莱扬海滩 700 米。"
+      ]
+    },
+    {
+      "h2": "Boat Avenue、Porto de Phuket 与购物",
+      "p": [
+        "两个区域共用同样的商业中心。Boat Avenue 距登记该项的珍他莱项目 1.6 至 3.7 公里，距邦涛项目 0.5 至 3.4 公里；Porto de Phuket 距珍他莱项目约 0.9 至 3 公里，距邦涛项目约 1 至 1.2 公里。",
+        "日常购物相近：Tesco Lotus 距珍他莱项目约 2.4 至 3.2 公里，距数个邦涛项目约 1 公里；珍他莱生鲜水果市场、他朗生鲜市场以及 Panama 和 Friday 夜市都在短途车程内。邦涛夜市距数个邦涛项目 550 至 600 米。"
+      ],
+      "img": {
+        "src": "/assets/images/areas/cherng-talay/cherng-talay-coast.jpg",
+        "alt": "珍他莱（Choeng Thale）海岸",
+        "credit": "摄影：Максим Улитин，CC BY 3.0，Wikimedia Commons"
+      }
+    },
+    {
+      "h2": "学校与医疗",
+      "p": [
+        "两个区域都便于就读国际学校。珍他莱项目列出 HeadStart 国际学校（距两个项目约 1.1 至 1.6 公里）和 Life School（距一个项目约 300 米）；邦涛项目列出 Life School 2.0 至 2.8 公里、HeadStart 1.7 公里、Yedda Blue 700 米和英国国际学校 7.4 至 8.2 公里。",
+        "他朗医院距珍他莱项目约 2.6 至 4.6 公里，距邦涛项目约 4.9 至 5.7 公里；Wattanapat 医院普吉分院分别为 4.3 至 7.5 公里和 4.4 至 5.4 公里。"
+      ],
+      "img": {
+        "src": "/assets/images/areas/bang-tao/bang-tao-beach.jpg",
+        "alt": "邦涛海滩上的躺椅",
+        "credit": "摄影：Raita Futo from Tokyo, Japan，CC BY 2.0，Wikimedia Commons"
+      }
+    },
+    {
+      "h2": "各区域的物业类型",
+      "p": [
+        "在我们的目录中，珍他莱分为别墅社区（部分已建成）和 The Base、Surfhouse 等永久产权公寓。这里的别墅通常为租赁产权，请查看表格中的“产权”行。",
+        "邦涛的公寓选择更广，从新塔楼中紧凑的永久产权公寓到大型海滨住宅，另有一批高端泳池别墅项目。乐古浪和他朗的联排别墅列在各自的区域页面。"
+      ]
+    },
+    {
+      "h2": "我们目录中的项目对比",
+      "p": [
+        "下表依据我们的项目数据生成。每个项目只在其主要区域统计一次；乐古浪（Laguna Phuket）和莱扬有独立页面。"
+      ],
+      "block": "compare"
+    },
+    {
+      "h2": "一览对比",
+      "table": {
+        "head": [
+          "",
+          "珍他莱",
+          "邦涛"
+        ],
+        "rows": [
+          [
+            "环境",
+            "海滩后方的居住分区",
+            "有海滩俱乐部和餐厅的海滩区"
+          ],
+          [
+            "海滩距离（项目数据）",
+            "距邦涛海滩 1.4 公里至约 4.5 公里",
+            "距邦涛海滩约 1.7 至 4 公里"
+          ],
+          [
+            "Boat Avenue（项目数据）",
+            "1.6 至 3.7 公里",
+            "0.5 至 3.4 公里"
+          ],
+          [
+            "目录中的物业",
+            "别墅社区和公寓",
+            "公寓、别墅，价格区间宽"
+          ],
+          [
+            "学校（项目数据）",
+            "HeadStart、Life School",
+            "HeadStart、Life School、英国国际学校、Yedda Blue"
+          ],
+          [
+            "机场（项目数据）",
+            "约 19 至 20.5 公里，20 至 30 分钟",
+            "约 15.9 公里，25 至 30 分钟"
+          ]
+        ]
+      }
+    },
+    {
+      "h2": "各区域适合谁",
+      "ul": [
+        "珍他莱：偏好居住环境、带花园别墅，并希望到海滩、商店和学校车程短的常住居民和家庭。",
+        "邦涛：想要海滩、俱乐部和餐厅近在身边的度假屋买家和居民。",
+        "两者皆可：希望 Boat Avenue 和 Porto de Phuket 就在几公里之内的买家。"
+      ],
+      "p": []
+    }
+  ],
+  "faq": [
+    {
+      "q": "珍他莱和邦涛是同一个地方吗？",
+      "a": "在我们的目录中不是。珍他莱（Choeng Thale）是分区，邦涛海滩位于其中。我们将海滩区归为邦涛，将其后方的居住街区归为珍他莱。"
+    },
+    {
+      "q": "哪里更适合常住？",
+      "a": "珍他莱更偏居住，邦涛离海滩更近。两地都靠近 Boat Avenue、Porto de Phuket 和国际学校。"
+    },
+    {
+      "q": "邦涛也有别墅吗？",
+      "a": "有，我们的目录在邦涛同样列有泳池别墅项目，处于价格区间的高端。"
+    },
+    {
+      "q": "Boat Avenue 和 Porto de Phuket 在哪里？",
+      "a": "在珍他莱和邦涛一带。我们的数据在各项目的“周边”栏目中给出了每个项目的距离。"
+    }
+  ],
+  "relatedGuides": [
+    "bang-tao-vs-laguna",
+    "layan-vs-bang-tao",
+    "surin-vs-bang-tao",
+    "living-in-phuket-schools-healthcare-infrastructure"
+  ],
+  "related": [
+    {
+      "href": "/locations/cherng-talay/",
+      "label": "珍他莱待售房产"
+    },
+    {
+      "href": "/locations/bang-tao/",
+      "label": "邦涛待售房产"
+    }
+  ],
+  "projects": [
+    "villa-kirara",
+    "naturale-cherng-talay",
+    "the-base-cherngtalay",
+    "surfhouse-residences",
+    "the-title-sierra",
+    "sudara-residences"
+  ],
+  "locations": [
+    "cherng-talay",
+    "bang-tao",
+    "laguna",
+    "layan"
+  ],
+  "waMsg": "您好！我正在比较珍他莱和邦涛，能根据我的预算推荐一些项目吗？",
+  "sources": [
+    {
+      "name": "Tourism Authority of Thailand",
+      "url": "https://www.tourismthailand.org/"
+    }
+  ],
+  "status": "needs-native-review",
+  "disclaimer": "以上仅为一般信息。价格、可售情况和项目详情会变动：请在决定前与我们和开发商确认。",
+  "published": "2026-12-23",
+  "modified": "2026-12-23",
+  "compare": {
+    "a": {
+      "label": "珍他莱",
+      "slug": "cherng-talay",
+      "link": "/locations/cherng-talay/"
+    },
+    "b": {
+      "label": "邦涛",
+      "slug": "bang-tao",
+      "link": "/locations/bang-tao/"
+    }
+  }
+}

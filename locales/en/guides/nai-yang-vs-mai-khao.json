@@ -1,0 +1,175 @@
+{
+  "category": "locations",
+  "title": "Nai Yang vs Mai Khao: Property Near the Airport Compared",
+  "description": "Nai Yang vs Mai Khao for property buyers: beaches, Sirinat National Park, airport distance, condos and villas, advertised prices and projects.",
+  "h1": "Nai Yang vs Mai Khao",
+  "sub": "Two beaches in north-west Phuket, next to the national park and the airport",
+  "intro": "Nai Yang and Mai Khao are the two northernmost beach areas in our catalogue, both on Phuket’s north-west coast in Thalang district and both beside Sirinat National Park. They are the closest areas to Phuket International Airport, and they are quieter and less built up than Patong or Bang Tao. Nai Yang is the more established village; Mai Khao is longer, more spread out and has far fewer projects.",
+  "sections": [
+    {
+      "h2": "Location and the airport",
+      "p": [
+        "Nai Yang is the closest area to the airport in our data: the projects that list it give about 2.1 to 2.3 km (6 to 7 minutes) or around five minutes, so it works for buyers who fly often.",
+        "Mai Khao is a little further north. Project data gives about 9.8 km (16 minutes) for one project and 16.5 km (23 minutes) for another, so the distance depends on where in Mai Khao the project sits."
+      ]
+    },
+    {
+      "h2": "Beaches and Sirinat National Park",
+      "p": [
+        "Nai Yang Beach is a shaded, casuarina-lined beach with beachfront seafood restaurants and longtail boats. In our data the distance to the beach ranges from beachfront to about 2.6 km (6 minutes by car), depending on the project.",
+        "Mai Khao is Phuket’s longest and quietest beach, running along the north-west coast. It is known as a nesting area for sea turtles and is largely undeveloped, with a few large resorts. In our data one Mai Khao project is about 1.2 km (2 minutes) by road from Mai Khao Beach, while the other sits on the Sarasin Bridge side, about 10.4 km (14 minutes) from the beach and about 950 m from Sai Kaew Beach.",
+        "Both beaches border Sirinat National Park, so building near the shore is limited and the coast stays natural. Ask us which projects are within walking distance of the sand."
+      ],
+      "img": {
+        "src": "/assets/images/areas/naiyang/nai-yang-beach.jpg",
+        "alt": "Nai Yang Beach lined with casuarina trees",
+        "credit": "Photo: Wolfgang Holzem, CC BY-SA 4.0, via Wikimedia Commons"
+      }
+    },
+    {
+      "h2": "Everyday infrastructure",
+      "p": [
+        "Nai Yang has the larger local scene: Big C is 400 m to 1.2 km from the projects that list it, Tesco Lotus 2.6 to 3.6 km and the Nai Yang night market 400 to 950 m. Bumrungrad International Hospital Phuket is about 8 minutes from one project and Thalang Hospital about 8.5 to 8.9 km.",
+        "Mai Khao is more rural. Data lists Tesco Lotus 750 m from one project and 7 km from another, Big C 4.5 to 10.5 km, schools at 0.5 to 5.9 km and Thalang Hospital 12.1 to 18.4 km. If you plan to live here year-round, check distances for the specific project."
+      ],
+      "img": {
+        "src": "/assets/images/areas/mai-khao/mai-khao-beach.jpg",
+        "alt": "The long, quiet sand of Mai Khao Beach",
+        "credit": "Photo: Xatab86, CC BY-SA 4.0, via Wikimedia Commons"
+      }
+    },
+    {
+      "h2": "Property types in each area",
+      "p": [
+        "Nai Yang is mainly a condominium area in our catalogue, with several pre-sale and under-construction projects by Rhom Bho (The Title) and others, plus Botanica Skyport, a pool-villa project for buyers who want a house near the airport.",
+        "Mai Khao has fewer projects: a condominium and a pool-villa development. Choice is narrower, which makes comparing the two projects directly easy but leaves less room to shop around."
+      ]
+    },
+    {
+      "h2": "Our catalogue side by side",
+      "p": [
+        "The table is built from our project data. Each project is counted once, under its primary area."
+      ],
+      "block": "compare"
+    },
+    {
+      "h2": "Comparison at a glance",
+      "table": {
+        "head": [
+          "",
+          "Nai Yang",
+          "Mai Khao"
+        ],
+        "rows": [
+          [
+            "Setting",
+            "Established beach village next to Sirinat National Park",
+            "Longest, quietest beach in the north-west, largely undeveloped"
+          ],
+          [
+            "Airport (project data)",
+            "About 2.1 to 2.3 km, 6 to 7 minutes",
+            "About 9.8 to 16.5 km, 16 to 23 minutes"
+          ],
+          [
+            "Property in our catalogue",
+            "Mostly condominiums, one pool-villa project",
+            "One condominium and one pool-villa project"
+          ],
+          [
+            "Shopping (project data)",
+            "Big C, Tesco Lotus, night market",
+            "Tesco Lotus and Big C at varying distances"
+          ],
+          [
+            "Healthcare (project data)",
+            "Bumrungrad International, Thalang Hospital",
+            "Thalang Hospital 12 to 18 km, Wattanapat 20 km"
+          ],
+          [
+            "Feel",
+            "Beach village with restaurants",
+            "Rural, spacious, few services"
+          ]
+        ]
+      }
+    },
+    {
+      "h2": "Who each area may suit",
+      "ul": [
+        "Nai Yang: buyers who want a quiet beach village with services and the shortest airport transfer, in a condominium or a villa.",
+        "Mai Khao: buyers who want a very natural, spacious setting and accept longer trips for everyday shopping and healthcare.",
+        "Both: frequent flyers and holiday-home buyers who value peace over nightlife."
+      ],
+      "p": []
+    }
+  ],
+  "faq": [
+    {
+      "q": "Which is closer to the airport, Nai Yang or Mai Khao?",
+      "a": "In our project data Nai Yang is closer, about 2 km, while Mai Khao projects list about 10 to 16.5 km."
+    },
+    {
+      "q": "Are Nai Yang and Mai Khao inside the national park?",
+      "a": "Both beaches border Sirinat National Park. Check the exact boundary and building rules with us and the developer for any plot you consider."
+    },
+    {
+      "q": "Which area has more property?",
+      "a": "See the table above: it counts the projects in our catalogue for each area. The counts change as projects are added or sell out."
+    },
+    {
+      "q": "Are there villas in this area?",
+      "a": "Our catalogue lists pool-villa projects in both areas. Ask us for the current list."
+    }
+  ],
+  "relatedGuides": [
+    "best-areas-to-buy-property-phuket",
+    "layan-vs-bang-tao",
+    "living-in-phuket-schools-healthcare-infrastructure"
+  ],
+  "related": [
+    {
+      "href": "/locations/naiyang/",
+      "label": "Nai Yang property for sale"
+    },
+    {
+      "href": "/locations/mai-khao/",
+      "label": "Mai Khao property for sale"
+    }
+  ],
+  "projects": [
+    "the-olive",
+    "the-title-serenity-naiyang",
+    "botanica-skyport",
+    "maviston-mai-khao",
+    "mouana-mai-khao"
+  ],
+  "locations": [
+    "naiyang",
+    "mai-khao",
+    "layan"
+  ],
+  "waMsg": "Hello! I am comparing Nai Yang and Mai Khao. Can you suggest projects for my budget?",
+  "sources": [
+    {
+      "name": "Tourism Authority of Thailand",
+      "url": "https://www.tourismthailand.org/"
+    }
+  ],
+  "status": "reviewed-by-nightdestiny",
+  "disclaimer": "General information only. Prices, availability and project details change: confirm them with us and the developer before you decide.",
+  "published": "2026-12-23",
+  "modified": "2026-12-23",
+  "compare": {
+    "a": {
+      "label": "Nai Yang",
+      "slug": "naiyang",
+      "link": "/locations/naiyang/"
+    },
+    "b": {
+      "label": "Mai Khao",
+      "slug": "mai-khao",
+      "link": "/locations/mai-khao/"
+    }
+  }
+}

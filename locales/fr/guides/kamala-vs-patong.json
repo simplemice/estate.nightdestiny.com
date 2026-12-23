@@ -1,0 +1,174 @@
+{
+  "category": "locations",
+  "title": "Kamala ou Patong : où acheter un bien à Phuket ?",
+  "description": "Kamala et Patong comparés pour les acheteurs : ambiance, plages, services, villas et condos, prix annoncés et projets de notre catalogue.",
+  "h1": "Kamala ou Patong",
+  "sub": "Un village balnéaire ou la station la plus animée de Phuket",
+  "intro": "Kamala et Patong sont deux baies voisines de la côte ouest de Phuket, séparées par une route de colline, et elles n’ont presque rien en commun. Patong est la plus grande ville touristique de l’île ; Kamala est un village balnéaire plus petit, avec ses commerces, son marché nocturne et le parc de spectacles FantaSea. Cette comparaison met le contexte de chaque secteur en regard des projets, types de biens et prix annoncés de notre catalogue.",
+  "sections": [
+    {
+      "h2": "Deux baies, deux villes différentes",
+      "p": [
+        "Patong est la principale station de la côte ouest, dans le district de Kathu : une longue baie, le centre commercial Jungceylon, Bangla Road et Walking Street. D’après nos données de projet, BRISA Patong est à environ 350 m de Jungceylon et à environ 900 m de la plage de Patong, l’hôpital de Patong à environ 950 m.",
+        "Kamala se trouve au nord, entre Patong et Surin. Le secteur est plus calme et plus résidentiel, et les collines au-dessus de la baie abritent un grand nombre des plus grandes villas de l’île. Dans nos données, la plage de Kamala est à 110 m à 2,1 km selon le projet, l’hôpital Wattanapat à 450 m à 1,5 km et le marché nocturne de Kamala à 100 à 900 m.",
+        "L’hôpital de Patong est à environ 5,8 à 6,5 km des projets de Kamala qui le mentionnent, ce qui donne une idée de la distance entre les deux villes. L’aéroport est à environ 28 km (45 à 50 minutes) de Kamala. Selon Google Maps, il faut environ 41 km (53 minutes) depuis BRISA Patong et environ 39 km (54 minutes) depuis l’adresse de JWP à Patong."
+      ]
+    },
+    {
+      "h2": "Plage, ambiance et vie nocturne",
+      "p": [
+        "La plage de Patong est une baie large et animée, avec sports nautiques, transats et une bande dense de restaurants, de bars et de boutiques. La vie nocturne est la grande différence avec Kamala : Bangla Road et Walking Street comptent parmi les rues du soir les plus connues de Thaïlande et la ville reste active tard.",
+        "La plage de Kamala est plus courte et plus calme. Les soirées s’organisent autour des restaurants de plage, du marché nocturne et, pour les visiteurs, du spectacle FantaSea. Pour une vue sur la mer sans vie nocturne, Kamala convient en général mieux."
+      ],
+      "img": {
+        "src": "/assets/images/areas/kamala/kamala-beach.jpg",
+        "alt": "Plage de Kamala sur la côte ouest de Phuket",
+        "credit": "Photo : govertvissers, CC BY-SA 3.0, via Wikimedia Commons"
+      }
+    },
+    {
+      "h2": "Services du quotidien",
+      "p": [
+        "Patong offre les services les plus denses : un grand centre commercial, des marchés frais comme Banzaan (à environ 500 m de BRISA Patong dans nos données), un hôpital en ville et un vaste choix de restaurants. Contrepartie : circulation, foule et bruit dans le centre.",
+        "Kamala est plus petit mais pratique : Big C, Tops, Villa Market et les marchés locaux sont signalés à 0,5 à 2,2 km des projets, et l’hôpital Wattanapat est proche. Les écoles internationales sont plus loin : les données indiquent environ 8 à 9 km vers la British International School et Kajonkiet depuis certains projets de Kamala. À Patong, l’école Oak Meadow est à environ 6,6 km de BRISA dans nos données."
+      ],
+      "img": {
+        "src": "/assets/images/areas/patong/patong-beach.jpg",
+        "alt": "Baigneurs sur la plage de Patong",
+        "credit": "Photo : Wolfgang Holzem, CC BY-SA 4.0, via Wikimedia Commons"
+      }
+    },
+    {
+      "h2": "Types de biens dans chaque secteur",
+      "p": [
+        "À Patong, notre catalogue est surtout un marché de condominiums, d’un projet de résidences hôtelières sur le versant sud à un projet Sansiri derrière Jungceylon. Beaucoup d’acheteurs y cherchent un pied-à-terre de vacances ou un bien locatif près de la plage et de la vie nocturne.",
+        "Kamala propose à la fois des condominiums et des villas : condominiums en pré-commercialisation signés The Title et d’autres promoteurs, et villas avec piscine, des duplex aux grandes villas de luxe. Le marché des villas y est plus large qu’à Patong dans notre catalogue."
+      ]
+    },
+    {
+      "h2": "Notre catalogue en parallèle",
+      "p": [
+        "Le tableau est construit à partir de nos données de projet. Chaque projet est compté une fois, dans son secteur principal."
+      ],
+      "block": "compare"
+    },
+    {
+      "h2": "Comparaison en un coup d’œil",
+      "table": {
+        "head": [
+          "",
+          "Kamala",
+          "Patong"
+        ],
+        "rows": [
+          [
+            "Cadre",
+            "Village balnéaire entre Patong et Surin",
+            "Station la plus animée de la côte ouest"
+          ],
+          [
+            "Ambiance",
+            "Plus calme, résidentiel, marché nocturne local",
+            "Vie nocturne, centre commercial, Bangla Road et Walking Street"
+          ],
+          [
+            "Biens dans notre catalogue",
+            "Condominiums et villas",
+            "Surtout des condominiums"
+          ],
+          [
+            "Aéroport (données de projet et Google Maps)",
+            "Environ 28 km, 45 à 50 minutes",
+            "Environ 39 à 41 km, 53 à 54 minutes"
+          ],
+          [
+            "Santé (données de projet)",
+            "Hôpital Wattanapat à 450 m–1,5 km",
+            "Hôpital de Patong à environ 950 m de BRISA Patong"
+          ],
+          [
+            "Commerces (données de projet)",
+            "Big C, Tops, Villa Market, marché nocturne",
+            "Centre commercial Jungceylon et marchés frais près de BRISA Patong"
+          ]
+        ]
+      }
+    },
+    {
+      "h2": "À qui convient chaque secteur",
+      "ul": [
+        "Kamala : acheteurs qui veulent un village balnéaire avec villas ou condos, des soirées plus calmes et une base pour vivre à Phuket.",
+        "Patong : acheteurs qui veulent être au cœur de l’action, près des commerces, restaurants et de la vie nocturne, surtout en condominium.",
+        "Les deux : acheteurs qui comparent un plus grand choix de villas (Kamala) et des services accessibles à pied (Patong)."
+      ],
+      "p": []
+    }
+  ],
+  "faq": [
+    {
+      "q": "Kamala est-il plus calme que Patong ?",
+      "a": "Oui. Patong est le principal centre de vie nocturne et de shopping de l’île ; Kamala est un village balnéaire plus petit, aux soirées plus calmes."
+    },
+    {
+      "q": "Où y a-t-il le plus de biens dans votre catalogue ?",
+      "a": "Consultez le tableau ci-dessus : il compte les projets de chaque secteur et donne le prix annoncé le plus bas. Les chiffres évoluent avec l’arrivée de nouveaux projets et les ventes."
+    },
+    {
+      "q": "Y a-t-il des villas à Patong ?",
+      "a": "Notre catalogue recense des condominiums à Patong. Les villas avec piscine se trouvent à Kamala et dans d’autres secteurs de la côte ouest."
+    },
+    {
+      "q": "Quelle distance sépare Kamala de Patong ?",
+      "a": "Selon nos données, l’hôpital de Patong est à environ 5,8 à 6,5 km des projets de Kamala. Le temps de trajet dépend de la circulation sur la route de colline."
+    }
+  ],
+  "relatedGuides": [
+    "best-areas-to-buy-property-phuket",
+    "kata-vs-karon",
+    "layan-vs-bang-tao"
+  ],
+  "related": [
+    {
+      "href": "/locations/kamala/",
+      "label": "Immobilier à vendre à Kamala"
+    },
+    {
+      "href": "/locations/patong/",
+      "label": "Immobilier à vendre à Patong"
+    }
+  ],
+  "projects": [
+    "coralina-kamala",
+    "darayana-kamala",
+    "goldena-city-gems-villas",
+    "brisa-patong",
+    "jwp-patong-hotel-residences"
+  ],
+  "locations": [
+    "kamala",
+    "patong"
+  ],
+  "waMsg": "Bonjour ! Je compare Kamala et Patong. Pouvez-vous me proposer des projets adaptés à mon budget ?",
+  "sources": [
+    {
+      "name": "Office du tourisme de Thaïlande",
+      "url": "https://www.tourismthailand.org/"
+    }
+  ],
+  "status": "needs-native-review",
+  "disclaimer": "Informations générales uniquement. Les prix, la disponibilité et les détails des projets évoluent : confirmez-les auprès de nous et du promoteur avant de décider.",
+  "published": "2026-12-23",
+  "modified": "2026-12-23",
+  "compare": {
+    "a": {
+      "label": "Kamala",
+      "slug": "kamala",
+      "link": "/locations/kamala/"
+    },
+    "b": {
+      "label": "Patong",
+      "slug": "patong",
+      "link": "/locations/patong/"
+    }
+  }
+}
