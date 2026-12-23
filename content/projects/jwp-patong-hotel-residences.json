@@ -19,7 +19,7 @@
   "currency": "THB",
   "priceStatus": "advertised",
   "priceType": "Advertised price",
-  "priceNote": "From one agency listing dated 15 December 2026 (studio from THB 11,649,736). No developer price list found; confirm availability and price.",
+  "priceNote": "From one agency listing dated 15 December 2026 (studio from THB 11,649,736). The developer documents show no prices; confirm availability and price.",
   "lastVerified": "2026-12-23",
   "bedroomsMin": 0,
   "bedroomsMax": 3,
@@ -28,7 +28,7 @@
   "parking": "Surface parking",
   "shortDescription": "Hotel-style residences on the southern slope of Patong Bay: 10 buildings, 166 studios, apartments and duplexes from 43 to 111 sqm.",
   "cardDescription": "Patong residences: studios, apartments and duplexes with 1-3 bedrooms, rooftop infinity pool and sky bar, from THB 11.65M.",
-  "description": "JWP Patong Hotel & Residences is a hotel-style residential project on a slope at the southern end of Patong Bay, in Kathu district. Listings describe 10 buildings with 166 residences from a developer named as Phang Nga - Phuket Tagteam Co., Ltd. The name is easy to confuse with other JWP-branded projects on Phuket's west coast, which are in Layan and Bang Tao and are not part of this development.\nResidences range from studios of about 43 sqm to three-bedroom units of about 111 sqm. Studios and one-level apartments sit on the second level, while duplexes are entered from the first level and use a mezzanine, so two units with a similar total area can be arranged very differently; compare the floor plans, not only the sqm. The listed areas include balconies and, for duplexes, the mezzanine.\nShared facilities are listed as a lobby, restaurant and cafe, coworking space, kids club, gym, spa, a rooftop infinity pool and sky bar, and surface parking. 'Hotel-style' here describes this concept; we found no official star rating and no confirmed hotel operator.\nMeasured on the map, Patong Boat Pier is about 400 m away, Tri Trang Beach 900 m, Patong Beach near Bangla Road and Freedom Beach about 1.5 km, Jungceylon and Central Patong 1.6 km and Paradise Beach 2.4 km.\nAdvertised prices checked on 15 December 2026 start at THB 11,649,736 for a studio and run to THB 32,199,646 for a three-bedroom apartment; 41 lots in buildings 1 and 4 were offered. These figures come from one agency listing and we found no developer website, brochure, completion date, ownership terms or payment schedule, so we do not state them. Ask for the written price list, the title documents and the current availability before reserving.",
+  "description": "JWP Patong Hotel & Residences is a hotel-style residential project on a slope at the southern end of Patong Bay, in Kathu district. Listings describe 10 buildings with 166 residences from a developer named as Phang Nga - Phuket Tagteam Co., Ltd. The name is easy to confuse with other JWP-branded projects on Phuket's west coast, which are in Layan and Bang Tao and are not part of this development.\nResidences range from studios of about 43 sqm to three-bedroom units of about 111 sqm. Studios and one-level apartments sit on the second level, while duplexes are entered from the first level and use a mezzanine, so two units with a similar total area can be arranged very differently; compare the floor plans, not only the sqm. The listed areas include balconies and, for duplexes, the mezzanine.\nShared facilities are listed as a lobby, restaurant and cafe, coworking space, kids club, gym, spa, a rooftop infinity pool and sky bar, and surface parking.\nThe developer's presentation and floor-plan book are titled 'Patong International Five-Star Hotel-Style Residences' and carry the JWP brand. Residents are said to have access to hotel amenities, subject to the project's confirmed arrangements; we treat 'five-star' as marketing wording, since we found no star classification and no named hotel operator. Finishes listed in the presentation include German-quality flooring, Bosch appliances, Hansgrohe fittings, Villeroy & Boch sanitaryware and smart-home controls.\nThe masterplan page shows a site of 16,114 sqm with 172 condominium units (136 studios, 24 one-bedroom, 12 two-bedroom) plus a 50-key hotel, 222 units in total, while the floor-plan book counts 166 residences in 10 buildings; we use the floor-plan book figure and ask you to confirm the final count.\nMeasured on the map, Patong Boat Pier is about 400 m away, Tri Trang Beach 900 m, Patong Beach near Bangla Road and Freedom Beach about 1.5 km, Jungceylon and Central Patong 1.6 km and Paradise Beach 2.4 km.\nAdvertised prices checked on 15 December 2026 start at THB 11,649,736 for a studio and run to THB 32,199,646 for a three-bedroom apartment; 41 lots in buildings 1 and 4 were offered. These figures come from one agency listing: the developer's documents show no prices, completion date, ownership terms or payment schedule, so we do not state them. Ask for the written price list, the title documents and the current availability before reserving.",
   "facilities": [
     "Lobby",
     "Restaurant and cafe",
@@ -38,7 +38,11 @@
     "Spa",
     "Rooftop infinity pool",
     "Rooftop sky bar",
-    "Surface parking"
+    "Surface parking",
+    "Resident access to hotel amenities (arrangements to be confirmed)",
+    "German-quality flooring and Bosch appliances (developer specification)",
+    "Hansgrohe fittings and Villeroy & Boch sanitaryware (developer specification)",
+    "Smart-home lighting and curtain controls"
   ],
   "unitTypes": [
     {
@@ -141,7 +145,7 @@
   "faq": [
     {
       "question": "What is the correct name of the project?",
-      "answer": "The project is listed as JWP Patong Hotel & Residences. We found no official five-star rating: 'hotel-style' describes the residence concept, with a lobby, restaurant, spa and rooftop sky bar, not a hotel star classification."
+      "answer": "The developer's presentation is titled 'Patong International Five-Star Hotel-Style Residences' with the JWP brand, and listings use JWP Patong Hotel & Residences. We found no star classification and no named hotel operator, so we read 'five-star hotel-style' as marketing wording for hotel-affiliated residences."
     },
     {
       "question": "Where is JWP Patong Hotel & Residences?",
@@ -149,7 +153,7 @@
     },
     {
       "question": "How many buildings and residences are there?",
-      "answer": "Listings state 10 buildings and 166 residences. At the time of checking, 41 lots in buildings 1 and 4 were offered."
+      "answer": "The floor-plan book counts 10 buildings and 166 residences. The masterplan page in the presentation shows 172 condominium units plus a 50-key hotel on a 16,114 sqm site, so confirm the final count. At the time of checking, 41 lots in buildings 1 and 4 were offered."
     },
     {
       "question": "What unit types are offered?",
@@ -161,11 +165,11 @@
     },
     {
       "question": "Who is the developer?",
-      "answer": "Listings name Phang Nga - Phuket Tagteam Co., Ltd. as the developer. We found no developer website or brochure, so check the company and the title documents before reserving."
+      "answer": "Listings name Phang Nga - Phuket Tagteam Co., Ltd. as the developer. The presentation carries the JWP brand but does not name the development company, so check the company and the title documents before reserving."
     },
     {
       "question": "What are the completion date, ownership and payment terms?",
-      "answer": "We have not found them in published sources, so we do not state them. Ask for the written price list, payment schedule, ownership type and completion date."
+      "answer": "The developer's presentation and floor-plan book do not state them, so we do not either. Ask for the written price list, payment schedule, ownership type and completion date."
     }
   ],
   "relatedProjects": [
@@ -183,19 +187,81 @@
   ],
   "alternateNames": [
     "JWP Patong",
-    "JWP Patong Residences"
+    "JWP Patong Residences",
+    "Patong International Five-Star Hotel-Style Residences"
   ],
-  "images": [],
-  "imageCaptions": [],
-  "imagesStatus": "unavailable",
-  "floorPlans": [],
-  "floorPlanCaptions": [],
-  "imageCredit": "No rights-cleared images yet. The project presentation and floor plans were not available from a developer source.",
+  "images": [
+    "/assets/images/projects/jwp-patong-hotel-residences/jwp-patong-hotel-residences-aerial-view-pool.jpg",
+    "/assets/images/projects/jwp-patong-hotel-residences/jwp-patong-hotel-residences-sunset-sea-view.jpg",
+    "/assets/images/projects/jwp-patong-hotel-residences/jwp-patong-hotel-residences-lobby.webp",
+    "/assets/images/projects/jwp-patong-hotel-residences/jwp-patong-hotel-residences-restaurant-bar.webp",
+    "/assets/images/projects/jwp-patong-hotel-residences/jwp-patong-hotel-residences-gym.webp",
+    "/assets/images/projects/jwp-patong-hotel-residences/jwp-patong-hotel-residences-spa-treatment-room.jpg",
+    "/assets/images/projects/jwp-patong-hotel-residences/jwp-patong-hotel-residences-kids-club.jpg",
+    "/assets/images/projects/jwp-patong-hotel-residences/jwp-patong-hotel-residences-bedroom.webp",
+    "/assets/images/projects/jwp-patong-hotel-residences/jwp-patong-hotel-residences-living-room-sea-view.jpg",
+    "/assets/images/projects/jwp-patong-hotel-residences/jwp-patong-hotel-residences-living-kitchen.jpg",
+    "/assets/images/projects/jwp-patong-hotel-residences/jwp-patong-hotel-residences-bedroom-balcony.jpg",
+    "/assets/images/projects/jwp-patong-hotel-residences/jwp-patong-hotel-residences-bathroom-tub.jpg"
+  ],
+  "imageCaptions": [
+    "Render: terraced buildings above the bay with the rooftop pool",
+    "Render: terraced buildings at sunset facing Patong Bay",
+    "Render: lobby",
+    "Render: restaurant and bar",
+    "Render: gym",
+    "Render: spa treatment room",
+    "Render: kids club",
+    "Render: bedroom",
+    "Render: living room with sea view",
+    "Render: living room and kitchen",
+    "Render: bedroom with balcony",
+    "Render: bathroom with bathtub"
+  ],
+  "imagesStatus": "available",
+  "floorPlans": [
+    "/assets/images/floorplans/jwp-patong-hotel-residences/jwp-patong-hotel-residences-master-plan.jpg",
+    "/assets/images/floorplans/jwp-patong-hotel-residences/jwp-patong-hotel-residences-building-4-studio-43sqm.jpg",
+    "/assets/images/floorplans/jwp-patong-hotel-residences/jwp-patong-hotel-residences-building-1-studio-54sqm.jpg",
+    "/assets/images/floorplans/jwp-patong-hotel-residences/jwp-patong-hotel-residences-building-4-1-bedroom-apartment-57sqm.jpg",
+    "/assets/images/floorplans/jwp-patong-hotel-residences/jwp-patong-hotel-residences-building-1-1-bedroom-apartment-69sqm.jpg",
+    "/assets/images/floorplans/jwp-patong-hotel-residences/jwp-patong-hotel-residences-building-4-1-bedroom-duplex-57sqm.jpg",
+    "/assets/images/floorplans/jwp-patong-hotel-residences/jwp-patong-hotel-residences-building-1-1-bedroom-duplex-72sqm.jpg",
+    "/assets/images/floorplans/jwp-patong-hotel-residences/jwp-patong-hotel-residences-building-4-2-bedroom-apartment-72sqm.jpg",
+    "/assets/images/floorplans/jwp-patong-hotel-residences/jwp-patong-hotel-residences-building-4-2-bedroom-duplex-74sqm.jpg",
+    "/assets/images/floorplans/jwp-patong-hotel-residences/jwp-patong-hotel-residences-building-1-2-bedroom-duplex-91sqm.jpg",
+    "/assets/images/floorplans/jwp-patong-hotel-residences/jwp-patong-hotel-residences-building-4-3-bedroom-apartment-111sqm.jpg",
+    "/assets/images/floorplans/jwp-patong-hotel-residences/jwp-patong-hotel-residences-building-4-3-bedroom-duplex-97sqm.jpg"
+  ],
+  "floorPlanCaptions": [
+    "Master plan of the ten buildings",
+    "Building 4: studio, 43.25 sqm",
+    "Building 1: studio, 54.21 sqm",
+    "Building 4: 1-bedroom single-level, 57 sqm",
+    "Building 1: 1-bedroom single-level, 69.31 sqm",
+    "Building 4: 1-bedroom duplex, 56.81 sqm",
+    "Building 1: 1-bedroom duplex, 71.81 sqm",
+    "Building 4: 2-bedroom single-level, 71.95 sqm",
+    "Building 4: 2-bedroom duplex, 74.31 sqm",
+    "Building 1: 2-bedroom duplex, 91.35 sqm",
+    "Building 4: 3-bedroom single-level, 111.45 sqm",
+    "Building 4: 3-bedroom duplex, 96.83 sqm"
+  ],
+  "imageCredit": "Developer renders (artist impressions) from the official JWP presentation. Floor plans are pages from the developer's floor-plan book, buildings 1 and 4. Furniture and finishes shown may differ from the delivered units.",
   "sources": [
     {
-      "label": "Kivilab (agency listing: units, prices, distances, developer)",
+      "label": "Developer presentation: Patong International Five-Star Hotel-Style Residences (PDF)",
+      "url": "https://kivilab.ru/wp-content/uploads/2026/12/jwp-patong-presentation.pdf"
+    },
+    {
+      "label": "Developer floor-plan book, buildings 1 and 4 (PDF)",
+      "url": "https://kivilab.ru/wp-content/uploads/2026/12/jwp-patong-available-floor-plans.pdf"
+    },
+    {
+      "label": "Kivilab (agency listing: prices and distances)",
       "url": "https://kivilab.ru/property/prodazha-zhilyie-kompleksy/jwp-patong/"
     }
   ],
-  "researchNotes": "2026-12-23: a single agency listing (kivilab.ru, price update 15 Dec 2026) is the only source found for this project. No developer site or brochure located; the listing's presentation and floor-plan PDFs could not be retrieved. Completion date, ownership, payment terms, fees and hotel operator unknown and omitted. 'Five-star' is not an official rating anywhere found; 'hotel-style' is the listing's concept wording. Do not confuse with JWP's Layan and Bang Tao projects. No images added (not rights-cleared)."
+  "researchNotes": "2026-12-23: official presentation (57 pages) and floor-plan book (buildings 1 and 4, 20 pages) read; images are developer renders. Title 'Patong International Five-Star Hotel-Style Residences', JWP brand, site 16,114 sqm, masterplan 172 condo units + 50 hotel keys, floor-plan book 166 units in 10 buildings (conflict noted). Prices, 41 available lots and the developer company name come from the kivilab agency listing only (15 Dec 2026). No completion date, ownership, payment terms or hotel operator in the documents; omitted.",
+  "cover": "/assets/images/projects/jwp-patong-hotel-residences/jwp-patong-hotel-residences-aerial-view-pool.jpg"
 }
