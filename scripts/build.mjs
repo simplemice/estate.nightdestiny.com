@@ -708,8 +708,9 @@ function propCard(p, { filterable = false } = {}) {
 const maxNum = (arr) => { const v = arr.flatMap((x) => String(x ?? '').match(/[\d.]+/g) || []).map(Number).filter((n) => !isNaN(n)); return v.length ? Math.max(...v) : 0; };
 const projAlt = (p) => T('alt.project', { t: p.name, noun: nounOf(p)[1], place: placeOf(p) });
 const placeOf = (p) => (LANG === DEFAULT_LANG ? withPhuket(areaOf(p.location)) : withPhuketRu(areaName(areaOf(p.location))));
-// Pinned projects are listed first on /sale/ under every sort option (js/estate.js reads data-priority).
-// Pinned order on /sale/ (top to bottom); everything else follows. Edit this list to change the promotion.
+// The Title (Rhom Bho) developments are listed first on /sale/ under every sort option (js/estate.js reads data-priority).
+const isTitle = (p) => /rhom bho|the title/i.test(p.developer || '');
+// Pinned order on the Villa tab of /sale/ (?type=Villa), top to bottom; everything else follows (js/estate.js reads data-pin). Edit this list to change the promotion.
 const SALE_PINNED = ['the-title-sierra', 'the-olive', 'goldena-twin', 'goldena-city-gems-villas'];
 const pinWeight = (p) => { const i = SALE_PINNED.indexOf(p.slug); return i < 0 ? 0 : 100 - i; };
 // Project shown inside the SALE listing: same card look, links to the project page, filterable.
@@ -739,7 +740,7 @@ function projSaleCard(proj) {
   ].join('');
   const typeKey = p.projectType === 'Villas' ? 'Villa' : p.projectType === 'Condominium' ? 'Condo' : p.projectType;
   const searchParts = [t, ...(Array.isArray(proj.alternateNames) ? proj.alternateNames : []), p.developer, p.location, p.projectType, sdEn, ...(e.facilities?.length ? e.facilities : p.facilities || [])];
-  const data = ` data-kind="project"${pinWeight(proj) ? ` data-priority="${pinWeight(proj)}"` : ''} data-price="${sp ?? ''}" data-beds="${beds}" data-baths="${baths}" data-area="${area}" data-date="${Date.parse(e.publishedAt || p.publishedAt) || 0}" data-location="${esc(areaKey(p))}" data-type="${esc(typeKeyOf(p))}" data-ownership="${esc(own)}" data-search="${LANG === DEFAULT_LANG ? esc(searchParts.join(' ').toLowerCase()) : both(searchParts, loc, type, sd, fldArr(proj, 'facilities'))}"`;
+  const data = ` data-kind="project"${isTitle(p) ? ' data-priority="1"' : ''}${pinWeight(proj) ? ` data-pin="${pinWeight(proj)}"` : ''} data-price="${sp ?? ''}" data-beds="${beds}" data-baths="${baths}" data-area="${area}" data-date="${Date.parse(e.publishedAt || p.publishedAt) || 0}" data-location="${esc(areaKey(p))}" data-type="${esc(typeKeyOf(p))}" data-ownership="${esc(own)}" data-search="${LANG === DEFAULT_LANG ? esc(searchParts.join(' ').toLowerCase()) : both(searchParts, loc, type, sd, fldArr(proj, 'facilities'))}"`;
   return `<div class="col-lg-4 col-md-6 js-card"${data}>
 	<article class="estate-card">
 		<a class="ec-img" href="${url(proj)}">${p.cover ? img(p.cover, (LANG === DEFAULT_LANG && proj.cardImageAlt) || projAlt(p)) : NOPHOTO()}${badge(avail && avail !== 'Available' ? avail : '') || `<span class="status status-proj">${esc(tx(p.constructionStatus, 'status'))}</span>`}${own ? `<span class="own">${esc(ownName(own, false))}</span>` : `<span class="own">${T('new_project')}</span>`}</a>
@@ -919,7 +920,7 @@ function rentGuide() {
 
 function saleOrder(list, extra) {
   const rows = list.map((p) => ({ first: 0, price: num(p.price), html: propCard(p, { filterable: true }) }))
-    .concat(extra.map((p) => ({ first: pinWeight(p), price: facts(p).price ?? num(p._saleEntry?.price), html: projSaleCard(p) })));
+    .concat(extra.map((p) => ({ first: isTitle(p) ? 1 : 0, price: facts(p).price ?? num(p._saleEntry?.price), html: projSaleCard(p) })));
   return rows.sort((a, b) => b.first - a.first || (a.price ?? Infinity) - (b.price ?? Infinity)).map((r) => r.html);
 }
 

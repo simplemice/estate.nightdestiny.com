@@ -86,8 +86,9 @@
 
       var sorted = $cards.get().sort(function (a, b) {
         var da = $(a).data(), db = $(b).data();
-        // priority listings (The Title on /sale/) stay first under every sort option
-        var first = (db.priority || 0) - (da.priority || 0);
+        // priority listings (The Title on /sale/) stay first under every sort option;
+        // on the Villa tab the pinned villas (data-pin) go first instead
+        var first = type === 'Villa' ? (db.pin || 0) - (da.pin || 0) : (db.priority || 0) - (da.priority || 0);
         if (first) return first;
         // listings without a price ("price on request") always go last for price sorts
         if (sort === 'alpha') return String(da.name || '').localeCompare(String(db.name || ''));
