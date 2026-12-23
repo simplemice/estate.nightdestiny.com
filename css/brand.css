@@ -414,3 +414,6 @@ button.wa-btn{border:0;cursor:pointer;font-family:inherit;line-height:inherit}
 .guide-hub-list li{flex:0 1 calc(33.333% - 12px);box-sizing:border-box}
 @media (max-width:991px){.guide-hub-list li{flex-basis:calc(50% - 9px)}}
 @media (max-width:575px){.guide-hub-list li{flex-basis:100%}}
+
+/* guides hub: first heading sits 50px under the title banner, not 84px */
+.about-text > h2.sec-h#locations:first-child{margin-top:0}
