@@ -417,3 +417,6 @@ button.wa-btn{border:0;cursor:pointer;font-family:inherit;line-height:inherit}
 
 /* guides hub: first heading sits 50px under the title banner, not 84px */
 .about-text > h2.sec-h#locations:first-child{margin-top:0}
+.breadcrumb-section + .guides-hub{padding-top:0}
+.guides-hub .about-text > h2.sec-h:first-child{margin-top:0}
+.guides-hub{margin-top:-20px}

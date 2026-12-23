@@ -1801,7 +1801,7 @@ function guidesHub() {
   const cats = GUIDE_CATS.map((c) => [c, items.filter(([, g]) => g.category === c)]).filter(([, l]) => l.length);
   const other = items.filter(([, g]) => !GUIDE_CATS.includes(g.category));
   const body = `${pageHead(T('guides.h1'), T('guides.sub'), [['/', T('nav.home')], ['', T('guide.crumb')]])}
-	<section class="spad-2"><div class="container"><div class="row"><div class="col-lg-8 offset-lg-2 about-text">
+	<section class="spad-2 guides-hub"><div class="container"><div class="row"><div class="col-lg-8 offset-lg-2 about-text">
 		${feat.length ? `<h2 class="sec-h">${T('guides.featured')}</h2><ul class="check-list">${feat.map(li).join('')}</ul>` : ''}
 		${cats.map(([c, l]) => `<h2 class="sec-h" id="${c}">${T('guide.cat.' + c)}</h2><ul class="check-list guide-hub-list">${l.map(li).join('')}</ul>`).join('')}
 		${other.length ? `<ul class="check-list">${other.map(li).join('')}</ul>` : ''}
