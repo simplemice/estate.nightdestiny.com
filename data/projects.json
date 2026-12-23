@@ -181,7 +181,7 @@
   "propertyType": "pool villa",
   "developer": "Neramit Property Co., Ltd.",
   "location": "Thalang (Thep Krasattri)",
-  "startingPrice": 12500000,
+  "startingPrice": 17900000,
   "currency": "THB",
   "priceStatus": "advertised",
   "bedrooms": [
@@ -200,7 +200,7 @@
   "completionDate": null,
   "cover": "/assets/images/projects/monstera-nature/monstera-nature-villa-pool-front-elevation.jpg",
   "imageCount": 10,
-  "lastVerified": "2026-12-12"
+  "lastVerified": "2026-12-24"
  },
  {
   "id": "glory-green-hills-villas",
@@ -1486,7 +1486,7 @@
   "propertyType": "Hotel-managed condominium",
   "developer": "The One Phuket Co., Ltd.",
   "location": "Nai Harn / Rawai",
-  "startingPrice": 3700000,
+  "startingPrice": 3600000,
   "currency": "THB",
   "priceStatus": "advertised",
   "bedrooms": [
@@ -1505,7 +1505,7 @@
   "completionDate": "Mar 2026",
   "cover": "/assets/images/projects/the-one-naiharn/rooftop-pool.jpg",
   "imageCount": 6,
-  "lastVerified": "2026-12-12"
+  "lastVerified": "2026-12-24"
  },
  {
   "id": "the-zero-bang-tao",

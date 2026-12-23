@@ -19,7 +19,7 @@
   "cardDescription": "Eight single-storey pool villas with 3 to 4 bedrooms in Thep Krasattri, Thalang. Off-plan.",
   "cardImageAlt": "Monstera Nature villa with private pool and timber-screened living area in Thep Krasattri (render)",
   "seoTitle": "Monstera Nature Phuket: Pool Villas in Thep Krasattri, Thalang",
-  "seoDescription": "Monstera Nature villas for sale in Thep Krasattri, Thalang: 3-4 bedroom private pool villas by Neramit Property from ฿12.5M, plots 360–480 sqm. Prices, plans.",
+  "seoDescription": "Monstera Nature villas for sale in Thep Krasattri, Thalang: 3-4 bedroom private pool villas by Neramit Property from ฿17.9M, plots 360–480 sqm. Prices, plans.",
   "primaryKeyword": "Monstera Nature Phuket",
   "secondaryKeywords": [
     "Monstera Nature villas Thalang",
@@ -31,12 +31,12 @@
   "constructionStatus": "Off-plan",
   "totalUnits": 8,
   "floors": "Single-storey",
-  "startingPrice": 12500000,
+  "startingPrice": 17900000,
   "priceStatus": "advertised",
   "priceType": "Advertised price",
-  "priceNote": "3-bedroom villa of 255.75 sqm on a 360 sqm plot, from a FazWaz developer listing dated 2025-05. The developer's own site publishes no prices.",
+  "priceNote": "Lowest advertised price: a 3-bedroom pool villa of 302.78 sqm on a 360 sqm plot. The developer's own site publishes no prices.",
   "priceSourceUrl": "https://www.fazwaz.com/projects/thailand/phuket/thalang/thep-krasattri/monstera-nature",
-  "lastVerified": "2026-12-12",
+  "lastVerified": "2026-12-24",
   "bedroomsMin": 3,
   "bedroomsMax": 4,
   "builtUpMin": 255.75,
@@ -55,22 +55,6 @@
     "lng": 98.3586508
   },
   "unitTypes": [
-    {
-      "name": "3 Bedroom Pool Villa (255.75 sqm)",
-      "bedrooms": 3,
-      "size": "255.75",
-      "landSqm": "360",
-      "price": 12500000,
-      "priceType": "Advertised price"
-    },
-    {
-      "name": "3 Bedroom Pool Villa (255.75 sqm)",
-      "bedrooms": 3,
-      "size": "255.75",
-      "landSqm": "364",
-      "price": 12900000,
-      "priceType": "Advertised price"
-    },
     {
       "name": "3 Bedroom Pool Villa (302.78 sqm)",
       "bedrooms": 3,
@@ -207,7 +191,7 @@
     },
     {
       "question": "How much do the villas cost?",
-      "answer": "Agency listings show six 3 and 4-bedroom villas from THB 12,500,000 to THB 24,900,000. The developer does not publish a price list, so confirm current prices and availability before reserving."
+      "answer": "Four 3 and 4-bedroom villas are currently advertised from THB 17,900,000 to THB 24,900,000. The developer does not publish a price list, so confirm current prices and availability before reserving."
     },
     {
       "question": "How many villas are there, and what sizes?",
@@ -285,5 +269,5 @@
     "the-manour",
     "silva-villas-phuket"
   ],
-  "researchNotes": "Checked 2026-12-12. Developer site monsteravillas.com (Neramit Property Co., Ltd., 65/31 Moo 11 Thep Krasattri; tel +66 64 159 2882, info@monsteravillas.com) gives gallery renders and travel times only: no prices, sizes or completion date. Prices and sizes: six FazWaz developer-listed units (12.5M and 12.9M at 255.75 sqm; 17.9M and 19.8M at 302.78; 21.9M at 332.66; 24.9M at 391.8). Emerald Estates shows from 17.9M (302 sqm) and Phuket.Net no prices; a FazWaz unit dated 2025-05 could be out of date. Which of M1-M8 each unit is was not stated, so units are not mapped to plot numbers. Bathrooms not published consistently, left out. Coordinates are the Google Maps listing 'Monstera Villas' (developer address), not independently confirmed as the villa site. Distances: OpenStreetMap/OSRM driving from that pin; the developer's own minutes are shorter (e.g. airport 15 min). Project area 967 sqm on FazWaz looks wrong for 8 villas on 360+ sqm plots, not used. Ownership: FazWaz units list freehold and leasehold options, Emerald freehold. Completion unconfirmed (Q4 2026 on one portal). Master plan and floor plans are agency copies of the developer brochure; image reuse permission not obtained."
+  "researchNotes": "Checked 2026-12-12. Developer site monsteravillas.com (Neramit Property Co., Ltd., 65/31 Moo 11 Thep Krasattri; tel +66 64 159 2882, info@monsteravillas.com) gives gallery renders and travel times only: no prices, sizes or completion date. Prices and sizes: six FazWaz developer-listed units (12.5M and 12.9M at 255.75 sqm; 17.9M and 19.8M at 302.78; 21.9M at 332.66; 24.9M at 391.8). Emerald Estates shows from 17.9M (302 sqm) and Phuket.Net no prices; a FazWaz unit dated 2025-05 could be out of date. Which of M1-M8 each unit is was not stated, so units are not mapped to plot numbers. Bathrooms not published consistently, left out. Coordinates are the Google Maps listing 'Monstera Villas' (developer address), not independently confirmed as the villa site. Distances: OpenStreetMap/OSRM driving from that pin; the developer's own minutes are shorter (e.g. airport 15 min). Project area 967 sqm on FazWaz looks wrong for 8 villas on 360+ sqm plots, not used. Ownership: FazWaz units list freehold and leasehold options, Emerald freehold. Completion unconfirmed (Q4 2026 on one portal). Master plan and floor plans are agency copies of the developer brochure; image reuse permission not obtained. | 2026-12-24 re-check: the two cheaper 255.75 sqm units (12.5M, 12.9M; one dated 2025-05) are no longer listed; current lowest advertised unit is 17.9M (302.78 sqm), so the starting price was moved to 17.9M."
 }
