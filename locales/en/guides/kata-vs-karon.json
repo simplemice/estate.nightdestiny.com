@@ -13,11 +13,43 @@
       ]
     },
     {
+      "h2": "Beach and surroundings",
+      "p": [
+        "Kata Beach is split into the larger Kata Yai bay and the smaller Kata Noi bay, and it is one of the island’s long-established holiday beaches. Our Kata projects list it 750 m to 1.6 km away, with local markets 50 m to 400 m from some of them.",
+        "Karon Beach is the longest of the three bays here and runs north towards Patong. Our Karon projects list it as close as 1.0 km (2 to 3 minutes by car); other Karon projects sit further back and list Kata Beach 1.1 to 1.4 km away instead. The Karon Temple Market is listed 100 m from one project.",
+        "Because the areas touch, several projects sit between the two beaches. Check which beach is actually closest."
+      ],
+      "img": {
+        "src": "/assets/images/areas/karon/karon-beach.jpg",
+        "alt": "The long sandy curve of Karon Beach",
+        "credit": "Photo: กสิณธร ราชโอรส, CC BY-SA 4.0, via Wikimedia Commons"
+      }
+    },
+    {
+      "h2": "Property market comparison",
+      "p": [
+        "Our Kata projects are mainly condominiums, from lower entry prices upwards, plus a group of villas above the beach. Our Karon projects range from condominiums to larger sea-view villas, with villa prices well above the condominiums.",
+        "Completion status and ownership vary: several projects in both areas are pre-sale or under construction, many condominiums are listed as freehold, and some villa projects are leasehold. Always confirm ownership and completion for the project you choose."
+      ]
+    },
+    {
       "h2": "Our catalogue side by side",
       "p": [
         "Projects are counted by the area in their listed address."
       ],
       "block": "compare"
+    },
+    {
+      "h2": "Living in the area",
+      "p": [
+        "Everyday services are close in both areas. Around Kata, projects list Makro 400 to 700 m away, Tesco Lotus about 4 km, Baan Kata School 1.0 to 1.4 km, and Chalong Hospital 4.2 to 4.6 km in a straight line.",
+        "Around Karon, projects list Makro from 100 m to 2.2 km, Tesco Lotus 3.3 to 4.1 km, the Mae Som Jid fresh market 350 to 450 m, Super Cheap 150 to 350 m and Baan Kata School from 150 m to 3.5 km. Chalong Hospital is 3.4 to 5.5 km away and Patong Hospital 5.0 to 12.5 km. The airport is listed at 46 to 49 km, about an hour by car, for both areas."
+      ],
+      "img": {
+        "src": "/assets/images/areas/kata/kata-beach-morning.jpg",
+        "alt": "Kata Beach in the morning with Koh Pu offshore",
+        "credit": "Photo: HutheMeow, CC BY-SA 4.0, via Wikimedia Commons"
+      }
     },
     {
       "h2": "A caution about addresses",
@@ -43,10 +75,24 @@
     {
       "q": "Are prices lower in one of them?",
       "a": "See the table: it shows the lowest advertised price per area from our catalogue. It is an entry price, not an average."
+    },
+    {
+      "q": "Is Kata or Karon better for buying a condo?",
+      "a": "Both have condominium projects in our catalogue. Use the table for the lowest advertised prices and check each project’s distance to the beach and to everyday services."
+    },
+    {
+      "q": "How far are Kata and Karon from the airport?",
+      "a": "Our projects list about 46 to 49 km, around an hour by car, for both areas."
+    },
+    {
+      "q": "Which area has the longer beach?",
+      "a": "Karon Beach is the longest of the bays, running north from Kata. Kata Beach has two bays, Kata Yai and Kata Noi."
     }
   ],
   "relatedGuides": [
-    "best-areas-to-buy-property-phuket"
+    "best-areas-to-buy-property-phuket",
+    "kata-vs-kamala",
+    "nai-harn-vs-kata"
   ],
   "related": [
     {
@@ -80,7 +126,7 @@
   "status": "reviewed-by-nightdestiny",
   "disclaimer": "General information only. Prices, availability and project details change: confirm them with us and the developer before you decide.",
   "published": "2026-11-23",
-  "modified": "2026-11-23",
+  "modified": "2026-12-24",
   "compare": {
     "a": {
       "label": "Kata",

@@ -1,0 +1,178 @@
+{
+  "category": "locations",
+  "title": "Nai Harn ou Kata : sud tranquille ou station balnéaire établie ?",
+  "description": "Nai Harn et Kata pour les acheteurs : plages, art de vivre, commerces, écoles, santé, condos et villas, prix annoncés et projets de notre catalogue.",
+  "h1": "Nai Harn ou Kata",
+  "sub": "Une plage du sud plus calme ou une plage touristique établie",
+  "intro": "Nai Harn et Kata sont toutes deux au sud-ouest de Phuket, à quelques minutes l’une de l’autre, mais le quotidien y est différent. Nai Harn est un secteur plus calme du sud, près de Rawai ; Kata est un secteur balnéaire établi, à côté de Karon. Ce guide les compare pour les acheteurs, à partir des données de projet de notre catalogue.",
+  "sections": [
+    {
+      "h2": "Deux plages du sud, deux rythmes différents",
+      "p": [
+        "Nai Harn se trouve à la pointe sud de Phuket, à côté de Rawai, avec un lagon derrière la plage et le cap Promthep à quelques kilomètres. C’est un secteur plus calme et plus résidentiel ; de nombreux projets sont décrits comme situés à Nai Harn ou à Rawai.",
+        "Kata est quelques kilomètres plus au nord, sur la côte sud-ouest, avec Kata Yai et la plus petite baie de Kata Noi. Destination de vacances plus ancienne, elle compte plus de commerces, de restaurants et de visiteurs près de la plage.",
+        "Les deux secteurs sont loin de l’aéroport : nos projets indiquent environ 47 à 48 km et près d’une heure en voiture."
+      ]
+    },
+    {
+      "h2": "Plage et environnement",
+      "p": [
+        "La plage de Nai Harn est une large baie de la côte sud ; les projets de Nai Harn l’indiquent à environ 2 à 2,2 km, Sunny Moon Village à 3 ou 4 minutes en voiture. Un projet de Nai Harn indique plutôt la plage de Rawai à 1,7 km, 4 minutes en voiture.",
+        "La plage de Kata est indiquée à 750 m–1,6 km des projets de Kata qui donnent une distance. Des marchés locaux sont à 50–400 m de certains, et un projet de Kata indique la plage de Karon à 800 m.",
+        "Dans les deux secteurs, vérifiez l’adresse exacte avant de supposer une courte marche jusqu’au sable : cela varie selon le projet."
+      ],
+      "img": {
+        "src": "/assets/images/areas/nai-harn/nai-harn-sunset.jpg",
+        "alt": "Coucher de soleil sur la plage de Nai Harn",
+        "credit": "Photo : ADwarf, Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "h2": "Types de biens dans chaque secteur",
+      "p": [
+        "Notre catalogue de Nai Harn est restreint : un condominium achevé, un condominium en pré-vente et un projet de villas en construction. Le projet de villas est nettement plus cher que les condominiums.",
+        "Notre catalogue de Kata comprend surtout des condominiums, ceux en pleine propriété dans le bas de la fourchette, et un groupe de villas au-dessus de la plage."
+      ]
+    },
+    {
+      "h2": "Notre catalogue en parallèle",
+      "p": [
+        "Le tableau est construit à partir de nos données de projet. Chaque projet est compté une fois, dans son secteur principal."
+      ],
+      "block": "compare"
+    },
+    {
+      "h2": "Infrastructures du quotidien",
+      "p": [
+        "Autour de Nai Harn, The One Naiharn indique le marché du coucher de soleil Sunsuri à 700 m, Super Cheap à 850 m, Makro à 2,8 km et Tesco Lotus à 7,0 km. Lighthouse Phuket International School est à 2,1 km et la crèche ABC Nursery à 2,3 km. L’hôpital de Chalong est à 5,8 km à vol d’oiseau, l’hôpital Dibuk à 11,4 km.",
+        "Autour de Kata, les projets indiquent Makro à 400–700 m, des marchés à 50–400 m, Tesco Lotus à environ 4 km, l’école Baan Kata à 1,0–1,4 km et Lighthouse Phuket International School à 5,2–5,7 km. L’hôpital de Chalong est à 4,2–4,6 km, celui de Patong à 7,9–8,2 km.",
+        "Les familles remarqueront la différence côté écoles dans nos données : l’école internationale citée pour Nai Harn est à environ 2 km de The One Naiharn, alors que les projets de Kata la placent à plus de 5 km."
+      ],
+      "img": {
+        "src": "/assets/images/areas/kata/kata-beach-morning.jpg",
+        "alt": "Plage de Kata le matin, avec l’île de Koh Pu au large",
+        "credit": "Photo : HutheMeow, CC BY-SA 4.0, via Wikimedia Commons"
+      }
+    },
+    {
+      "h2": "Comparaison en un coup d’œil",
+      "table": {
+        "head": [
+          "",
+          "Nai Harn",
+          "Kata"
+        ],
+        "rows": [
+          [
+            "Cadre",
+            "Pointe sud, plus calme, près de Rawai",
+            "Sud-ouest, station balnéaire établie à côté de Karon"
+          ],
+          [
+            "Plage (données de projet)",
+            "Nai Harn environ 2–2,2 km ; plage de Rawai 1,7 km",
+            "Plage de Kata 750 m–1,6 km"
+          ],
+          [
+            "Aéroport (données de projet)",
+            "Environ 47,8 km, près d’une heure",
+            "Environ 47 km, près d’une heure"
+          ],
+          [
+            "Marchés et commerces (données de projet)",
+            "Marché Sunsuri 700 m, Super Cheap 850 m",
+            "Marchés de Kata 50–400 m, Makro 400–700 m"
+          ],
+          [
+            "École internationale (données de projet)",
+            "Lighthouse Phuket International School 2,1 km",
+            "Lighthouse Phuket International School 5,2–5,7 km"
+          ],
+          [
+            "Biens dans notre catalogue",
+            "Condominiums et un projet de villas",
+            "Surtout des condominiums et un groupe de villas"
+          ]
+        ]
+      }
+    },
+    {
+      "h2": "À qui convient chaque secteur",
+      "ul": [
+        "Nai Harn : acheteurs qui veulent un secteur plus calme au sud, une ambiance résidentielle et une école internationale plus proche.",
+        "Kata : acheteurs qui veulent un secteur balnéaire établi avec commerces et restaurants près du sable, surtout en condominium.",
+        "Résidents permanents et familles : comparez les distances exactes aux écoles, hôpitaux et supermarchés indiquées sur la page de chaque projet."
+      ],
+      "p": []
+    }
+  ],
+  "faq": [
+    {
+      "q": "Nai Harn convient-il à une résidence permanente ?",
+      "a": "Beaucoup d’acheteurs y voient un secteur résidentiel plus calme. Nos données de projet indiquent marchés, supermarchés, écoles et un hôpital à quelques kilomètres, mais la distance varie selon le projet."
+    },
+    {
+      "q": "Quel secteur est le plus proche de la plage ?",
+      "a": "Cela dépend du projet. À Kata, la plage est à 750 m–1,6 km ; à Nai Harn, la plage est à environ 2 km, et un projet indique la plage de Rawai à 1,7 km."
+    },
+    {
+      "q": "Quel secteur a le plus de projets dans votre catalogue ?",
+      "a": "Voir le tableau ci-dessus, qui compte nos projets par secteur et leurs prix annoncés les plus bas."
+    },
+    {
+      "q": "À quelle distance de l’aéroport ?",
+      "a": "Nos projets indiquent environ 47 à 48 km et près d’une heure en voiture pour les deux secteurs."
+    }
+  ],
+  "relatedGuides": [
+    "rawai-vs-nai-harn",
+    "kata-vs-karon",
+    "kata-vs-kamala",
+    "best-areas-to-buy-property-phuket"
+  ],
+  "related": [
+    {
+      "href": "/locations/nai-harn/",
+      "label": "Immobilier à vendre à Nai Harn"
+    },
+    {
+      "href": "/locations/kata/",
+      "label": "Immobilier à vendre à Kata"
+    }
+  ],
+  "projects": [
+    "the-one-naiharn",
+    "wallaya-residence-nai-harn",
+    "sunny-moon-village",
+    "so-origin-kata-phuket",
+    "the-katabello",
+    "fizz"
+  ],
+  "locations": [
+    "nai-harn",
+    "kata"
+  ],
+  "waMsg": "Bonjour ! Je compare Nai Harn et Kata. Pouvez-vous me proposer des projets adaptés à mon budget ?",
+  "sources": [
+    {
+      "name": "Office du tourisme de Thaïlande",
+      "url": "https://www.tourismthailand.org/"
+    }
+  ],
+  "status": "needs-native-review",
+  "disclaimer": "Informations générales uniquement. Les prix, la disponibilité et les détails des projets évoluent : confirmez-les auprès de nous et du promoteur avant de décider.",
+  "published": "2026-12-23",
+  "modified": "2026-12-23",
+  "compare": {
+    "a": {
+      "label": "Nai Harn",
+      "slug": "nai-harn",
+      "link": "/locations/nai-harn/"
+    },
+    "b": {
+      "label": "Kata",
+      "slug": "kata",
+      "link": "/locations/kata/"
+    }
+  }
+}

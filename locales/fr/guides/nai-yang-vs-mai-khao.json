@@ -27,18 +27,6 @@
       }
     },
     {
-      "h2": "Services du quotidien",
-      "p": [
-        "Nai Yang a la vie locale la plus développée : Big C à 400 m–1,2 km des projets qui le citent, Tesco Lotus à 2,6–3,6 km et le marché nocturne de Nai Yang à 400–950 m. Bumrungrad International Hospital Phuket est à environ 8 minutes d’un projet et l’hôpital de Thalang à environ 8,5–8,9 km.",
-        "Mai Khao est plus rural. Les données citent Tesco Lotus à 750 m d’un projet et à 7 km d’un autre, Big C à 4,5–10,5 km, des écoles à 0,5–5,9 km et l’hôpital de Thalang à 12,1–18,4 km. Pour y vivre toute l’année, vérifiez les distances du projet concerné."
-      ],
-      "img": {
-        "src": "/assets/images/areas/mai-khao/mai-khao-beach.jpg",
-        "alt": "Le long sable tranquille de la plage de Mai Khao",
-        "credit": "Photo : Xatab86, CC BY-SA 4.0, via Wikimedia Commons"
-      }
-    },
-    {
       "h2": "Types de biens dans chaque secteur",
       "p": [
         "Nai Yang est surtout un secteur de condominiums dans notre catalogue, avec plusieurs projets en pré-commercialisation ou en construction signés Rhom Bho (The Title) et d’autres, plus Botanica Skyport, un projet de villas avec piscine pour qui veut une maison près de l’aéroport.",
@@ -51,6 +39,18 @@
         "Le tableau est construit à partir de nos données de projet. Chaque projet est compté une fois, dans son secteur principal."
       ],
       "block": "compare"
+    },
+    {
+      "h2": "Services du quotidien",
+      "p": [
+        "Nai Yang a la vie locale la plus développée : Big C à 400 m–1,2 km des projets qui le citent, Tesco Lotus à 2,6–3,6 km et le marché nocturne de Nai Yang à 400–950 m. Bumrungrad International Hospital Phuket est à environ 8 minutes d’un projet et l’hôpital de Thalang à environ 8,5–8,9 km.",
+        "Mai Khao est plus rural. Les données citent Tesco Lotus à 750 m d’un projet et à 7 km d’un autre, Big C à 4,5–10,5 km, des écoles à 0,5–5,9 km et l’hôpital de Thalang à 12,1–18,4 km. Pour y vivre toute l’année, vérifiez les distances du projet concerné."
+      ],
+      "img": {
+        "src": "/assets/images/areas/mai-khao/mai-khao-beach.jpg",
+        "alt": "Le long sable tranquille de la plage de Mai Khao",
+        "credit": "Photo : Xatab86, CC BY-SA 4.0, via Wikimedia Commons"
+      }
     },
     {
       "h2": "Comparaison en un coup d’œil",

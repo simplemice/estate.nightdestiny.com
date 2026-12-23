@@ -13,11 +13,43 @@
       ]
     },
     {
+      "h2": "Plage et environnement",
+      "p": [
+        "La plage de Kata se divise en la grande baie de Kata Yai et la plus petite de Kata Noi ; c’est l’une des plages de vacances établies de longue date de l’île. Nos projets de Kata l’indiquent à 750 m–1,6 km, avec des marchés locaux à 50–400 m de certains.",
+        "La plage de Karon est la plus longue des trois baies et file vers le nord en direction de Patong. Nos projets de Karon l’indiquent à partir de 1,0 km (2 à 3 minutes en voiture) ; d’autres projets de Karon, plus en retrait, indiquent plutôt la plage de Kata à 1,1–1,4 km. Le marché du temple de Karon est indiqué à 100 m d’un projet.",
+        "Comme les secteurs se touchent, plusieurs projets se situent entre les deux plages. Vérifiez quelle plage est réellement la plus proche."
+      ],
+      "img": {
+        "src": "/assets/images/areas/karon/karon-beach.jpg",
+        "alt": "La longue courbe de sable de la plage de Karon",
+        "credit": "Photo : กสิณธร ราชโอรส, CC BY-SA 4.0, via Wikimedia Commons"
+      }
+    },
+    {
+      "h2": "Comparaison du marché immobilier",
+      "p": [
+        "Nos projets de Kata sont surtout des condominiums, à partir de prix d’entrée plus bas, avec un groupe de villas au-dessus de la plage. Nos projets de Karon vont des condominiums aux grandes villas vue mer, dont les prix dépassent nettement ceux des condominiums.",
+        "Le stade d’avancement et la propriété varient : plusieurs projets des deux secteurs sont en pré-vente ou en construction, de nombreux condominiums sont indiqués en freehold, et certains projets de villas en leasehold. Confirmez toujours la propriété et l’achèvement du projet choisi."
+      ]
+    },
+    {
       "h2": "Notre catalogue en parallèle",
       "p": [
         "Les projets sont comptés selon le secteur indiqué dans leur adresse annoncée."
       ],
       "block": "compare"
+    },
+    {
+      "h2": "Vivre dans le secteur",
+      "p": [
+        "Les services du quotidien sont proches dans les deux secteurs. Autour de Kata, les projets indiquent Makro à 400–700 m, Tesco Lotus à environ 4 km, l’école Baan Kata à 1,0–1,4 km et l’hôpital de Chalong à 4,2–4,6 km à vol d’oiseau.",
+        "Autour de Karon, les projets indiquent Makro de 100 m à 2,2 km, Tesco Lotus à 3,3–4,1 km, le marché Mae Som Jid à 350–450 m, Super Cheap à 150–350 m et l’école Baan Kata de 150 m à 3,5 km. L’hôpital de Chalong est à 3,4–5,5 km et celui de Patong à 5,0–12,5 km. L’aéroport est indiqué à 46–49 km, environ une heure en voiture, pour les deux secteurs."
+      ],
+      "img": {
+        "src": "/assets/images/areas/kata/kata-beach-morning.jpg",
+        "alt": "Plage de Kata le matin, avec l’île de Koh Pu au large",
+        "credit": "Photo : HutheMeow, CC BY-SA 4.0, via Wikimedia Commons"
+      }
     },
     {
       "h2": "Attention aux adresses",
@@ -43,10 +75,24 @@
     {
       "q": "Les prix sont-ils plus bas dans l’une d’elles ?",
       "a": "Voir le tableau : il indique le prix annoncé le plus bas par secteur dans notre catalogue. C’est un prix d’entrée, pas une moyenne."
+    },
+    {
+      "q": "Kata ou Karon : où acheter un condo ?",
+      "a": "Les deux secteurs ont des condominiums dans notre catalogue. Utilisez le tableau pour les prix annoncés les plus bas et vérifiez, projet par projet, la distance à la plage et aux services."
+    },
+    {
+      "q": "À quelle distance de l’aéroport sont Kata et Karon ?",
+      "a": "Nos projets indiquent environ 46 à 49 km, près d’une heure en voiture, pour les deux secteurs."
+    },
+    {
+      "q": "Quel secteur a la plus longue plage ?",
+      "a": "La plage de Karon est la plus longue des baies et file vers le nord depuis Kata. La plage de Kata compte deux baies, Kata Yai et Kata Noi."
     }
   ],
   "relatedGuides": [
-    "best-areas-to-buy-property-phuket"
+    "best-areas-to-buy-property-phuket",
+    "kata-vs-kamala",
+    "nai-harn-vs-kata"
   ],
   "related": [
     {
@@ -80,7 +126,7 @@
   "status": "reviewed-by-nightdestiny",
   "disclaimer": "Informations générales uniquement. Les prix, la disponibilité et les caractéristiques des projets évoluent : confirmez-les auprès de nous et du promoteur avant de décider.",
   "published": "2026-11-23",
-  "modified": "2026-11-23",
+  "modified": "2026-12-24",
   "compare": {
     "a": {
       "label": "Kata",

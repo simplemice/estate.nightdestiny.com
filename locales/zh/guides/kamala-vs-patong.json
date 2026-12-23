@@ -27,18 +27,6 @@
       }
     },
     {
-      "h2": "日常配套",
-      "p": [
-        "芭东的服务更密集：大型购物中心、Banzaan 等生鲜市场（据我们的数据距 BRISA Patong 约 500 米）、镇上的医院以及丰富的餐饮选择。代价是市中心的交通、人流和噪音。",
-        "卡马拉规模较小但很实用：Big C、Tops、Villa Market 和本地市场距项目约 0.5 至 2.2 公里，Wattanapat 医院也很近。国际学校相对较远：数据显示部分卡马拉项目距英国国际学校（British International School）和 Kajonkiet 约 8 至 9 公里。芭东方面，数据显示 Oak Meadow 学校距 BRISA 约 6.6 公里。"
-      ],
-      "img": {
-        "src": "/assets/images/areas/patong/patong-beach.jpg",
-        "alt": "芭东海滩上的游泳者",
-        "credit": "摄影：Wolfgang Holzem，CC BY-SA 4.0，Wikimedia Commons"
-      }
-    },
-    {
       "h2": "各区域的物业类型",
       "p": [
         "在我们的目录中，芭东以公寓为主，既有南坡的酒店式公寓项目，也有 Jungceylon 背后的 Sansiri 项目。许多买家在这里寻找度假落脚点，或靠近海滩和夜生活的出租单位。",
@@ -51,6 +39,18 @@
         "下表依据我们的项目数据生成。每个项目只在其主要区域统计一次。"
       ],
       "block": "compare"
+    },
+    {
+      "h2": "日常配套",
+      "p": [
+        "芭东的服务更密集：大型购物中心、Banzaan 等生鲜市场（据我们的数据距 BRISA Patong 约 500 米）、镇上的医院以及丰富的餐饮选择。代价是市中心的交通、人流和噪音。",
+        "卡马拉规模较小但很实用：Big C、Tops、Villa Market 和本地市场距项目约 0.5 至 2.2 公里，Wattanapat 医院也很近。国际学校相对较远：数据显示部分卡马拉项目距英国国际学校（British International School）和 Kajonkiet 约 8 至 9 公里。芭东方面，数据显示 Oak Meadow 学校距 BRISA 约 6.6 公里。"
+      ],
+      "img": {
+        "src": "/assets/images/areas/patong/patong-beach.jpg",
+        "alt": "芭东海滩上的游泳者",
+        "credit": "摄影：Wolfgang Holzem，CC BY-SA 4.0，Wikimedia Commons"
+      }
     },
     {
       "h2": "一览对比",
@@ -125,6 +125,7 @@
   "relatedGuides": [
     "best-areas-to-buy-property-phuket",
     "kata-vs-karon",
+    "kata-vs-kamala",
     "layan-vs-bang-tao"
   ],
   "related": [

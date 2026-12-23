@@ -27,18 +27,6 @@
       }
     },
     {
-      "h2": "Everyday infrastructure",
-      "p": [
-        "Bang Tao is better served: Boat Avenue (0.5 to 3.4 km from projects), Porto de Phuket (about 1 to 1.2 km), Tesco Lotus (about 1 km from some projects), Villa Market, international schools such as HeadStart, Life School and the British International School at varying distances, and the Laguna golf club.",
-        "Layan relies more on the nearby centres: data lists Tesco Lotus about 4.2 km and Mingle Mall Naiyang about 4.8 to 5.3 km from Layan projects, with Thalang Hospital at 4.4 to 5.5 km and Bumrungrad Hospital about 8.5 to 9.1 km. You will drive for most things, which suits buyers who want quiet."
-      ],
-      "img": {
-        "src": "/assets/images/areas/bang-tao/bang-tao-beach.jpg",
-        "alt": "Sun loungers on Bang Tao Beach",
-        "credit": "Photo: Raita Futo from Tokyo, Japan, CC BY 2.0, via Wikimedia Commons"
-      }
-    },
-    {
       "h2": "Property types in each area",
       "p": [
         "Layan is where our catalogue has both the premium end (branded beachfront and large pool-villa communities) and entry-level hillside condominiums.",
@@ -51,6 +39,18 @@
         "The table is built from our project data. Each project is counted once, under its primary area; projects inside Laguna Phuket are on their own page."
       ],
       "block": "compare"
+    },
+    {
+      "h2": "Everyday infrastructure",
+      "p": [
+        "Bang Tao is better served: Boat Avenue (0.5 to 3.4 km from projects), Porto de Phuket (about 1 to 1.2 km), Tesco Lotus (about 1 km from some projects), Villa Market, international schools such as HeadStart, Life School and the British International School at varying distances, and the Laguna golf club.",
+        "Layan relies more on the nearby centres: data lists Tesco Lotus about 4.2 km and Mingle Mall Naiyang about 4.8 to 5.3 km from Layan projects, with Thalang Hospital at 4.4 to 5.5 km and Bumrungrad Hospital about 8.5 to 9.1 km. You will drive for most things, which suits buyers who want quiet."
+      ],
+      "img": {
+        "src": "/assets/images/areas/bang-tao/bang-tao-beach.jpg",
+        "alt": "Sun loungers on Bang Tao Beach",
+        "credit": "Photo: Raita Futo from Tokyo, Japan, CC BY 2.0, via Wikimedia Commons"
+      }
     },
     {
       "h2": "Comparison at a glance",

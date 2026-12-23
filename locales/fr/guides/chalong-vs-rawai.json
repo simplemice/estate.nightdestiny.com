@@ -27,19 +27,6 @@
       }
     },
     {
-      "h2": "Commerces, écoles et santé",
-      "p": [
-        "Pour Rawai, les données citent le marché aux poissons de Rawai (à 450 m–1,5 km des projets qui le mentionnent), le marché du soir Sunsuri, un Villa Market à Chalong à environ 1,2 km d’Aura Condominium et Tesco Lotus à 3,3–8 km. Chalong dispose, autour du rond-point principal, de supermarchés et de services proches des condominiums, et les domaines de villas avec piscine du côté de Palai sont plus calmes.",
-        "Écoles : les projets de Rawai citent Lighthouse, l’International School of Phuket (à environ 1,7–2,6 km de deux projets), BCIS et Ruamrudee à des distances variables. Les projets de Chalong citent Dreamax (à environ 1,2 km d’un projet), Lighthouse Chalong International School (5,6 km) et Ruamrudee (à environ 9 minutes d’un projet).",
-        "Santé : l’hôpital de Chalong est à environ 2,0–6,7 km des projets de Rawai qui le citent ; les projets de Chalong mentionnent l’hôpital Dibuk (à 5,6 km d’un projet) et Bangkok Hospital Phuket."
-      ],
-      "img": {
-        "src": "/assets/images/areas/rawai/rawai-pier.jpg",
-        "alt": "Jetée de Rawai avançant dans la baie",
-        "credit": "Photo : ADwarf, Public domain, via Wikimedia Commons"
-      }
-    },
-    {
       "h2": "Types de biens dans chaque secteur",
       "p": [
         "À Chalong, le catalogue associe des condominiums près du rond-point à de nouveaux ensembles de villas avec piscine du côté de Palai, vers la baie. Rawai propose la gamme la plus variée de notre catalogue : condominiums, villas avec piscine et maisons en bande, projets livrés et sur plan côte à côte.",
@@ -52,6 +39,19 @@
         "Le tableau est construit à partir de nos données de projet. Chaque projet est compté une fois, dans son secteur principal ; les projets seulement proches de l’autre secteur ne sont pas comptés deux fois."
       ],
       "block": "compare"
+    },
+    {
+      "h2": "Commerces, écoles et santé",
+      "p": [
+        "Pour Rawai, les données citent le marché aux poissons de Rawai (à 450 m–1,5 km des projets qui le mentionnent), le marché du soir Sunsuri, un Villa Market à Chalong à environ 1,2 km d’Aura Condominium et Tesco Lotus à 3,3–8 km. Chalong dispose, autour du rond-point principal, de supermarchés et de services proches des condominiums, et les domaines de villas avec piscine du côté de Palai sont plus calmes.",
+        "Écoles : les projets de Rawai citent Lighthouse, l’International School of Phuket (à environ 1,7–2,6 km de deux projets), BCIS et Ruamrudee à des distances variables. Les projets de Chalong citent Dreamax (à environ 1,2 km d’un projet), Lighthouse Chalong International School (5,6 km) et Ruamrudee (à environ 9 minutes d’un projet).",
+        "Santé : l’hôpital de Chalong est à environ 2,0–6,7 km des projets de Rawai qui le citent ; les projets de Chalong mentionnent l’hôpital Dibuk (à 5,6 km d’un projet) et Bangkok Hospital Phuket."
+      ],
+      "img": {
+        "src": "/assets/images/areas/rawai/rawai-pier.jpg",
+        "alt": "Jetée de Rawai avançant dans la baie",
+        "credit": "Photo : ADwarf, Public domain, via Wikimedia Commons"
+      }
     },
     {
       "h2": "Comparaison en un coup d’œil",

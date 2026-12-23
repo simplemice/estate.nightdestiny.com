@@ -26,18 +26,6 @@
       }
     },
     {
-      "h2": "Everyday infrastructure",
-      "p": [
-        "Surin is compact. Our data lists Big C 3.1 km, Tesco Lotus 2.7 km, Kamala night market 2.5 km, Wattanapat Hospital 3.0 km and Thalang Hospital 8.5 km from one Surin project, so most errands mean a short drive to Kamala or Bang Tao.",
-        "Bang Tao has services close to the projects: Boat Avenue, Porto de Phuket, Tesco Lotus, Villa Market, the night market and international schools such as Life School, HeadStart and the British International School at varying distances."
-      ],
-      "img": {
-        "src": "/assets/images/areas/bang-tao/bang-tao-beach.jpg",
-        "alt": "Sun loungers on Bang Tao Beach",
-        "credit": "Photo: Raita Futo from Tokyo, Japan, CC BY 2.0, via Wikimedia Commons"
-      }
-    },
-    {
       "h2": "Property types in each area",
       "p": [
         "Our Surin projects are condominiums close to the beach, both freehold in the data. Choice is limited, so Surin is a market where it pays to ask us what is coming before you decide.",
@@ -50,6 +38,18 @@
         "The table is built from our project data. Each project is counted once, under its primary area."
       ],
       "block": "compare"
+    },
+    {
+      "h2": "Everyday infrastructure",
+      "p": [
+        "Surin is compact. Our data lists Big C 3.1 km, Tesco Lotus 2.7 km, Kamala night market 2.5 km, Wattanapat Hospital 3.0 km and Thalang Hospital 8.5 km from one Surin project, so most errands mean a short drive to Kamala or Bang Tao.",
+        "Bang Tao has services close to the projects: Boat Avenue, Porto de Phuket, Tesco Lotus, Villa Market, the night market and international schools such as Life School, HeadStart and the British International School at varying distances."
+      ],
+      "img": {
+        "src": "/assets/images/areas/bang-tao/bang-tao-beach.jpg",
+        "alt": "Sun loungers on Bang Tao Beach",
+        "credit": "Photo: Raita Futo from Tokyo, Japan, CC BY 2.0, via Wikimedia Commons"
+      }
     },
     {
       "h2": "Comparison at a glance",

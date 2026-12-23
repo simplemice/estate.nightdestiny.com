@@ -27,18 +27,6 @@
       }
     },
     {
-      "h2": "Servizi quotidiani",
-      "p": [
-        "Nai Yang ha la vita locale più sviluppata: Big C a 400 m–1,2 km dai progetti che lo citano, Tesco Lotus a 2,6–3,6 km e il mercato notturno di Nai Yang a 400–950 m. Bumrungrad International Hospital Phuket è a circa 8 minuti da un progetto e l’ospedale di Thalang a circa 8,5–8,9 km.",
-        "Mai Khao è più rurale. I dati citano Tesco Lotus a 750 m da un progetto e a 7 km da un altro, Big C a 4,5–10,5 km, scuole a 0,5–5,9 km e l’ospedale di Thalang a 12,1–18,4 km. Se pensate di viverci tutto l’anno, controllate le distanze del progetto specifico."
-      ],
-      "img": {
-        "src": "/assets/images/areas/mai-khao/mai-khao-beach.jpg",
-        "alt": "La lunga sabbia tranquilla della spiaggia di Mai Khao",
-        "credit": "Foto: Xatab86, CC BY-SA 4.0, via Wikimedia Commons"
-      }
-    },
-    {
       "h2": "Tipi di immobile in ciascuna zona",
       "p": [
         "Nai Yang è soprattutto una zona di condomini nel nostro catalogo, con vari progetti in prevendita o in costruzione di Rhom Bho (The Title) e altri, più Botanica Skyport, un progetto di ville con piscina per chi vuole una casa vicino all’aeroporto.",
@@ -51,6 +39,18 @@
         "La tabella è costruita sui dati dei nostri progetti. Ogni progetto è conteggiato una sola volta, nella zona principale."
       ],
       "block": "compare"
+    },
+    {
+      "h2": "Servizi quotidiani",
+      "p": [
+        "Nai Yang ha la vita locale più sviluppata: Big C a 400 m–1,2 km dai progetti che lo citano, Tesco Lotus a 2,6–3,6 km e il mercato notturno di Nai Yang a 400–950 m. Bumrungrad International Hospital Phuket è a circa 8 minuti da un progetto e l’ospedale di Thalang a circa 8,5–8,9 km.",
+        "Mai Khao è più rurale. I dati citano Tesco Lotus a 750 m da un progetto e a 7 km da un altro, Big C a 4,5–10,5 km, scuole a 0,5–5,9 km e l’ospedale di Thalang a 12,1–18,4 km. Se pensate di viverci tutto l’anno, controllate le distanze del progetto specifico."
+      ],
+      "img": {
+        "src": "/assets/images/areas/mai-khao/mai-khao-beach.jpg",
+        "alt": "La lunga sabbia tranquilla della spiaggia di Mai Khao",
+        "credit": "Foto: Xatab86, CC BY-SA 4.0, via Wikimedia Commons"
+      }
     },
     {
       "h2": "Confronto in sintesi",

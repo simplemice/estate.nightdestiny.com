@@ -14,11 +14,43 @@
       ]
     },
     {
+      "h2": "Spiaggia e dintorni",
+      "p": [
+        "Rawai è un lungomare di lavoro più che una classica spiaggia balneare: la spiaggia di Rawai con il molo, il mercato del pesce di Rawai e spiagge vicine come Laem Ka, che i nostri progetti indicano a 600 m–2,3 km. La spiaggia di Rawai stessa è indicata da 400 m a 6,1 km dai progetti di Rawai.",
+        "La spiaggia di Nai Harn è un’ampia baia con un lago alle spalle, con la spiaggia di Ya Nui e Capo Promthep vicini. I nostri progetti di Nai Harn la indicano a circa 2–2,2 km, e uno indica invece la spiaggia di Rawai a 1,7 km (4 minuti in auto).",
+        "Se volete la spiaggia raggiungibile a piedi, verificate l’indirizzo esatto: le distanze variano molto in entrambe le zone."
+      ],
+      "img": {
+        "src": "/assets/images/areas/rawai/rawai-pier.jpg",
+        "alt": "Il molo di Rawai che si allunga nella baia",
+        "credit": "Foto: ADwarf, Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "h2": "Confronto del mercato immobiliare",
+      "p": [
+        "Rawai offre la scelta più ampia nel nostro catalogo: condomini, ville con piscina e case a schiera, da progetti completati a progetti sulla carta. Nai Harn ha meno progetti: un condominio completato, un condominio in pre-vendita e un progetto di ville in costruzione.",
+        "I prezzi d’ingresso dei condomini sono in una fascia simile nelle due zone, mentre le ville costano molto di più. La tabella mostra il prezzo indicato più basso attuale per zona, che è un prezzo d’ingresso e non una media."
+      ]
+    },
+    {
       "h2": "Il nostro catalogo a confronto",
       "p": [
         "La tabella è costruita a partire dai dati dei nostri progetti. Quando l’indirizzo di un progetto cita Nai Harn lo conteggiamo sotto Nai Harn; il resto della zona di Rawai è conteggiato sotto Rawai."
       ],
       "block": "compare"
+    },
+    {
+      "h2": "Vivere nella zona",
+      "p": [
+        "A Rawai i progetti indicano il mercato del pesce di Rawai a 450 m–1,5 km, il mercato del tramonto Sunsuri a 950 m–1,4 km, Super Cheap a 350 m–1,5 km, Tops a 600–900 m, Makro a 1,1–3,6 km e Tesco Lotus a 3,3–8,0 km. L’ospedale di Chalong è a 2,0–6,7 km, quello di Dibuk a 7,7–12,4 km.",
+        "Tra le scuole internazionali intorno a Rawai: Lighthouse Phuket International School (da 200 m a 2,6 km), BCIS Phuket International School e Ruamrudee International School. Intorno a Nai Harn, The One Naiharn indica il mercato Sunsuri a 700 m, Super Cheap a 850 m, Makro a 2,8 km, Lighthouse Phuket International School a 2,1 km, l’ospedale di Chalong a 5,8 km e quello di Dibuk a 11,4 km."
+      ],
+      "img": {
+        "src": "/assets/images/areas/nai-harn/nai-harn-sunset.jpg",
+        "alt": "Tramonto sulla spiaggia di Nai Harn",
+        "credit": "Foto: ADwarf, Public domain, via Wikimedia Commons"
+      }
     },
     {
       "h2": "A chi si addice di solito ciascuna zona",
@@ -47,10 +79,20 @@
     {
       "q": "Nai Harn ha una pagina di località separata?",
       "a": "Sì. Nai Harn ha una propria pagina di zona per i progetti vicini alla spiaggia di Nai Harn; la pagina di Rawai copre il resto della zona di Rawai, e le due pagine sono collegate tra loro."
+    },
+    {
+      "q": "Nai Harn è adatta alla residenza stabile?",
+      "a": "Molti acquirenti la vedono come una zona residenziale tranquilla. I dati dei progetti indicano mercati, supermercati, una scuola internazionale e un ospedale entro pochi chilometri, ma le distanze variano da progetto a progetto."
+    },
+    {
+      "q": "Quale zona ha più progetti nel vostro catalogo?",
+      "a": "Rawai. Vedete la tabella sopra per il numero attuale di progetti e i prezzi indicati più bassi."
     }
   ],
   "relatedGuides": [
-    "best-areas-to-buy-property-phuket"
+    "best-areas-to-buy-property-phuket",
+    "nai-harn-vs-kata",
+    "chalong-vs-rawai"
   ],
   "related": [
     {
@@ -78,7 +120,7 @@
   "status": "reviewed-by-nightdestiny",
   "disclaimer": "Informazioni di carattere generale. Prezzi, disponibilità e dettagli dei progetti cambiano: verificateli con noi e con il costruttore prima di decidere.",
   "published": "2026-11-23",
-  "modified": "2026-11-23",
+  "modified": "2026-12-24",
   "compare": {
     "a": {
       "label": "Rawai",

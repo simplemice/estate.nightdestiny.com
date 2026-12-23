@@ -27,18 +27,6 @@
       }
     },
     {
-      "h2": "Servizi quotidiani",
-      "p": [
-        "Bang Tao è meglio servita: Boat Avenue (a 0,5–3,4 km dai progetti), Porto de Phuket (a circa 1–1,2 km), Tesco Lotus (a circa 1 km da alcuni progetti), Villa Market, scuole internazionali come HeadStart, Life School e British International School a distanze diverse e il golf club di Laguna.",
-        "Layan si appoggia di più ai centri vicini: i dati citano Tesco Lotus a circa 4,2 km e Mingle Mall Naiyang a circa 4,8–5,3 km dai progetti di Layan, l’ospedale di Thalang a 4,4–5,5 km e l’ospedale Bumrungrad a circa 8,5–9,1 km. Per quasi tutto si va in auto, adatto a chi cerca quiete."
-      ],
-      "img": {
-        "src": "/assets/images/areas/bang-tao/bang-tao-beach.jpg",
-        "alt": "Lettini sulla spiaggia di Bang Tao",
-        "credit": "Foto: Raita Futo from Tokyo, Japan, CC BY 2.0, via Wikimedia Commons"
-      }
-    },
-    {
       "h2": "Tipi di immobile in ciascuna zona",
       "p": [
         "A Layan il nostro catalogo comprende sia la fascia premium (condomini di marca sul mare e grandi complessi di ville con piscina) sia condomini d’ingresso sui pendii.",
@@ -51,6 +39,18 @@
         "La tabella è costruita sui dati dei nostri progetti. Ogni progetto è conteggiato una sola volta, nella zona principale; i progetti dentro Laguna Phuket hanno una pagina propria."
       ],
       "block": "compare"
+    },
+    {
+      "h2": "Servizi quotidiani",
+      "p": [
+        "Bang Tao è meglio servita: Boat Avenue (a 0,5–3,4 km dai progetti), Porto de Phuket (a circa 1–1,2 km), Tesco Lotus (a circa 1 km da alcuni progetti), Villa Market, scuole internazionali come HeadStart, Life School e British International School a distanze diverse e il golf club di Laguna.",
+        "Layan si appoggia di più ai centri vicini: i dati citano Tesco Lotus a circa 4,2 km e Mingle Mall Naiyang a circa 4,8–5,3 km dai progetti di Layan, l’ospedale di Thalang a 4,4–5,5 km e l’ospedale Bumrungrad a circa 8,5–9,1 km. Per quasi tutto si va in auto, adatto a chi cerca quiete."
+      ],
+      "img": {
+        "src": "/assets/images/areas/bang-tao/bang-tao-beach.jpg",
+        "alt": "Lettini sulla spiaggia di Bang Tao",
+        "credit": "Foto: Raita Futo from Tokyo, Japan, CC BY 2.0, via Wikimedia Commons"
+      }
     },
     {
       "h2": "Confronto in sintesi",

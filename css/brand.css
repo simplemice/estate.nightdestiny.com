@@ -420,3 +420,12 @@ button.wa-btn{border:0;cursor:pointer;font-family:inherit;line-height:inherit}
 .breadcrumb-section + .guides-hub{padding-top:0}
 .guides-hub .about-text > h2.sec-h:first-child{margin-top:0}
 .guides-hub{margin-top:-20px}
+
+/* guides hub: category menu (all categories visible at once, wraps on mobile) */
+.guide-menu ul{list-style:none;margin:0 0 6px;padding:0;display:flex;flex-wrap:wrap;justify-content:center;gap:8px}
+.guide-menu a{display:inline-block;padding:7px 14px;border:1px solid var(--accent);border-radius:20px;color:var(--accent);font-size:14px;line-height:1.3;text-decoration:none}
+.guide-menu a span{display:inline-block;margin-left:4px;padding:0 6px;border-radius:10px;background:var(--accent);color:var(--ink);font-size:12px}
+.guide-menu a:hover,.guide-menu a:focus{background:var(--accent);color:var(--ink)}
+.guide-menu a:hover span,.guide-menu a:focus span{background:var(--ink);color:var(--accent)}
+.guides-hub h2.sec-h[id]{scroll-margin-top:90px}
+.guides-hub .guide-menu + h2.sec-h{margin-top:22px}

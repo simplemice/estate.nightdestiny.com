@@ -26,18 +26,6 @@
       }
     },
     {
-      "h2": "Schools and healthcare",
-      "p": [
-        "Both areas are well placed for international schools. Cherng Talay projects list HeadStart International School about 1.1 to 1.6 km from two projects and Life School about 300 m from one project; Bang Tao projects list Life School 2.0 to 2.8 km, HeadStart 1.7 km, Yedda Blue 700 m and the British International School 7.4 to 8.2 km.",
-        "Thalang Hospital is about 2.6 to 4.6 km from Cherng Talay projects and about 4.9 to 5.7 km from Bang Tao projects; Wattanapat Hospital Phuket is 4.3 to 7.5 km and 4.4 to 5.4 km respectively."
-      ],
-      "img": {
-        "src": "/assets/images/areas/bang-tao/bang-tao-beach.jpg",
-        "alt": "Sun loungers on Bang Tao Beach",
-        "credit": "Photo: Raita Futo from Tokyo, Japan, CC BY 2.0, via Wikimedia Commons"
-      }
-    },
-    {
       "h2": "Property types in each area",
       "p": [
         "Cherng Talay in our catalogue is split between villa estates, several of them completed, and freehold condominiums such as The Base and Surfhouse. Villa projects here tend to carry leasehold ownership, so check the Ownership row in the table.",
@@ -50,6 +38,18 @@
         "The table is built from our project data. Each project is counted once, under its primary area; the catalogue keeps Laguna Phuket and Layan on separate pages."
       ],
       "block": "compare"
+    },
+    {
+      "h2": "Schools and healthcare",
+      "p": [
+        "Both areas are well placed for international schools. Cherng Talay projects list HeadStart International School about 1.1 to 1.6 km from two projects and Life School about 300 m from one project; Bang Tao projects list Life School 2.0 to 2.8 km, HeadStart 1.7 km, Yedda Blue 700 m and the British International School 7.4 to 8.2 km.",
+        "Thalang Hospital is about 2.6 to 4.6 km from Cherng Talay projects and about 4.9 to 5.7 km from Bang Tao projects; Wattanapat Hospital Phuket is 4.3 to 7.5 km and 4.4 to 5.4 km respectively."
+      ],
+      "img": {
+        "src": "/assets/images/areas/bang-tao/bang-tao-beach.jpg",
+        "alt": "Sun loungers on Bang Tao Beach",
+        "credit": "Photo: Raita Futo from Tokyo, Japan, CC BY 2.0, via Wikimedia Commons"
+      }
     },
     {
       "h2": "Comparison at a glance",

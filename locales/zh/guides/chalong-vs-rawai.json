@@ -27,19 +27,6 @@
       }
     },
     {
-      "h2": "购物、学校与医疗",
-      "p": [
-        "拉威的数据列出了拉威鱼市（距登记该项的项目 450 米至 1.5 公里）、Sunsuri 日落市集、距 Aura Condominium 约 1.2 公里的查龙 Villa Market，以及 3.3 至 8 公里外的 Tesco Lotus。查龙环岛周边有超市和服务，靠近公寓项目；帕莱（Palai）一侧的泳池别墅社区则更安静。",
-        "学校：拉威项目列出 Lighthouse、普吉国际学校（ISP，距两个项目约 1.7 至 2.6 公里）、BCIS 和 Ruamrudee，距离不一。查龙项目列出 Dreamax（距一个项目约 1.2 公里）、Lighthouse Chalong 国际学校（5.6 公里）和 Ruamrudee（距一个项目约 9 分钟）。",
-        "医疗：查龙医院距登记该项的拉威项目约 2.0 至 6.7 公里；查龙项目则列出 Dibuk 医院（距一个项目 5.6 公里）和普吉曼谷医院（Bangkok Hospital Phuket）。"
-      ],
-      "img": {
-        "src": "/assets/images/areas/rawai/rawai-pier.jpg",
-        "alt": "伸入海湾的拉威栈桥",
-        "credit": "摄影：ADwarf，Public domain，Wikimedia Commons"
-      }
-    },
-    {
       "h2": "各区域的物业类型",
       "p": [
         "查龙的目录既有环岛附近的公寓，也有帕莱一侧靠近海湾的新泳池别墅项目。拉威是目录中类型最丰富的区域：公寓、泳池别墅和联排别墅，现房与期房并存。",
@@ -52,6 +39,19 @@
         "下表依据我们的项目数据生成。每个项目只在其主要区域统计一次；仅靠近另一区域的项目不会重复统计。"
       ],
       "block": "compare"
+    },
+    {
+      "h2": "购物、学校与医疗",
+      "p": [
+        "拉威的数据列出了拉威鱼市（距登记该项的项目 450 米至 1.5 公里）、Sunsuri 日落市集、距 Aura Condominium 约 1.2 公里的查龙 Villa Market，以及 3.3 至 8 公里外的 Tesco Lotus。查龙环岛周边有超市和服务，靠近公寓项目；帕莱（Palai）一侧的泳池别墅社区则更安静。",
+        "学校：拉威项目列出 Lighthouse、普吉国际学校（ISP，距两个项目约 1.7 至 2.6 公里）、BCIS 和 Ruamrudee，距离不一。查龙项目列出 Dreamax（距一个项目约 1.2 公里）、Lighthouse Chalong 国际学校（5.6 公里）和 Ruamrudee（距一个项目约 9 分钟）。",
+        "医疗：查龙医院距登记该项的拉威项目约 2.0 至 6.7 公里；查龙项目则列出 Dibuk 医院（距一个项目 5.6 公里）和普吉曼谷医院（Bangkok Hospital Phuket）。"
+      ],
+      "img": {
+        "src": "/assets/images/areas/rawai/rawai-pier.jpg",
+        "alt": "伸入海湾的拉威栈桥",
+        "credit": "摄影：ADwarf，Public domain，Wikimedia Commons"
+      }
     },
     {
       "h2": "一览对比",

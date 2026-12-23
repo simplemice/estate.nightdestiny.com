@@ -26,18 +26,6 @@
       }
     },
     {
-      "h2": "Services du quotidien",
-      "p": [
-        "Surin est compact. Nos données citent, pour un projet de Surin, Big C à 3,1 km, Tesco Lotus à 2,7 km, le marché nocturne de Kamala à 2,5 km, l’hôpital Wattanapat à 3,0 km et l’hôpital de Thalang à 8,5 km : la plupart des courses se font en voiture à Kamala ou Bang Tao.",
-        "Bang Tao a des services proches des projets : Boat Avenue, Porto de Phuket, Tesco Lotus, Villa Market, le marché nocturne et des écoles internationales comme Life School, HeadStart et la British International School à distances variables."
-      ],
-      "img": {
-        "src": "/assets/images/areas/bang-tao/bang-tao-beach.jpg",
-        "alt": "Transats sur la plage de Bang Tao",
-        "credit": "Photo : Raita Futo from Tokyo, Japan, CC BY 2.0, via Wikimedia Commons"
-      }
-    },
-    {
       "h2": "Types de biens dans chaque secteur",
       "p": [
         "Nos projets de Surin sont des condominiums près de la plage, tous deux en pleine propriété dans les données. Le choix est limité : à Surin, mieux vaut nous demander ce qui arrive avant de décider.",
@@ -50,6 +38,18 @@
         "Le tableau est construit à partir de nos données de projet. Chaque projet est compté une fois, dans son secteur principal."
       ],
       "block": "compare"
+    },
+    {
+      "h2": "Services du quotidien",
+      "p": [
+        "Surin est compact. Nos données citent, pour un projet de Surin, Big C à 3,1 km, Tesco Lotus à 2,7 km, le marché nocturne de Kamala à 2,5 km, l’hôpital Wattanapat à 3,0 km et l’hôpital de Thalang à 8,5 km : la plupart des courses se font en voiture à Kamala ou Bang Tao.",
+        "Bang Tao a des services proches des projets : Boat Avenue, Porto de Phuket, Tesco Lotus, Villa Market, le marché nocturne et des écoles internationales comme Life School, HeadStart et la British International School à distances variables."
+      ],
+      "img": {
+        "src": "/assets/images/areas/bang-tao/bang-tao-beach.jpg",
+        "alt": "Transats sur la plage de Bang Tao",
+        "credit": "Photo : Raita Futo from Tokyo, Japan, CC BY 2.0, via Wikimedia Commons"
+      }
     },
     {
       "h2": "Comparaison en un coup d’œil",

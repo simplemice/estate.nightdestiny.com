@@ -1,0 +1,174 @@
+{
+  "category": "locations",
+  "title": "素贴与普吉镇对比：居住在岛屿中心",
+  "description": "素贴与普吉镇购房对比：两个居中的居住区域，均非海滩度假地。商店、学校、医疗、公寓与联排别墅、价格及项目。",
+  "h1": "素贴与普吉镇",
+  "sub": "两个居中的区域，都不临海",
+  "intro": "素贴（Kathu）和普吉镇（Phuket Town）都位于岛屿中部的内陆，都不是海滩度假目的地。素贴是介于普吉镇与芭东之间的居住区；普吉镇是全岛的城市，拥有老城、市场和城市服务。本文面向把日常便利放在海滩之前的买家，结合我们目录中的项目数据进行对比。",
+  "sections": [
+    {
+      "h2": "两个居中的区域，而非海滩度假地",
+      "p": [
+        "素贴是位于普吉镇与芭东之间的居中居住区。它在内陆，周边有商店、超市、学校和医院，翻过山的公路通往芭东海滩。这里是生活的地方，而不是海滩度假区。",
+        "普吉镇是全岛的城市：拥有中葡式建筑的历史老城、周日步行街市集、城市市场、餐厅和咖啡馆，也是府的行政中心。它同样不临海。",
+        "两个区域都适合把便利、服务和居中位置放在海景之前的买家。如果优先考虑家门口的海滩，请看我们其他对比中的海滩区域。"
+      ]
+    },
+    {
+      "h2": "海滩与交通",
+      "p": [
+        "两个区域都没有自己的海滩。就素贴而言，项目数据显示卡利姆（Kalim）海滩直线距离 5.4 公里，一个项目标明芭东海滩约 7 公里。素贴两个项目到机场 32.3–33.0 公里，驾车 40 至 42 分钟。",
+        "普吉镇离西海岸海滩更远；居民通常根据所在方位驾车前往芭东、卡塔、卡伦、拉威或奈汉。我们在普吉镇唯一的项目 Casa Curve，据谷歌地图到机场 36.8 公里，驾车 38 分钟。",
+        "请核实各项目的路线：到海岸的时间取决于交通和所选海滩。"
+      ],
+      "img": {
+        "src": "/assets/images/areas/kathu/kathu-town.jpg",
+        "alt": "素贴镇中心",
+        "credit": "摄影：กิตติ เลขะกุล，CC BY 3.0，Wikimedia Commons"
+      }
+    },
+    {
+      "h2": "两个区域的房产类型",
+      "p": [
+        "我们目录中的素贴有两个公寓项目，均已竣工，与海滩区域相比公布起售价较低。",
+        "我们目录中在普吉镇有一个项目：两层联排住宅开发，户型为两居室。目前我们未列出其起售价。"
+      ]
+    },
+    {
+      "h2": "我们的目录并列对比",
+      "p": [
+        "下表根据我们的项目数据生成，每个项目只按其主要区域计算一次。"
+      ],
+      "block": "compare"
+    },
+    {
+      "h2": "日常生活配套",
+      "p": [
+        "在素贴，项目标明 Tesco Lotus Kathu 距 1.6–2.1 公里，Tops 650–850 米，Super Cheap 1.1–1.3 公里，Central Phuket 约 3.5 公里。医疗方面包括 Bangkok Hospital Siriroj 和 Phuket International Hospital（距 The Origin Kathu-Patong 均为 2.8 公里），以及距 Dcondo Reef Kathu 5 至 10 分钟的 Bangkok Hospital Phuket。",
+        "学校方面，The Origin Kathu-Patong 标明 Kajonkiet International School Phuket（1.8 公里）和 QSI International School of Phuket（2.0 公里）；Dcondo Reef Kathu 标明宋卡王子大学普吉校区，约 2.6 公里。",
+        "普吉镇拥有全岛最完整的城市服务：本地市场、老城、咖啡馆和餐厅，以及城郊的大型购物中心。我们在普吉镇的唯一项目自述靠近本地市场、学校和医院，但我们没有测量过的距离数据。"
+      ],
+      "img": {
+        "src": "/assets/images/areas/phuket-town/phuket-town-shophouses.jpg",
+        "alt": "普吉镇色彩缤纷的中葡式店屋",
+        "credit": "摄影：Christophe95，CC BY-SA 4.0，Wikimedia Commons"
+      }
+    },
+    {
+      "h2": "一览对比",
+      "table": {
+        "head": [
+          "",
+          "素贴",
+          "普吉镇"
+        ],
+        "rows": [
+          [
+            "环境",
+            "普吉镇与芭东之间的居中居住区",
+            "全岛的城市，拥有老城和城市服务"
+          ],
+          [
+            "海滩",
+            "无；卡利姆海滩 5.4 公里，芭东海滩约 7 公里（项目数据）",
+            "无；居民驾车前往西海岸或南部海滩"
+          ],
+          [
+            "机场（项目数据）",
+            "32.3–33.0 公里，40 至 42 分钟",
+            "36.8 公里，38 分钟（谷歌地图）"
+          ],
+          [
+            "商店（项目数据）",
+            "Tesco Lotus Kathu、Tops、Super Cheap、Central Phuket",
+            "本地市场；城市购物中心"
+          ],
+          [
+            "医疗（项目数据）",
+            "Bangkok Hospital Siriroj、Phuket International Hospital",
+            "城内有医院；我们的数据中无距离"
+          ],
+          [
+            "目录中的房产",
+            "两个已竣工公寓项目",
+            "一个联排住宅项目"
+          ]
+        ]
+      }
+    },
+    {
+      "h2": "各区域适合谁",
+      "ul": [
+        "素贴：希望居中生活、附近有超市、学校和医院的买家，主要以公寓为主。",
+        "普吉镇：希望拥有市场、咖啡馆和服务齐全的城市生活方式，并愿意驾车去海滩的买家。",
+        "都不适合：把海景或步行到海滩作为首要条件的买家。"
+      ],
+      "p": []
+    }
+  ],
+  "faq": [
+    {
+      "q": "素贴离普吉岛的海滩有多远？",
+      "a": "素贴在内陆。项目数据显示卡利姆海滩直线 5.4 公里，芭东海滩约 7 公里，因此去海滩是一段短途驾车，而不是步行。"
+    },
+    {
+      "q": "素贴是海滩区域吗？",
+      "a": "不是。素贴是普吉镇与芭东之间的居中居住区。"
+    },
+    {
+      "q": "我们目录中哪个区域的住宅项目更多？",
+      "a": "请见上表，其中统计了各区域的目录项目：素贴两个，普吉镇一个。"
+    },
+    {
+      "q": "普吉镇有公寓吗？",
+      "a": "我们目录目前在普吉镇只有一个联排住宅项目；公寓项目在素贴。"
+    }
+  ],
+  "relatedGuides": [
+    "kamala-vs-patong",
+    "best-areas-to-buy-property-phuket",
+    "chalong-vs-rawai"
+  ],
+  "related": [
+    {
+      "href": "/locations/kathu/",
+      "label": "素贴待售房产"
+    },
+    {
+      "href": "/locations/phuket-town/",
+      "label": "普吉镇待售房产"
+    }
+  ],
+  "projects": [
+    "the-origin-kathu-patong",
+    "dcondo-reef-kathu",
+    "casa-curve-phuket"
+  ],
+  "locations": [
+    "kathu",
+    "phuket-town"
+  ],
+  "waMsg": "您好！我正在比较素贴和普吉镇，能否根据我的预算推荐项目？",
+  "sources": [
+    {
+      "name": "Tourism Authority of Thailand",
+      "url": "https://www.tourismthailand.org/"
+    }
+  ],
+  "status": "needs-native-review",
+  "disclaimer": "以上仅为一般信息。价格、可售情况和项目详情会变动：请在决定前与我们和开发商确认。",
+  "published": "2026-12-23",
+  "modified": "2026-12-23",
+  "compare": {
+    "a": {
+      "label": "素贴",
+      "slug": "kathu",
+      "link": "/locations/kathu/"
+    },
+    "b": {
+      "label": "普吉镇",
+      "slug": "phuket-town",
+      "link": "/locations/phuket-town/"
+    }
+  }
+}

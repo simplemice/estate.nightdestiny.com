@@ -27,18 +27,6 @@
       }
     },
     {
-      "h2": "Everyday infrastructure",
-      "p": [
-        "Patong has the denser services: a large shopping mall, fresh markets such as Banzaan (about 500 m from BRISA Patong in our data), a hospital in town and a wide choice of restaurants. The trade-off is traffic, crowds and noise in the centre.",
-        "Kamala is smaller but practical: Big C, Tops, Villa Market and the local markets are all listed within about 0.5 to 2.2 km of projects, and the Wattanapat hospital is close. International schools are further away; the data shows about 8 to 9 km to the British International School and Kajonkiet from some Kamala projects. Patong has the Oak Meadow school about 6.6 km from BRISA in our data."
-      ],
-      "img": {
-        "src": "/assets/images/areas/patong/patong-beach.jpg",
-        "alt": "Swimmers at Patong Beach",
-        "credit": "Photo: Wolfgang Holzem, CC BY-SA 4.0, via Wikimedia Commons"
-      }
-    },
-    {
       "h2": "Property types in each area",
       "p": [
         "Patong is mostly a condominium market in our catalogue, from a hotel-residence project on the southern slope to a Sansiri project behind Jungceylon. Many buyers there are looking at a holiday base or a rental unit near the beach and nightlife.",
@@ -51,6 +39,18 @@
         "The table is built from our project data. Each project is counted once, under its primary area."
       ],
       "block": "compare"
+    },
+    {
+      "h2": "Everyday infrastructure",
+      "p": [
+        "Patong has the denser services: a large shopping mall, fresh markets such as Banzaan (about 500 m from BRISA Patong in our data), a hospital in town and a wide choice of restaurants. The trade-off is traffic, crowds and noise in the centre.",
+        "Kamala is smaller but practical: Big C, Tops, Villa Market and the local markets are all listed within about 0.5 to 2.2 km of projects, and the Wattanapat hospital is close. International schools are further away; the data shows about 8 to 9 km to the British International School and Kajonkiet from some Kamala projects. Patong has the Oak Meadow school about 6.6 km from BRISA in our data."
+      ],
+      "img": {
+        "src": "/assets/images/areas/patong/patong-beach.jpg",
+        "alt": "Swimmers at Patong Beach",
+        "credit": "Photo: Wolfgang Holzem, CC BY-SA 4.0, via Wikimedia Commons"
+      }
     },
     {
       "h2": "Comparison at a glance",
@@ -125,6 +125,7 @@
   "relatedGuides": [
     "best-areas-to-buy-property-phuket",
     "kata-vs-karon",
+    "kata-vs-kamala",
     "layan-vs-bang-tao"
   ],
   "related": [

@@ -26,18 +26,6 @@
       }
     },
     {
-      "h2": "日常配套",
-      "p": [
-        "苏林规模小。我们的数据中，一个苏林项目距 Big C 3.1 公里、Tesco Lotus 2.7 公里、卡马拉夜市 2.5 公里、Wattanapat 医院 3.0 公里、他朗医院 8.5 公里，因此大多数事务需要短途开车去卡马拉或邦涛。",
-        "邦涛的配套离项目更近：Boat Avenue、Porto de Phuket、Tesco Lotus、Villa Market、夜市，以及 Life School、HeadStart、英国国际学校等距离不一的国际学校。"
-      ],
-      "img": {
-        "src": "/assets/images/areas/bang-tao/bang-tao-beach.jpg",
-        "alt": "邦涛海滩上的躺椅",
-        "credit": "摄影：Raita Futo from Tokyo, Japan，CC BY 2.0，Wikimedia Commons"
-      }
-    },
-    {
       "h2": "各区域的物业类型",
       "p": [
         "我们的苏林项目为靠近海滩的公寓，数据中均为永久产权。选择有限，在苏林建议决定之前先问我们有哪些新项目。",
@@ -50,6 +38,18 @@
         "下表依据我们的项目数据生成。每个项目只在其主要区域统计一次。"
       ],
       "block": "compare"
+    },
+    {
+      "h2": "日常配套",
+      "p": [
+        "苏林规模小。我们的数据中，一个苏林项目距 Big C 3.1 公里、Tesco Lotus 2.7 公里、卡马拉夜市 2.5 公里、Wattanapat 医院 3.0 公里、他朗医院 8.5 公里，因此大多数事务需要短途开车去卡马拉或邦涛。",
+        "邦涛的配套离项目更近：Boat Avenue、Porto de Phuket、Tesco Lotus、Villa Market、夜市，以及 Life School、HeadStart、英国国际学校等距离不一的国际学校。"
+      ],
+      "img": {
+        "src": "/assets/images/areas/bang-tao/bang-tao-beach.jpg",
+        "alt": "邦涛海滩上的躺椅",
+        "credit": "摄影：Raita Futo from Tokyo, Japan，CC BY 2.0，Wikimedia Commons"
+      }
     },
     {
       "h2": "一览对比",

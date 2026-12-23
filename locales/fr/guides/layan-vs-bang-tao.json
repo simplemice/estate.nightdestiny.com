@@ -27,18 +27,6 @@
       }
     },
     {
-      "h2": "Services du quotidien",
-      "p": [
-        "Bang Tao est mieux desservi : Boat Avenue (à 0,5–3,4 km des projets), Porto de Phuket (à environ 1–1,2 km), Tesco Lotus (à environ 1 km de certains projets), Villa Market, des écoles internationales comme HeadStart, Life School et la British International School à distances variables, et le golf de Laguna.",
-        "Layan s’appuie davantage sur les centres voisins : les données citent Tesco Lotus à environ 4,2 km et Mingle Mall Naiyang à environ 4,8–5,3 km des projets de Layan, l’hôpital de Thalang à 4,4–5,5 km et l’hôpital Bumrungrad à environ 8,5–9,1 km. On se déplace en voiture pour presque tout, ce qui convient à qui cherche le calme."
-      ],
-      "img": {
-        "src": "/assets/images/areas/bang-tao/bang-tao-beach.jpg",
-        "alt": "Transats sur la plage de Bang Tao",
-        "credit": "Photo : Raita Futo from Tokyo, Japan, CC BY 2.0, via Wikimedia Commons"
-      }
-    },
-    {
       "h2": "Types de biens dans chaque secteur",
       "p": [
         "À Layan, notre catalogue réunit le haut de gamme (condominiums de marque en bord de mer et grands ensembles de villas avec piscine) et des condominiums d’entrée de gamme sur les pentes.",
@@ -51,6 +39,18 @@
         "Le tableau est construit à partir de nos données de projet. Chaque projet est compté une fois, dans son secteur principal ; les projets à l’intérieur de Laguna Phuket ont leur propre page."
       ],
       "block": "compare"
+    },
+    {
+      "h2": "Services du quotidien",
+      "p": [
+        "Bang Tao est mieux desservi : Boat Avenue (à 0,5–3,4 km des projets), Porto de Phuket (à environ 1–1,2 km), Tesco Lotus (à environ 1 km de certains projets), Villa Market, des écoles internationales comme HeadStart, Life School et la British International School à distances variables, et le golf de Laguna.",
+        "Layan s’appuie davantage sur les centres voisins : les données citent Tesco Lotus à environ 4,2 km et Mingle Mall Naiyang à environ 4,8–5,3 km des projets de Layan, l’hôpital de Thalang à 4,4–5,5 km et l’hôpital Bumrungrad à environ 8,5–9,1 km. On se déplace en voiture pour presque tout, ce qui convient à qui cherche le calme."
+      ],
+      "img": {
+        "src": "/assets/images/areas/bang-tao/bang-tao-beach.jpg",
+        "alt": "Transats sur la plage de Bang Tao",
+        "credit": "Photo : Raita Futo from Tokyo, Japan, CC BY 2.0, via Wikimedia Commons"
+      }
     },
     {
       "h2": "Comparaison en un coup d’œil",

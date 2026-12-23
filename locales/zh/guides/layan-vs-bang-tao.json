@@ -27,18 +27,6 @@
       }
     },
     {
-      "h2": "日常配套",
-      "p": [
-        "邦涛配套更好：Boat Avenue（距项目 0.5 至 3.4 公里）、Porto de Phuket（约 1 至 1.2 公里）、Tesco Lotus（距部分项目约 1 公里）、Villa Market、HeadStart、Life School、英国国际学校等距离不一的国际学校，以及乐古浪高尔夫球场。",
-        "莱扬更依赖附近的中心：数据显示 Tesco Lotus 距莱扬项目约 4.2 公里，Mingle Mall Naiyang 约 4.8 至 5.3 公里，他朗医院 4.4 至 5.5 公里，Bumrungrad 医院约 8.5 至 9.1 公里。大多数事情都需要开车，适合追求安静的买家。"
-      ],
-      "img": {
-        "src": "/assets/images/areas/bang-tao/bang-tao-beach.jpg",
-        "alt": "邦涛海滩上的躺椅",
-        "credit": "摄影：Raita Futo from Tokyo, Japan，CC BY 2.0，Wikimedia Commons"
-      }
-    },
-    {
       "h2": "各区域的物业类型",
       "p": [
         "莱扬在我们的目录中既有高端项目（品牌海滨公寓和大型泳池别墅社区），也有山坡上的入门级公寓。",
@@ -51,6 +39,18 @@
         "下表依据我们的项目数据生成。每个项目只在其主要区域统计一次；乐古浪（Laguna Phuket）内的项目有独立页面。"
       ],
       "block": "compare"
+    },
+    {
+      "h2": "日常配套",
+      "p": [
+        "邦涛配套更好：Boat Avenue（距项目 0.5 至 3.4 公里）、Porto de Phuket（约 1 至 1.2 公里）、Tesco Lotus（距部分项目约 1 公里）、Villa Market、HeadStart、Life School、英国国际学校等距离不一的国际学校，以及乐古浪高尔夫球场。",
+        "莱扬更依赖附近的中心：数据显示 Tesco Lotus 距莱扬项目约 4.2 公里，Mingle Mall Naiyang 约 4.8 至 5.3 公里，他朗医院 4.4 至 5.5 公里，Bumrungrad 医院约 8.5 至 9.1 公里。大多数事情都需要开车，适合追求安静的买家。"
+      ],
+      "img": {
+        "src": "/assets/images/areas/bang-tao/bang-tao-beach.jpg",
+        "alt": "邦涛海滩上的躺椅",
+        "credit": "摄影：Raita Futo from Tokyo, Japan，CC BY 2.0，Wikimedia Commons"
+      }
     },
     {
       "h2": "一览对比",

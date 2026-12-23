@@ -1,0 +1,178 @@
+{
+  "category": "locations",
+  "title": "奈汉与卡塔对比：安静的南部还是成熟的海滩度假区？",
+  "description": "奈汉与卡塔购房对比：海滩、生活方式、商店、学校、医疗、公寓与别墅、公布起售价及本站目录中的项目。",
+  "h1": "奈汉与卡塔",
+  "sub": "更安静的南部海滩，还是成熟的旅游海滩",
+  "intro": "奈汉和卡塔都位于普吉岛西南部，相距不远，但日常生活不同。奈汉是靠近拉威的更安静的南部区域；卡塔是紧邻卡伦的成熟海滩度假区。本文结合我们目录中的项目数据，为购房者对比两者。",
+  "sections": [
+    {
+      "h2": "两片南部海滩，两种节奏",
+      "p": [
+        "奈汉位于普吉岛南端，紧邻拉威，海滩后方有潟湖，几公里外是普罗梅岬（Promthep Cape）。这里更安静、更偏居住型，许多项目被描述为位于奈汉或拉威。",
+        "卡塔在其北面几公里的西南海岸，有卡塔亚和较小的卡塔诺海湾。它作为度假目的地历史更久，海滩附近的商店、餐厅和游客更多。",
+        "两个区域离机场都较远：我们的项目标明约 47–48 公里，驾车约 1 小时。"
+      ]
+    },
+    {
+      "h2": "海滩与周边环境",
+      "p": [
+        "奈汉海滩是南部海岸一片开阔的海湾；奈汉项目标明到海滩约 2–2.2 公里，Sunny Moon Village 驾车 3–4 分钟。另有一个奈汉项目标明的是拉威海滩 1.7 公里（驾车 4 分钟）。",
+        "标明距离的卡塔项目到卡塔海滩为 750 米–1.6 公里；部分项目周边 50–400 米有本地市场，一个卡塔项目标明卡伦海滩 800 米。",
+        "在两个区域，请先核实准确地址，不要默认步行即可到达沙滩：距离因项目而异。"
+      ],
+      "img": {
+        "src": "/assets/images/areas/nai-harn/nai-harn-sunset.jpg",
+        "alt": "奈汉海滩的日落",
+        "credit": "摄影：ADwarf，Public domain，Wikimedia Commons"
+      }
+    },
+    {
+      "h2": "两个区域的房产类型",
+      "p": [
+        "我们目录中的奈汉项目不多：一个已竣工公寓、一个预售公寓和一个在建别墅项目。别墅项目的价格明显高于公寓。",
+        "我们目录中的卡塔项目以公寓为主，永久产权公寓位于价格区间的较低端，另有海滩上方的一组别墅。"
+      ]
+    },
+    {
+      "h2": "我们的目录并列对比",
+      "p": [
+        "下表根据我们的项目数据生成，每个项目只按其主要区域计算一次。"
+      ],
+      "block": "compare"
+    },
+    {
+      "h2": "日常生活配套",
+      "p": [
+        "奈汉周边，The One Naiharn 标明 Sunsuri 日落市场 700 米，Super Cheap 850 米，Makro 2.8 公里，Tesco Lotus 7.0 公里；Lighthouse Phuket International School 2.1 公里，ABC Nursery 幼儿园 2.3 公里；查龙医院直线 5.8 公里，Dibuk 医院 11.4 公里。",
+        "卡塔周边，项目标明 Makro 400–700 米，市场 50–400 米，Tesco Lotus 约 4 公里，Baan Kata 学校 1.0–1.4 公里，Lighthouse Phuket International School 5.2–5.7 公里；查龙医院 4.2–4.6 公里，芭东医院 7.9–8.2 公里。",
+        "有孩子的家庭会注意到学校数据的差别：奈汉项目 The One Naiharn 到国际学校约 2 公里，而卡塔项目标明超过 5 公里。"
+      ],
+      "img": {
+        "src": "/assets/images/areas/kata/kata-beach-morning.jpg",
+        "alt": "清晨的卡塔海滩，远处是普岛（Koh Pu）",
+        "credit": "摄影：HutheMeow，CC BY-SA 4.0，Wikimedia Commons"
+      }
+    },
+    {
+      "h2": "一览对比",
+      "table": {
+        "head": [
+          "",
+          "奈汉",
+          "卡塔"
+        ],
+        "rows": [
+          [
+            "环境",
+            "南端，更安静，靠近拉威",
+            "西南部，紧邻卡伦的成熟海滩度假区"
+          ],
+          [
+            "海滩（项目数据）",
+            "奈汉约 2–2.2 公里；拉威海滩 1.7 公里",
+            "卡塔海滩 750 米–1.6 公里"
+          ],
+          [
+            "机场（项目数据）",
+            "约 47.8 公里，约 1 小时",
+            "约 47 公里，约 1 小时"
+          ],
+          [
+            "市场与商店（项目数据）",
+            "Sunsuri 市场 700 米，Super Cheap 850 米",
+            "卡塔市场 50–400 米，Makro 400–700 米"
+          ],
+          [
+            "国际学校（项目数据）",
+            "Lighthouse Phuket International School 2.1 公里",
+            "Lighthouse Phuket International School 5.2–5.7 公里"
+          ],
+          [
+            "目录中的房产",
+            "公寓和一个别墅项目",
+            "以公寓为主，另有一组别墅"
+          ]
+        ]
+      }
+    },
+    {
+      "h2": "各区域适合谁",
+      "ul": [
+        "奈汉：希望在南部拥有更安静的区域、居住氛围，并离国际学校更近的买家。",
+        "卡塔：希望在沙滩附近拥有商店和餐厅的成熟海滩区域的买家，主要以公寓为主。",
+        "长住居民和家庭：请对照各项目页面上标明的学校、医院和超市的准确距离。"
+      ],
+      "p": []
+    }
+  ],
+  "faq": [
+    {
+      "q": "奈汉适合长期居住吗？",
+      "a": "不少买家视其为更安静的居住型区域。项目数据显示几公里内有市场、超市、学校和医院，但距离因项目而异。"
+    },
+    {
+      "q": "哪个离海滩更近？",
+      "a": "视项目而定。卡塔项目到海滩 750 米–1.6 公里；奈汉项目到海滩约 2 公里，有一个项目标明拉威海滩 1.7 公里。"
+    },
+    {
+      "q": "我们目录中哪个区域项目更多？",
+      "a": "请见上表，其中统计了各区域目录项目数量及其最低公布起售价。"
+    },
+    {
+      "q": "离机场多远？",
+      "a": "我们的项目标明两个区域都约 47–48 公里，驾车约 1 小时。"
+    }
+  ],
+  "relatedGuides": [
+    "rawai-vs-nai-harn",
+    "kata-vs-karon",
+    "kata-vs-kamala",
+    "best-areas-to-buy-property-phuket"
+  ],
+  "related": [
+    {
+      "href": "/locations/nai-harn/",
+      "label": "奈汉待售房产"
+    },
+    {
+      "href": "/locations/kata/",
+      "label": "卡塔待售房产"
+    }
+  ],
+  "projects": [
+    "the-one-naiharn",
+    "wallaya-residence-nai-harn",
+    "sunny-moon-village",
+    "so-origin-kata-phuket",
+    "the-katabello",
+    "fizz"
+  ],
+  "locations": [
+    "nai-harn",
+    "kata"
+  ],
+  "waMsg": "您好！我正在比较奈汉和卡塔，能否根据我的预算推荐项目？",
+  "sources": [
+    {
+      "name": "Tourism Authority of Thailand",
+      "url": "https://www.tourismthailand.org/"
+    }
+  ],
+  "status": "needs-native-review",
+  "disclaimer": "以上仅为一般信息。价格、可售情况和项目详情会变动：请在决定前与我们和开发商确认。",
+  "published": "2026-12-23",
+  "modified": "2026-12-23",
+  "compare": {
+    "a": {
+      "label": "奈汉",
+      "slug": "nai-harn",
+      "link": "/locations/nai-harn/"
+    },
+    "b": {
+      "label": "卡塔",
+      "slug": "kata",
+      "link": "/locations/kata/"
+    }
+  }
+}

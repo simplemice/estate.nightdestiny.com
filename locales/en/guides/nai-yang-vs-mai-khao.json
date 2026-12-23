@@ -27,18 +27,6 @@
       }
     },
     {
-      "h2": "Everyday infrastructure",
-      "p": [
-        "Nai Yang has the larger local scene: Big C is 400 m to 1.2 km from the projects that list it, Tesco Lotus 2.6 to 3.6 km and the Nai Yang night market 400 to 950 m. Bumrungrad International Hospital Phuket is about 8 minutes from one project and Thalang Hospital about 8.5 to 8.9 km.",
-        "Mai Khao is more rural. Data lists Tesco Lotus 750 m from one project and 7 km from another, Big C 4.5 to 10.5 km, schools at 0.5 to 5.9 km and Thalang Hospital 12.1 to 18.4 km. If you plan to live here year-round, check distances for the specific project."
-      ],
-      "img": {
-        "src": "/assets/images/areas/mai-khao/mai-khao-beach.jpg",
-        "alt": "The long, quiet sand of Mai Khao Beach",
-        "credit": "Photo: Xatab86, CC BY-SA 4.0, via Wikimedia Commons"
-      }
-    },
-    {
       "h2": "Property types in each area",
       "p": [
         "Nai Yang is mainly a condominium area in our catalogue, with several pre-sale and under-construction projects by Rhom Bho (The Title) and others, plus Botanica Skyport, a pool-villa project for buyers who want a house near the airport.",
@@ -51,6 +39,18 @@
         "The table is built from our project data. Each project is counted once, under its primary area."
       ],
       "block": "compare"
+    },
+    {
+      "h2": "Everyday infrastructure",
+      "p": [
+        "Nai Yang has the larger local scene: Big C is 400 m to 1.2 km from the projects that list it, Tesco Lotus 2.6 to 3.6 km and the Nai Yang night market 400 to 950 m. Bumrungrad International Hospital Phuket is about 8 minutes from one project and Thalang Hospital about 8.5 to 8.9 km.",
+        "Mai Khao is more rural. Data lists Tesco Lotus 750 m from one project and 7 km from another, Big C 4.5 to 10.5 km, schools at 0.5 to 5.9 km and Thalang Hospital 12.1 to 18.4 km. If you plan to live here year-round, check distances for the specific project."
+      ],
+      "img": {
+        "src": "/assets/images/areas/mai-khao/mai-khao-beach.jpg",
+        "alt": "The long, quiet sand of Mai Khao Beach",
+        "credit": "Photo: Xatab86, CC BY-SA 4.0, via Wikimedia Commons"
+      }
     },
     {
       "h2": "Comparison at a glance",

@@ -26,18 +26,6 @@
       }
     },
     {
-      "h2": "学校与医疗",
-      "p": [
-        "两个区域都便于就读国际学校。珍他莱项目列出 HeadStart 国际学校（距两个项目约 1.1 至 1.6 公里）和 Life School（距一个项目约 300 米）；邦涛项目列出 Life School 2.0 至 2.8 公里、HeadStart 1.7 公里、Yedda Blue 700 米和英国国际学校 7.4 至 8.2 公里。",
-        "他朗医院距珍他莱项目约 2.6 至 4.6 公里，距邦涛项目约 4.9 至 5.7 公里；Wattanapat 医院普吉分院分别为 4.3 至 7.5 公里和 4.4 至 5.4 公里。"
-      ],
-      "img": {
-        "src": "/assets/images/areas/bang-tao/bang-tao-beach.jpg",
-        "alt": "邦涛海滩上的躺椅",
-        "credit": "摄影：Raita Futo from Tokyo, Japan，CC BY 2.0，Wikimedia Commons"
-      }
-    },
-    {
       "h2": "各区域的物业类型",
       "p": [
         "在我们的目录中，珍他莱分为别墅社区（部分已建成）和 The Base、Surfhouse 等永久产权公寓。这里的别墅通常为租赁产权，请查看表格中的“产权”行。",
@@ -50,6 +38,18 @@
         "下表依据我们的项目数据生成。每个项目只在其主要区域统计一次；乐古浪（Laguna Phuket）和莱扬有独立页面。"
       ],
       "block": "compare"
+    },
+    {
+      "h2": "学校与医疗",
+      "p": [
+        "两个区域都便于就读国际学校。珍他莱项目列出 HeadStart 国际学校（距两个项目约 1.1 至 1.6 公里）和 Life School（距一个项目约 300 米）；邦涛项目列出 Life School 2.0 至 2.8 公里、HeadStart 1.7 公里、Yedda Blue 700 米和英国国际学校 7.4 至 8.2 公里。",
+        "他朗医院距珍他莱项目约 2.6 至 4.6 公里，距邦涛项目约 4.9 至 5.7 公里；Wattanapat 医院普吉分院分别为 4.3 至 7.5 公里和 4.4 至 5.4 公里。"
+      ],
+      "img": {
+        "src": "/assets/images/areas/bang-tao/bang-tao-beach.jpg",
+        "alt": "邦涛海滩上的躺椅",
+        "credit": "摄影：Raita Futo from Tokyo, Japan，CC BY 2.0，Wikimedia Commons"
+      }
     },
     {
       "h2": "一览对比",

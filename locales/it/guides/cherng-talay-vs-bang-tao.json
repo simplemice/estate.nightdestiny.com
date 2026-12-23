@@ -26,18 +26,6 @@
       }
     },
     {
-      "h2": "Scuole e sanità",
-      "p": [
-        "Entrambe le zone sono ben posizionate per le scuole internazionali. I progetti di Cherng Talay citano HeadStart International School a circa 1,1–1,6 km da due progetti e Life School a circa 300 m da un progetto; quelli di Bang Tao citano Life School a 2,0–2,8 km, HeadStart a 1,7 km, Yedda Blue a 700 m e la British International School a 7,4–8,2 km.",
-        "L’ospedale di Thalang è a circa 2,6–4,6 km dai progetti di Cherng Talay e a circa 4,9–5,7 km da quelli di Bang Tao; l’ospedale Wattanapat Phuket è a 4,3–7,5 km e a 4,4–5,4 km rispettivamente."
-      ],
-      "img": {
-        "src": "/assets/images/areas/bang-tao/bang-tao-beach.jpg",
-        "alt": "Lettini sulla spiaggia di Bang Tao",
-        "credit": "Foto: Raita Futo from Tokyo, Japan, CC BY 2.0, via Wikimedia Commons"
-      }
-    },
-    {
       "h2": "Tipi di immobile in ciascuna zona",
       "p": [
         "A Cherng Talay il nostro catalogo si divide tra complessi di ville, diversi già completati, e condomini in piena proprietà come The Base e Surfhouse. Le ville qui sono di norma in leasehold: controllate la riga «Proprietà» della tabella.",
@@ -50,6 +38,18 @@
         "La tabella è costruita sui dati dei nostri progetti. Ogni progetto è conteggiato una sola volta, nella zona principale; Laguna Phuket e Layan hanno pagine proprie."
       ],
       "block": "compare"
+    },
+    {
+      "h2": "Scuole e sanità",
+      "p": [
+        "Entrambe le zone sono ben posizionate per le scuole internazionali. I progetti di Cherng Talay citano HeadStart International School a circa 1,1–1,6 km da due progetti e Life School a circa 300 m da un progetto; quelli di Bang Tao citano Life School a 2,0–2,8 km, HeadStart a 1,7 km, Yedda Blue a 700 m e la British International School a 7,4–8,2 km.",
+        "L’ospedale di Thalang è a circa 2,6–4,6 km dai progetti di Cherng Talay e a circa 4,9–5,7 km da quelli di Bang Tao; l’ospedale Wattanapat Phuket è a 4,3–7,5 km e a 4,4–5,4 km rispettivamente."
+      ],
+      "img": {
+        "src": "/assets/images/areas/bang-tao/bang-tao-beach.jpg",
+        "alt": "Lettini sulla spiaggia di Bang Tao",
+        "credit": "Foto: Raita Futo from Tokyo, Japan, CC BY 2.0, via Wikimedia Commons"
+      }
     },
     {
       "h2": "Confronto in sintesi",

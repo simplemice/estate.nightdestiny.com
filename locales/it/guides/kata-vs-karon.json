@@ -13,11 +13,43 @@
       ]
     },
     {
+      "h2": "Spiaggia e dintorni",
+      "p": [
+        "La spiaggia di Kata si divide nella baia più grande di Kata Yai e in quella più piccola di Kata Noi, ed è una delle spiagge di vacanza consolidate da più tempo dell’isola. I nostri progetti di Kata la indicano a 750 m–1,6 km, con mercati locali a 50–400 m da alcuni.",
+        "La spiaggia di Karon è la più lunga delle tre baie e prosegue verso nord in direzione di Patong. I nostri progetti di Karon la indicano a partire da 1,0 km (2–3 minuti in auto); altri progetti di Karon, più arretrati, indicano invece la spiaggia di Kata a 1,1–1,4 km. Il mercato del tempio di Karon è indicato a 100 m da un progetto.",
+        "Poiché le zone confinano, diversi progetti si trovano tra le due spiagge. Verificate quale spiaggia sia davvero la più vicina."
+      ],
+      "img": {
+        "src": "/assets/images/areas/karon/karon-beach.jpg",
+        "alt": "La lunga curva di sabbia della spiaggia di Karon",
+        "credit": "Foto: กสิณธร ราชโอรส, CC BY-SA 4.0, via Wikimedia Commons"
+      }
+    },
+    {
+      "h2": "Confronto del mercato immobiliare",
+      "p": [
+        "I nostri progetti di Kata sono soprattutto condomini, con prezzi d’ingresso più bassi, più un gruppo di ville sopra la spiaggia. I nostri progetti di Karon vanno dai condomini alle grandi ville vista mare, con prezzi nettamente superiori a quelli dei condomini.",
+        "Stato di avanzamento e proprietà variano: diversi progetti in entrambe le zone sono in pre-vendita o in costruzione, molti condomini sono indicati come freehold e alcuni progetti di ville come leasehold. Confermate sempre proprietà e completamento del progetto scelto."
+      ]
+    },
+    {
       "h2": "Il nostro catalogo a confronto",
       "p": [
         "I progetti sono conteggiati in base alla zona riportata nel loro indirizzo."
       ],
       "block": "compare"
+    },
+    {
+      "h2": "Vivere nella zona",
+      "p": [
+        "I servizi quotidiani sono vicini in entrambe le zone. Intorno a Kata i progetti indicano Makro a 400–700 m, Tesco Lotus a circa 4 km, la scuola Baan Kata a 1,0–1,4 km e l’ospedale di Chalong a 4,2–4,6 km in linea d’aria.",
+        "Intorno a Karon i progetti indicano Makro da 100 m a 2,2 km, Tesco Lotus a 3,3–4,1 km, il mercato Mae Som Jid a 350–450 m, Super Cheap a 150–350 m e la scuola Baan Kata da 150 m a 3,5 km. L’ospedale di Chalong è a 3,4–5,5 km e quello di Patong a 5,0–12,5 km. L’aeroporto è indicato a 46–49 km, circa un’ora in auto, per entrambe le zone."
+      ],
+      "img": {
+        "src": "/assets/images/areas/kata/kata-beach-morning.jpg",
+        "alt": "Spiaggia di Kata al mattino con Koh Pu al largo",
+        "credit": "Foto: HutheMeow, CC BY-SA 4.0, via Wikimedia Commons"
+      }
     },
     {
       "h2": "Attenzione agli indirizzi",
@@ -43,10 +75,24 @@
     {
       "q": "I prezzi sono più bassi in una delle due?",
       "a": "Consultate la tabella: mostra il prezzo pubblicizzato più basso per zona nel nostro catalogo. È un prezzo d’ingresso, non una media."
+    },
+    {
+      "q": "Meglio Kata o Karon per comprare un condominio?",
+      "a": "Entrambe le zone hanno condomini nel nostro catalogo. Usate la tabella per i prezzi indicati più bassi e verificate, progetto per progetto, la distanza dalla spiaggia e dai servizi."
+    },
+    {
+      "q": "Quanto distano Kata e Karon dall’aeroporto?",
+      "a": "I nostri progetti indicano circa 46–49 km, circa un’ora in auto, per entrambe le zone."
+    },
+    {
+      "q": "Quale zona ha la spiaggia più lunga?",
+      "a": "La spiaggia di Karon è la più lunga delle baie e prosegue verso nord da Kata. La spiaggia di Kata ha due baie, Kata Yai e Kata Noi."
     }
   ],
   "relatedGuides": [
-    "best-areas-to-buy-property-phuket"
+    "best-areas-to-buy-property-phuket",
+    "kata-vs-kamala",
+    "nai-harn-vs-kata"
   ],
   "related": [
     {
@@ -80,7 +126,7 @@
   "status": "reviewed-by-nightdestiny",
   "disclaimer": "Informazioni di carattere generale. Prezzi, disponibilità e dettagli dei progetti cambiano: verificateli con noi e con il costruttore prima di decidere.",
   "published": "2026-11-23",
-  "modified": "2026-11-23",
+  "modified": "2026-12-24",
   "compare": {
     "a": {
       "label": "Kata",

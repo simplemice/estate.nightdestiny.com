@@ -14,11 +14,43 @@
       ]
     },
     {
+      "h2": "Beach and surroundings",
+      "p": [
+        "Rawai is a working seafront rather than a classic bathing beach: Rawai Beach and its pier, the Rawai fish market and nearby beaches such as Laem Ka, which our projects list 600 m to 2.3 km away. Rawai Beach itself is listed from 400 m to 6.1 km from Rawai projects.",
+        "Nai Harn Beach is a wide bay with a lake behind it, with Ya Nui beach and Promthep Cape close by. Our Nai Harn projects list it about 2 km to 2.2 km away, and one lists Rawai Beach 1.7 km (4 minutes by car) instead.",
+        "If you want a beach within walking distance, check the exact address: distances vary widely within both areas."
+      ],
+      "img": {
+        "src": "/assets/images/areas/rawai/rawai-pier.jpg",
+        "alt": "Rawai pier reaching into the bay",
+        "credit": "Photo: ADwarf, Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "h2": "Property market comparison",
+      "p": [
+        "Rawai has the wider choice in our catalogue: condominiums, pool villas and townhouses, from completed projects to off-plan ones. Nai Harn has fewer projects: a completed condominium, a pre-sale condominium and a villa project under construction.",
+        "Entry prices for condominiums are in a similar range in both areas, while villas cost considerably more. The table shows the current lowest advertised price in each area, which is an entry price and not an average."
+      ]
+    },
+    {
       "h2": "Our catalogue side by side",
       "p": [
         "The table is built from our project data. Where a project’s address names Nai Harn we count it under Nai Harn; the rest of the Rawai area is counted under Rawai."
       ],
       "block": "compare"
+    },
+    {
+      "h2": "Living in the area",
+      "p": [
+        "In Rawai, projects list the Rawai fish market 450 m to 1.5 km away, the Sunsuri sunset market 950 m to 1.4 km, Super Cheap 350 m to 1.5 km, Tops 600 to 900 m, Makro 1.1 to 3.6 km and Tesco Lotus 3.3 to 8.0 km. Chalong Hospital is 2.0 to 6.7 km away and Dibuk Hospital 7.7 to 12.4 km.",
+        "International schools around Rawai include Lighthouse Phuket International School (from 200 m to 2.6 km), BCIS Phuket International School and Ruamrudee International School. Around Nai Harn, The One Naiharn lists Sunsuri market 700 m, Super Cheap 850 m, Makro 2.8 km, Lighthouse Phuket International School 2.1 km, Chalong Hospital 5.8 km and Dibuk Hospital 11.4 km."
+      ],
+      "img": {
+        "src": "/assets/images/areas/nai-harn/nai-harn-sunset.jpg",
+        "alt": "Sunset over Nai Harn Beach",
+        "credit": "Photo: ADwarf, Public domain, via Wikimedia Commons"
+      }
     },
     {
       "h2": "Who each area tends to suit",
@@ -47,10 +79,20 @@
     {
       "q": "Is Nai Harn a separate location page?",
       "a": "Yes. Nai Harn has its own area page for the projects close to Nai Harn Beach; the Rawai page covers the rest of the Rawai area, and the two pages link to each other."
+    },
+    {
+      "q": "Is Nai Harn suitable for permanent living?",
+      "a": "Many buyers see it as a quiet residential area. Project data lists markets, supermarkets, an international school and a hospital within a few kilometres, but distances vary by project."
+    },
+    {
+      "q": "Which has more projects in your catalogue?",
+      "a": "Rawai. See the table above for the current project counts and lowest advertised prices."
     }
   ],
   "relatedGuides": [
-    "best-areas-to-buy-property-phuket"
+    "best-areas-to-buy-property-phuket",
+    "nai-harn-vs-kata",
+    "chalong-vs-rawai"
   ],
   "related": [
     {
@@ -78,7 +120,7 @@
   "status": "reviewed-by-nightdestiny",
   "disclaimer": "General information only. Prices, availability and project details change: confirm them with us and the developer before you decide.",
   "published": "2026-11-23",
-  "modified": "2026-11-23",
+  "modified": "2026-12-24",
   "compare": {
     "a": {
       "label": "Rawai",
