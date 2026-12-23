@@ -186,6 +186,18 @@
   pick.forEach(function (c) { row.appendChild(c.cloneNode(true)); });
 })();
 
+/* Home page: 3 random cards from all rentals on every page load (the HTML contains a default set for crawlers/no-JS). */
+(function () {
+  var row = document.getElementById('home-featured-rent'), tpl = document.getElementById('home-featured-rent-pool');
+  if (!row || !tpl || !tpl.content) return;
+  var all = Array.prototype.slice.call(tpl.content.children);
+  for (var i = all.length - 1; i > 0; i--) { var k = Math.floor(Math.random() * (i + 1)), t = all[i]; all[i] = all[k]; all[k] = t; }
+  var pick = all.slice(0, 3);
+  if (pick.length < 3) return;
+  while (row.firstChild) row.removeChild(row.firstChild);
+  pick.forEach(function (c) { row.appendChild(c.cloneNode(true)); });
+})();
+
 /* Project video: the YouTube iframe is created only after the visitor clicks play (nothing loads from YouTube before that except the thumbnail). */
 (function () {
   'use strict';
