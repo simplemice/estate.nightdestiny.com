@@ -10,10 +10,10 @@
   ],
   "locationStatus": "probable",
   "shortDescription": "Hillside ocean-view villas of 2 and 3 bedrooms (138-239 sqm) above Kata and Karon, 2.9 km from Kata Beach.",
-  "description": "Panorama Kata Ocean View Villas is a hillside development of two and three-bedroom villas with ocean views above Kata and Karon on Phuket's south-west coast. A property portal lists 17 units (another portal 21) with two-bedroom villas of about 138 to 160 sqm and three-bedroom villas of about 213 to 239 sqm; completion is listed as March 2027 although other sources give different dates.\nFacilities listed are a communal garden, parking, 24-hour security and CCTV; pets are not allowed. The portal payment schedule starts with a THB 150,000 reservation and 35% on contract signing within 15 days, followed by construction-stage payments.\nKata Beach is about 2.9 km away, Kata Noi Beach 3.8 km and Karon Beach 4.6 km (straight line), and Wat Kitti Sangkharam is about 1.3 km. Patong Hospital is about 12.5 km and the airport about 73 minutes' drive. Prices on portals run from roughly THB 11 million to 23.9 million. The sources name different developers, so we do not state one; ask us to confirm.",
+  "description": "Panorama Kata Ocean View Villas is a boutique hillside development of 17 two and three-bedroom pool villas with ocean views above Kata and Karon on Phuket's south-west coast, developed by Udomo Thailand. Two-bedroom villas are about 138 to 160 sqm and three-bedroom villas about 213 to 239 sqm; completion is planned for Q2 2027. Currently about 12 to 13 villas are available and 4 to 5 are sold or reserved.\nPrices are THB 11,044,000 for the 138 sqm two-bedroom, THB 12,792,800 for the 160 sqm two-bedroom, THB 21,525,300 for the 239 sqm three-bedroom and THB 22,332,044 for the 213 sqm three-bedroom; the range across remaining units is up to THB 23,917,000. Payment starts with a THB 150,000 reservation and 35% on contract signing within 15 days, then 20% at foundations, 20% at main structure, 10% at windows and doors and 15% at handover; a 0% interest instalment plan runs through construction, and an alternative plan offers 50% down and the rest over 5 years with the developer.\nFacilities listed are a communal garden, parking, 24-hour security and CCTV; pets are not allowed. Kata Beach is about 2.9 km away, Kata Noi Beach 3.8 km and Karon Beach 4.6 km (straight line), and Wat Kitti Sangkharam is about 1.3 km. Patong Hospital is about 12.5 km and the airport about 73 minutes' drive.",
   "cardDescription": "Hillside ocean-view villas of 2 and 3 bedrooms above Kata and Karon, 2.9 km from Kata Beach.",
   "seoTitle": "Panorama Kata Ocean View Villas Phuket | Villas for Sale",
-  "seoDescription": "Panorama Kata Ocean View Villas: 2 and 3-bedroom hillside villas of 138-239 sqm above Kata and Karon, Phuket. Sizes, payment schedule and distances.",
+  "seoDescription": "Panorama Kata Ocean View Villas: 17 hillside pool villas of 138-239 sqm above Kata and Karon, Phuket, from THB 11.04M. Price list, payment schedule and distances.",
   "primaryKeyword": "Panorama Kata Ocean View Villas",
   "secondaryKeywords": [
     "Panorama Kata villas",
@@ -21,11 +21,11 @@
     "villas for sale Karon"
   ],
   "constructionStatus": "Status on request",
-  "completionDate": "Mar 2027",
+  "completionDate": "Q2 2027",
   "totalUnits": 17,
   "startingPrice": 11044000,
   "priceStatus": "advertised",
-  "priceNote": "Starting price quoted by several portals; confirm with the developer.",
+  "priceNote": "Prices per villa type from the current price list; the range across remaining units is THB 11,044,000 to 23,917,000. Confirm availability with the developer.",
   "priceSourceUrl": "https://www.fazwaz.com/projects/thailand/phuket/phuket-town/karon/panorama-kata-ocean-view-villas",
   "bedroomsMin": 2,
   "bedroomsMax": 3,
@@ -41,35 +41,43 @@
       "bedrooms": 2,
       "bathrooms": 3,
       "size": "138.05",
-      "floorPlan": "/assets/images/floorplans/panorama-kata-ocean-view-villas/panorama-kata-type-c-floor-plan.jpg"
+      "floorPlan": "/assets/images/floorplans/panorama-kata-ocean-view-villas/panorama-kata-type-c-floor-plan.jpg",
+      "price": 11044000
     },
     {
       "name": "Type D 2BR Pool Villa",
       "bedrooms": 2,
       "bathrooms": 3,
       "size": "159.91",
-      "floorPlan": "/assets/images/floorplans/panorama-kata-ocean-view-villas/panorama-kata-type-d-floor-plan.jpg"
+      "floorPlan": "/assets/images/floorplans/panorama-kata-ocean-view-villas/panorama-kata-type-d-floor-plan.jpg",
+      "price": 12792800
     },
     {
       "name": "Type A 3BR Pool Villa",
       "bedrooms": 3,
       "bathrooms": 4,
       "size": "213.32",
-      "floorPlan": "/assets/images/floorplans/panorama-kata-ocean-view-villas/panorama-kata-type-a-floor-plan.jpg"
+      "floorPlan": "/assets/images/floorplans/panorama-kata-ocean-view-villas/panorama-kata-type-a-floor-plan.jpg",
+      "price": 22332044
     },
     {
       "name": "Type B 3BR Pool Villa",
       "bedrooms": 3,
       "bathrooms": 4,
       "size": "239.17",
-      "floorPlan": "/assets/images/floorplans/panorama-kata-ocean-view-villas/panorama-kata-type-b-floor-plan.jpg"
+      "floorPlan": "/assets/images/floorplans/panorama-kata-ocean-view-villas/panorama-kata-type-b-floor-plan.jpg",
+      "price": 21525300
     }
   ],
   "paymentPlan": [
     "Reservation deposit THB 150,000",
     "35% on contract signing (within 15 days)",
     "20% on foundation completion",
-    "Further construction-stage payments (full schedule on request)"
+    "20% on main structure completion",
+    "10% on windows and doors installation",
+    "15% on handover and ownership transfer",
+    "0% interest instalment plan during the whole construction period",
+    "Alternative developer plan: 50% down payment, remaining 50% over 5 years directly with the developer"
   ],
   "facilities": [
     "Communal garden area",
@@ -142,12 +150,12 @@
       "url": "https://asterofasia.com/property/thailand/phuket/panorama-kata"
     }
   ],
-  "researchNotes": "Developer conflict: Aster of Asia says Udomo Thailand; Papaya Property path is the-one-group. FazWaz names none. Therefore no developer field. Completion: FazWaz/Hipflat Mar/Oct 2026-27, Aster Q4 2027 yet calls it completed, Thailand-Property says completed 2026: status left as on request. Units: FazWaz 17, Villacarte 21, Hipflat 2. Price start THB 11M from several portals (max listed 23.9M). Private pool not confirmed. Ownership not verified. | Images 2026-11-25: 5 renders and 4 floor plans from the project website panorama-kata.com/en (operator of the site not stated on the page; project-dedicated site). No watermarks. | Project website states each villa has a personal pool, 4 villa types up to about 300 sqm (floor plans list 138.05, 159.91, 213.32 and 239.17 sqm). Floor-plan images taken from the same site 2026-11-25. | 2026-12-12 price update: from price 11,000,000 to 11,044,000 (FazWaz project page \"units from\" price). | 2026-12-22: completion field simplified, was \"Mar 2027 (portal; sources differ)\".",
+  "researchNotes": "Developer conflict: Aster of Asia says Udomo Thailand; Papaya Property path is the-one-group. FazWaz names none. Therefore no developer field. Completion: FazWaz/Hipflat Mar/Oct 2026-27, Aster Q4 2027 yet calls it completed, Thailand-Property says completed 2026: status left as on request. Units: FazWaz 17, Villacarte 21, Hipflat 2. Price start THB 11M from several portals (max listed 23.9M). Private pool not confirmed. Ownership not verified. | Images 2026-11-25: 5 renders and 4 floor plans from the project website panorama-kata.com/en (operator of the site not stated on the page; project-dedicated site). No watermarks. | Project website states each villa has a personal pool, 4 villa types up to about 300 sqm (floor plans list 138.05, 159.91, 213.32 and 239.17 sqm). Floor-plan images taken from the same site 2026-11-25. | 2026-12-12 price update: from price 11,000,000 to 11,044,000 (FazWaz project page \"units from\" price). | 2026-12-22: completion field simplified, was \"Mar 2027 (portal; sources differ)\". | 2026-12-25 (owner-supplied price list): developer Udomo Thailand (matches Aster of Asia; earlier conflict noted); per-type prices C 11,044,000, D 12,792,800, B 21,525,300, A 22,332,044; range to 23,917,000; 17 units, 12-13 available, 4-5 sold or reserved; completion Q2 2027; schedule 150k deposit, 35/20/20/10/15, 0% instalment in construction, alt plan 50% + 5 years. Leasehold/freehold options stated in the same brief but not verified, so ownership left empty.",
   "currency": "THB",
   "published": true,
   "featured": false,
   "publishedAt": "2026-11-25",
-  "lastVerified": "2026-12-12",
+  "lastVerified": "2026-12-25",
   "imagesStatus": "available",
   "cover": "/assets/images/projects/panorama-kata-ocean-view-villas/panorama-kata-ocean-view-villas-hillside-aerial.jpg",
   "images": [
@@ -170,5 +178,6 @@
     "/assets/images/floorplans/panorama-kata-ocean-view-villas/panorama-kata-type-a-floor-plan.jpg",
     "/assets/images/floorplans/panorama-kata-ocean-view-villas/panorama-kata-type-b-floor-plan.jpg"
   ],
-  "privatePool": "yes"
+  "privatePool": "yes",
+  "developer": "Udomo Thailand"
 }

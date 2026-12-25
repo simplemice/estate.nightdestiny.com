@@ -1078,7 +1078,7 @@
   "url": "/projects/panorama-kata-ocean-view-villas/",
   "category": "Villa",
   "propertyType": "Hillside pool villa",
-  "developer": null,
+  "developer": "Udomo Thailand",
   "location": "Karon (near Kata)",
   "startingPrice": 11044000,
   "currency": "THB",
@@ -1096,10 +1096,10 @@
    239.17
   ],
   "status": "Status on request",
-  "completionDate": "Mar 2027",
+  "completionDate": "Q2 2027",
   "cover": "/assets/images/projects/panorama-kata-ocean-view-villas/panorama-kata-ocean-view-villas-hillside-aerial.jpg",
   "imageCount": 5,
-  "lastVerified": "2026-12-12"
+  "lastVerified": "2026-12-25"
  },
  {
   "id": "silva-villas-phuket",
