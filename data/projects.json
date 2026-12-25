@@ -1461,22 +1461,22 @@
   "currency": "THB",
   "priceStatus": "advertised",
   "bedrooms": [
-   2,
+   3,
    3
   ],
   "bathrooms": [
-   3,
+   4,
    4
   ],
   "builtUpArea": [
-   198.8,
+   225,
    349
   ],
-  "status": "Under construction",
-  "completionDate": null,
+  "status": "Completed",
+  "completionDate": "Jan 2025",
   "cover": "/assets/images/projects/mali-thai-kata/villa-1.jpeg",
   "imageCount": 3,
-  "lastVerified": "2026-12-20"
+  "lastVerified": "2026-12-25"
  },
  {
   "id": "the-one-naiharn",

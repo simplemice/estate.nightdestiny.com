@@ -9,43 +9,67 @@
     "Kata"
   ],
   "locationStatus": "unresolved",
-  "shortDescription": "Boutique project of four private pool villas between Karon and Kata, with two- and three-bedroom homes of 199-349 sqm.",
-  "description": "Listed on property portals as Mali Thai Pool Villas, a boutique project of four private pool villas in the Karon sub-district, close to Kata Beach (about 1.1 km by some listings, 1.3 km to Wat Kitti Sangkharam by the portal).\nThe homes advertised are one two-bedroom villa of about 199 sqm and three-bedroom villas of 225-349 sqm with four bathrooms, with prices from THB 19.9 million. Communal garden, parking and 24-hour security are provided, and pets are not allowed.\nThe portal records completion in January 2025 while some listings still show off-plan units and a May 2026 date, and the construction payment plan (2% deposit, then 28/15/15/15/15/10%) is still published. Treat status and availability as unconfirmed.",
-  "cardDescription": "Four private pool villas with two or three bedrooms between Karon and Kata, about 1.1 km from Kata Beach.",
+  "shortDescription": "Boutique project of four completed three-bedroom private pool villas of 225-349 sqm between Karon and Kata.",
+  "description": "Mali Thai Pool Villas (Mali Thai Kata) is a completed boutique project of four three-bedroom private pool villas in the Karon sub-district, about 5 minutes from Kata Beach (1.3 km to Wat Kitti Sangkharam). Construction was completed in January 2025 and the villas are ready for immediate occupancy.\nAll four villas have three bedrooms, four bathrooms and a private pool. Prices are THB 19,900,000 for villa A3 (225 sqm, 225 sqm plot), THB 24,900,000 for A2 (225 sqm, 160 sqm plot), THB 26,900,000 for A1 (225 sqm, 211 sqm plot) and THB 32,900,000 for B1 (349 sqm, 236 sqm plot). Ownership is freehold or leasehold depending on the unit.\nA communal garden, parking and 24-hour security are provided, and pets are not allowed.",
+  "cardDescription": "Four completed three-bedroom private pool villas between Karon and Kata, about 5 minutes from Kata Beach.",
   "seoTitle": "Mali Thai Kata: Pool Villas for Sale near Kata, Phuket",
-  "seoDescription": "Mali Thai Kata (Mali Thai Pool Villas): four private pool villas of 199-349 sqm between Karon and Kata. Advertised prices from THB 19.9 million.",
+  "seoDescription": "Mali Thai Kata (Mali Thai Pool Villas): four completed 3-bedroom private pool villas of 225-349 sqm near Kata, Phuket, from THB 19.9 million.",
   "primaryKeyword": "Mali Thai Kata villas",
   "secondaryKeywords": [
     "villas for sale in Kata Phuket",
     "Mali Thai Pool Villas",
     "new villas in Kata"
   ],
-  "constructionStatus": "Under construction",
+  "constructionStatus": "Completed",
   "totalUnits": "4",
   "privatePool": "yes",
   "startingPrice": 19900000,
-  "bedroomsMin": 2,
+  "bedroomsMin": 3,
   "bedroomsMax": 3,
-  "bathroomsMin": 3,
+  "bathroomsMin": 4,
   "bathroomsMax": 4,
-  "builtUpMin": 198.8,
+  "builtUpMin": 225,
   "builtUpMax": 349,
   "unitTypes": [
     {
-      "name": "2 Bedroom Villa",
-      "bedrooms": 2,
-      "bathrooms": 3,
-      "size": "198.8",
-      "price": 24900000,
-      "priceType": "Lowest advertised price"
-    },
-    {
-      "name": "3 Bedroom Villa",
+      "name": "3 Bedroom Villa A3",
       "bedrooms": 3,
       "bathrooms": 4,
-      "size": "225-349",
+      "size": "225",
+      "landSqm": "225",
       "price": 19900000,
-      "priceType": "Lowest advertised price"
+      "priceType": "Advertised price",
+      "availability": "Available"
+    },
+    {
+      "name": "3 Bedroom Villa A2",
+      "bedrooms": 3,
+      "bathrooms": 4,
+      "size": "225",
+      "landSqm": "160",
+      "price": 24900000,
+      "priceType": "Advertised price",
+      "availability": "Available"
+    },
+    {
+      "name": "3 Bedroom Villa A1",
+      "bedrooms": 3,
+      "bathrooms": 4,
+      "size": "225",
+      "landSqm": "211",
+      "price": 26900000,
+      "priceType": "Advertised price",
+      "availability": "Available"
+    },
+    {
+      "name": "3 Bedroom Villa B1",
+      "bedrooms": 3,
+      "bathrooms": 4,
+      "size": "349",
+      "landSqm": "236",
+      "price": 32900000,
+      "priceType": "Advertised price",
+      "availability": "Available"
     }
   ],
   "facilities": [
@@ -53,15 +77,6 @@
     "Communal garden",
     "Car parking",
     "24-hour security and CCTV"
-  ],
-  "paymentPlan": [
-    "Reservation deposit 2%",
-    "28% on contract signing",
-    "15% at foundation start",
-    "15% on building structure",
-    "15% on wall concrete",
-    "15% at interior start",
-    "10% on handover"
   ],
   "nearby": [
     {
@@ -146,15 +161,15 @@
   "featured": false,
   "publishedAt": "2026-11-22",
   "priceStatus": "advertised",
-  "priceNote": "Lowest advertised price.",
-  "lastVerified": "2026-12-20",
+  "priceNote": "Advertised prices per villa, from THB 19,900,000 to THB 32,900,000. Confirm availability with the developer.",
+  "lastVerified": "2026-12-25",
   "floorPlans": [
     "/assets/images/floorplans/mali-thai-kata/floor-plan-1.jpg",
     "/assets/images/floorplans/mali-thai-kata/floor-plan-2.jpg",
     "/assets/images/floorplans/mali-thai-kata/floor-plan-3.jpg",
     "/assets/images/floorplans/mali-thai-kata/floor-plan-4.jpg"
   ],
-  "researchNotes": "New project added 2026-11-22. \"Mali Thai Kata\" not found under that name; mapped to Mali Thai Pool Villas (Karon). Confirm with the client that this is the intended project. Units: 4 (most) vs 5 (Hipflat). Completion Jan 2025 (portal) vs May 2026 (listing). Ownership conflicting (freehold and leasehold mentioned); not published. 7% rental programme in listings not published. Separate project \"Mali Pool Villa\" exists in Karon. All figures are advertised/third-party and not confirmed by the developer unless noted. Images added 2026-11-22 from the developer website (https://malithaivilla.com/). Nearby places refreshed 2026-11-23: beaches, hospitals, big stores (Tesco Lotus, Big C, Makro), markets, schools and kindergartens added from OpenStreetMap as straight-line distances from the FazWaz project coordinates (not road distance). Where a category already had a distance from the developer or a portal, it was kept and not replaced. Floor/site plan images added 2026-12-20 from: malithaivilla.com. | 2026-12-25: constructionStatus set to Under construction on owner request (portal completion dates Jan 2025 / May 2026 conflict; not verified).",
+  "researchNotes": "New project added 2026-11-22. \"Mali Thai Kata\" not found under that name; mapped to Mali Thai Pool Villas (Karon). Confirm with the client that this is the intended project. Units: 4 (most) vs 5 (Hipflat). Completion Jan 2025 (portal) vs May 2026 (listing). Ownership conflicting (freehold and leasehold mentioned); not published. 7% rental programme in listings not published. Separate project \"Mali Pool Villa\" exists in Karon. All figures are advertised/third-party and not confirmed by the developer unless noted. Images added 2026-11-22 from the developer website (https://malithaivilla.com/). Nearby places refreshed 2026-11-23: beaches, hospitals, big stores (Tesco Lotus, Big C, Makro), markets, schools and kindergartens added from OpenStreetMap as straight-line distances from the FazWaz project coordinates (not road distance). Where a category already had a distance from the developer or a portal, it was kept and not replaced. Floor/site plan images added 2026-12-20 from: malithaivilla.com. | 2026-12-25: constructionStatus set to Under construction on owner request (portal completion dates Jan 2025 / May 2026 conflict; not verified). | 2026-12-25 (owner-supplied price list): 4 villas, all 3BR/4 bath; A3 19.9M (225 sqm, plot 225), A2 24.9M (225, plot 160), A1 26.9M (225, plot 211), B1 32.9M (349, plot 236); completed Jan 2025; ownership freehold or leasehold by unit. Earlier 2BR villa of 199 sqm removed (not in list). Status changed Under construction -> Completed, construction payment plan removed. Plot sizes in the brief (161-236) differ slightly from the unit notes (160-236); unit notes used.",
   "images": [
     "/assets/images/projects/mali-thai-kata/villa-1.jpeg",
     "/assets/images/projects/mali-thai-kata/villa-2.jpeg"
@@ -170,5 +185,10 @@
     "Floor plan 2",
     "Floor plan 3",
     "Floor plan 4"
+  ],
+  "completionDate": "Jan 2025",
+  "ownership": [
+    "Freehold",
+    "Leasehold"
   ]
 }
