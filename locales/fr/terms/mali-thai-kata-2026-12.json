@@ -1,14 +1,15 @@
 {
  "Advertised prices per villa, from THB 19,900,000 to THB 32,900,000. Confirm availability with the developer.": "Prix annoncés par villa : de 19 900 000 à 32 900 000 THB. Confirmez la disponibilité auprès du promoteur.",
- "Villa A3 private pool and terrace": "Villa A3 : piscine privée et terrasse",
- "Villa A3 pool terrace at sunset": "Villa A3 : terrasse de la piscine au coucher du soleil",
- "Villa A3 pool with hillside view": "Villa A3 : piscine avec vue sur les collines",
- "Villa A3 living room": "Villa A3 : salon",
- "Villa A3 kitchen and dining area": "Villa A3 : cuisine et coin repas",
- "Villa A3 bedroom": "Villa A3 : chambre",
- "Villa A3 master bedroom": "Villa A3 : chambre principale",
- "Villa A3 bathroom with freestanding bathtub": "Villa A3 : salle de bains avec baignoire îlot",
- "Villa A3 upper floor with hillside window": "Villa A3 : étage avec fenêtre sur les collines",
+ "Show villa private pool and terrace": "Villa témoin : piscine privée et terrasse",
+ "Show villa pool terrace at sunset": "Villa témoin : terrasse de la piscine au coucher du soleil",
+ "Show villa pool with hillside view": "Villa témoin : piscine avec vue sur les collines",
+ "Show villa living room": "Villa témoin : salon",
+ "Show villa kitchen and dining area": "Villa témoin : cuisine et coin repas",
+ "Show villa bedroom": "Villa témoin : chambre",
+ "Show villa master bedroom": "Villa témoin : chambre principale",
+ "Show villa bathroom with freestanding bathtub": "Villa témoin : salle de bains avec baignoire îlot",
+ "Show villa upper floor with hillside window": "Villa témoin : étage avec fenêtre sur les collines",
  "Mali Thai Pool Villas project, render": "Projet Mali Thai Pool Villas, image de synthèse",
- "Photos of completed villa A3 and one project render, from the developer website. Furnishings and finishes may differ between villas.": "Photos de la villa A3 achevée et une image de synthèse du projet, issues du site du promoteur. Mobilier et finitions peuvent différer d’une villa à l’autre."
+ "Photos of the completed show villa and one project render, from the developer website. Other villas are under construction; furnishings and finishes may differ.": "Photos de la villa témoin achevée et une image de synthèse du projet, issues du site du promoteur. Les autres villas sont en construction ; mobilier et finitions peuvent différer.",
+ "Available (completed show villa)": "Disponible (villa témoin achevée)"
 }

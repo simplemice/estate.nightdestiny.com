@@ -1,14 +1,15 @@
 {
  "Advertised prices per villa, from THB 19,900,000 to THB 32,900,000. Confirm availability with the developer.": "各别墅标价：19,900,000 至 32,900,000 泰铢。请向开发商确认可售情况。",
- "Villa A3 private pool and terrace": "A3 别墅私人泳池与露台",
- "Villa A3 pool terrace at sunset": "A3 别墅日落时的泳池露台",
- "Villa A3 pool with hillside view": "A3 别墅泳池与山景",
- "Villa A3 living room": "A3 别墅客厅",
- "Villa A3 kitchen and dining area": "A3 别墅厨房与餐厅",
- "Villa A3 bedroom": "A3 别墅卧室",
- "Villa A3 master bedroom": "A3 别墅主卧",
- "Villa A3 bathroom with freestanding bathtub": "A3 别墅带独立浴缸的浴室",
- "Villa A3 upper floor with hillside window": "A3 别墅楼上山景窗",
+ "Show villa private pool and terrace": "样板别墅私人泳池与露台",
+ "Show villa pool terrace at sunset": "样板别墅日落时的泳池露台",
+ "Show villa pool with hillside view": "样板别墅泳池与山景",
+ "Show villa living room": "样板别墅客厅",
+ "Show villa kitchen and dining area": "样板别墅厨房与餐厅",
+ "Show villa bedroom": "样板别墅卧室",
+ "Show villa master bedroom": "样板别墅主卧",
+ "Show villa bathroom with freestanding bathtub": "样板别墅带独立浴缸的浴室",
+ "Show villa upper floor with hillside window": "样板别墅楼上山景窗",
  "Mali Thai Pool Villas project, render": "Mali Thai Pool Villas 项目效果图",
- "Photos of completed villa A3 and one project render, from the developer website. Furnishings and finishes may differ between villas.": "已竣工 A3 别墅的照片及一张项目效果图，来自开发商网站。各别墅的家具和装修可能不同。"
+ "Photos of the completed show villa and one project render, from the developer website. Other villas are under construction; furnishings and finishes may differ.": "已竣工样板别墅的照片及一张项目效果图，来自开发商网站。其余别墅在建；家具和装修可能不同。",
+ "Available (completed show villa)": "可售（已竣工样板别墅）"
 }

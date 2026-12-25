@@ -1,14 +1,15 @@
 {
  "Advertised prices per villa, from THB 19,900,000 to THB 32,900,000. Confirm availability with the developer.": "Рекламные цены по виллам: от 19 900 000 до 32 900 000 бат. Уточняйте наличие у застройщика.",
- "Villa A3 private pool and terrace": "Вилла A3: частный бассейн и терраса",
- "Villa A3 pool terrace at sunset": "Вилла A3: терраса с бассейном на закате",
- "Villa A3 pool with hillside view": "Вилла A3: бассейн с видом на холмы",
- "Villa A3 living room": "Вилла A3: гостиная",
- "Villa A3 kitchen and dining area": "Вилла A3: кухня и столовая",
- "Villa A3 bedroom": "Вилла A3: спальня",
- "Villa A3 master bedroom": "Вилла A3: главная спальня",
- "Villa A3 bathroom with freestanding bathtub": "Вилла A3: ванная с отдельно стоящей ванной",
- "Villa A3 upper floor with hillside window": "Вилла A3: верхний этаж с окном на холмы",
+ "Show villa private pool and terrace": "Шоу-вилла: частный бассейн и терраса",
+ "Show villa pool terrace at sunset": "Шоу-вилла: терраса с бассейном на закате",
+ "Show villa pool with hillside view": "Шоу-вилла: бассейн с видом на холмы",
+ "Show villa living room": "Шоу-вилла: гостиная",
+ "Show villa kitchen and dining area": "Шоу-вилла: кухня и столовая",
+ "Show villa bedroom": "Шоу-вилла: спальня",
+ "Show villa master bedroom": "Шоу-вилла: главная спальня",
+ "Show villa bathroom with freestanding bathtub": "Шоу-вилла: ванная с отдельно стоящей ванной",
+ "Show villa upper floor with hillside window": "Шоу-вилла: верхний этаж с окном на холмы",
  "Mali Thai Pool Villas project, render": "Проект Mali Thai Pool Villas, визуализация",
- "Photos of completed villa A3 and one project render, from the developer website. Furnishings and finishes may differ between villas.": "Фотографии готовой виллы A3 и одна визуализация проекта с сайта застройщика. Мебель и отделка в разных виллах могут отличаться."
+ "Photos of the completed show villa and one project render, from the developer website. Other villas are under construction; furnishings and finishes may differ.": "Фотографии готовой шоу-виллы и одна визуализация проекта с сайта застройщика. Остальные виллы строятся; мебель и отделка могут отличаться.",
+ "Available (completed show villa)": "Доступна (готовая шоу-вилла)"
 }
