@@ -20,7 +20,7 @@
     "Mali Thai Pool Villas",
     "new villas in Kata"
   ],
-  "constructionStatus": "Status on request",
+  "constructionStatus": "Under construction",
   "totalUnits": "4",
   "privatePool": "yes",
   "startingPrice": 19900000,
@@ -154,7 +154,7 @@
     "/assets/images/floorplans/mali-thai-kata/floor-plan-3.jpg",
     "/assets/images/floorplans/mali-thai-kata/floor-plan-4.jpg"
   ],
-  "researchNotes": "New project added 2026-11-22. \"Mali Thai Kata\" not found under that name; mapped to Mali Thai Pool Villas (Karon). Confirm with the client that this is the intended project. Units: 4 (most) vs 5 (Hipflat). Completion Jan 2025 (portal) vs May 2026 (listing). Ownership conflicting (freehold and leasehold mentioned); not published. 7% rental programme in listings not published. Separate project \"Mali Pool Villa\" exists in Karon. All figures are advertised/third-party and not confirmed by the developer unless noted. Images added 2026-11-22 from the developer website (https://malithaivilla.com/). Nearby places refreshed 2026-11-23: beaches, hospitals, big stores (Tesco Lotus, Big C, Makro), markets, schools and kindergartens added from OpenStreetMap as straight-line distances from the FazWaz project coordinates (not road distance). Where a category already had a distance from the developer or a portal, it was kept and not replaced. Floor/site plan images added 2026-12-20 from: malithaivilla.com.",
+  "researchNotes": "New project added 2026-11-22. \"Mali Thai Kata\" not found under that name; mapped to Mali Thai Pool Villas (Karon). Confirm with the client that this is the intended project. Units: 4 (most) vs 5 (Hipflat). Completion Jan 2025 (portal) vs May 2026 (listing). Ownership conflicting (freehold and leasehold mentioned); not published. 7% rental programme in listings not published. Separate project \"Mali Pool Villa\" exists in Karon. All figures are advertised/third-party and not confirmed by the developer unless noted. Images added 2026-11-22 from the developer website (https://malithaivilla.com/). Nearby places refreshed 2026-11-23: beaches, hospitals, big stores (Tesco Lotus, Big C, Makro), markets, schools and kindergartens added from OpenStreetMap as straight-line distances from the FazWaz project coordinates (not road distance). Where a category already had a distance from the developer or a portal, it was kept and not replaced. Floor/site plan images added 2026-12-20 from: malithaivilla.com. | 2026-12-25: constructionStatus set to Under construction on owner request (portal completion dates Jan 2025 / May 2026 conflict; not verified).",
   "images": [
     "/assets/images/projects/mali-thai-kata/villa-1.jpeg",
     "/assets/images/projects/mali-thai-kata/villa-2.jpeg"
