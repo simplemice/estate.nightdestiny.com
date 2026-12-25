@@ -169,17 +169,33 @@
     "/assets/images/floorplans/mali-thai-kata/floor-plan-3.jpg",
     "/assets/images/floorplans/mali-thai-kata/floor-plan-4.jpg"
   ],
-  "researchNotes": "New project added 2026-11-22. \"Mali Thai Kata\" not found under that name; mapped to Mali Thai Pool Villas (Karon). Confirm with the client that this is the intended project. Units: 4 (most) vs 5 (Hipflat). Completion Jan 2025 (portal) vs May 2026 (listing). Ownership conflicting (freehold and leasehold mentioned); not published. 7% rental programme in listings not published. Separate project \"Mali Pool Villa\" exists in Karon. All figures are advertised/third-party and not confirmed by the developer unless noted. Images added 2026-11-22 from the developer website (https://malithaivilla.com/). Nearby places refreshed 2026-11-23: beaches, hospitals, big stores (Tesco Lotus, Big C, Makro), markets, schools and kindergartens added from OpenStreetMap as straight-line distances from the FazWaz project coordinates (not road distance). Where a category already had a distance from the developer or a portal, it was kept and not replaced. Floor/site plan images added 2026-12-20 from: malithaivilla.com. | 2026-12-25: constructionStatus set to Under construction on owner request (portal completion dates Jan 2025 / May 2026 conflict; not verified). | 2026-12-25 (owner-supplied price list): 4 villas, all 3BR/4 bath; A3 19.9M (225 sqm, plot 225), A2 24.9M (225, plot 160), A1 26.9M (225, plot 211), B1 32.9M (349, plot 236); completed Jan 2025; ownership freehold or leasehold by unit. Earlier 2BR villa of 199 sqm removed (not in list). Status changed Under construction -> Completed, construction payment plan removed. Plot sizes in the brief (161-236) differ slightly from the unit notes (160-236); unit notes used.",
+  "researchNotes": "New project added 2026-11-22. \"Mali Thai Kata\" not found under that name; mapped to Mali Thai Pool Villas (Karon). Confirm with the client that this is the intended project. Units: 4 (most) vs 5 (Hipflat). Completion Jan 2025 (portal) vs May 2026 (listing). Ownership conflicting (freehold and leasehold mentioned); not published. 7% rental programme in listings not published. Separate project \"Mali Pool Villa\" exists in Karon. All figures are advertised/third-party and not confirmed by the developer unless noted. Images added 2026-11-22 from the developer website (https://malithaivilla.com/). Nearby places refreshed 2026-11-23: beaches, hospitals, big stores (Tesco Lotus, Big C, Makro), markets, schools and kindergartens added from OpenStreetMap as straight-line distances from the FazWaz project coordinates (not road distance). Where a category already had a distance from the developer or a portal, it was kept and not replaced. Floor/site plan images added 2026-12-20 from: malithaivilla.com. | 2026-12-25: constructionStatus set to Under construction on owner request (portal completion dates Jan 2025 / May 2026 conflict; not verified). | 2026-12-25 (owner-supplied price list): 4 villas, all 3BR/4 bath; A3 19.9M (225 sqm, plot 225), A2 24.9M (225, plot 160), A1 26.9M (225, plot 211), B1 32.9M (349, plot 236); completed Jan 2025; ownership freehold or leasehold by unit. Earlier 2BR villa of 199 sqm removed (not in list). Status changed Under construction -> Completed, construction payment plan removed. Plot sizes in the brief (161-236) differ slightly from the unit notes (160-236); unit notes used. | 2026-12-25 images: replaced 2 renders with 10 (9 photos of completed villa A3 + 1 project render) from the developer website malithaivilla.com (uploads/2025/11/A3_*, PVL_001), resized to max 1920 px.",
   "images": [
-    "/assets/images/projects/mali-thai-kata/villa-1.jpeg",
-    "/assets/images/projects/mali-thai-kata/villa-2.jpeg"
+    "/assets/images/projects/mali-thai-kata/mali-thai-villa-pool-terrace.jpg",
+    "/assets/images/projects/mali-thai-kata/mali-thai-villa-pool-sunset.jpg",
+    "/assets/images/projects/mali-thai-kata/mali-thai-villa-infinity-pool.jpg",
+    "/assets/images/projects/mali-thai-kata/mali-thai-villa-living-room.jpg",
+    "/assets/images/projects/mali-thai-kata/mali-thai-villa-kitchen-dining.jpg",
+    "/assets/images/projects/mali-thai-kata/mali-thai-villa-bedroom.jpg",
+    "/assets/images/projects/mali-thai-kata/mali-thai-villa-master-bedroom.jpg",
+    "/assets/images/projects/mali-thai-kata/mali-thai-villa-bathroom-bathtub.jpg",
+    "/assets/images/projects/mali-thai-kata/mali-thai-villa-upper-floor-view.jpg",
+    "/assets/images/projects/mali-thai-kata/mali-thai-villas-project-render.jpg"
   ],
-  "cover": "/assets/images/projects/mali-thai-kata/villa-1.jpeg",
+  "cover": "/assets/images/projects/mali-thai-kata/mali-thai-villa-pool-terrace.jpg",
   "imageCaptions": [
-    "Mali Thai pool villa exterior with swimming pool",
-    "Mali Thai villa bedroom"
+    "Villa A3 private pool and terrace",
+    "Villa A3 pool terrace at sunset",
+    "Villa A3 pool with hillside view",
+    "Villa A3 living room",
+    "Villa A3 kitchen and dining area",
+    "Villa A3 bedroom",
+    "Villa A3 master bedroom",
+    "Villa A3 bathroom with freestanding bathtub",
+    "Villa A3 upper floor with hillside window",
+    "Mali Thai Pool Villas project, render"
   ],
-  "imageCredit": "Marketing images from the developer website, mostly artist renders. Layouts and finishes may differ from the final product.",
+  "imageCredit": "Photos of completed villa A3 and one project render, from the developer website. Furnishings and finishes may differ between villas.",
   "floorPlanCaptions": [
     "Floor plan 1",
     "Floor plan 2",
