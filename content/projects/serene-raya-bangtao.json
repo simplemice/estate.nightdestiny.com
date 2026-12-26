@@ -13,7 +13,7 @@
   "projectType": "Two-storey pool villas",
   "category": "Villa",
   "location": "Bang Tao (Soi Bang Tao 4/2, Cherng Talay)",
-  "constructionStatus": "Completed",
+  "constructionStatus": "Resale",
   "totalUnits": 14,
   "floors": "2",
   "parking": "2 cars per villa",
@@ -28,9 +28,9 @@
   "builtUpMax": 391,
   "landMin": 306,
   "landMax": 434,
-  "shortDescription": "Serene Raya Bangtao is a development of 14 two-storey pool villas with 3-4 bedrooms in Bang Tao, Phuket. The developer website shows it as sold out; villas currently offered are resale or remaining units, from THB 29.24 million (indicative).",
-  "cardDescription": "14 two-storey pool villas near Bang Tao Beach, 306-391 sqm. Resale and remaining villas from THB 29.24M (indicative).",
-  "description": "Serene Raya Bangtao is a villa development of 14 two-storey pool villas at Soi Bangtao 4/2 in Cherng Talay subdistrict, Thalang district, Phuket. The developer website marks the project as sold out (checked 4 December 2026), so the villas offered now are resales or remaining units. According to market sources, indicative asking prices are THB 29,240,000 for Villa 12 (4 bedrooms, about 345-350 sqm) and THB 31,665,000 for Villa 12A (3 bedrooms, about 391 sqm), while other resale villas in the estate are quoted at THB 35.0-44.25 million, depending on plot, size and view. The project is completed and can be viewed.\nThe brochure gives 3.78 rai (6,048 sqm) of land, built in two phases of 8 and 6 villas, with unit sizes of 306-391 sqm on plots of 306-434 sqm. It is a different development from Serene Raya Bangjo in Si Sunthon, which has its own master plan and villa types.\nLayouts are a Standard Villa with 3 bedrooms and 4 bathrooms, three Villa Extra plans with 4 bedrooms and 5 bathrooms, and two Special Villas. Each plan shows a living room, dining area, kitchen, working space, pool terrace and parking for two cars.\nThe developer places the nearest beach about 900 m away, Catch Beach Club at 0.95 km, Boat Avenue at 2.9 km, Porto de Phuket at 3.3 km and Phuket International Airport at 18.8 km. All images on this page are developer renders.",
+  "shortDescription": "Serene Raya Bangtao is a development of 14 two-storey pool villas with 3-4 bedrooms in Bang Tao, Phuket. Villas are offered as resales, from THB 29.24 million (indicative).",
+  "cardDescription": "14 two-storey pool villas near Bang Tao Beach, 306-391 sqm. Resale villas from THB 29.24M (indicative).",
+  "description": "Serene Raya Bangtao is a villa development of 14 two-storey pool villas at Soi Bangtao 4/2 in Cherng Talay subdistrict, Thalang district, Phuket. The villas offered now are resales. According to market sources, indicative asking prices are THB 29,240,000 for Villa 12 (4 bedrooms, about 345-350 sqm) and THB 31,665,000 for Villa 12A (3 bedrooms, about 391 sqm), while other resale villas in the estate are quoted at THB 35.0-44.25 million, depending on plot, size and view. The project is completed and can be viewed.\nThe brochure gives 3.78 rai (6,048 sqm) of land, built in two phases of 8 and 6 villas, with unit sizes of 306-391 sqm on plots of 306-434 sqm. It is a different development from Serene Raya Bangjo in Si Sunthon, which has its own master plan and villa types.\nLayouts are a Standard Villa with 3 bedrooms and 4 bathrooms, three Villa Extra plans with 4 bedrooms and 5 bathrooms, and two Special Villas. Each plan shows a living room, dining area, kitchen, working space, pool terrace and parking for two cars.\nThe developer places the nearest beach about 900 m away, Catch Beach Club at 0.95 km, Boat Avenue at 2.9 km, Porto de Phuket at 3.3 km and Phuket International Airport at 18.8 km. All images on this page are developer renders.",
   "facilities": [
     "Private pool at each villa",
     "24-hour security",
@@ -45,42 +45,42 @@
       "name": "Standard Villa",
       "bedrooms": 3,
       "bathrooms": 4,
-      "availability": "Sold out",
+      "availability": "Resale",
       "floorPlan": "/assets/images/floorplans/serene-raya-bangtao/serene-raya-bangtao-standard-villa.jpg"
     },
     {
       "name": "Villa Extra 1",
       "bedrooms": 4,
       "bathrooms": 5,
-      "availability": "Sold out",
+      "availability": "Resale",
       "floorPlan": "/assets/images/floorplans/serene-raya-bangtao/serene-raya-bangtao-villa-extra-1.jpg"
     },
     {
       "name": "Villa Extra 2",
       "bedrooms": 4,
       "bathrooms": 5,
-      "availability": "Sold out",
+      "availability": "Resale",
       "floorPlan": "/assets/images/floorplans/serene-raya-bangtao/serene-raya-bangtao-villa-extra-2.jpg"
     },
     {
       "name": "Villa Extra 3",
       "bedrooms": 4,
       "bathrooms": 5,
-      "availability": "Sold out",
+      "availability": "Resale",
       "floorPlan": "/assets/images/floorplans/serene-raya-bangtao/serene-raya-bangtao-villa-extra-3.jpg"
     },
     {
       "name": "Special Villa 1 (fourth bedroom optional)",
       "bedrooms": 3,
       "bathrooms": 4,
-      "availability": "Sold out",
+      "availability": "Resale",
       "floorPlan": "/assets/images/floorplans/serene-raya-bangtao/serene-raya-bangtao-special-villa-1.jpg"
     },
     {
       "name": "Special Villa 2",
       "bedrooms": 3,
       "bathrooms": 4,
-      "availability": "Sold out",
+      "availability": "Resale",
       "floorPlan": "/assets/images/floorplans/serene-raya-bangtao/serene-raya-bangtao-special-villa-2.jpg"
     },
     {
@@ -88,16 +88,16 @@
       "bedrooms": 4,
       "size": "345-350",
       "price": 29240000,
-      "priceType": "Indicative asking price (resale or remaining unit)",
-      "availability": "Resale or remaining unit"
+      "priceType": "Indicative asking price (resale)",
+      "availability": "Resale"
     },
     {
       "name": "Villa 12A (3 bedrooms)",
       "bedrooms": 3,
       "size": "391",
       "price": 31665000,
-      "priceType": "Indicative asking price (resale or remaining unit)",
-      "availability": "Resale or remaining unit"
+      "priceType": "Indicative asking price (resale)",
+      "availability": "Resale"
     }
   ],
   "nearby": [
@@ -160,7 +160,7 @@
   "faq": [
     {
       "question": "Is Serene Raya Bangtao still for sale?",
-      "answer": "The developer website shows a Sold Out banner (checked 4 December 2026), so villas are offered as resales or remaining units. Indicative asking prices from market sources: Villa 12 (4 bedrooms) THB 29.24 million, Villa 12A (3 bedrooms) THB 31.665 million, other resales THB 35.0-44.25 million. Ask us for current availability."
+      "answer": "Villas are offered as resales. Indicative asking prices from market sources: Villa 12 (4 bedrooms) THB 29.24 million, Villa 12A (3 bedrooms) THB 31.665 million, other resales THB 35.0-44.25 million. Ask us for current availability."
     },
     {
       "question": "Where is Serene Raya Bangtao?",
@@ -187,7 +187,7 @@
     "serene-raya-bangjo"
   ],
   "seoTitle": "Serene Raya Bangtao Villas, Phuket | From THB 29.2M",
-  "seoDescription": "Serene Raya Bangtao: 14 two-storey pool villas of 306-391 sqm near Bang Tao Beach. Resale and remaining villas from THB 29.24M, floor plans and FAQ.",
+  "seoDescription": "Serene Raya Bangtao: 14 two-storey pool villas of 306-391 sqm near Bang Tao Beach. Resale villas from THB 29.24M, floor plans and FAQ.",
   "primaryKeyword": "Serene Raya Bangtao",
   "secondaryKeywords": [
     "Serene Raya Phuket",
@@ -244,7 +244,7 @@
   "website": "https://www.sereneraya.com/bangtao/",
   "sources": [
     {
-      "label": "Serene Raya Bangtao (developer website, Sold Out banner)",
+      "label": "Serene Raya Bangtao (developer website)",
       "url": "https://www.sereneraya.com/bangtao/"
     },
     {
@@ -256,10 +256,10 @@
       "url": "https://my.matterport.com/show/?m=f5S42ahTtgp"
     }
   ],
-  "researchNotes": "Added 2026-12-04. Developer page shows Sold Out ribbons. Brochure: 3.78 rai, phase I 8 + phase II 6, unit 306-391, plot 306-434, permit 224/2566, project owner Plus Real Estate & Development Co., Ltd., construction Sep 2023 to about Oct 2024. No prices published. | 2026-12-21: completion Sep 2024 from third-party listings (Hipflat, LivePhuket), not confirmed by developer. | 2026-12-27: owner-supplied market price list added as INDICATIVE (site names not published): Villa 12 4BR ~345-350 sqm 29.24M THB, Villa 12A 3BR ~391 sqm 31.665M THB (per-sqm 83,543 / 80,985 not shown), resales in the estate 35.0-44.25M for 306-350 sqm. Source also says ~800 m / 13-min walk to beach: developer's 900 m kept. Developer site still says Sold Out, so listed as resale/remaining units and not as developer stock. Listed on /sale/ with owner approval.",
+  "researchNotes": "Added 2026-12-04. Developer page shows Sold Out ribbons. Brochure: 3.78 rai, phase I 8 + phase II 6, unit 306-391, plot 306-434, permit 224/2566, project owner Plus Real Estate & Development Co., Ltd., construction Sep 2023 to about Oct 2024. No prices published. | 2026-12-21: completion Sep 2024 from third-party listings (Hipflat, LivePhuket), not confirmed by developer. | 2026-12-27: owner-supplied market price list added as INDICATIVE (site names not published): Villa 12 4BR ~345-350 sqm 29.24M THB, Villa 12A 3BR ~391 sqm 31.665M THB (per-sqm 83,543 / 80,985 not shown), resales in the estate 35.0-44.25M for 306-350 sqm. Source also says ~800 m / 13-min walk to beach: developer's 900 m kept. Developer site still says Sold Out, so listed as resale/remaining units and not as developer stock. Listed on /sale/ with owner approval. | 2026-12-27 owner decision: remove 'Sold out' from the page and show status Resale (developer site itself still shows a Sold Out banner).",
   "completionDate": "Sep 2024",
   "startingPrice": 29240000,
-  "priceType": "Indicative asking price (resale or remaining unit)",
-  "priceNote": "Indicative asking prices from market sources for villas currently offered. The developer website shows the project as sold out, so these are resale or remaining units; not confirmed by the developer.",
+  "priceType": "Indicative asking price (resale)",
+  "priceNote": "Indicative asking prices from market sources for resale villas; not confirmed by the developer.",
   "priceListNote": "Indicative asking prices from market sources, not confirmed by the developer: Villa 12 (4 bedrooms, about 345-350 sqm) THB 29,240,000; Villa 12A (3 bedrooms, about 391 sqm) THB 31,665,000. Other resale villas in the estate are quoted at THB 35.0-44.25 million, depending on plot, size (306-350 sqm) and view."
 }
