@@ -957,5 +957,6 @@
   "sale.seo.q3": "La proprietà è freehold o leasehold?",
   "sale.seo.a3": "I costruttori indicano freehold per {fh} progetti e leasehold per {lh}. Il titolo dipende dal progetto e dall’unità: fatelo confermare per iscritto e da un avvocato indipendente prima di prenotare.",
   "sale.seo.q4": "Come ottengo listino prezzi e disponibilità?",
-  "sale.seo.a4": "Inviateci il nome del progetto su WhatsApp. Rispondiamo con il listino aggiornato, la disponibilità e, se il costruttore li ha pubblicati, le planimetrie."
+  "sale.seo.a4": "Inviateci il nome del progetto su WhatsApp. Rispondiamo con il listino aggiornato, la disponibilità e, se il costruttore li ha pubblicati, le planimetrie.",
+  "sale.seo.condos": "Solo condomini"
 }

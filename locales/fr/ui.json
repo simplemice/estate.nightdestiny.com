@@ -957,5 +957,6 @@
   "sale.seo.q3": "Le bien est-il en freehold ou en leasehold ?",
   "sale.seo.a3": "Les promoteurs indiquent le freehold pour {fh} programmes et le leasehold pour {lh}. Le titre dépend du programme et du lot : faites-le confirmer par écrit et par un avocat indépendant avant de réserver.",
   "sale.seo.q4": "Comment obtenir la grille de prix et les disponibilités ?",
-  "sale.seo.a4": "Envoyez-nous le nom du programme sur WhatsApp. Nous répondons avec la grille de prix actuelle, les disponibilités et, lorsque le promoteur les a publiés, les plans."
+  "sale.seo.a4": "Envoyez-nous le nom du programme sur WhatsApp. Nous répondons avec la grille de prix actuelle, les disponibilités et, lorsque le promoteur les a publiés, les plans.",
+  "sale.seo.condos": "Voir uniquement les condominiums"
 }

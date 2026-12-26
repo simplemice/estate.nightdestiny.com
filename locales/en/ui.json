@@ -914,5 +914,6 @@
   "sale.seo.q3": "Is the property freehold or leasehold?",
   "sale.seo.a3": "Developers state freehold for {fh} projects and leasehold for {lh}. The title depends on the project and the unit, so confirm it in writing and with an independent lawyer before you reserve.",
   "sale.seo.q4": "How do I get a price list and availability?",
-  "sale.seo.a4": "Send us the project name on WhatsApp. We reply with the current price list, availability and, where the developer has published them, floor plans."
+  "sale.seo.a4": "Send us the project name on WhatsApp. We reply with the current price list, availability and, where the developer has published them, floor plans.",
+  "sale.seo.condos": "See condominium developments only"
 }

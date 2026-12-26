@@ -943,6 +943,7 @@ function saleSeo() {
 		<h2 class="sec-h">${T('sale.seo.h')}</h2>
 		<p>${T('sale.seo.p1', P)}</p>
 		<p>${T('sale.seo.p2')} ${links}.</p>
+		<p><a href="${lp('/properties/condos/')}">${T('sale.seo.condos')}</a></p>
 		<h3 class="sec-h">${T('sale.seo.fh')}</h3>
 		<div class="faq-list">${faq.map(([q, a]) => `<details><summary>${esc(q)}</summary><p>${esc(a)}</p></details>`).join('')}</div>
 	</div></section>${jsonLd({ '@context': 'https://schema.org', '@type': 'FAQPage', inLanguage: LANG_META[LANG].htmlLang, mainEntity: faq.map(([q, a]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: a } })) })}`;
@@ -1923,7 +1924,7 @@ function buildLanguage(lang) {
   const propCrumbs = (l) => [['/', T('nav.home')], ...(l ? [['/properties/', T('crumb.phuket_property')], ['', T(`crumb.${l}`)]] : [['', T('crumb.phuket_property')]])];
   CATALOGS.forEach((c) => {
     const k = `cat.${c.key}`;
-    out(`${c.path.slice(1)}index.html`, catalogPage({ key: c.key, pathname: c.path, ttl: I.has(`${k}.ttl`) ? T(`${k}.ttl`) : undefined, h1: T(`${k}.h1`), sub: T(`${k}.sub`), desc: T(`${k}.desc`), list: c.list(), lock: c.lock, active: c.active, crumbs: propCrumbs(c.crumb && c.crumb.toLowerCase()), noindex: true })); // legacy /properties/ catalogue: kept so old links work, but noindex and out of the menu/sitemap (priced projects live on /sale/, unpriced on /projects/)
+    out(`${c.path.slice(1)}index.html`, catalogPage({ key: c.key, pathname: c.path, ttl: I.has(`${k}.ttl`) ? T(`${k}.ttl`) : undefined, h1: T(`${k}.h1`), sub: T(`${k}.sub`), desc: T(`${k}.desc`), list: c.list(), lock: c.lock, active: c.active, crumbs: propCrumbs(c.crumb && c.crumb.toLowerCase()), noindex: c.key !== 'condos' })); // legacy /properties/ catalogue: kept so old links work, noindex and out of the menu/sitemap, except /properties/condos/ (indexed again 2026-12-26 on owner request: it ranks for generic condo queries)
   });
   out('locations/index.html', locationsHub());
   LOCS.forEach((g) => out(`locations/${g.slug}/index.html`, locationPage(g)));
@@ -1967,6 +1968,7 @@ const urls = [
   ['/projects/', latest(projL.filter((x) => !facts(x).price)), 'weekly', '0.9'],
   ['/locations/', [...LOCS.map(locMod), ...OTHER_LOCS.map((g) => latest(g.projects))].sort().pop(), 'weekly', '0.8'],
   ...LOCS.map((g) => [g.url, locMod(g), 'weekly', '0.8']),
+  ['/properties/condos/', latest(projL.filter((x) => x.category === 'Condominium')), 'weekly', '0.7'],
   ['/about/', latest(allListings), 'yearly', '0.4'],
   ['/contact/', latest(allListings), 'yearly', '0.5'],
   ['/guides/', LANGS.map((l) => Object.values(LOCALES[l].over.guides).map((x) => x.modified).filter(Boolean)).flat().sort().pop() || today, 'monthly', '0.6', null, LANGS.filter((l) => Object.keys(LOCALES[l].over.guides).length)],

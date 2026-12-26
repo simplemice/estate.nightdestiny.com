@@ -35,5 +35,6 @@ Disallow: /PROJECT_VIDEO.md
 Disallow: /*?request=
 # Note: /properties/ is intentionally NOT blocked. It is a legacy catalogue (noindex, not in the sitemap),
 # and crawlers must be able to fetch it to see the noindex and drop the old URLs from the index.
+# Exception: /properties/condos/ is indexable and in the sitemap (2026-12-26).
 
 Sitemap: https://estate.nightdestiny.com/sitemap.xml
