@@ -96,6 +96,32 @@
  "sale": [],
  "projects": [
   {
+   "slug": "angsana-beach-residences-astrea",
+   "url": "/projects/angsana-beach-residences-astrea/",
+   "kind": "project",
+   "title": "Angsana Beach Residences Astrea",
+   "location": "Laguna Phuket (near Bang Tao)",
+   "type": "Branded lagoon-front duplex residences with private pools",
+   "price": null,
+   "currency": "THB",
+   "cover": "/assets/images/projects/angsana-beach-residences-astrea/angsana-beach-residences-astrea-lagoon-front-duplex-residences-aerial.jpg",
+   "publishedAt": "2026-12-27",
+   "featured": false
+  },
+  {
+   "slug": "escape-phuket-cherngtalay",
+   "url": "/projects/escape-phuket-cherngtalay/",
+   "kind": "project",
+   "title": "Escape Phuket Cherngtalay",
+   "location": "Cherngtalay, Thalang, Phuket",
+   "type": "Low-rise condominium (Origin Stylish Collection)",
+   "price": 2890000,
+   "currency": "THB",
+   "cover": "/assets/images/projects/escape-phuket-cherngtalay/escape-phuket-cherngtalay-arrival-court-render.jpg",
+   "publishedAt": "2026-12-27",
+   "featured": false
+  },
+  {
    "slug": "cewa-rawai-by-sansiri",
    "url": "/projects/cewa-rawai-by-sansiri/",
    "kind": "project",

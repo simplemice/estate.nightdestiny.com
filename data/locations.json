@@ -143,6 +143,12 @@
   ]
  },
  {
+  "name": "Cherngtalay, Thalang, Phuket",
+  "projects": [
+   "escape-phuket-cherngtalay"
+  ]
+ },
+ {
   "name": "Choeng Thale (Laguna Lakelands)",
   "projects": [
    "skypark-elara-lakelands"
@@ -234,6 +240,7 @@
  {
   "name": "Laguna Phuket (near Bang Tao)",
   "projects": [
+   "angsana-beach-residences-astrea",
    "angsana-golf-residences-topaz"
   ]
  },

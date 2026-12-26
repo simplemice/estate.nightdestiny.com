@@ -1,5 +1,63 @@
 [
  {
+  "id": "angsana-beach-residences-astrea",
+  "name": "Angsana Beach Residences Astrea",
+  "url": "/projects/angsana-beach-residences-astrea/",
+  "category": "Condominium",
+  "propertyType": "Branded lagoon-front duplex residences with private pools",
+  "developer": "Banyan Group Residences (Banyan Group)",
+  "location": "Laguna Phuket (near Bang Tao)",
+  "startingPrice": null,
+  "currency": "THB",
+  "priceStatus": "on-request",
+  "bedrooms": [
+   3,
+   3
+  ],
+  "bathrooms": [
+   null,
+   null
+  ],
+  "builtUpArea": [
+   235,
+   302
+  ],
+  "status": "Pre-sale",
+  "completionDate": null,
+  "cover": "/assets/images/projects/angsana-beach-residences-astrea/angsana-beach-residences-astrea-lagoon-front-duplex-residences-aerial.jpg",
+  "imageCount": 9,
+  "lastVerified": "2026-12-27"
+ },
+ {
+  "id": "escape-phuket-cherngtalay",
+  "name": "Escape Phuket Cherngtalay",
+  "url": "/projects/escape-phuket-cherngtalay/",
+  "category": "Condominium",
+  "propertyType": "Low-rise condominium (Origin Stylish Collection)",
+  "developer": "Origin Property PCL",
+  "location": "Cherngtalay, Thalang, Phuket",
+  "startingPrice": 2890000,
+  "currency": "THB",
+  "priceStatus": "advertised",
+  "bedrooms": [
+   1,
+   2
+  ],
+  "bathrooms": [
+   1,
+   2
+  ],
+  "builtUpArea": [
+   25.15,
+   56.8
+  ],
+  "status": "Pre-sale",
+  "completionDate": "May 2030 (expected)",
+  "cover": "/assets/images/projects/escape-phuket-cherngtalay/escape-phuket-cherngtalay-arrival-court-render.jpg",
+  "imageCount": 11,
+  "lastVerified": "2026-12-27"
+ },
+ {
   "id": "cewa-rawai-by-sansiri",
   "name": "CEWA RAWAI by Sansiri",
   "url": "/projects/cewa-rawai-by-sansiri/",

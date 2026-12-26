@@ -1,0 +1,265 @@
+{
+  "name": "Escape Phuket Cherngtalay",
+  "published": true,
+  "featured": false,
+  "publishedAt": "2026-12-27",
+  "developer": "Origin Property PCL",
+  "category": "Condominium",
+  "projectType": "Low-rise condominium (Origin Stylish Collection)",
+  "location": "Cherngtalay, Thalang, Phuket",
+  "area": "Cherng Talay",
+  "neighbourhood": "Near Boat Avenue, Bang Tao",
+  "nearbyAreas": [
+    "Bang Tao",
+    "Laguna"
+  ],
+  "locationStatus": "verified",
+  "constructionStatus": "Pre-sale",
+  "totalUnits": "572 residential units + 1 shop",
+  "floors": "3 residential buildings of 8 floors (A: 215 units + 1 shop, B: 217, C: 140) and a 1-storey clubhouse",
+  "parking": "About 35% of units (about 201 spaces)",
+  "completionDate": "May 2030 (expected)",
+  "currency": "THB",
+  "startingPrice": 2890000,
+  "priceStatus": "advertised",
+  "priceType": "Developer starting price",
+  "priceNote": "Starting price announced by Origin Property at launch: THB 2,890,000. The developer has not published a price list by unit type.",
+  "priceSourceUrl": "https://origin.co.th/th/news/origin-launch-escape-phuket-cherngtalay",
+  "lastVerified": "2026-12-27",
+  "bedroomsMin": 0,
+  "bedroomsMax": 2,
+  "builtUpMin": 25.15,
+  "builtUpMax": 56.8,
+  "website": "https://origin.co.th/en/condo/escape-phuket-cherngtalay",
+  "shortDescription": "Escape Phuket Cherngtalay is a low-rise condominium by Origin Property near Boat Avenue in Cherngtalay: 572 studios to 2-bedroom homes of 25 to 57 sqm with a wellness and sport lifestyle concept, from THB 2.89 million.",
+  "cardDescription": "Low-rise condo near Boat Avenue: 572 studios to 2-bedroom homes of 25-57 sqm, sky pickleball court, pools and gym, from THB 2.89M.",
+  "seoTitle": "Escape Phuket Cherngtalay: Condos near Boat Avenue, 2.89M",
+  "seoDescription": "Escape Phuket Cherngtalay by Origin: 572 studio to 2-bedroom condos of 25-57 sqm near Boat Avenue, with pools, gym and sky pickleball. From THB 2.89M.",
+  "primaryKeyword": "Escape Phuket Cherngtalay",
+  "secondaryKeywords": [
+    "condos for sale Cherngtalay",
+    "condo near Boat Avenue Phuket",
+    "Origin Property Phuket condominium",
+    "studio condo Phuket from 2.89 million"
+  ],
+  "alternateNames": [
+    "Escape Phuket",
+    "Escape Cherngtalay",
+    "Escape Phuket Choeng Thale"
+  ],
+  "description": "Escape Phuket Cherngtalay is a low-rise condominium by Origin Property PCL in Cherngtalay, Thalang district, about 500 m from Boat Avenue and a short drive from Bang Tao Beach. Origin launched it in December 2026 under its Origin Stylish Collection and markets it around a wellness and sport lifestyle. Reservations opened to invited clients at a VVIP Day and first-booking event on 3-5 December 2026.\nThe project stands on a plot of about 4 rai (4-3-37.5 rai) and has three residential buildings of eight floors, with 215 homes and one shop in Building A, 217 in Building B and 140 in Building C, plus a one-storey clubhouse: 572 residential units in total. Parking is planned for about 35% of units. Homes are a 25 sqm studio, one-bedroom Smart Closet and Smart Living layouts of 25 to 27 sqm, a 34.7 sqm One Bedroom Plus and a 56.8 sqm two-bedroom. Origin announces prices from THB 2,890,000.\nThe facilities listed by the developer include a welcome garden, a lap pool, a loop pool, a kids' pool and a water therapeutic pool, a jogging track, a co-working space and meeting room, a sauna, ice bath and social bar, two gyms (cardio and weights, and hybrid training), a yoga room, a sky pickleball court, a sunrise scape, a main lobby and a pet area in Building C, with 24-hour CCTV, smart access control and 24-hour security.\nAccording to the brochure the construction permit application is in progress; construction is expected to start in July 2028 and finish in May 2030. The project will be registered as a condominium once construction is complete, and pets are allowed in Building C under the juristic-person rules. The ownership structure for foreign buyers and the payment schedule have not been published, so we do not state them; ask us for the developer's written terms.",
+  "facilities": [
+    "Welcome garden",
+    "Lap pool, loop pool and kids' pool",
+    "Water therapeutic pool",
+    "Jogging track",
+    "Clubhouse",
+    "Co-working space and meeting room",
+    "Sauna and ice bath",
+    "Social bar",
+    "Gym (cardio and weights)",
+    "Gym (hybrid training)",
+    "Yoga room",
+    "Sky pickleball court",
+    "Sunrise scape",
+    "Main lobby",
+    "Pawground pet area (Building C)",
+    "24-hour CCTV, smart access control and 24-hour security"
+  ],
+  "unitTypes": [
+    {
+      "name": "Studio",
+      "bedrooms": 0,
+      "bathrooms": 1,
+      "size": "25.15",
+      "availability": "Pre-sale"
+    },
+    {
+      "name": "1 Bedroom Smart Closet",
+      "bedrooms": 1,
+      "bathrooms": 1,
+      "size": "25.25",
+      "availability": "Pre-sale"
+    },
+    {
+      "name": "1 Bedroom Smart Living",
+      "bedrooms": 1,
+      "bathrooms": 1,
+      "size": "27.25",
+      "availability": "Pre-sale"
+    },
+    {
+      "name": "1 Bedroom Plus",
+      "bedrooms": 1,
+      "bathrooms": 1,
+      "size": "34.7",
+      "availability": "Pre-sale"
+    },
+    {
+      "name": "2 Bedroom",
+      "bedrooms": 2,
+      "bathrooms": 2,
+      "size": "56.8",
+      "availability": "Pre-sale"
+    }
+  ],
+  "priceListNote": "The developer has not published prices by unit type. THB 2,890,000 is the starting price announced at launch.",
+  "paymentPlan": [
+    "Payment terms not yet published by the developer."
+  ],
+  "nearby": [
+    {
+      "place": "Boat Avenue",
+      "distance": "500 m",
+      "mode": "unspecified"
+    },
+    {
+      "place": "Porto de Phuket",
+      "distance": "500 m",
+      "mode": "unspecified"
+    },
+    {
+      "place": "Plaza Del Ma",
+      "distance": "750 m",
+      "mode": "unspecified"
+    },
+    {
+      "place": "Boat Avenue Park & Playground",
+      "distance": "1.1 km",
+      "mode": "unspecified"
+    },
+    {
+      "place": "HomePro",
+      "distance": "1.3 km",
+      "mode": "unspecified"
+    },
+    {
+      "place": "Bangkok Hospital Clinic Bangtao",
+      "distance": "2 km",
+      "mode": "unspecified"
+    },
+    {
+      "place": "HeadStart International School (Cherngtalay Campus)",
+      "distance": "2.2 km",
+      "mode": "unspecified"
+    },
+    {
+      "place": "Bang Tao Night Market",
+      "distance": "2.2 km",
+      "mode": "unspecified"
+    },
+    {
+      "place": "Kajonkiet Cherngtalay School",
+      "distance": "2.3 km",
+      "mode": "unspecified"
+    },
+    {
+      "place": "Bang Tao Beach",
+      "distance": "2.4 km",
+      "mode": "unspecified"
+    },
+    {
+      "place": "Catch Beach Club",
+      "distance": "3.5 km",
+      "mode": "unspecified"
+    },
+    {
+      "place": "Laguna Golf Phuket",
+      "distance": "3.4 km",
+      "mode": "unspecified"
+    },
+    {
+      "place": "Surin Beach",
+      "distance": "4.9 km",
+      "mode": "unspecified"
+    },
+    {
+      "place": "Laem Son (Pineapple Beach)",
+      "distance": "6.3 km",
+      "mode": "unspecified"
+    }
+  ],
+  "faq": [
+    {
+      "question": "What is Escape Phuket Cherngtalay?",
+      "answer": "A low-rise condominium by Origin Property in Cherngtalay, Thalang, about 500 m from Boat Avenue: three 8-floor buildings with 572 residential units and 1 shop, plus a clubhouse, on about 4 rai. It is marketed around a wellness and sport lifestyle."
+    },
+    {
+      "question": "How much do the condos cost?",
+      "answer": "Origin Property announced a starting price of THB 2,890,000 at launch. A price list by unit type has not been published, so ask us for current prices and availability."
+    },
+    {
+      "question": "What unit sizes are available?",
+      "answer": "Studio 25.15 sqm, 1 Bedroom Smart Closet 25.25 sqm, 1 Bedroom Smart Living 27.25 sqm, 1 Bedroom Plus 34.70 sqm and 2 Bedroom 56.80 sqm, according to the developer's unit plans. Layouts and areas may change."
+    },
+    {
+      "question": "When will it be completed?",
+      "answer": "The brochure states that the construction permit application is in progress, that construction is expected to start in July 2028 and that completion is expected in May 2030."
+    },
+    {
+      "question": "Is it freehold or leasehold, and what is the payment plan?",
+      "answer": "Origin has not published the ownership structure for foreign buyers or the payment schedule. Ask for the written terms and the title details, and have them checked by an independent lawyer, before reserving."
+    },
+    {
+      "question": "Is Escape Phuket Cherngtalay pet-friendly?",
+      "answer": "Pets are allowed in Building C under the juristic-person rules, where a Pawground pet area is planned."
+    },
+    {
+      "question": "What is nearby?",
+      "answer": "The developer lists Boat Avenue and Porto de Phuket about 500 m away, Plaza Del Ma 750 m, Bang Tao Beach 2.4 km, Laguna Golf Phuket 3.4 km, Bangkok Hospital Clinic Bangtao 2 km and HeadStart International School 2.2 km."
+    }
+  ],
+  "relatedProjects": [
+    "origin-residences-phuket-bangtao",
+    "the-base-cherngtalay",
+    "naturale-cherng-talay"
+  ],
+  "images": [
+    "/assets/images/projects/escape-phuket-cherngtalay/escape-phuket-cherngtalay-arrival-court-render.jpg",
+    "/assets/images/projects/escape-phuket-cherngtalay/escape-phuket-cherngtalay-aquascape-pool-garden-render.jpg",
+    "/assets/images/projects/escape-phuket-cherngtalay/escape-phuket-cherngtalay-lagoon-pool-and-clubhouse-render.jpg",
+    "/assets/images/projects/escape-phuket-cherngtalay/escape-phuket-cherngtalay-welcome-garden-render.jpg",
+    "/assets/images/projects/escape-phuket-cherngtalay/escape-phuket-cherngtalay-wellness-club-sauna-ice-bath-render.jpg",
+    "/assets/images/projects/escape-phuket-cherngtalay/escape-phuket-cherngtalay-sky-pickleball-court-render.jpg",
+    "/assets/images/projects/escape-phuket-cherngtalay/escape-phuket-cherngtalay-gym-cardio-and-weights-render.jpg",
+    "/assets/images/projects/escape-phuket-cherngtalay/escape-phuket-cherngtalay-co-working-lounge-render.jpg",
+    "/assets/images/projects/escape-phuket-cherngtalay/escape-phuket-cherngtalay-two-bedroom-interior-render.jpg",
+    "/assets/images/projects/escape-phuket-cherngtalay/escape-phuket-cherngtalay-studio-interior-render.jpg"
+  ],
+  "cover": "/assets/images/projects/escape-phuket-cherngtalay/escape-phuket-cherngtalay-arrival-court-render.jpg",
+  "imageCaptions": [
+    "Render: arrival court and main entrance",
+    "Render: aquascape pool and garden from above",
+    "Render: pool, clubhouse and gardens",
+    "Render: welcome garden",
+    "Render: wellness club with sauna and ice bath",
+    "Render: sky pickleball court with mountain view",
+    "Render: gym, cardio and weights area",
+    "Render: co-working lounge",
+    "Render: two-bedroom unit interior",
+    "Render: studio interior"
+  ],
+  "imageCredit": "Developer renders (computer graphics for advertising) from the official Origin Property project page and brochure. Design, layouts and areas may change without notice.",
+  "imagesStatus": "available",
+  "floorPlans": [
+    "/assets/images/floorplans/escape-phuket-cherngtalay/escape-phuket-cherngtalay-unit-plans-studio-to-2-bedroom.jpg",
+    "/assets/images/floorplans/escape-phuket-cherngtalay/escape-phuket-cherngtalay-master-plan-ground-floor.jpg",
+    "/assets/images/floorplans/escape-phuket-cherngtalay/escape-phuket-cherngtalay-typical-floor-plan-3rd-8th-floor.jpg"
+  ],
+  "floorPlanCaptions": [
+    "Unit plans: studio 25.15 sqm to 2-bedroom 56.80 sqm",
+    "Master plan, ground floor",
+    "Master plan, 3rd to 8th floor"
+  ],
+  "sources": [
+    {
+      "label": "Origin Property: Escape Phuket Cherngtalay",
+      "url": "https://origin.co.th/en/condo/escape-phuket-cherngtalay"
+    },
+    {
+      "label": "Origin Property launch announcement (Thai)",
+      "url": "https://origin.co.th/th/news/origin-launch-escape-phuket-cherngtalay"
+    }
+  ],
+  "researchNotes": "2026-12-27 research. OFFICIAL: origin.co.th project page (rendered in browser; SPA) + official brochure PDF + Thai launch announcement: 4-3-37.5 rai (1,937.5 sq.wa), 3 buildings x 8 floors (A 215 units + 1 shop, B 217, C 140) = 572 + 1 shop, 1-storey clubhouse, parking about 201 lots (35%), project value over THB 2,030M, starting price THB 2.89M, unit areas per brochure 25.15 / 25.25 / 27.25 / 34.70 / 56.80 sqm, construction permit application in progress, construction expected July 2028, completion May 2030, pets allowed in Building C, VVIP Day and 1st Booking 3-5 Dec 2026, project company Park Luxury Co., Ltd. (land owner Britania SPV 28 Co., Ltd.), registered condominium after construction. Facilities and distances as listed on the official page. Bathrooms read from the official unit plans (1 for studio and 1-bedroom types, 2 for the 2-bedroom). NOT PUBLISHED / left empty: prices by unit type, payment schedule, freehold/leasehold for foreigners. 'The 1st Wellness & Sport Lifestyle Condo in Phuket' is developer marketing and is not repeated as fact. FazWaz page did not load content; not used. Images: official renders only (cover and banner images with promo text overlays and the FazWaz copies were not used)."
+}
