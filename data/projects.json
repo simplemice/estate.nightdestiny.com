@@ -7,23 +7,23 @@
   "propertyType": "Branded lagoon-front duplex residences with private pools",
   "developer": "Banyan Group Residences (Banyan Group)",
   "location": "Laguna Phuket (near Bang Tao)",
-  "startingPrice": null,
+  "startingPrice": 61480000,
   "currency": "THB",
-  "priceStatus": "on-request",
+  "priceStatus": "advertised",
   "bedrooms": [
    3,
    3
   ],
   "bathrooms": [
-   null,
-   null
+   3,
+   3
   ],
   "builtUpArea": [
    235,
    302
   ],
   "status": "Pre-sale",
-  "completionDate": null,
+  "completionDate": "Q4 2030 (expected)",
   "cover": "/assets/images/projects/angsana-beach-residences-astrea/angsana-beach-residences-astrea-lagoon-front-duplex-residences-aerial.jpg",
   "imageCount": 9,
   "lastVerified": "2026-12-27"

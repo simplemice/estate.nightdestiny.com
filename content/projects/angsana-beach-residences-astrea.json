@@ -15,10 +15,10 @@
   "locationStatus": "verified",
   "constructionStatus": "Pre-sale",
   "totalUnits": "12 (first release, Astrea)",
-  "floors": "Four levels with a private rooftop in each residence",
+  "floors": "Two 4-storey buildings, penthouses with a private roof",
   "currency": "THB",
-  "priceStatus": "on-request",
-  "priceNote": "Banyan Group Residences has not published a price list for Astrea. Ask us for the current prices and availability.",
+  "priceStatus": "advertised",
+  "priceNote": "Indicative launch prices from market sources, not confirmed by the developer: leasehold from THB 61.48 million, freehold from THB 71.3 million. Confirm current prices and availability before reserving.",
   "lastVerified": "2026-12-27",
   "bedroomsMin": 3,
   "bedroomsMax": 3,
@@ -27,9 +27,9 @@
   "privatePool": "yes",
   "website": "https://www.banyangroupresidences.com/thailand/phuket/angsana-beach-residences",
   "shortDescription": "Angsana Beach Residences Astrea is the first release of a new Banyan Group Residences collection at Laguna Phuket: 12 three-bedroom duplex residences with private pools beside the lagoon, close to Bang Tao Beach.",
-  "cardDescription": "12 lagoon-front three-bedroom duplex residences with private pools at Laguna Phuket, 235-302 sqm, by Banyan Group Residences.",
+  "cardDescription": "12 lagoon-front three-bedroom duplex residences with private pools at Laguna Phuket, 235-302 sqm, from THB 61.5M (indicative).",
   "seoTitle": "Angsana Beach Residences Astrea: Laguna Duplex Pool Homes",
-  "seoDescription": "Angsana Beach Residences Astrea at Laguna Phuket: 12 three-bedroom duplex residences of 235-302 sqm with private pools by the lagoon, near Bang Tao Beach.",
+  "seoDescription": "Angsana Beach Residences Astrea, Laguna Phuket: 12 three-bedroom duplexes of 235-302 sqm with private pools by the lagoon. From THB 61.5M.",
   "primaryKeyword": "Angsana Beach Residences Astrea",
   "secondaryKeywords": [
     "Angsana Beach Residences Laguna Phuket",
@@ -42,7 +42,7 @@
     "Angsana Beach Residences Phuket",
     "Astrea Laguna Phuket"
   ],
-  "description": "Angsana Beach Residences Astrea is the first release of Angsana Beach Residences, a new collection of branded residences by Banyan Group Residences inside Laguna Phuket, the integrated resort community on Bang Tao Bay. Banyan Group announced the launch in December 2026. This first release has only 12 three-bedroom duplex residences, set along the edge of a lagoon with Bang Tao Beach close by.\nThe developer describes the design as inspired by a yacht marina: each residence is positioned like an individual yacht along the water and oriented towards the lagoon. Homes rise across four levels and finish with a private rooftop. Lower duplexes have open-plan living areas that extend onto balconies with their own pool and a barbecue area, while the duplex penthouses add rooftop pools with space for outdoor dining and relaxing; some penthouses also look over the Andaman Sea at sunset. Living spaces are double height, the facades are curved with full-height windows, and the bedrooms are split across both levels. Floor plans run from 235 to 302 sqm.\nOwners can use Laguna Phuket's facilities, which include Laguna Golf Phuket, spas, restaurants and the RAVA Beach Club, and the developer lists 24-hour concierge and property management, Sanctuary Club privileges and a Laguna Golf membership among the owner benefits. Owners may also rent their home through Banyan Living, Banyan Group's rental platform, while keeping control of their own use. Phuket International Airport is about 30 minutes away. Prices, bathrooms per unit, the completion date, the number of buildings and the ownership structure have not been published by the developer, so we do not state them; ask us for the current details. This is a separate, newer project from the older Angsana Beachfront Residences, and the 12 homes of this first release are not the total size of the wider Angsana Beach Residences development.",
+  "description": "Angsana Beach Residences Astrea is the first release of Angsana Beach Residences, a new collection of branded residences by Banyan Group Residences inside Laguna Phuket, the integrated resort community on Bang Tao Bay. Banyan Group announced the launch in December 2026. This first release has only 12 three-bedroom duplex residences, set along the edge of a lagoon with Bang Tao Beach close by.\nThe developer describes the design as inspired by a yacht marina: each residence is positioned like an individual yacht along the water and oriented towards the lagoon. Homes rise across four levels and finish with a private rooftop. Lower duplexes have open-plan living areas that extend onto balconies with their own pool and a barbecue area, while the duplex penthouses add rooftop pools with space for outdoor dining and relaxing; some penthouses also look over the Andaman Sea at sunset. Living spaces are double height, the facades are curved with full-height windows, and the bedrooms are split across both levels. Floor plans run from 235 to 302 sqm.\nThe developer gives floor plans of 235 to 302 sqm. According to market sources, the 235 sqm duplex on floors 1 and 2 has about 175 sqm of indoor space with three bedrooms and three bathrooms, a 35 sqm terrace and a 25 sqm private pool, and the 302 sqm penthouse on floors 3 and 4 has about 175 sqm indoors, a 20 sqm terrace, a 76 sqm private roof and a 31 sqm pool. Owners can use Laguna Phuket's facilities, which include Laguna Golf Phuket, spas, restaurants and the RAVA Beach Club, and the developer lists 24-hour concierge and property management, Sanctuary Club privileges and a Laguna Golf membership among the owner benefits. Owners may also rent their home through Banyan Living, Banyan Group's rental platform. Phuket International Airport is about 30 minutes away.\nPrices are indicative and come from market sources, not from Banyan: the 235 sqm duplex starts from THB 61.48 million leasehold or THB 71.3 million freehold, and the 302 sqm penthouse from THB 84.6 million leasehold or THB 98.2 million freehold. Completion is expected in Q4 2030, in two four-storey buildings. Ownership terms, payment schedule and bathrooms per unit have not been published by the developer, so confirm them in writing and have them checked by an independent lawyer before reserving. This is a separate, newer project from the older Angsana Beachfront Residences, and the 12 homes of this first release are not the total size of the wider development.",
   "facilities": [
     "Private swimming pool for every residence",
     "Private rooftop with pool, outdoor dining and barbecue area",
@@ -57,25 +57,34 @@
   ],
   "unitTypes": [
     {
-      "name": "3 bedroom duplex residence",
+      "name": "3 bedroom duplex residence (floors 1-2)",
       "bedrooms": 3,
-      "size": "235-302",
-      "availability": "First release: 12 residences"
+      "size": "235",
+      "price": 61480000,
+      "priceType": "Indicative price from (leasehold)",
+      "availability": "First release: 12 residences",
+      "bathrooms": 3
     },
     {
-      "name": "3 bedroom duplex penthouse",
+      "name": "3 bedroom duplex penthouse (floors 3-4 and roof)",
       "bedrooms": 3,
-      "size": "235-302",
-      "availability": "First release: 12 residences"
+      "size": "302",
+      "price": 84600000,
+      "priceType": "Indicative price from (leasehold)",
+      "availability": "First release: 12 residences",
+      "bathrooms": 3
     }
   ],
   "paymentPlan": [
-    "Payment terms not published by the developer."
+    "Reservation: THB 500,000",
+    "20% of the price: first payment after reservation",
+    "20% of the price: second payment",
+    "Indicative schedule from market sources, not confirmed by the developer; the binding schedule is set in the reservation and purchase agreements."
   ],
   "nearby": [
     {
       "place": "Bang Tao Beach",
-      "distance": "Moments away",
+      "distance": "About 400 m",
       "mode": "unspecified"
     },
     {
@@ -101,19 +110,19 @@
     },
     {
       "question": "How much does an Astrea residence cost?",
-      "answer": "Banyan Group Residences has not published a price list for Astrea. Ask us on WhatsApp for the current prices and availability."
+      "answer": "Indicative launch prices from market sources, not confirmed by Banyan: the 235 sqm duplex from THB 61.48 million leasehold or THB 71.3 million freehold, and the 302 sqm penthouse from THB 84.6 million leasehold or THB 98.2 million freehold. Ask us for current prices and availability."
     },
     {
       "question": "When will Astrea be completed?",
-      "answer": "No completion date has been published. We will update this page when the developer confirms one."
+      "answer": "Completion is expected in Q4 2030, according to market sources; the developer has not published a date yet. We will update this page when it confirms one."
     },
     {
       "question": "Is it freehold or leasehold?",
-      "answer": "The developer has not published the ownership structure for foreign buyers. Ask for the written terms and the title details, and have them checked by an independent lawyer, before reserving."
+      "answer": "Both options are quoted by market sources, with higher prices for freehold, but Banyan has not published the ownership structure for foreign buyers. Ask for the written terms and title details, and have them checked by an independent lawyer, before reserving."
     },
     {
       "question": "How many residences are there in total?",
-      "answer": "This first release has 12 residences. The total size of the wider Angsana Beach Residences development has not been published, and it should not be confused with the older Angsana Beachfront Residences."
+      "answer": "This first release has 12 residences in two four-storey buildings. The size of the wider Angsana Beach Residences development has not been published, and it should not be confused with the older Angsana Beachfront Residences."
     },
     {
       "question": "What do owners get at Laguna Phuket?",
@@ -149,9 +158,17 @@
   "imageCredit": "Developer renders (artist impressions) from the official Banyan Group Residences website. Design and finishes may change.",
   "imagesStatus": "available",
   "floorPlans": [
+    "/assets/images/floorplans/angsana-beach-residences-astrea/angsana-beach-residences-astrea-duplex-type-a-floor-plans.jpg",
+    "/assets/images/floorplans/angsana-beach-residences-astrea/angsana-beach-residences-astrea-duplex-type-b-floor-plans.jpg",
+    "/assets/images/floorplans/angsana-beach-residences-astrea/angsana-beach-residences-astrea-penthouse-type-c-floor-plans.jpg",
+    "/assets/images/floorplans/angsana-beach-residences-astrea/angsana-beach-residences-astrea-penthouse-type-d-floor-plans.jpg",
     "/assets/images/floorplans/angsana-beach-residences-astrea/angsana-beach-residences-astrea-laguna-phuket-master-plan.jpg"
   ],
   "floorPlanCaptions": [
+    "Duplex type A, floors 1-2, 235 sqm: ground and upper level",
+    "Duplex type B, floors 1-2, 235 sqm (mirrored layout): ground and upper level",
+    "Penthouse type C, floors 3-4 and roof, 302 sqm: two levels and private roof",
+    "Penthouse type D, floors 3-4 and roof, 302 sqm (mirrored layout): two levels and private roof",
     "Laguna Phuket master plan (generic, shows the resort area)"
   ],
   "sources": [
@@ -164,5 +181,13 @@
       "url": "https://www.banyangroupresidences.com/th/node/329"
     }
   ],
-  "researchNotes": "2026-12-27 research. OFFICIAL (banyangroupresidences.com project page + launch announcement dated 15 Dec 2026): first phase of Angsana Beach Residences; 12 three-bedroom duplex residences; private pool each; lagoon-facing; four levels plus private rooftop; floor plans 235-302 sqm; Laguna Phuket (1,000+ acres, 5 km coastline), Bang Tao Beach moments away, airport about 30 min; owner benefits (24 h concierge, Sanctuary Club, RAVA Beach Club, Laguna Golf membership, Laguna Advantage 1 year free property management); Banyan Living rental option. NOT PUBLISHED / left empty: price list, completion date, bathrooms per unit, number of buildings, total units of the wider development, freehold/leasehold, payment plan, per-unit floor plans (the official page shows only renders, an aerial site map and the generic Laguna master plan; e-brochure needs registration and was not requested). Do not confuse with the older Angsana Beachfront Residences. Web search found only copies of the same press release. FazWaz not checked for this project. Not on /sale/ because no price: listed on /projects/ (price on request), per owner rule."
+  "researchNotes": "2026-12-27 research. OFFICIAL (banyangroupresidences.com project page + launch announcement dated 15 Dec 2026): first phase of Angsana Beach Residences; 12 three-bedroom duplex residences; private pool each; lagoon-facing; four levels plus private rooftop; floor plans 235-302 sqm; Laguna Phuket (1,000+ acres, 5 km coastline), Bang Tao Beach moments away, airport about 30 min; owner benefits (24 h concierge, Sanctuary Club, RAVA Beach Club, Laguna Golf membership, Laguna Advantage 1 year free property management); Banyan Living rental option. AGENCY-SOURCED (supplied by owner 2026-12-27, from three regional agency sites; not confirmed by Banyan, site names not published): leasehold and freehold launch prices (duplex 235 sqm: leasehold 61.48-68.0M, freehold from 71.3M; penthouse 302 sqm: leasehold 84.6-93.6M, freehold 98.2-101.2M THB), completion Q4 2030, construction start Q1 2029, two 4-storey buildings, about 400 m to Bang Tao Beach, area split (175 sqm indoor, 35 terrace, 25 pool; penthouse 175 indoor, 20 terrace, 76 roof, 31 pool). Agency launch discounts (2M / 3M) NOT published. Published on site as indicative. STILL NOT PUBLISHED by developer: payment plan, bathrooms per unit, total units of the wider development, per-unit floor plans. Listed on /sale/ because the owner approved the indicative prices. 2026-12-27 floor plans (types A-D, two to three levels each) taken from the owner-supplied agency link (gekkothai.com), clean drawings, no watermark; three bathrooms per unit and 175 sqm indoor per the same agency data and lumithai.com. Payment: reservation 500,000 THB then 20% + 20% (agency example, balance not stated). Not Banyan-confirmed.",
+  "startingPrice": 61480000,
+  "priceType": "Indicative price from (leasehold)",
+  "priceListNote": "Indicative prices from market sources, not confirmed by the developer. 3-bedroom duplex of 235 sqm: leasehold THB 61.48-68.0 million, freehold from THB 71.3 million. 3-bedroom duplex penthouse of 302 sqm: leasehold THB 84.6-93.6 million, freehold THB 98.2-101.2 million. Prices depend on the unit and may change.",
+  "ownership": [
+    "Leasehold",
+    "Freehold"
+  ],
+  "completionDate": "Q4 2030 (expected)"
 }
