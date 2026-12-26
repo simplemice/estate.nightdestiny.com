@@ -22,8 +22,8 @@
   "currency": "THB",
   "startingPrice": 2890000,
   "priceStatus": "advertised",
-  "priceType": "Developer starting price",
-  "priceNote": "Starting price announced by Origin Property at launch: THB 2,890,000. The developer has not published a price list by unit type.",
+  "priceType": "Developer starting price (conditional promotion)",
+  "priceNote": "Starting price announced by Origin Property at launch: THB 2,890,000 for a studio, marked by the developer as a conditional promotional price. Prices by unit type are indicative launch ranges from market sources, not published by Origin; confirm current prices and availability before reserving.",
   "priceSourceUrl": "https://origin.co.th/th/news/origin-launch-escape-phuket-cherngtalay",
   "lastVerified": "2026-12-27",
   "bedroomsMin": 0,
@@ -47,7 +47,7 @@
     "Escape Cherngtalay",
     "Escape Phuket Choeng Thale"
   ],
-  "description": "Escape Phuket Cherngtalay is a low-rise condominium by Origin Property PCL in Cherngtalay, Thalang district, about 500 m from Boat Avenue and a short drive from Bang Tao Beach. Origin launched it in December 2026 under its Origin Stylish Collection and markets it around a wellness and sport lifestyle. Reservations opened to invited clients at a VVIP Day and first-booking event on 3-5 December 2026.\nThe project stands on a plot of about 4 rai (4-3-37.5 rai) and has three residential buildings of eight floors, with 215 homes and one shop in Building A, 217 in Building B and 140 in Building C, plus a one-storey clubhouse: 572 residential units in total. Parking is planned for about 35% of units. Homes are a 25 sqm studio, one-bedroom Smart Closet and Smart Living layouts of 25 to 27 sqm, a 34.7 sqm One Bedroom Plus and a 56.8 sqm two-bedroom. Origin announces prices from THB 2,890,000.\nThe facilities listed by the developer include a welcome garden, a lap pool, a loop pool, a kids' pool and a water therapeutic pool, a jogging track, a co-working space and meeting room, a sauna, ice bath and social bar, two gyms (cardio and weights, and hybrid training), a yoga room, a sky pickleball court, a sunrise scape, a main lobby and a pet area in Building C, with 24-hour CCTV, smart access control and 24-hour security.\nAccording to the brochure the construction permit application is in progress; construction is expected to start in July 2028 and finish in May 2030. The project will be registered as a condominium once construction is complete, and pets are allowed in Building C under the juristic-person rules. The ownership structure for foreign buyers and the payment schedule have not been published, so we do not state them; ask us for the developer's written terms.",
+  "description": "Escape Phuket Cherngtalay is a low-rise condominium by Origin Property PCL in Cherngtalay, Thalang district, about 500 m from Boat Avenue and a short drive from Bang Tao Beach. Origin launched it in December 2026 under its Origin Stylish Collection and markets it around a wellness and sport lifestyle. Reservations opened to invited clients at a VVIP Day and first-booking event on 3-5 December 2026.\nThe project stands on a plot of about 4 rai (4-3-37.5 rai) and has three residential buildings of eight floors, with 215 homes and one shop in Building A, 217 in Building B and 140 in Building C, plus a one-storey clubhouse: 572 residential units in total. Parking is planned for about 35% of units. Homes are a 25 sqm studio, one-bedroom Smart Closet and Smart Living layouts of 25 to 27 sqm, a 34.7 sqm One Bedroom Plus and a 56.8 sqm two-bedroom. Origin announces prices from THB 2,890,000, a conditional promotional starting price for a studio. According to market sources, indicative launch prices run from THB 2.89 to 4.12 million for a studio, THB 3.1 to 4.47 million for one-bedroom Smart Closet and Smart Living homes, THB 4.1 to 5.52 million for a One Bedroom Plus and THB 6.79 to 9.13 million for a two-bedroom. The common fee is quoted at THB 63 per sqm per month (THB 67 for pet-friendly units) and the sinking fund at THB 700 per sqm, paid once at handover.\nThe facilities listed by the developer include a welcome garden, a lap pool, a loop pool, a kids' pool and a water therapeutic pool, a jogging track, a co-working space and meeting room, a sauna, ice bath and social bar, two gyms (cardio and weights, and hybrid training), a yoga room, a sky pickleball court, a sunrise scape, a main lobby and a pet area in Building C, with 24-hour CCTV, smart access control and 24-hour security.\nAccording to the brochure the construction permit application is in progress; construction is expected to start in July 2028 and finish in May 2030. The project will be registered as a condominium once construction is complete, and pets are allowed in Building C under the juristic-person rules. The ownership structure for foreign buyers and the payment schedule have not been published, so we do not state them; ask us for the developer's written terms.",
   "facilities": [
     "Welcome garden",
     "Lap pool, loop pool and kids' pool",
@@ -72,38 +72,48 @@
       "bedrooms": 0,
       "bathrooms": 1,
       "size": "25.15",
-      "availability": "Pre-sale"
+      "availability": "Pre-sale",
+      "price": 2890000,
+      "priceType": "Indicative launch price from"
     },
     {
       "name": "1 Bedroom Smart Closet",
       "bedrooms": 1,
       "bathrooms": 1,
       "size": "25.25",
-      "availability": "Pre-sale"
+      "availability": "Pre-sale",
+      "price": 3100000,
+      "priceType": "Indicative launch price from"
     },
     {
       "name": "1 Bedroom Smart Living",
       "bedrooms": 1,
       "bathrooms": 1,
       "size": "27.25",
-      "availability": "Pre-sale"
+      "availability": "Pre-sale",
+      "price": 3220000,
+      "priceType": "Indicative launch price from"
     },
     {
       "name": "1 Bedroom Plus",
       "bedrooms": 1,
       "bathrooms": 1,
       "size": "34.7",
-      "availability": "Pre-sale"
+      "availability": "Pre-sale",
+      "price": 4100000,
+      "priceType": "Indicative launch price from"
     },
     {
       "name": "2 Bedroom",
       "bedrooms": 2,
       "bathrooms": 2,
       "size": "56.8",
-      "availability": "Pre-sale"
+      "availability": "Pre-sale",
+      "price": 6790000,
+      "priceType": "Indicative launch price from"
     }
   ],
-  "priceListNote": "The developer has not published prices by unit type. THB 2,890,000 is the starting price announced at launch.",
+  "priceListNote": "Indicative launch price ranges from market sources, not published by the developer: studio THB 2.89-4.12 million; 1 Bedroom Smart Closet THB 3.10-4.12 million; 1 Bedroom Smart Living THB 3.22-4.47 million; 1 Bedroom Plus THB 4.10-5.52 million; 2 Bedroom THB 6.79-9.13 million. Prices depend on the unit and may change.",
   "paymentPlan": [
     "Payment terms not yet published by the developer."
   ],
@@ -186,7 +196,7 @@
     },
     {
       "question": "How much do the condos cost?",
-      "answer": "Origin Property announced a starting price of THB 2,890,000 at launch. A price list by unit type has not been published, so ask us for current prices and availability."
+      "answer": "Origin Property announced a starting price of THB 2,890,000 for a studio, marked as a conditional promotional price. Indicative launch ranges from market sources: studio THB 2.89-4.12 million, one-bedroom THB 3.1-4.47 million, One Bedroom Plus THB 4.1-5.52 million, two-bedroom THB 6.79-9.13 million. Common fee THB 63 per sqm per month (THB 67 for pet-friendly units), sinking fund THB 700 per sqm. Ask us for current prices and availability."
     },
     {
       "question": "What unit sizes are available?",
@@ -261,5 +271,9 @@
       "url": "https://origin.co.th/th/news/origin-launch-escape-phuket-cherngtalay"
     }
   ],
-  "researchNotes": "2026-12-27 research. OFFICIAL: origin.co.th project page (rendered in browser; SPA) + official brochure PDF + Thai launch announcement: 4-3-37.5 rai (1,937.5 sq.wa), 3 buildings x 8 floors (A 215 units + 1 shop, B 217, C 140) = 572 + 1 shop, 1-storey clubhouse, parking about 201 lots (35%), project value over THB 2,030M, starting price THB 2.89M, unit areas per brochure 25.15 / 25.25 / 27.25 / 34.70 / 56.80 sqm, construction permit application in progress, construction expected July 2028, completion May 2030, pets allowed in Building C, VVIP Day and 1st Booking 3-5 Dec 2026, project company Park Luxury Co., Ltd. (land owner Britania SPV 28 Co., Ltd.), registered condominium after construction. Facilities and distances as listed on the official page. Bathrooms read from the official unit plans (1 for studio and 1-bedroom types, 2 for the 2-bedroom). NOT PUBLISHED / left empty: prices by unit type, payment schedule, freehold/leasehold for foreigners. 'The 1st Wellness & Sport Lifestyle Condo in Phuket' is developer marketing and is not repeated as fact. FazWaz page did not load content; not used. Images: official renders only (cover and banner images with promo text overlays and the FazWaz copies were not used)."
+  "researchNotes": "2026-12-27 research. OFFICIAL: origin.co.th project page (rendered in browser; SPA) + official brochure PDF + Thai launch announcement: 4-3-37.5 rai (1,937.5 sq.wa), 3 buildings x 8 floors (A 215 units + 1 shop, B 217, C 140) = 572 + 1 shop, 1-storey clubhouse, parking about 201 lots (35%), project value over THB 2,030M, starting price THB 2.89M, unit areas per brochure 25.15 / 25.25 / 27.25 / 34.70 / 56.80 sqm, construction permit application in progress, construction expected July 2028, completion May 2030, pets allowed in Building C, VVIP Day and 1st Booking 3-5 Dec 2026, project company Park Luxury Co., Ltd. (land owner Britania SPV 28 Co., Ltd.), registered condominium after construction. Facilities and distances as listed on the official page. Bathrooms read from the official unit plans (1 for studio and 1-bedroom types, 2 for the 2-bedroom). NOT PUBLISHED / left empty: prices by unit type, payment schedule, freehold/leasehold for foreigners. 'The 1st Wellness & Sport Lifestyle Condo in Phuket' is developer marketing and is not repeated as fact. FazWaz page did not load content; not used. Images: official renders only (cover and banner images with promo text overlays and the FazWaz copies were not used). 2026-12-27 owner-supplied market price list added as INDICATIVE (not published by Origin; site names not published): ranges by type (studio 2.89-4.12M, 1BR Smart Closet 3.10-4.12M, Smart Living 3.22-4.47M, 1BR Plus 4.10-5.52M, 2BR 6.79-9.13M THB; averages not published), common fee 63 THB/sqm/month (67 pet-friendly), sinking fund 700 THB/sqm. 2.89M start price is a conditional promotion per developer. Official brochure kept where lists differ: unit areas 25.15/25.25/27.25/34.70/56.80 (list says 25/25/27/34/56), completion May 2030 (list says Dec 2029), plot 4-3-37.5 rai (list says ~4.75). iBooking page (origin.co.th/ibooking, ESC01) is client-rendered, no prices read.",
+  "extraCosts": [
+    "Common fee: THB 63 per sqm per month (THB 67 per sqm for pet-friendly units)",
+    "Sinking fund: THB 700 per sqm, one-time at handover"
+  ]
 }

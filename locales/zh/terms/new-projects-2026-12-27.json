@@ -88,5 +88,11 @@
   "Reservation: THB 500,000": "预订费：500,000 泰铢",
   "20% of the price: first payment after reservation": "价格的 20%：预订后首期付款",
   "20% of the price: second payment": "价格的 20%：第二期付款",
-  "Indicative schedule from market sources, not confirmed by the developer; the binding schedule is set in the reservation and purchase agreements.": "参考付款计划来自市场渠道，开发商尚未确认；具有约束力的付款计划以预订合同和买卖合同为准。"
+  "Indicative schedule from market sources, not confirmed by the developer; the binding schedule is set in the reservation and purchase agreements.": "参考付款计划来自市场渠道，开发商尚未确认；具有约束力的付款计划以预订合同和买卖合同为准。",
+  "Developer starting price (conditional promotion)": "开发商起价（限定促销）",
+  "Indicative launch price from": "发布参考价起",
+  "Starting price announced by Origin Property at launch: THB 2,890,000 for a studio, marked by the developer as a conditional promotional price. Prices by unit type are indicative launch ranges from market sources, not published by Origin; confirm current prices and availability before reserving.": "Origin Property 发布时公布的起价：开间 2,890,000 泰铢，开发商标注为有条件促销价。按户型的价格为市场渠道的参考发布价区间，Origin 未公布；预订前请确认当前价格和房源。",
+  "Indicative launch price ranges from market sources, not published by the developer: studio THB 2.89-4.12 million; 1 Bedroom Smart Closet THB 3.10-4.12 million; 1 Bedroom Smart Living THB 3.22-4.47 million; 1 Bedroom Plus THB 4.10-5.52 million; 2 Bedroom THB 6.79-9.13 million. Prices depend on the unit and may change.": "参考发布价区间来自市场渠道，开发商未公布：开间 289–412 万泰铢；一卧 Smart Closet 310–412 万泰铢；一卧 Smart Living 322–447 万泰铢；One Bedroom Plus 410–552 万泰铢；两卧 679–913 万泰铢。价格因单元而异，可能调整。",
+  "Common fee: THB 63 per sqm per month (THB 67 per sqm for pet-friendly units)": "公共维护费：每月每平方米 63 泰铢（允许养宠物的单元每平方米 67 泰铢）",
+  "Sinking fund: THB 700 per sqm, one-time at handover": "维修基金：每平方米 700 泰铢，交付时一次性缴纳"
 }

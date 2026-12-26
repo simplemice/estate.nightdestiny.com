@@ -88,5 +88,11 @@
   "Reservation: THB 500,000": "Бронирование: 500 000 THB",
   "20% of the price: first payment after reservation": "20% цены: первый платёж после бронирования",
   "20% of the price: second payment": "20% цены: второй платёж",
-  "Indicative schedule from market sources, not confirmed by the developer; the binding schedule is set in the reservation and purchase agreements.": "Ориентировочный график из рыночных источников, не подтверждён застройщиком; обязательный график устанавливается в договорах бронирования и купли-продажи."
+  "Indicative schedule from market sources, not confirmed by the developer; the binding schedule is set in the reservation and purchase agreements.": "Ориентировочный график из рыночных источников, не подтверждён застройщиком; обязательный график устанавливается в договорах бронирования и купли-продажи.",
+  "Developer starting price (conditional promotion)": "Стартовая цена застройщика (условная акция)",
+  "Indicative launch price from": "Ориентировочная цена запуска от",
+  "Starting price announced by Origin Property at launch: THB 2,890,000 for a studio, marked by the developer as a conditional promotional price. Prices by unit type are indicative launch ranges from market sources, not published by Origin; confirm current prices and availability before reserving.": "Стартовая цена, объявленная Origin Property при запуске: 2 890 000 THB за студию, отмечена застройщиком как условная акционная цена. Цены по типам квартир — ориентировочные диапазоны запуска из рыночных источников, Origin их не публиковала; перед бронированием уточните актуальные цены и наличие.",
+  "Indicative launch price ranges from market sources, not published by the developer: studio THB 2.89-4.12 million; 1 Bedroom Smart Closet THB 3.10-4.12 million; 1 Bedroom Smart Living THB 3.22-4.47 million; 1 Bedroom Plus THB 4.10-5.52 million; 2 Bedroom THB 6.79-9.13 million. Prices depend on the unit and may change.": "Ориентировочные диапазоны цен запуска из рыночных источников, застройщик их не публиковал: студия 2,89–4,12 млн THB; 1 спальня Smart Closet 3,10–4,12 млн THB; 1 спальня Smart Living 3,22–4,47 млн THB; 1 спальня Plus 4,10–5,52 млн THB; 2 спальни 6,79–9,13 млн THB. Цены зависят от квартиры и могут измениться.",
+  "Common fee: THB 63 per sqm per month (THB 67 per sqm for pet-friendly units)": "Сервисный сбор: 63 THB за кв. м в месяц (67 THB за кв. м для квартир, где разрешены животные)",
+  "Sinking fund: THB 700 per sqm, one-time at handover": "Резервный фонд: 700 THB за кв. м, единовременно при передаче"
 }
