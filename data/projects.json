@@ -1,5 +1,34 @@
 [
  {
+  "id": "cewa-rawai-by-sansiri",
+  "name": "CEWA RAWAI by Sansiri",
+  "url": "/projects/cewa-rawai-by-sansiri/",
+  "category": "Condominium",
+  "propertyType": "Beachfront low-rise condominium",
+  "developer": "Sansiri PCL",
+  "location": "Rawai",
+  "startingPrice": 4990000,
+  "currency": "THB",
+  "priceStatus": "advertised",
+  "bedrooms": [
+   1,
+   3
+  ],
+  "bathrooms": [
+   null,
+   null
+  ],
+  "builtUpArea": [
+   34.5,
+   152.25
+  ],
+  "status": "Pre-sale",
+  "completionDate": "Q4 2028 (expected)",
+  "cover": "/assets/images/projects/cewa-rawai-by-sansiri/cewa-rawai-by-sansiri-beachfront-aerial-render.jpg",
+  "imageCount": 4,
+  "lastVerified": "2026-12-26"
+ },
+ {
   "id": "jwp-patong-hotel-residences",
   "name": "JWP Patong Hotel & Residences",
   "url": "/projects/jwp-patong-hotel-residences/",

@@ -96,6 +96,19 @@
  "sale": [],
  "projects": [
   {
+   "slug": "cewa-rawai-by-sansiri",
+   "url": "/projects/cewa-rawai-by-sansiri/",
+   "kind": "project",
+   "title": "CEWA RAWAI by Sansiri",
+   "location": "Rawai",
+   "type": "Beachfront low-rise condominium",
+   "price": 4990000,
+   "currency": "THB",
+   "cover": "/assets/images/projects/cewa-rawai-by-sansiri/cewa-rawai-by-sansiri-beachfront-aerial-render.jpg",
+   "publishedAt": "2026-12-26",
+   "featured": false
+  },
+  {
    "slug": "jwp-patong-hotel-residences",
    "url": "/projects/jwp-patong-hotel-residences/",
    "kind": "project",
