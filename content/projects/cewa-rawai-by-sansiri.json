@@ -44,7 +44,7 @@
     "CEWA Phuket",
     "CEWA Rawai by Sansiri"
   ],
-  "description": "CEWA RAWAI by Sansiri is a new beachfront condominium on Wiset Road in Rawai Subdistrict, in the south of Phuket, launched by Sansiri Public Company Limited on 24 December 2026 as part of its Sansiri Beach Series. The site covers about 12 rai (roughly 19,200 sqm) and holds 12 residential buildings and a clubhouse with 382 homes of 1 to 3 bedrooms. Sansiri markets it under the idea 'Living Well by the Sea'; the name combines 'Curated Experience' and 'Seaway'.\nAccording to the developer, two buildings have 5 storeys, nine have 4 and one has 3. More than 3 rai (about 5,500 sqm) is planned as green space, with the large existing trees kept (about 90% of existing trees, per agency reports), and parking is planned for about 45% of the homes. The project is pet-friendly, with the Sansiri Paw & Co. pet yard, and the main entrance faces the main road.\nAnnounced facilities include a beachfront pickleball court, a 200 m seaside jogging track and a 450 m Serene Route, a Pilates room, a yoga lawn, a jacuzzi, a calming lounge with massage chairs and a seaside co-working space. Preliminary master plans also show pools, a gym, sauna, kids' club and lobby; the final list has not been confirmed.\nRawai Beach is about 1.4 km away (2 minutes by car), Nai Harn Beach 4.6 km (11 minutes), Kata Beach 9 km and Patong 20 km, with Makro Rawai 1.5 km, Tops Ravanana 1.8 km, Chalong Circle 4 km, Phuket Old Town 14 km and the airport 45.7 km. Distances are the developer's figures.\nSansiri announces prices from THB 4,990,000 for a 1-bedroom. Preliminary ranges presented on 23 December 2026 run from THB 4.99 to 7.99 million for 1-bedroom homes of 34.5 to 45 sqm, THB 7.49 to 32.99 million for 2-bedroom homes of 48.5 to 141.5 sqm and THB 33.99 million for the 152.25 sqm 3-bedroom. An open house for clients is planned for 13 January 2027 and the presale for 26 January 2027. Completion is expected in Q4 2028 according to current schedules, but Sansiri has not confirmed a date. Preliminary plans mention 30 homes with direct pool access and 27 with garden access. Two unit layouts have been published (1-bedroom type 1A and 2-bedroom type 2E); the other layouts, the payment schedule, the ownership structure and the overall bathroom counts have not, so we do not state them; ask us for the developer's written terms once they are released.",
+  "description": "CEWA RAWAI by Sansiri is a new beachfront condominium on Wiset Road in Rawai Subdistrict, in the south of Phuket, launched by Sansiri Public Company Limited on 24 December 2026 as part of its Sansiri Beach Series. The site covers about 12 rai (roughly 19,200 sqm) and holds 12 residential buildings and a clubhouse with 382 homes of 1 to 3 bedrooms. Sansiri markets it under the idea 'Living Well by the Sea'; the name combines 'Curated Experience' and 'Seaway'.\nAccording to the developer, two buildings have 5 storeys, nine have 4 and one has 3. More than 3 rai (about 5,500 sqm) is planned as green space, with the large existing trees kept (about 90% of existing trees, per agency reports), and parking is planned for about 45% of the homes. The project is pet-friendly, with the Sansiri Paw & Co. pet yard, and the main entrance faces the main road.\nAnnounced facilities include a beachfront pickleball court, a 200 m seaside jogging track and a 450 m Serene Route, a Pilates room, a yoga lawn, a jacuzzi, a calming lounge with massage chairs and a seaside co-working space. Preliminary master plans also show pools, a gym, sauna, kids' club and lobby; the final list has not been confirmed.\nRawai Beach is about 1.4 km away (2 minutes by car), Nai Harn Beach 4.6 km (11 minutes), Kata Beach 9 km and Patong 20 km, with Makro Rawai 1.5 km, Tops Ravanana 1.8 km, Chalong Circle 4 km, Phuket Old Town 14 km and the airport 45.7 km. Distances are the developer's figures.\nSansiri announces prices from THB 4,990,000 for a 1-bedroom. Preliminary ranges presented on 23 December 2026 run from THB 4.99 to 7.99 million for 1-bedroom homes of 34.5 to 45 sqm, THB 7.49 to 32.99 million for 2-bedroom homes of 48.5 to 141.5 sqm and THB 33.99 million for the 152.25 sqm 3-bedroom. An open house for clients is planned for 13 January 2027 and the presale for 26 January 2027. Construction is due to start in March 2027 and finish in November 2028; the environmental impact assessment and construction permit are still in the approval process, so dates may move. Preliminary plans mention 30 homes with direct pool access and 27 with garden access. The project website shows an indicative payment schedule (30% at contract, 20% after 6 months, 50% on handover). Two unit layouts have been published (1-bedroom type 1A and 2-bedroom type 2E); the other layouts, the ownership structure and the overall bathroom counts have not, so we do not state them; ask us for the developer's written terms.",
   "facilities": [
     "Beachfront location with direct beach access",
     "Beachfront pickleball court",
@@ -56,7 +56,12 @@
     "Seaside co-working space",
     "Pet-friendly, with a pet yard (Sansiri Paw & Co.)",
     "Landscaped green area of about 5,500 sqm with existing large trees kept",
-    "Clubhouse"
+    "Clubhouse",
+    "Lap pool",
+    "Gym and sauna",
+    "Kids' club",
+    "Rooftop garden",
+    "Wellness Forest with yoga deck and boxing space"
   ],
   "unitTypes": [
     {
@@ -118,9 +123,23 @@
   ],
   "priceListNote": "Preliminary price ranges presented by the developer on 23 December 2026: 1 Bedroom M THB 4.99-6.99M; 1 Bedroom L THB 5.99-7.99M; 2 Bedroom S THB 7.49-8.99M; 2 Bedroom M THB 9.99-15.69M; 2 Bedroom L THB 10.99-16.69M; 2 Bedroom XL THB 29.99-32.99M; 3 Bedroom THB 33.99M. The table shows the lowest price of each type. Prices and sizes may change.",
   "paymentPlan": [
-    "Payment terms not yet published. The developer is expected to release them around the 13 January 2027 open house, before the presale."
+    "Reservation deposit: amount on request",
+    "30%: contract payment, within 14 days of reservation",
+    "20%: second payment, 6 months after reservation",
+    "50%: final payment on handover of the keys",
+    "Indicative schedule shown on the project's sales website; the binding schedule is set in the reservation and purchase agreements."
   ],
   "nearby": [
+    {
+      "place": "Tops Daily supermarket",
+      "distance": "60 m",
+      "mode": "unspecified"
+    },
+    {
+      "place": "Lighthouse International School (primary)",
+      "distance": "500 m",
+      "mode": "unspecified"
+    },
     {
       "place": "Rawai Beach",
       "distance": "1.4 km",
@@ -165,6 +184,11 @@
       "place": "Phuket International Airport",
       "distance": "45.7 km",
       "mode": "unspecified"
+    },
+    {
+      "place": "Chalong Pier",
+      "distance": "4 km",
+      "mode": "unspecified"
     }
   ],
   "faq": [
@@ -178,11 +202,11 @@
     },
     {
       "question": "When can I visit the show units and reserve?",
-      "answer": "Sansiri plans to open show units and reservations in January 2027: an open house for clients is planned for 13 January and the presale for 26 January 2027. Completion is expected in Q4 2028 according to current schedules, but the developer has not confirmed it."
+      "answer": "Sansiri plans to open show units and reservations in January 2027: an open house for clients is planned for 13 January and the presale for 26 January 2027. Construction is due to start in March 2027 and finish in November 2028, subject to the environmental impact assessment and construction permit."
     },
     {
       "question": "Is the ownership freehold or leasehold, and what is the payment plan?",
-      "answer": "The developer has not yet published the ownership structure for foreign buyers or the payment schedule. Ask for the written terms and the title details before reserving."
+      "answer": "The developer has not yet published the ownership structure for foreign buyers. The project website shows an indicative schedule: reservation deposit on request, 30% within 14 days, 20% after 6 months and 50% on handover. Ask for the written terms and the title details before reserving."
     },
     {
       "question": "Is CEWA RAWAI pet-friendly?",
@@ -204,19 +228,29 @@
   "images": [
     "/assets/images/projects/cewa-rawai-by-sansiri/cewa-rawai-by-sansiri-beachfront-aerial-render.jpg",
     "/assets/images/projects/cewa-rawai-by-sansiri/cewa-rawai-by-sansiri-beachfront-buildings-render.jpg",
-    "/assets/images/projects/cewa-rawai-by-sansiri/cewa-rawai-by-sansiri-show-unit-interior.jpg",
+    "/assets/images/projects/cewa-rawai-by-sansiri/cewa-rawai-by-sansiri-ground-floor-terrace-render.jpg",
+    "/assets/images/projects/cewa-rawai-by-sansiri/cewa-rawai-by-sansiri-lounge-sea-view-render.jpg",
     "/assets/images/projects/cewa-rawai-by-sansiri/cewa-rawai-by-sansiri-site-and-rawai-bay.jpg",
-    "/assets/images/projects/cewa-rawai-by-sansiri/cewa-rawai-by-sansiri-project-poster.jpg"
+    "/assets/images/projects/cewa-rawai-by-sansiri/cewa-rawai-by-sansiri-show-unit-kitchen-living.jpg",
+    "/assets/images/projects/cewa-rawai-by-sansiri/cewa-rawai-by-sansiri-show-unit-living-sea-view.jpg",
+    "/assets/images/projects/cewa-rawai-by-sansiri/cewa-rawai-by-sansiri-show-unit-bedroom-sea-view.jpg",
+    "/assets/images/projects/cewa-rawai-by-sansiri/cewa-rawai-by-sansiri-show-unit-second-bedroom.jpg",
+    "/assets/images/projects/cewa-rawai-by-sansiri/cewa-rawai-by-sansiri-show-unit-bathroom.jpg"
   ],
   "cover": "/assets/images/projects/cewa-rawai-by-sansiri/cewa-rawai-by-sansiri-beachfront-aerial-render.jpg",
   "imageCaptions": [
     "Render: beachfront residential buildings, lawn and steps down to the beach",
     "Render: residential buildings above the beach, closer view",
-    "Show unit interior: kitchen, dining and living area",
+    "Render: ground-floor terrace opening to the garden and sea",
+    "Render: residents' lounge with garden and sea view",
     "The site and Rawai Bay (aerial photo, before construction)",
-    "Official project poster with the CEWA RAWAI by Sansiri render"
+    "Show unit interior: kitchen, dining and living area",
+    "Show unit: living room with balcony and sea view",
+    "Show unit: bedroom with garden and sea view",
+    "Show unit: second bedroom",
+    "Show unit: bathroom with shower"
   ],
-  "imageCredit": "Developer renders and press images from the official Sansiri website and press release (artist impressions; the design is preliminary and may change). Floor plans are the developer's unit layouts. Furniture and finishes shown may differ from the homes sold.",
+  "imageCredit": "Developer renders and show-unit photos from the official Sansiri press materials and the project website (artist impressions; the design is preliminary and may change). Floor plans are the developer's unit layouts. Furniture and finishes shown may differ from the homes sold.",
   "imagesStatus": "available",
   "floorPlans": [
     "/assets/images/floorplans/cewa-rawai-by-sansiri/cewa-rawai-by-sansiri-type-1a-1-bedroom-floor-plan.jpg",
@@ -226,10 +260,14 @@
     {
       "label": "Sansiri official project page (Thai)",
       "url": "https://www.sansiri.com/condominium/cewa-rawai-by-sansiri/th/"
+    },
+    {
+      "label": "CEWA RAWAI project website (cewabysansiri.com): schedule, payment table and photos",
+      "url": "https://cewabysansiri.com/"
     }
   ],
-  "researchNotes": "2026-12-26 research. OFFICIAL: sansiri.com project page (Thai only): from THB 4.99M, about 12 rai, 382 units, parking about 45%, Private Beachfront, distances Rawai Beach 1.4, Nai Harn 4.6, Kata 9, Patong 20, Chalong Circle 4, Old Town 14, airport 45.7, Makro Rawai 1.5, Tops Ravanana 1.8 km; share image, factsheet image, banner render. Sansiri press release 24 Dec 2026 (mgronline, phuketindex): Wiset Road, Rawai, Mueang Phuket; 12 residential buildings (2x5, 9x4, 1x3 storeys) + 1 clubhouse; 382 units 1-3BR; green area >3 rai (5,500 sqm); amenities (pickleball, jogging track 200 m, Serene Route 450 m, Pilates, yoga lawn, jacuzzi, calming lounge, co-working, pet yard); name = Curated Experience + Seaway; show units and reservations January 2027; Rawai Beach 2 min, Nai Harn 11 min. SECONDARY (agency, not official): unit-type price table 'presented by Sansiri 23 Dec 2026' (PPG, FazWaz: 7 types, matching), presale 26 Jan 2027, open house 13 Jan 2027, freehold and leasehold both offered, buildings 3-5 storeys, 90% existing trees kept, pools (Palm Retreat 20 m, creek pool 40 m), 19,200 sqm land. NOT PUBLISHED / UNCONFIRMED: completion date, payment plan, ownership, bathrooms (agency listings show 1-2 per unit, inconsistent), floor plans (only watermarked agency copies exist), early-bird discount, furniture package, 1-year long-stay visa (agency-reported presale perks), rental/yield claims. Images: only 3 clean official images (banner render, share render, factsheet poster). FazWaz copies of developer renders and plans carry DRAFT/FazWaz watermarks and the interior show-unit photos are agency photography, so none used. 'concept' photo on the Sansiri page is not CEWA-specific and was skipped. | 2026-12-26 owner-supplied (agency bot): completion Q4 2028 (shown as 'expected': Sansiri has not announced a date); open house 13 Jan 2027, presale 26 Jan 2027; 90% of trees kept; 30 pool-access and 27 garden-access units; King Salika Beach; same price ranges. Generic note on typical Sansiri off-plan terms not published (no actual schedule). | 2026-12-26 images/plans update: added show-unit interior and site aerial photo (Sansiri press release images via prop2morrow.com; clean, only Sansiri's own caption) and floor plans 1A and 2E (developer layouts, clean copies hosted by an agency). Skipped as watermarked: other press images (DRAFT), master plan (DRAFT), FazWaz copies. Agency show-unit photos not used (agency photography). Plans show 1 bathroom (1A) and 2 (2E).",
-  "completionDate": "Q4 2028 (expected)",
+  "researchNotes": "2026-12-26 research. OFFICIAL: sansiri.com project page (Thai only): from THB 4.99M, about 12 rai, 382 units, parking about 45%, Private Beachfront, distances Rawai Beach 1.4, Nai Harn 4.6, Kata 9, Patong 20, Chalong Circle 4, Old Town 14, airport 45.7, Makro Rawai 1.5, Tops Ravanana 1.8 km; share image, factsheet image, banner render. Sansiri press release 24 Dec 2026 (mgronline, phuketindex): Wiset Road, Rawai, Mueang Phuket; 12 residential buildings (2x5, 9x4, 1x3 storeys) + 1 clubhouse; 382 units 1-3BR; green area >3 rai (5,500 sqm); amenities (pickleball, jogging track 200 m, Serene Route 450 m, Pilates, yoga lawn, jacuzzi, calming lounge, co-working, pet yard); name = Curated Experience + Seaway; show units and reservations January 2027; Rawai Beach 2 min, Nai Harn 11 min. SECONDARY (agency, not official): unit-type price table 'presented by Sansiri 23 Dec 2026' (PPG, FazWaz: 7 types, matching), presale 26 Jan 2027, open house 13 Jan 2027, freehold and leasehold both offered, buildings 3-5 storeys, 90% existing trees kept, pools (Palm Retreat 20 m, creek pool 40 m), 19,200 sqm land. NOT PUBLISHED / UNCONFIRMED: completion date, payment plan, ownership, bathrooms (agency listings show 1-2 per unit, inconsistent), floor plans (only watermarked agency copies exist), early-bird discount, furniture package, 1-year long-stay visa (agency-reported presale perks), rental/yield claims. Images: only 3 clean official images (banner render, share render, factsheet poster). FazWaz copies of developer renders and plans carry DRAFT/FazWaz watermarks and the interior show-unit photos are agency photography, so none used. 'concept' photo on the Sansiri page is not CEWA-specific and was skipped. | 2026-12-26 owner-supplied (agency bot): completion Q4 2028 (shown as 'expected': Sansiri has not announced a date); open house 13 Jan 2027, presale 26 Jan 2027; 90% of trees kept; 30 pool-access and 27 garden-access units; King Salika Beach; same price ranges. Generic note on typical Sansiri off-plan terms not published (no actual schedule). | 2026-12-26 images/plans update: added show-unit interior and site aerial photo (Sansiri press release images via prop2morrow.com; clean, only Sansiri's own caption) and floor plans 1A and 2E (developer layouts, clean copies hosted by an agency). Skipped as watermarked: other press images (DRAFT), master plan (DRAFT), FazWaz copies. Agency show-unit photos not used (agency photography). Plans show 1 bathroom (1A) and 2 (2E). | 2026-12-26 official project site cewabysansiri.com (owner says official; note: site is run by a sales agency, tops.me forms and a Telegram agent, so treated as sales-site data): construction start Mar 2027, completion Nov 2028, EIA and permit in approval, payment table 30/20/50 (deposit on request), unit mix (60% one-bedroom; 2BR 48-58, 60-70, 130-140; 3BR 150), extra distances (Tops Daily 60 m, Lighthouse School 500 m, Chalong Pier 4 km), 10 clean show-unit/render images. NOT published: 100,000 THB discount (agency promo). No floor plans exist on that site (masterplan only, DRAFT watermark); plans 1A and 2E stay from the agency copy.",
+  "completionDate": "November 2028 (expected)",
   "floorPlanCaptions": [
     "Type 1A, 1 bedroom: 34.50-36.50 sqm, 1 bathroom",
     "Type 2E, 2 bedrooms: 60.00-60.75 sqm, 2 bathrooms (master and second)"
