@@ -413,9 +413,9 @@
   "propertyType": "Two-storey pool villas",
   "developer": "Serene Property & Development",
   "location": "Bang Tao (Soi Bang Tao 4/2, Cherng Talay)",
-  "startingPrice": null,
+  "startingPrice": 29240000,
   "currency": "THB",
-  "priceStatus": "on-request",
+  "priceStatus": "advertised",
   "bedrooms": [
    3,
    4
@@ -428,11 +428,11 @@
    306,
    391
   ],
-  "status": "Sold out",
+  "status": "Completed",
   "completionDate": "Sep 2024",
   "cover": "/assets/images/projects/serene-raya-bangtao/serene-raya-bangtao-villa-pool.jpg",
   "imageCount": 9,
-  "lastVerified": "2026-12-04"
+  "lastVerified": "2026-12-27"
  },
  {
   "id": "millennium-condominium",
