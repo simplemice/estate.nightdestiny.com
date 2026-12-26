@@ -6,7 +6,7 @@
   "location": "Cape Yamu (Pa Khlok, Thalang)",
   "area": "Thalang",
   "shortDescription": "Completed estate of eight two-storey 4-bedroom villas on the tip of Cape Yamu on Phuket's east coast, next to COMO Point Yamu.",
-  "description": "The Headland is a small estate of eight villas at the tip of Cape Yamu, the narrow headland in Pa Khlok on Phuket's quieter east coast, beside the COMO Point Yamu resort. The site covers about 5,846 sqm and looks out over Phang Nga Bay. Construction was completed in December 2023.\nThe villas are two storeys with four bedrooms and four bathrooms. Residents share a pool and gym, with parking, 24-hour security and CCTV; pets are allowed. The common fee is THB 40 per sqm of plot per month. Restaurants on the cape, including The Mermaid, are within a five-minute walk, and the beach at Cape Yamu is a short walk downhill.\nCape Yamu is about 33 minutes from the airport and about 25 minutes from Phuket Town, which suits owners looking for privacy rather than a west-coast beach scene. No current asking prices are published, so contact us for resale availability.",
+  "description": "The Headland is a small estate of eight villas at the tip of Cape Yamu, the narrow headland in Pa Khlok on Phuket's quieter east coast, beside the COMO Point Yamu resort. The site covers about 5,846 sqm and looks out over Phang Nga Bay. Construction was completed in December 2023.\nThe villas are two storeys with four bedrooms; the villa now advertised has six bathrooms. Residents share a pool and gym, with parking, 24-hour security and CCTV; pets are allowed. The common fee is THB 40 per sqm of plot per month. Restaurants on the cape, including The Mermaid, are within a five-minute walk, and the beach at Cape Yamu is a short walk downhill.\nCape Yamu is about 33 minutes from the airport and about 25 minutes from Phuket Town, which suits owners looking for privacy rather than a west-coast beach scene. Market listings currently show one villa for resale at about EUR 23.1 to 32.6 million (from THB 230 million): 4 bedrooms, 6 bathrooms, 2,200 sqm built-up on a 5,357.2 sqm plot, fully furnished with a sea view. The listings do not agree on availability, and the developer does not publish a price list, so contact us to confirm the unit and request the developer's current prices.",
   "cardDescription": "Eight completed 4-bedroom sea-view villas at the tip of Cape Yamu, next to COMO Point Yamu.",
   "seoTitle": "The Headland Cape Yamu | Sea-View Villas in Pa Khlok, Phuket",
   "seoDescription": "The Headland, Cape Yamu: completed estate of eight two-storey 4-bedroom sea-view villas at the tip of Cape Yamu, Pa Khlok, next to COMO Point Yamu.",
@@ -23,12 +23,16 @@
   "bedroomsMin": 4,
   "bedroomsMax": 4,
   "bathroomsMin": 4,
-  "bathroomsMax": 4,
+  "bathroomsMax": 6,
   "unitTypes": [
     {
-      "name": "4 Bedroom Villa",
+      "name": "4 Bedroom Villa (resale listing)",
       "bedrooms": 4,
-      "bathrooms": 4
+      "bathrooms": 6,
+      "size": 2200,
+      "landSqm": 5357.2,
+      "price": 230000000,
+      "availability": "Resale"
     }
   ],
   "facilities": [
@@ -76,12 +80,12 @@
       "url": "https://thailand-property.com/house/22990/the-headland-cape-yamu"
     }
   ],
-  "researchNotes": "Added 2026-11-27. Area set to Thalang (Pa Khlok is a Thalang subdistrict; no Pa Khlok location page). Units 8 (FazWaz, thailand-property) vs 7 (Juwai snippet). Built-up and plot sizes not published (a Juwai snippet gives 2,200 sqm indoor for one villa; unverified). No units listed for sale, no price, no Sale entry. Ownership not stated. Beach distance 0.1 km (FAQ) vs 0.7 km (neighbourhood block). No images. 2026-11-27: 10 images added from https://capeyamuheadland.com/the-project (link supplied by the site owner; see IMAGE_SOURCES_AND_LICENSES.md).",
+  "researchNotes": "Added 2026-11-27. Area set to Thalang (Pa Khlok is a Thalang subdistrict; no Pa Khlok location page). Units 8 (FazWaz, thailand-property) vs 7 (Juwai snippet). Built-up and plot sizes not published (a Juwai snippet gives 2,200 sqm indoor for one villa; unverified). No units listed for sale, no price, no Sale entry. Ownership not stated. Beach distance 0.1 km (FAQ) vs 0.7 km (neighbourhood block). No images. 2026-11-27: 10 images added from https://capeyamuheadland.com/the-project (link supplied by the site owner; see IMAGE_SOURCES_AND_LICENSES.md). | 2026-12-27: owner-supplied price summary (Rethai, FazWaz, KaiBaanThai) added as INDICATIVE. One villa listed: 4 bed / 6 bath, 2,200 sqm built-up, plot 5,357.20 sqm, fully furnished, sea view, asking EUR 23.1-32.6M (from THB 230M; about EUR 10,500 per sqm). Rethai shows from THB 230M; FazWaz 1 unit; KaiBaanThai 0 units, so the listing may be a resale, not developer stock. Inconsistencies to confirm: plot 5,357.20 sqm for one villa vs 5,846 sqm for the whole 8-villa site; 6 bathrooms vs 4 earlier; 2,200 sqm built-up not confirmed by developer. Developer price sheet to be requested from P3 Estates Management. No source links added (site rule: plain text).",
   "currency": "THB",
   "published": true,
   "featured": false,
   "publishedAt": "2026-11-27",
-  "lastVerified": "2026-11-27",
+  "lastVerified": "2026-12-27",
   "imagesStatus": "available",
   "floorPlans": [],
   "cover": "/assets/images/projects/the-headland-cape-yamu/the-headland-cape-yamu-cape-yamu-aerial.jpg",
@@ -108,5 +112,9 @@
     "View towards the Phang Nga Bay islands, photo",
     "Sunrise over Phang Nga Bay, photo"
   ],
-  "imageCredit": "Photos from the project website: the villas, their pools and views from Cape Yamu."
+  "imageCredit": "Photos from the project website: the villas, their pools and views from Cape Yamu.",
+  "startingPrice": 230000000,
+  "priceStatus": "advertised",
+  "priceType": "Indicative asking price (resale)",
+  "priceNote": "Asking price of one resale villa from market listings (about EUR 23.1 to 32.6 million, from THB 230 million); not confirmed by the developer."
 }

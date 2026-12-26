@@ -935,26 +935,26 @@
   "propertyType": "Sea-view villa",
   "developer": "P3 Estates Management Co., Ltd.",
   "location": "Cape Yamu (Pa Khlok, Thalang)",
-  "startingPrice": null,
+  "startingPrice": 230000000,
   "currency": "THB",
-  "priceStatus": "on-request",
+  "priceStatus": "advertised",
   "bedrooms": [
    4,
    4
   ],
   "bathrooms": [
    4,
-   4
+   6
   ],
   "builtUpArea": [
-   null,
-   null
+   2200,
+   2200
   ],
   "status": "Completed",
   "completionDate": "Dec 2023",
   "cover": "/assets/images/projects/the-headland-cape-yamu/the-headland-cape-yamu-cape-yamu-aerial.jpg",
   "imageCount": 10,
-  "lastVerified": "2026-11-27"
+  "lastVerified": "2026-12-27"
  },
  {
   "id": "vega-condominium",
