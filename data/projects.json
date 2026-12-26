@@ -2704,9 +2704,9 @@
   "propertyType": "townhouse",
   "developer": "Asset Pearl Co., Ltd",
   "location": "Phuket Town",
-  "startingPrice": null,
+  "startingPrice": 3890000,
   "currency": "THB",
-  "priceStatus": "on-request",
+  "priceStatus": "advertised",
   "bedrooms": [
    2,
    2
@@ -2723,7 +2723,7 @@
   "completionDate": null,
   "cover": "/assets/images/projects/casa-curve-phuket/photo-1.webp",
   "imageCount": 6,
-  "lastVerified": "2026-11-23"
+  "lastVerified": "2026-12-27"
  },
  {
   "id": "casa-de-monte",
