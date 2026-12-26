@@ -924,6 +924,30 @@ function saleOrder(list, extra) {
   return rows.sort((a, b) => b.first - a.first || (a.price ?? Infinity) - (b.price ?? Infinity)).map((r) => r.html);
 }
 
+/* /sale/ explanatory block: figures come from the catalogue itself (counts, advertised starting prices, ownership as stated by developers); nothing is invented. */
+function saleSeo() {
+  const priced = projL.filter((p) => facts(p).price);
+  const by = (cat) => priced.filter((p) => p.category === cat).map((p) => facts(p).price).sort((a, b) => a - b);
+  const c = by('Condominium'), v = by('Villa'), t = by('Townhouse');
+  if (!c.length || !v.length) return '';
+  const med = (a) => a[Math.floor(a.length / 2)];
+  const areaCount = new Map();
+  priced.forEach((p) => { const g = locPageFor(p); if (g) areaCount.set(g, (areaCount.get(g) || 0) + 1); });
+  const top = [...areaCount.entries()].sort((a, b) => b[1] - a[1] || a[0].name.localeCompare(b[0].name)).slice(0, 8);
+  const links = top.map(([g, n]) => `<a href="${lp(g.url)}">${esc(areaName(g.name))}</a> (${n})`).join(', ');
+  const plain = top.slice(0, 5).map(([g, n]) => `${areaName(g.name)} (${n})`).join(', ');
+  const fh = priced.filter((p) => p.ownership.includes('Freehold')).length, lh = priced.filter((p) => p.ownership.includes('Leasehold')).length;
+  const P = { n: priced.length, condos: c.length, villas: v.length, towns: t.length, cmin: money(c[0]), cmax: money(c[c.length - 1]), cmed: money(med(c)), vmin: money(v[0]), tmin: t.length ? money(t[0]) : '', fh, lh, areas: plain };
+  const faq = [[T('sale.seo.q1'), T('sale.seo.a1', P)], [T('sale.seo.q2'), T('sale.seo.a2', P)], [T('sale.seo.q3'), T('sale.seo.a3', P)], [T('sale.seo.q4'), T('sale.seo.a4', P)]];
+  return `<section class="spad-2 sale-seo" id="sale-guide"><div class="container">
+		<h2 class="sec-h">${T('sale.seo.h')}</h2>
+		<p>${T('sale.seo.p1', P)}</p>
+		<p>${T('sale.seo.p2')} ${links}.</p>
+		<h3 class="sec-h">${T('sale.seo.fh')}</h3>
+		<div class="faq-list">${faq.map(([q, a]) => `<details><summary>${esc(q)}</summary><p>${esc(a)}</p></details>`).join('')}</div>
+	</div></section>${jsonLd({ '@context': 'https://schema.org', '@type': 'FAQPage', inLanguage: LANG_META[LANG].htmlLang, mainEntity: faq.map(([q, a]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: a } })) })}`;
+}
+
 function listingPage(category, list, extra = []) {
   const rentC = category === 'rent';
   const total = list.length + extra.length;
@@ -945,7 +969,7 @@ function listingPage(category, list, extra = []) {
 			<p class="no-results" id="no-results" hidden>${T('no_match_props')} <a href="#" id="f-reset-2">${T('reset_filters')}</a></p>
 			${total === 0 ? `<p class="no-results">${T('no_listings')} ${waBtn(waMsg.general(), 'wa-btn', T('ask_whatsapp'))}</p>` : ''}
 		</div>
-	</section>${rg ? rg.faqHtml : ''}${rg ? (() => { return (rg.faq.length ? jsonLd({ '@context': 'https://schema.org', '@type': 'FAQPage', inLanguage: LANG_META[LANG].htmlLang, mainEntity: rg.faq.map((x) => ({ '@type': 'Question', name: x.question, acceptedAnswer: { '@type': 'Answer', text: plainText(x.answer) } })) }) : ''); })() : ''}`;
+	</section>${rentC ? '' : saleSeo()}${rg ? rg.faqHtml : ''}${rg ? (() => { return (rg.faq.length ? jsonLd({ '@context': 'https://schema.org', '@type': 'FAQPage', inLanguage: LANG_META[LANG].htmlLang, mainEntity: rg.faq.map((x) => ({ '@type': 'Question', name: x.question, acceptedAnswer: { '@type': 'Answer', text: plainText(x.answer) } })) }) : ''); })() : ''}`;
   const rgSeo = rentC && RENT_GUIDE ? (LANG === DEFAULT_LANG ? RENT_GUIDE : (() => { try { return readJson(path.join(ROOT, `locales/${LANG}/rent-guide.json`)); } catch { return {}; } })()) : {};
   return layout({ title: rgSeo.seoTitle || T(rentC ? 'rent.title' : 'sale.title', { site: settings.siteName }), description: rgSeo.seoDescription || desc, pathname: `/${category}/`, active: category, body: rentC ? body + rentalDialog().html : body, scripts: rentC ? rentalDialog().scripts : '', ogImage: (list[0] || extra[0])?.cover, i18nJs: true, entities: [{ '@type': 'CollectionPage', '@id': SITE + lp(`/${category}/`) + '#collection', url: SITE + lp(`/${category}/`), name: h1, description: desc, inLanguage: LANG_META[LANG].htmlLang, isPartOf: { '@id': WEBSITE_ID() } }, { '@type': 'ItemList', name: h1, itemListElement: list.concat(extra).slice(0, 50).map((x, i) => ({ '@type': 'ListItem', position: i + 1, url: SITE + url(x), name: x.name || title(x) })) }] });
 }

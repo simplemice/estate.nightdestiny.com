@@ -945,5 +945,17 @@
   "loc.bytype.Villa": "Ville in vendita",
   "loc.bytype.Townhouse": "Villette a schiera in vendita",
   "loc.bytype.note": "Prezzo di partenza pubblicizzato più basso per tipologia. «Su progetto» include i progetti in prevendita e in costruzione. Verificate prezzo, disponibilità e forma di proprietà di ogni unità.",
-  "hub.from": "Da {price}"
+  "hub.from": "Da {price}",
+  "sale.seo.h": "Comprare un appartamento o una villa a Phuket",
+  "sale.seo.p1": "Il nostro catalogo conta {n} progetti con prezzo dichiarato: {condos} condomini da {cmin}, {villas} ville da {vmin} e {towns} townhouse da {tmin}. Sono i prezzi di partenza dichiarati dai costruttori; prezzo finale e disponibilità si confermano su richiesta.",
+  "sale.seo.p2": "Sfoglia per zona:",
+  "sale.seo.fh": "Domande sull’acquisto a Phuket",
+  "sale.seo.q1": "Quanto costa un appartamento a Phuket?",
+  "sale.seo.a1": "I prezzi di partenza dichiarati dei condomini nel nostro catalogo vanno da {cmin} a {cmax}; metà dei progetti parte sotto {cmed}. Le ville partono da {vmin}.",
+  "sale.seo.q2": "Quali zone hanno più nuovi progetti?",
+  "sale.seo.a2": "La maggior parte dei progetti con prezzo pubblicato è a: {areas}.",
+  "sale.seo.q3": "La proprietà è freehold o leasehold?",
+  "sale.seo.a3": "I costruttori indicano freehold per {fh} progetti e leasehold per {lh}. Il titolo dipende dal progetto e dall’unità: fatelo confermare per iscritto e da un avvocato indipendente prima di prenotare.",
+  "sale.seo.q4": "Come ottengo listino prezzi e disponibilità?",
+  "sale.seo.a4": "Inviateci il nome del progetto su WhatsApp. Rispondiamo con il listino aggiornato, la disponibilità e, se il costruttore li ha pubblicati, le planimetrie."
 }

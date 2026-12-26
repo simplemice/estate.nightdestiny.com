@@ -945,5 +945,17 @@
   "loc.bytype.Villa": "Villas à vendre",
   "loc.bytype.Townhouse": "Maisons de ville à vendre",
   "loc.bytype.note": "Prix de départ annoncé le plus bas par type. « Sur plan » regroupe les programmes en prévente et en construction. Vérifiez le prix, la disponibilité et le régime de propriété de chaque lot.",
-  "hub.from": "Dès {price}"
+  "hub.from": "Dès {price}",
+  "sale.seo.h": "Acheter un appartement ou une villa à Phuket",
+  "sale.seo.p1": "Notre catalogue compte {n} programmes avec un prix annoncé : {condos} condominiums dès {cmin}, {villas} villas dès {vmin} et {towns} maisons de ville dès {tmin}. Ce sont les prix de départ annoncés par les promoteurs ; le prix final et la disponibilité sont confirmés sur demande.",
+  "sale.seo.p2": "Parcourir par secteur :",
+  "sale.seo.fh": "Questions sur l’achat à Phuket",
+  "sale.seo.q1": "Combien coûte un appartement à Phuket ?",
+  "sale.seo.a1": "Les prix de départ annoncés des condominiums de notre catalogue vont de {cmin} à {cmax} ; la moitié des programmes démarrent sous {cmed}. Les villas débutent à {vmin}.",
+  "sale.seo.q2": "Quels secteurs comptent le plus de nouveaux programmes ?",
+  "sale.seo.a2": "La plupart des programmes avec un prix publié se trouvent à : {areas}.",
+  "sale.seo.q3": "Le bien est-il en freehold ou en leasehold ?",
+  "sale.seo.a3": "Les promoteurs indiquent le freehold pour {fh} programmes et le leasehold pour {lh}. Le titre dépend du programme et du lot : faites-le confirmer par écrit et par un avocat indépendant avant de réserver.",
+  "sale.seo.q4": "Comment obtenir la grille de prix et les disponibilités ?",
+  "sale.seo.a4": "Envoyez-nous le nom du programme sur WhatsApp. Nous répondons avec la grille de prix actuelle, les disponibilités et, lorsque le promoteur les a publiés, les plans."
 }
