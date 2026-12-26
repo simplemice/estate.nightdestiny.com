@@ -957,16 +957,5 @@
   "sale.seo.q3": "Le bien est-il en freehold ou en leasehold ?",
   "sale.seo.a3": "Les promoteurs indiquent le freehold pour {fh} programmes et le leasehold pour {lh}. Le titre dépend du programme et du lot : faites-le confirmer par écrit et par un avocat indépendant avant de réserver.",
   "sale.seo.q4": "Comment obtenir la grille de prix et les disponibilités ?",
-  "sale.seo.a4": "Envoyez-nous le nom du programme sur WhatsApp. Nous répondons avec la grille de prix actuelle, les disponibilités et, lorsque le promoteur les a publiés, les plans.",
-  "sale.seo.condos": "Voir uniquement les condominiums",
-  "cdo.fh": "Questions sur l’achat d’un condo",
-  "cdo.all": "Tous les biens à vendre à Phuket : condos, villas et maisons de ville",
-  "cdo.q1": "Quels condos sont sur plan et lesquels sont livrés ?",
-  "cdo.a1": "Sur {n} condominiums, {pre} sont en prévente, {uc} en construction et {done} achevés ; les autres indiquent leur statut sur demande.",
-  "cdo.q2": "Quel est le prix des condos à Phuket par tranche ?",
-  "cdo.a2": "Sur {np} condos avec un prix annoncé, {b1} démarrent sous 5 000 000 THB, {b2} entre 5 000 000 et 10 000 000 THB et {b3} au-dessus de 10 000 000 THB. Le prix de départ le plus bas est {cmin}.",
-  "cdo.q3": "Où se trouvent la plupart des condominiums ?",
-  "cdo.a3": "La plupart des condos sont à : {areas}.",
-  "cdo.q4": "Peut-on acheter un condo en freehold à Phuket ?",
-  "cdo.a4": "{fh} condominiums indiquent le freehold et {lh} le leasehold. Le titre dépend du programme et du lot : faites-le confirmer par écrit et par un avocat indépendant avant de réserver."
+  "sale.seo.a4": "Envoyez-nous le nom du programme sur WhatsApp. Nous répondons avec la grille de prix actuelle, les disponibilités et, lorsque le promoteur les a publiés, les plans."
 }

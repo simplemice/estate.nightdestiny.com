@@ -1,0 +1,6 @@
+{
+  "_note": "PREPARED, NOT APPLIED (needs owner approval). Legacy /properties/ catalogue was removed from the build on 2026-12-26 (option A). 20 x 301 (4 paths x 5 languages) to the matching /sale/ page. Create list 'legacy_properties' (kind redirect) from legacy-properties-bulk-redirects.csv and one Bulk Redirect Rule for it. Free plan: 5 lists / 15 rules / 10,000 URLs; the existing 'removed_projects' list uses 1 list.",
+  "list": { "name": "legacy_properties", "kind": "redirect", "description": "Removed /properties/ catalogue pages to /sale/ (5 languages)" },
+  "rule": { "description": "Legacy /properties/ -> /sale/", "expression": "http.request.full_uri in $legacy_properties", "action": "redirect", "action_parameters": { "from_list": { "name": "legacy_properties", "key": "http.request.full_uri" } } },
+  "items": 20
+}

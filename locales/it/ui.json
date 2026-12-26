@@ -957,16 +957,5 @@
   "sale.seo.q3": "La proprietà è freehold o leasehold?",
   "sale.seo.a3": "I costruttori indicano freehold per {fh} progetti e leasehold per {lh}. Il titolo dipende dal progetto e dall’unità: fatelo confermare per iscritto e da un avvocato indipendente prima di prenotare.",
   "sale.seo.q4": "Come ottengo listino prezzi e disponibilità?",
-  "sale.seo.a4": "Inviateci il nome del progetto su WhatsApp. Rispondiamo con il listino aggiornato, la disponibilità e, se il costruttore li ha pubblicati, le planimetrie.",
-  "sale.seo.condos": "Solo condomini",
-  "cdo.fh": "Domande sull’acquisto di un condominio",
-  "cdo.all": "Tutte le proprietà in vendita a Phuket: condomini, ville e townhouse",
-  "cdo.q1": "Quali condomini sono su carta e quali pronti?",
-  "cdo.a1": "Su {n} condomini, {pre} sono in prevendita, {uc} in costruzione e {done} completati; per gli altri lo stato si conferma su richiesta.",
-  "cdo.q2": "Quanto costano i condomini a Phuket per fascia di prezzo?",
-  "cdo.a2": "Su {np} condomini con prezzo dichiarato, {b1} partono sotto 5.000.000 THB, {b2} tra 5.000.000 e 10.000.000 THB e {b3} sopra 10.000.000 THB. Il prezzo di partenza più basso è {cmin}.",
-  "cdo.q3": "Dove si trovano la maggior parte dei condomini?",
-  "cdo.a3": "La maggior parte dei condomini è a: {areas}.",
-  "cdo.q4": "Posso comprare un condominio freehold a Phuket?",
-  "cdo.a4": "{fh} condomini indicano freehold e {lh} leasehold. Il titolo dipende dal progetto e dall’unità: fatelo confermare per iscritto e da un avvocato indipendente prima di prenotare."
+  "sale.seo.a4": "Inviateci il nome del progetto su WhatsApp. Rispondiamo con il listino aggiornato, la disponibilità e, se il costruttore li ha pubblicati, le planimetrie."
 }

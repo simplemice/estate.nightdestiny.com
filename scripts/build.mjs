@@ -399,6 +399,7 @@ const AGENT = () => ({ '@type': 'RealEstateAgent', '@id': SITE + '/#agent', name
 const WEBSITE_ID = () => SITE + lp('/') + '#website';
 function layout({ title: t0, description, pathname, active, body, ogImage, ogImageAlt = '', extraHead = '', scripts = '', lightbox = false, preload = '', noindex = false, home = false, ogTitle = '', ogDescription = '', entities = [], canonicalUrl = '', i18nJs = false, langs = LANGS, wechat = false }) {
   let t = t0;
+  if (description && description.length > 160) description = clip(description, 158); // keep meta descriptions inside what search engines show
   // Brand suffix only on home/about/contact/error pages; elsewhere Google adds the site name itself.
   if (!['/', '/about/', '/contact/', '/404.html', '/5xx.html'].includes(pathname) && t.endsWith(' | ' + settings.siteName)) t = t.slice(0, -(settings.siteName.length + 3));
   const errorPage = ['/404.html', '/5xx.html'].includes(pathname);
@@ -943,7 +944,6 @@ function saleSeo() {
 		<h2 class="sec-h">${T('sale.seo.h')}</h2>
 		<p>${T('sale.seo.p1', P)}</p>
 		<p>${T('sale.seo.p2')} ${links}.</p>
-		<p><a href="${lp('/properties/condos/')}">${T('sale.seo.condos')}</a></p>
 		<h3 class="sec-h">${T('sale.seo.fh')}</h3>
 		<div class="faq-list">${faq.map(([q, a]) => `<details><summary>${esc(q)}</summary><p>${esc(a)}</p></details>`).join('')}</div>
 	</div></section>${jsonLd({ '@context': 'https://schema.org', '@type': 'FAQPage', inLanguage: LANG_META[LANG].htmlLang, mainEntity: faq.map(([q, a]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: a } })) })}`;
@@ -1000,23 +1000,7 @@ function catalogFilter(list, lock) {
 </form>`;
 }
 
-/* Condo catalogue: figures for the title, description and FAQ come from the catalogue itself (nothing invented). Keeps /properties/condos/ distinct from the broader /sale/ page. */
-function condoStats(list) {
-  const cnt = (f) => list.filter((p) => p.constructionStatus === f).length;
-  const prices = list.map((p) => facts(p).price).filter(Boolean).sort((a, b) => a - b);
-  const areas = new Map();
-  list.forEach((p) => { const a = areaKey(p); if (a && a !== 'Phuket') areas.set(a, (areas.get(a) || 0) + 1); });
-  const top = [...areas.entries()].sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0])).slice(0, 5).map(([a, n]) => `${areaName(a)} (${n})`).join(', ');
-  return { n: list.length, np: prices.length, cmin: money(prices[0]), pre: cnt('Pre-sale'), uc: cnt('Under construction'), done: cnt('Completed'),
-    b1: prices.filter((v) => v < 5e6).length, b2: prices.filter((v) => v >= 5e6 && v <= 1e7).length, b3: prices.filter((v) => v > 1e7).length,
-    fh: list.filter((p) => p.ownership.includes('Freehold')).length, lh: list.filter((p) => p.ownership.includes('Leasehold')).length, areas: top };
-}
-function catalogFaq(faqs) {
-  return `<section class="spad-2 sale-seo"><div class="container"><h2 class="sec-h">${T('cdo.fh')}</h2><div class="faq-list">${faqs.map(([q, a]) => `<details><summary>${esc(q)}</summary><p>${esc(a)}</p></details>`).join('')}</div>
-		<p><a href="${lp('/sale/')}">${T('cdo.all')}</a></p></div></section>${jsonLd({ '@context': 'https://schema.org', '@type': 'FAQPage', inLanguage: LANG_META[LANG].htmlLang, mainEntity: faqs.map(([q, a]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: a } })) })}`;
-}
-
-function catalogPage({ pathname, h1, ttl, sub, desc, list, lock = '', active, crumbs, key = '', noindex = false, filter = true, faqs = null }) {
+function catalogPage({ pathname, h1, ttl, sub, desc, list, lock = '', active, crumbs, key = '', noindex = false, filter = true }) {
   const body = `${pageHead(h1, sub, crumbs)}
 	<section class="rooms-section spad estate-listing" data-listing="catalog">
 		<div class="container">
@@ -1030,7 +1014,6 @@ function catalogPage({ pathname, h1, ttl, sub, desc, list, lock = '', active, cr
 		</div>
 	</section>
 	${key ? catalogIntro(key, list) : ''}
-	${faqs ? catalogFaq(faqs) : ''}
 	${jsonLd({ '@context': 'https://schema.org', '@type': 'ItemList', name: h1, inLanguage: LANG_META[LANG].htmlLang, itemListElement: list.slice(0, 50).map((p, i) => ({ '@type': 'ListItem', position: i + 1, url: SITE + url(p), name: p.name })) })}`;
   return layout({ title: `${ttl || h1} | ${settings.siteName}`, description: desc, pathname, active, body, ogImage: list[0]?.cover, i18nJs: true, noindex });
 }
@@ -1339,7 +1322,7 @@ function locationPage(g) {
   }).join('');
   const byTypeHtml = byType ? `<h2 class="sec-h">${T('loc.bytype.h', { nm: esc(nm) })}</h2><div class="table-responsive"><table class="table unit-table"><thead><tr>${['type', 'projects', 'from', 'beds', 'offplan', 'freehold'].map((c) => `<th>${T(`loc.bytype.${c}`)}</th>`).join('')}</tr></thead><tbody>${byType}</tbody></table></div><p class="ds-note">${T('loc.bytype.note')}</p>` : '';
   const faqHtml = `<h2 class="sec-h" id="faq">${T('area.faq_h', { nm: esc(nm) })}</h2><div class="faq-list">${faq.map(([q, a]) => `<details><summary>${esc(q)}</summary><p>${esc(a)}</p></details>`).join('')}</div>`;
-  const catLinks = cnt.map(([k]) => { const c = CATALOGS.find((x) => x.lock === k); return `<a href="${lp(c.path)}">${esc(T(`cat.${c.key}.h1`))}</a>`; }).join(' &middot; ');
+  const catLinks = `<a href="${lp('/sale/')}">${esc(T('sale.h1'))}</a>`;
   const SHOW = 9;
   const cards = ps.map((p, i) => { const c = projCard(p); return i < SHOW ? c : c.replace('class="', 'class="loc-more '); }).join('\n');
   const list = (arr, icon = 'fa-check') => (arr || []).filter(Boolean).length ? `<ul class="check-list">${arr.filter(Boolean).map((x) => `<li><i class="fa ${icon}"></i> ${esc(x)}</li>`).join('')}</ul>` : '';
@@ -1922,12 +1905,6 @@ const cssOut = buildCss();
 CSS_V = crypto.createHash('md5').update(cssOut).digest('hex').slice(0, 8);
 write('css/site.css', cssOut);
 
-const CATALOGS = [
-  { key: 'properties', path: '/properties/', crumb: null, list: () => projL, active: 'properties' },
-  { key: 'villas', path: '/properties/villas/', crumb: 'Villas', list: () => projL.filter((p) => p.category === 'Villa'), lock: 'Villa', active: 'properties' },
-  { key: 'townhouses', path: '/properties/townhouses/', crumb: 'Townhouses', list: () => projL.filter((p) => p.category === 'Townhouse'), lock: 'Townhouse', active: 'properties' },
-  { key: 'condos', path: '/properties/condos/', crumb: 'Condos', list: () => projL.filter((p) => p.category === 'Condominium'), lock: 'Condominium', active: 'properties' },
-];
 
 // Render the whole site in one language. English has no URL prefix; every other language lives under /<lang>/ with identical relative paths.
 function buildLanguage(lang) {
@@ -1938,14 +1915,6 @@ function buildLanguage(lang) {
   out('rent/index.html', listingPage('rent', rentL));
   out('sale/index.html', listingPage('sale', saleL, saleProjects));
   out('projects/index.html', projectsPage(projL.filter((p) => !facts(p).price))); // /projects/ lists only projects without a published price (owner decision 2026-11-19)
-  const propCrumbs = (l) => [['/', T('nav.home')], ...(l ? [['/properties/', T('crumb.phuket_property')], ['', T(`crumb.${l}`)]] : [['', T('crumb.phuket_property')]])];
-  CATALOGS.forEach((c) => {
-    const k = `cat.${c.key}`;
-    const list = c.list();
-    const cs = c.key === 'condos' ? condoStats(list) : null;
-    const faqs = cs ? [1, 2, 3, 4].map((i) => [T(`cdo.q${i}`), T(`cdo.a${i}`, cs)]) : null;
-    out(`${c.path.slice(1)}index.html`, catalogPage({ key: c.key, pathname: c.path, ttl: I.has(`${k}.ttl`) ? T(`${k}.ttl`, cs || undefined) : undefined, h1: T(`${k}.h1`), sub: T(`${k}.sub`), desc: T(`${k}.desc`, cs || undefined), list, lock: c.lock, active: c.active, crumbs: propCrumbs(c.crumb && c.crumb.toLowerCase()), noindex: c.key !== 'condos', faqs })); // legacy /properties/ catalogue: kept so old links work, noindex and out of the menu/sitemap, except /properties/condos/ (indexed again 2026-12-26 on owner request)
-  });
   out('locations/index.html', locationsHub());
   LOCS.forEach((g) => out(`locations/${g.slug}/index.html`, locationPage(g)));
   out('404.html', errorPageHtml('notfound'));
@@ -1988,7 +1957,6 @@ const urls = [
   ['/projects/', latest(projL.filter((x) => !facts(x).price)), 'weekly', '0.9'],
   ['/locations/', [...LOCS.map(locMod), ...OTHER_LOCS.map((g) => latest(g.projects))].sort().pop(), 'weekly', '0.8'],
   ...LOCS.map((g) => [g.url, locMod(g), 'weekly', '0.8']),
-  ['/properties/condos/', latest(projL.filter((x) => x.category === 'Condominium')), 'weekly', '0.8'],
   ['/about/', latest(allListings), 'yearly', '0.4'],
   ['/contact/', latest(allListings), 'yearly', '0.5'],
   ['/guides/', LANGS.map((l) => Object.values(LOCALES[l].over.guides).map((x) => x.modified).filter(Boolean)).flat().sort().pop() || today, 'monthly', '0.6', null, LANGS.filter((l) => Object.keys(LOCALES[l].over.guides).length)],
@@ -2008,7 +1976,6 @@ write('sitemap.xml', `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="htt
   A(`Contact: WhatsApp / phone +${WA_TEL}${settings.email ? `, email ${settings.email}` : ''}. Office: ${settings.address || 'Phuket, Thailand'}. Languages: English (main), Russian (/ru/), Simplified Chinese (/zh/), French (/fr/), Italian (/it/).`); A();
   A('## Main pages'); A();
   A(`- [Property for sale in Phuket](${U('/sale/')}): condos, villas and new projects with a published price`);
-  A(`- [Condominiums for sale in Phuket](${U('/properties/condos/')}): condominium developments only, with status (pre-sale, under construction, completed), ownership and advertised starting prices`);
   A(`- [New development projects](${U('/projects/')}): projects without a public price`);
   A(`- [Rentals in Phuket](${U('/rent/')}): short- and long-term rentals, monthly rent ranges by area, nightly prices by season (low, high, New Year), renting tips`);
   rentL.forEach((p) => { const f = rentFacts(p); A(`  - [${title(p)}](${U(url(p))}): ${[p.propertyType, f.beds ? `${f.beds} bedroom${f.beds === 1 ? '' : 's'}` : '', f.cap ? `recommended for up to ${f.cap.max} guests` : '', f.area ? `${f.areaUpTo ? 'up to ' : ''}${f.area} sqm` : '', f.pool ? 'private pool' : '', num(p.price) ? `from ${thb(num(p.price))} per ${p.pricePeriod || 'month'}` : 'price on request'].filter(Boolean).join(', ')}`); });
