@@ -102,8 +102,8 @@
    3
   ],
   "bathrooms": [
-   null,
-   null
+   1,
+   1
   ],
   "builtUpArea": [
    43.25,
@@ -131,8 +131,8 @@
    3
   ],
   "bathrooms": [
-   null,
-   null
+   1,
+   1
   ],
   "builtUpArea": [
    27.54,
@@ -363,8 +363,8 @@
    2
   ],
   "bathrooms": [
-   null,
-   null
+   1,
+   1
   ],
   "builtUpArea": [
    30.33,
@@ -450,8 +450,8 @@
    2
   ],
   "bathrooms": [
-   null,
-   null
+   1,
+   1
   ],
   "builtUpArea": [
    24,
@@ -562,12 +562,12 @@
   "currency": "THB",
   "priceStatus": "advertised",
   "bedrooms": [
-   null,
-   null
+   1,
+   1
   ],
   "bathrooms": [
-   null,
-   null
+   1,
+   1
   ],
   "builtUpArea": [
    32,

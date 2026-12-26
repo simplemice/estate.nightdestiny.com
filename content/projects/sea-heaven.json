@@ -48,7 +48,8 @@
       "size": "31",
       "price": 4800000,
       "priceType": "Advertised price",
-      "availability": "Listed by agencies"
+      "availability": "Listed by agencies",
+      "bathrooms": 1
     },
     {
       "name": "Phase 3.1: 1 Bedroom",

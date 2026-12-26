@@ -34,7 +34,9 @@
       "size": "35",
       "outdoorSqm": 34,
       "price": 4187154,
-      "priceType": "Developer price"
+      "priceType": "Developer price",
+      "bedrooms": 1,
+      "bathrooms": 1
     },
     {
       "name": "B-105",
@@ -44,7 +46,9 @@
       "size": "35",
       "outdoorSqm": 13,
       "price": 4762063,
-      "priceType": "Developer price"
+      "priceType": "Developer price",
+      "bedrooms": 1,
+      "bathrooms": 1
     },
     {
       "name": "B-107",
@@ -54,7 +58,9 @@
       "size": "35",
       "outdoorSqm": 13,
       "price": 4762063,
-      "priceType": "Developer price"
+      "priceType": "Developer price",
+      "bedrooms": 1,
+      "bathrooms": 1
     },
     {
       "name": "B-118",
@@ -73,7 +79,9 @@
       "offer": "Entry Price",
       "size": "35",
       "price": 3450176,
-      "priceType": "Developer price"
+      "priceType": "Developer price",
+      "bedrooms": 1,
+      "bathrooms": 1
     },
     {
       "name": "B-217",
@@ -82,7 +90,9 @@
       "offer": "Entry Price",
       "size": "35",
       "price": 3450176,
-      "priceType": "Developer price"
+      "priceType": "Developer price",
+      "bedrooms": 1,
+      "bathrooms": 1
     },
     {
       "name": "B-322",
@@ -92,7 +102,9 @@
       "size": "32",
       "outdoorSqm": 10,
       "price": 5205420,
-      "priceType": "Developer price"
+      "priceType": "Developer price",
+      "bedrooms": 0,
+      "bathrooms": 1
     },
     {
       "name": "B-323",
@@ -102,7 +114,9 @@
       "size": "32",
       "outdoorSqm": 10,
       "price": 5205420,
-      "priceType": "Developer price"
+      "priceType": "Developer price",
+      "bedrooms": 0,
+      "bathrooms": 1
     },
     {
       "name": "B-403",
@@ -111,7 +125,9 @@
       "offer": "Special Offer",
       "size": "32",
       "price": 3905123,
-      "priceType": "Developer price"
+      "priceType": "Developer price",
+      "bedrooms": 0,
+      "bathrooms": 1
     },
     {
       "name": "B-404",
@@ -120,7 +136,9 @@
       "offer": "Standard",
       "size": "32",
       "price": 4110656,
-      "priceType": "Developer price"
+      "priceType": "Developer price",
+      "bedrooms": 0,
+      "bathrooms": 1
     },
     {
       "name": "B-406",
@@ -129,7 +147,9 @@
       "offer": "Standard",
       "size": "32",
       "price": 4412733,
-      "priceType": "Developer price"
+      "priceType": "Developer price",
+      "bedrooms": 0,
+      "bathrooms": 1
     },
     {
       "name": "B-408",
@@ -138,7 +158,9 @@
       "offer": "Standard",
       "size": "32",
       "price": 4321152,
-      "priceType": "Developer price"
+      "priceType": "Developer price",
+      "bedrooms": 0,
+      "bathrooms": 1
     },
     {
       "name": "B-418",
@@ -147,7 +169,9 @@
       "offer": "Standard",
       "size": "32",
       "price": 4412733,
-      "priceType": "Developer price"
+      "priceType": "Developer price",
+      "bedrooms": 0,
+      "bathrooms": 1
     },
     {
       "name": "B-511",
@@ -157,7 +181,9 @@
       "size": "32",
       "outdoorSqm": 8,
       "price": 6899904,
-      "priceType": "Developer price"
+      "priceType": "Developer price",
+      "bedrooms": 0,
+      "bathrooms": 1
     },
     {
       "name": "C-101",
@@ -166,7 +192,9 @@
       "offer": "Entry Price",
       "size": "32",
       "price": 3460280,
-      "priceType": "Developer price"
+      "priceType": "Developer price",
+      "bedrooms": 0,
+      "bathrooms": 1
     },
     {
       "name": "C-102",
@@ -175,7 +203,9 @@
       "offer": "Entry Price",
       "size": "32",
       "price": 3460280,
-      "priceType": "Developer price"
+      "priceType": "Developer price",
+      "bedrooms": 0,
+      "bathrooms": 1
     },
     {
       "name": "C-103",
@@ -184,7 +214,9 @@
       "offer": "Entry Price",
       "size": "32",
       "price": 3460280,
-      "priceType": "Developer price"
+      "priceType": "Developer price",
+      "bedrooms": 0,
+      "bathrooms": 1
     },
     {
       "name": "C-109",
@@ -194,7 +226,9 @@
       "size": "32",
       "outdoorSqm": 5,
       "price": 4137505,
-      "priceType": "Developer price"
+      "priceType": "Developer price",
+      "bedrooms": 0,
+      "bathrooms": 1
     },
     {
       "name": "C-110",
@@ -204,7 +238,9 @@
       "size": "32",
       "outdoorSqm": 6,
       "price": 3996233,
-      "priceType": "Developer price"
+      "priceType": "Developer price",
+      "bedrooms": 0,
+      "bathrooms": 1
     },
     {
       "name": "C-122",
@@ -214,7 +250,9 @@
       "size": "32",
       "outdoorSqm": 6,
       "price": 3996233,
-      "priceType": "Developer price"
+      "priceType": "Developer price",
+      "bedrooms": 0,
+      "bathrooms": 1
     },
     {
       "name": "C-129",
@@ -223,7 +261,9 @@
       "offer": "Entry Price",
       "size": "32",
       "price": 3390375,
-      "priceType": "Developer price"
+      "priceType": "Developer price",
+      "bedrooms": 0,
+      "bathrooms": 1
     },
     {
       "name": "C-130",
@@ -232,7 +272,9 @@
       "offer": "Entry Price",
       "size": "32",
       "price": 3390375,
-      "priceType": "Developer price"
+      "priceType": "Developer price",
+      "bedrooms": 0,
+      "bathrooms": 1
     },
     {
       "name": "C-131",
@@ -241,7 +283,9 @@
       "offer": "Entry Price",
       "size": "32",
       "price": 3390375,
-      "priceType": "Developer price"
+      "priceType": "Developer price",
+      "bedrooms": 0,
+      "bathrooms": 1
     },
     {
       "name": "C-132",
@@ -250,7 +294,9 @@
       "offer": "Entry Price",
       "size": "32",
       "price": 3390375,
-      "priceType": "Developer price"
+      "priceType": "Developer price",
+      "bedrooms": 0,
+      "bathrooms": 1
     },
     {
       "name": "C-133",
@@ -259,7 +305,9 @@
       "offer": "Entry Price",
       "size": "32",
       "price": 3300000,
-      "priceType": "Developer price"
+      "priceType": "Developer price",
+      "bedrooms": 0,
+      "bathrooms": 1
     },
     {
       "name": "C-140",
@@ -269,7 +317,9 @@
       "size": "32",
       "outdoorSqm": 6,
       "price": 3996233,
-      "priceType": "Developer price"
+      "priceType": "Developer price",
+      "bedrooms": 0,
+      "bathrooms": 1
     },
     {
       "name": "C-145",
@@ -307,7 +357,9 @@
       "offer": "Special Offer",
       "size": "32",
       "price": 3789653,
-      "priceType": "Developer price"
+      "priceType": "Developer price",
+      "bedrooms": 0,
+      "bathrooms": 1
     },
     {
       "name": "C-248",
@@ -325,7 +377,9 @@
       "offer": "Standard",
       "size": "32",
       "price": 4112665,
-      "priceType": "Developer price"
+      "priceType": "Developer price",
+      "bedrooms": 0,
+      "bathrooms": 1
     },
     {
       "name": "C-314",
@@ -343,7 +397,9 @@
       "offer": "Special Offer",
       "size": "32",
       "price": 3907032,
-      "priceType": "Developer price"
+      "priceType": "Developer price",
+      "bedrooms": 0,
+      "bathrooms": 1
     },
     {
       "name": "C-344",
@@ -352,7 +408,9 @@
       "offer": "Special Offer",
       "size": "32",
       "price": 3907032,
-      "priceType": "Developer price"
+      "priceType": "Developer price",
+      "bedrooms": 0,
+      "bathrooms": 1
     },
     {
       "name": "C-348",
@@ -379,7 +437,9 @@
       "offer": "Special Offer",
       "size": "32",
       "price": 4024411,
-      "priceType": "Developer price"
+      "priceType": "Developer price",
+      "bedrooms": 0,
+      "bathrooms": 1
     },
     {
       "name": "C-440",
@@ -388,7 +448,9 @@
       "offer": "Standard",
       "size": "32",
       "price": 4236222,
-      "priceType": "Developer price"
+      "priceType": "Developer price",
+      "bedrooms": 0,
+      "bathrooms": 1
     },
     {
       "name": "C-444",
@@ -397,7 +459,9 @@
       "offer": "Special Offer",
       "size": "32",
       "price": 4024411,
-      "priceType": "Developer price"
+      "priceType": "Developer price",
+      "bedrooms": 0,
+      "bathrooms": 1
     },
     {
       "name": "C-514",
@@ -415,7 +479,9 @@
       "offer": "Special Offer",
       "size": "32",
       "price": 4259168,
-      "priceType": "Developer price"
+      "priceType": "Developer price",
+      "bedrooms": 0,
+      "bathrooms": 1
     },
     {
       "name": "C-540",
@@ -424,7 +490,9 @@
       "offer": "Standard",
       "size": "32",
       "price": 4483335,
-      "priceType": "Developer price"
+      "priceType": "Developer price",
+      "bedrooms": 0,
+      "bathrooms": 1
     },
     {
       "name": "C-544",
@@ -433,7 +501,9 @@
       "offer": "Special Offer",
       "size": "32",
       "price": 4259168,
-      "priceType": "Developer price"
+      "priceType": "Developer price",
+      "bedrooms": 0,
+      "bathrooms": 1
     },
     {
       "name": "C-548",
@@ -616,7 +686,7 @@
   "lastVerified": "2026-12-20",
   "priceStatus": "advertised",
   "priceNote": "Developer launch price list, 27 November 2026, subject to release confirmation.",
-  "researchNotes": "Added 2026-11-28. Prices and units: developer PDFs \"The Terrace By Ayana Zone B Price list.pdf\" and \"Zone C Price list.pdf\" (27 Nov 2026, kept unmodified outside the repo). 50 rows checked: no duplicates; combined = indoor + outdoor; ref THB/sqm = total / indoor area for every row. No bedrooms, availability, payment terms or fees in the PDFs. Official page confirms name, brand, Layan, tiered design and terrace-level pools only. Indicative (agents only): 604 units, three low-rise blocks, studio-2BR up to 96 sqm, infinity pool ~95 m above sea level, padel, sky bar, gym/sauna, coworking, cinema, Green Town Property rental programme, Layan Beach 1.2 km. Third-party prices (LumiThai from THB 3.88M) not used. Official images are impressionist teaser paintings; only the text-free seascape is used, captioned as artwork. BURO-hosted exterior renders (dev-ext-*.webp) and plans not used: agency site, no permission. Update 2026-11-30: developer marketing material supplied by the owner (12 renders + project snapshot) confirms Choeng Thale, Thalang; 9 rai (14,400 sqm); 3 low-rise buildings; 604 residences; 95 m infinity-edge pool; sky padel court; pool access units; rental programme by Green Town Property; first-release units open. Teaser artwork replaced by these renders. Floor/site plan images added 2026-12-20 from: cdn.buro.co.th.",
+  "researchNotes": "Added 2026-11-28. Prices and units: developer PDFs \"The Terrace By Ayana Zone B Price list.pdf\" and \"Zone C Price list.pdf\" (27 Nov 2026, kept unmodified outside the repo). 50 rows checked: no duplicates; combined = indoor + outdoor; ref THB/sqm = total / indoor area for every row. No bedrooms, availability, payment terms or fees in the PDFs. Official page confirms name, brand, Layan, tiered design and terrace-level pools only. Indicative (agents only): 604 units, three low-rise blocks, studio-2BR up to 96 sqm, infinity pool ~95 m above sea level, padel, sky bar, gym/sauna, coworking, cinema, Green Town Property rental programme, Layan Beach 1.2 km. Third-party prices (LumiThai from THB 3.88M) not used. Official images are impressionist teaser paintings; only the text-free seascape is used, captioned as artwork. BURO-hosted exterior renders (dev-ext-*.webp) and plans not used: agency site, no permission. Update 2026-11-30: developer marketing material supplied by the owner (12 renders + project snapshot) confirms Choeng Thale, Thalang; 9 rai (14,400 sqm); 3 low-rise buildings; 604 residences; 95 m infinity-edge pool; sky padel court; pool access units; rental programme by Green Town Property; first-release units open. Teaser artwork replaced by these renders. Floor/site plan images added 2026-12-20 from: cdn.buro.co.th. 2026-12-27: bedrooms/bathrooms set only where the two official unit plans match the listed size: 32 sqm = Type A1 (studio, 1 bathroom), 35 sqm = Type B1 (1 bedroom, 1 bathroom); plan outlines 3.6 x 8.9 m and 6.0 x 5.8 m incl. balcony. Units of 36, 38, 40 and 48 sqm have no published plan: bedrooms left empty.",
   "nearbyAreas": [
     "Cherng Talay"
   ],
